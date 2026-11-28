@@ -78174,6 +78174,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-11-23|FOXA|ABOVE BASE CASE",
+      "week": "2026-11-23",
+      "symbol": "FOXA",
+      "name": "Fox Corporation",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-11-28T20:00:19Z",
+      "quote_at": "2026-11-27T20:58:10Z",
+      "reference_price": 65.62,
+      "score": 75,
+      "quality_status": "WATCH",
+      "buy_ceiling": 51.08,
+      "sell_review": 65.48,
+      "bear_case": 37.02,
+      "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 17.6×; TTM revenue growth 9.0% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-11-28T20:00:19Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
