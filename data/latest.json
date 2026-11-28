@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:01:40Z",
+  "generated_at": "2026-11-28T13:09:53Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-28T12:01:40Z",
+      "checked_at": "2026-11-28T13:09:53Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-28T12:01:40Z",
+      "checked_at": "2026-11-28T13:09:53Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-28T12:01:40Z",
+      "checked_at": "2026-11-28T13:09:53Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-28T12:01:40Z",
+      "checked_at": "2026-11-28T13:09:53Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-28T12:01:40Z",
+      "checked_at": "2026-11-28T13:09:53Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-28T12:01:40Z",
+    "generated_at": "2026-11-28T13:09:53Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10693,12 +10693,99 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Semiconductors",
+        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 15.9×; TTM revenue growth 93.3% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$150.49",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-28T13:09:53Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
+            "timestamp": "2026-11-28T11:46:08Z",
+            "url": "https://finnhub.io/api/news?id=0d00bc575c14380d87ae7565b7f3ae441f199cc1881b12ac4378c6dba1bdcdc2"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-28T13:09:53Z",
+        "price": 150.49,
+        "currency": "USD",
+        "change_pct": 0.797,
+        "news": [
+          {
+            "headline": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
+            "url": "https://finnhub.io/api/news?id=0d00bc575c14380d87ae7565b7f3ae441f199cc1881b12ac4378c6dba1bdcdc2",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T11:46:08Z",
+            "primary": false,
+            "symbol": "NVDA"
+          },
+          {
+            "headline": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week",
+            "url": "https://finnhub.io/api/news?id=7fd993fd0b9b21b987a8756f03a4a51f1e9bdd2e64fe266cd9e3abc8b14c887d",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T11:30:00Z",
+            "primary": false,
+            "symbol": "NVDA"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 178.61,
+          "entry_floor": 160.75,
+          "exit_review_low": 228.99,
+          "exit_review_high": 279.64,
+          "bear_case": 121.43,
+          "scenario_upside_pct": 52.2,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 15.9,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-28T13:09:53Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.1×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.2×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10712,35 +10799,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
+            "timestamp": "2026-11-28T13:09:53Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "timestamp": "2026-11-25T23:43:06Z",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28"
+            "value": "Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX",
+            "timestamp": "2026-11-28T07:48:29Z",
+            "url": "https://finnhub.io/api/news?id=3ee61dd21242fe7e628550dffcc31705602c3432cc700bb40a314931ae9b7e6a"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
+        "fundamentals_at": "2026-11-28T13:09:53Z",
         "price": 274.96,
         "currency": "USD",
         "change_pct": 0.681,
         "news": [
           {
-            "headline": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28",
+            "headline": "Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX",
+            "url": "https://finnhub.io/api/news?id=3ee61dd21242fe7e628550dffcc31705602c3432cc700bb40a314931ae9b7e6a",
             "source": "Yahoo",
-            "published_at": "2026-11-25T23:43:06Z",
+            "published_at": "2026-11-28T07:48:29Z",
             "primary": false,
             "symbol": "GOOGL"
           },
           {
-            "headline": "Why Alphabet Stock Is Down Today",
-            "url": "https://finnhub.io/api/news?id=7c2ba8001fe5e027f0278058684c71484bd4b88d24dff7dc137038885d37efe0",
+            "headline": "Warning for Alphabet Investors: MScience Data Show Q4 Search Revenue Tracking Below Consensus",
+            "url": "https://finnhub.io/api/news?id=8153645d613ea30a27601556b33d74a143425db59f257658d76f0f4af8743e36",
             "source": "Yahoo",
-            "published_at": "2026-11-25T19:15:01Z",
+            "published_at": "2026-11-27T23:21:23Z",
             "primary": false,
             "symbol": "GOOGL"
           }
@@ -10750,12 +10837,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 336.42,
-          "entry_floor": 302.77,
-          "exit_review_low": 431.81,
-          "exit_review_high": 527.33,
-          "bear_case": 228.98,
-          "scenario_upside_pct": 57.0,
+          "entry_ceiling": 333.52,
+          "entry_floor": 300.17,
+          "exit_review_low": 427.59,
+          "exit_review_high": 522.18,
+          "bear_case": 226.74,
+          "scenario_upside_pct": 55.5,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10768,12 +10855,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.11,
+            "trailing_pe": 14.25,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
+            "metrics_retrieved_at": "2026-11-28T13:09:53Z"
           }
         },
         "ranking_score": 79,
@@ -11929,93 +12016,6 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "ZBRA",
-        "name": "Zebra Technologies Corp",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Electrical Equipment",
-        "why": "Net profit margin 9.8% (TTM); Return on equity 17.1% (TTM); Trailing P/E 23.9×; TTM revenue growth 16.9% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$331.50",
-            "timestamp": "2026-11-27T18:40:37Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T04:12:48Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Radio Frequency Identification (RFID) Track and Trace Solutions Global Market Report 2026 | Capitalize on AI, Cloud and Automation with Honeywell, Impinj, Zebra and Avery Dennison",
-            "timestamp": "2026-11-25T14:25:00Z",
-            "url": "https://finnhub.io/api/news?id=cda6849e1ba644d34940645b59f83c5561ee75f924fa6c98da1f91728ddf768c"
-          }
-        ],
-        "as_of": "2026-11-27T18:40:37Z",
-        "fundamentals_at": "2026-11-26T04:12:48Z",
-        "price": 331.5,
-        "currency": "USD",
-        "change_pct": 4.124,
-        "news": [
-          {
-            "headline": "Radio Frequency Identification (RFID) Track and Trace Solutions Global Market Report 2026 | Capitalize on AI, Cloud and Automation with Honeywell, Impinj, Zebra and Avery Dennison",
-            "url": "https://finnhub.io/api/news?id=cda6849e1ba644d34940645b59f83c5561ee75f924fa6c98da1f91728ddf768c",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T14:25:00Z",
-            "primary": false,
-            "symbol": "ZBRA"
-          },
-          {
-            "headline": "Is Wall Street Bullish or Bearish on Zebra Technologies Stock?",
-            "url": "https://finnhub.io/api/news?id=86003fa55aa08d16de169b97c27a277fb10d93fa4cc2cf1e75f192c98d4bbd79",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T12:07:44Z",
-            "primary": false,
-            "symbol": "ZBRA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 221.3,
-          "entry_floor": 199.17,
-          "exit_review_low": 283.72,
-          "exit_review_high": 343.54,
-          "bear_case": 152.42,
-          "scenario_upside_pct": -14.4,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T18:40:37Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 23.95,
-            "earnings_growth_assumed_pct": 7.59,
-            "scenario_exit_pe": 19.05,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T04:12:48Z"
-          }
         },
         "ranking_score": 79,
         "rank_method": "FINANCIAL RULES"
@@ -14342,93 +14342,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.1×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$274.96",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "timestamp": "2026-11-25T23:43:06Z",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
-        "price": 274.96,
-        "currency": "USD",
-        "change_pct": 0.681,
-        "news": [
-          {
-            "headline": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T23:43:06Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          },
-          {
-            "headline": "Why Alphabet Stock Is Down Today",
-            "url": "https://finnhub.io/api/news?id=7c2ba8001fe5e027f0278058684c71484bd4b88d24dff7dc137038885d37efe0",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T19:15:01Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 336.42,
-          "entry_floor": 302.77,
-          "exit_review_low": 431.81,
-          "exit_review_high": 527.33,
-          "bear_case": 228.98,
-          "scenario_upside_pct": 57.0,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.11,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GOOG",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14510,6 +14423,180 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-11-27T07:30:55Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.2×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$274.96",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-28T13:09:53Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX",
+            "timestamp": "2026-11-28T07:48:29Z",
+            "url": "https://finnhub.io/api/news?id=3ee61dd21242fe7e628550dffcc31705602c3432cc700bb40a314931ae9b7e6a"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-28T13:09:53Z",
+        "price": 274.96,
+        "currency": "USD",
+        "change_pct": 0.681,
+        "news": [
+          {
+            "headline": "Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX",
+            "url": "https://finnhub.io/api/news?id=3ee61dd21242fe7e628550dffcc31705602c3432cc700bb40a314931ae9b7e6a",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T07:48:29Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          },
+          {
+            "headline": "Warning for Alphabet Investors: MScience Data Show Q4 Search Revenue Tracking Below Consensus",
+            "url": "https://finnhub.io/api/news?id=8153645d613ea30a27601556b33d74a143425db59f257658d76f0f4af8743e36",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T23:21:23Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 333.52,
+          "entry_floor": 300.17,
+          "exit_review_low": 427.59,
+          "exit_review_high": 522.18,
+          "bear_case": 226.74,
+          "scenario_upside_pct": 55.5,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.25,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-28T13:09:53Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Semiconductors",
+        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 15.9×; TTM revenue growth 93.3% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$150.49",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-28T13:09:53Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
+            "timestamp": "2026-11-28T11:46:08Z",
+            "url": "https://finnhub.io/api/news?id=0d00bc575c14380d87ae7565b7f3ae441f199cc1881b12ac4378c6dba1bdcdc2"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-28T13:09:53Z",
+        "price": 150.49,
+        "currency": "USD",
+        "change_pct": 0.797,
+        "news": [
+          {
+            "headline": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
+            "url": "https://finnhub.io/api/news?id=0d00bc575c14380d87ae7565b7f3ae441f199cc1881b12ac4378c6dba1bdcdc2",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T11:46:08Z",
+            "primary": false,
+            "symbol": "NVDA"
+          },
+          {
+            "headline": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week",
+            "url": "https://finnhub.io/api/news?id=7fd993fd0b9b21b987a8756f03a4a51f1e9bdd2e64fe266cd9e3abc8b14c887d",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T11:30:00Z",
+            "primary": false,
+            "symbol": "NVDA"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 178.61,
+          "entry_floor": 160.75,
+          "exit_review_low": 228.99,
+          "exit_review_high": 279.64,
+          "bear_case": 121.43,
+          "scenario_upside_pct": 52.2,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 15.9,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-28T13:09:53Z"
           }
         },
         "ranking_score": 79,
@@ -14774,93 +14861,6 @@
           }
         },
         "ranking_score": 68,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 16.6×; TTM revenue growth 93.3% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$150.49",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Trump admin weighed using Cold War law to reinstate Nvidia CEO Huang, WaPo reports",
-            "timestamp": "2026-11-26T03:22:47Z",
-            "url": "https://finnhub.io/api/news?id=3e24915ace580297fba39e955b398608858c95c98437452a4368e1198ec207cc"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
-        "price": 150.49,
-        "currency": "USD",
-        "change_pct": 0.797,
-        "news": [
-          {
-            "headline": "Trump admin weighed using Cold War law to reinstate Nvidia CEO Huang, WaPo reports",
-            "url": "https://finnhub.io/api/news?id=3e24915ace580297fba39e955b398608858c95c98437452a4368e1198ec207cc",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T03:22:47Z",
-            "primary": false,
-            "symbol": "NVDA"
-          },
-          {
-            "headline": "Nvidia chips reach Chinese-owned U.S. firms despite export curbs, CBS reports",
-            "url": "https://finnhub.io/api/news?id=025264681a746e31dac8036caa3035994c36aa0224ebe359fac9c4215567468b",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T03:11:46Z",
-            "primary": false,
-            "symbol": "NVDA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 171.62,
-          "entry_floor": 154.46,
-          "exit_review_low": 220.03,
-          "exit_review_high": 268.7,
-          "bear_case": 116.67,
-          "scenario_upside_pct": 46.2,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 16.55,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
-          }
-        },
-        "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15435,10 +15435,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-28T12:01:40Z",
+      "generated_at": "2026-11-28T13:09:53Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 842,
+        "recorded": 843,
         "purchase_scenarios": 80,
         "opened": 5,
         "closed": 0,
@@ -15448,10 +15448,30 @@
         "not_triggered": 0,
         "waiting": 80,
         "unverified": 0,
-        "skipped": 762,
+        "skipped": 763,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-23|ZTS|NO RELIABLE PRICE RANGE",
+          "symbol": "ZTS",
+          "name": "Zoetis Inc",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-11-28T13:09:53Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 82.45,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 26.1% (TTM); Return on equity 76.4% (TTM); Trailing P/E 13.5×; TTM revenue growth 1.2% YoY",
+          "score": 64,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-23|TER|ABOVE BASE CASE",
           "symbol": "TER",
@@ -17839,26 +17859,6 @@
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-23|FOXA|WAIT FOR ENTRY",
-          "symbol": "FOXA",
-          "name": "Fox Corporation",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-22T11:51:41Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 62.91,
-          "buy_ceiling": 51.14,
-          "sell_review": 65.56,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 16.8×; TTM revenue growth 9.0% YoY",
-          "score": 75,
-          "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
