@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:09:53Z",
+  "generated_at": "2026-11-28T14:13:27Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-28T13:09:53Z",
+      "checked_at": "2026-11-28T14:13:27Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-28T13:09:53Z",
+      "checked_at": "2026-11-28T14:13:27Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-28T13:09:53Z",
+      "checked_at": "2026-11-28T14:13:27Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-28T13:09:53Z",
+      "checked_at": "2026-11-28T14:13:27Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-28T13:09:53Z",
+      "checked_at": "2026-11-28T14:13:27Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-28T13:09:53Z",
+    "generated_at": "2026-11-28T14:13:27Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8145,7 +8145,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Retail",
-        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 20.2×; TTM revenue growth 15.3% YoY",
+        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 19.6×; TTM revenue growth 15.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8159,35 +8159,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
+            "timestamp": "2026-11-28T14:13:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "timestamp": "2026-11-25T23:43:06Z",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28"
+            "value": "Amazon may owe you money. Some Arizonans need to act soon",
+            "timestamp": "2026-11-28T12:03:14Z",
+            "url": "https://finnhub.io/api/news?id=2c642dc829ed62fc24108ad1dba9adb497541d51782348d0e037fa4012ae4fa9"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
+        "fundamentals_at": "2026-11-28T14:13:27Z",
         "price": 254.12,
         "currency": "USD",
         "change_pct": 3.964,
         "news": [
           {
-            "headline": "Bill Gurley: Investors Weren’t “Scrambling to Actually Own Anthropic.” That’s a Problem for Amazon and Alphabet",
-            "url": "https://finnhub.io/api/news?id=ccb83e0bd6299a160bd26c2c7dab41080b62eb966bf96d125c76f3e43f010e28",
+            "headline": "Amazon may owe you money. Some Arizonans need to act soon",
+            "url": "https://finnhub.io/api/news?id=2c642dc829ed62fc24108ad1dba9adb497541d51782348d0e037fa4012ae4fa9",
             "source": "Yahoo",
-            "published_at": "2026-11-25T23:43:06Z",
+            "published_at": "2026-11-28T12:03:14Z",
             "primary": false,
             "symbol": "AMZN"
           },
           {
-            "headline": "Musk's Plan To Put 1 Million AI Satellites In Orbit Gets US Approval. Amazon Questions Whether It Can Be Done.",
-            "url": "https://finnhub.io/api/news?id=1941f15a07a41c34a8084c1a2b761aff803fe78d8f61ebbbb01e846ba6c475a6",
+            "headline": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
+            "url": "https://finnhub.io/api/news?id=e5877b8adc1df4274c61ac8b7ce355aab627e289f60c012c8cab30968738c69e",
             "source": "Yahoo",
-            "published_at": "2026-11-25T23:16:30Z",
+            "published_at": "2026-11-28T09:22:00Z",
             "primary": false,
             "symbol": "AMZN"
           }
@@ -8196,14 +8196,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 195.57,
-          "entry_floor": 176.01,
-          "exit_review_low": 250.73,
-          "exit_review_high": 302.32,
-          "bear_case": 135.55,
-          "scenario_upside_pct": -1.3,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 201.86,
+          "entry_floor": 181.67,
+          "exit_review_low": 258.79,
+          "exit_review_high": 312.04,
+          "bear_case": 139.91,
+          "scenario_upside_pct": 1.8,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -8215,12 +8215,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.24,
+            "trailing_pe": 19.61,
             "earnings_growth_assumed_pct": 6.91,
             "scenario_exit_pe": 18.68,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
+            "metrics_retrieved_at": "2026-11-28T14:13:27Z"
           }
         },
         "ranking_score": 83,
@@ -8485,7 +8485,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 22.0% (TTM); Return on equity 20.2% (TTM); Trailing P/E 16.5×; TTM revenue growth 11.2% YoY",
+        "why": "Net profit margin 22.0% (TTM); Return on equity 20.2% (TTM); Trailing P/E 16.8×; TTM revenue growth 11.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8499,35 +8499,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
+            "timestamp": "2026-11-28T14:13:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Salesforce Stock (CRM) Looks Mispriced After the AI Sell-Off",
-            "timestamp": "2026-11-25T20:53:00Z",
-            "url": "https://finnhub.io/api/news?id=75fe9d32bd178063830591b411d8a506363927a1e9a9b604f594e6ec4efc16d7"
+            "value": "Is Erste Group Wrong to Give Up on Salesforce? Wall Street Still Sees $282",
+            "timestamp": "2026-11-28T07:51:25Z",
+            "url": "https://finnhub.io/api/news?id=ba83911a899fc673df39102955a3f2c084d8fbe61633c346fa03858bbbb9862f"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
+        "fundamentals_at": "2026-11-28T14:13:27Z",
         "price": 198.21,
         "currency": "USD",
         "change_pct": 0.507,
         "news": [
           {
-            "headline": "Salesforce Stock (CRM) Looks Mispriced After the AI Sell-Off",
-            "url": "https://finnhub.io/api/news?id=75fe9d32bd178063830591b411d8a506363927a1e9a9b604f594e6ec4efc16d7",
+            "headline": "Is Erste Group Wrong to Give Up on Salesforce? Wall Street Still Sees $282",
+            "url": "https://finnhub.io/api/news?id=ba83911a899fc673df39102955a3f2c084d8fbe61633c346fa03858bbbb9862f",
             "source": "Yahoo",
-            "published_at": "2026-11-25T20:53:00Z",
+            "published_at": "2026-11-28T07:51:25Z",
             "primary": false,
             "symbol": "CRM"
           },
           {
-            "headline": "Salesforce earnings to put Bank of America’s growth outlook to the test",
-            "url": "https://finnhub.io/api/news?id=892054fe619ed3a627e2ccad04123c09aeb6fbba4a340fd83392459a7c6f325d",
+            "headline": "Salesforce, Snowflake, Four Security Software Leaders Headline Barrage Of Tech Earnings",
+            "url": "https://finnhub.io/api/news?id=cd1758ff6784a1cb9b9c4e49769bc109c98afec822cb8b730f411f1242031d50",
             "source": "Yahoo",
-            "published_at": "2026-11-25T18:59:00Z",
+            "published_at": "2026-11-27T13:00:00Z",
             "primary": false,
             "symbol": "CRM"
           }
@@ -8537,12 +8537,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 174.63,
-          "entry_floor": 157.17,
-          "exit_review_low": 223.88,
-          "exit_review_high": 266.75,
-          "bear_case": 123.18,
-          "scenario_upside_pct": 13.0,
+          "entry_ceiling": 171.13,
+          "entry_floor": 154.02,
+          "exit_review_low": 219.4,
+          "exit_review_high": 261.4,
+          "bear_case": 120.72,
+          "scenario_upside_pct": 10.7,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8555,12 +8555,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.46,
+            "trailing_pe": 16.8,
             "earnings_growth_assumed_pct": 5.05,
             "scenario_exit_pe": 17.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
+            "metrics_retrieved_at": "2026-11-28T14:13:27Z"
           }
         },
         "ranking_score": 82,
@@ -10611,7 +10611,7 @@
         "status": "INVESTIGATE",
         "score": 80,
         "industry": "Media",
-        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 20.0×; TTM revenue growth 27.5% YoY",
+        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 20.7×; TTM revenue growth 27.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10625,35 +10625,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T05:22:25Z",
+            "timestamp": "2026-11-28T14:13:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Meta Says Muse “Raises Conversions for Advertisers.” It Already Places 51% of AI Agent Orders",
-            "timestamp": "2026-11-25T19:20:33Z",
-            "url": "https://finnhub.io/api/news?id=66377c41610ddd5a64a9b229988bc955c6db5c28b75c02b72b702f8f91b9c47f"
+            "value": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
+            "timestamp": "2026-11-28T11:19:11Z",
+            "url": "https://finnhub.io/api/news?id=0c2b7d0e74bc43684aeaa2848b4b5303f64ecdcb7b146c0d181e5191284cb245"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T05:22:25Z",
+        "fundamentals_at": "2026-11-28T14:13:27Z",
         "price": 628.96,
         "currency": "USD",
         "change_pct": 3.127,
         "news": [
           {
-            "headline": "Meta Says Muse “Raises Conversions for Advertisers.” It Already Places 51% of AI Agent Orders",
-            "url": "https://finnhub.io/api/news?id=66377c41610ddd5a64a9b229988bc955c6db5c28b75c02b72b702f8f91b9c47f",
+            "headline": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
+            "url": "https://finnhub.io/api/news?id=0c2b7d0e74bc43684aeaa2848b4b5303f64ecdcb7b146c0d181e5191284cb245",
             "source": "Yahoo",
-            "published_at": "2026-11-25T19:20:33Z",
+            "published_at": "2026-11-28T11:19:11Z",
             "primary": false,
             "symbol": "META"
           },
           {
-            "headline": "Meta’s AI shopping push could lift Instagram ad revenue, Jefferies says",
-            "url": "https://finnhub.io/api/news?id=ceac68d8f871a0e8eb8d4cc9a9827d15a1d74779b2e5460348a32dc657027a9a",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T19:09:00Z",
+            "headline": "Meta Platforms: Looking Beyond Capex, At Efficiency Gains For 2027 (Upgrade)",
+            "url": "https://finnhub.io/api/news?id=685e72c5b074ef6edd86498674bb355490a45f6c5b7a1507151479afe641abe0",
+            "source": "SeekingAlpha",
+            "published_at": "2026-11-27T23:50:26Z",
             "primary": false,
             "symbol": "META"
           }
@@ -10663,12 +10663,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 576.74,
-          "entry_floor": 519.06,
-          "exit_review_low": 739.41,
-          "exit_review_high": 902.98,
-          "bear_case": 392.09,
-          "scenario_upside_pct": 17.6,
+          "entry_ceiling": 557.76,
+          "entry_floor": 501.98,
+          "exit_review_low": 715.08,
+          "exit_review_high": 873.26,
+          "bear_case": 379.19,
+          "scenario_upside_pct": 13.7,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10681,12 +10681,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.04,
+            "trailing_pe": 20.72,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.61,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T05:22:25Z"
+            "metrics_retrieved_at": "2026-11-28T14:13:27Z"
           }
         },
         "ranking_score": 80,
@@ -10886,35 +10886,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T07:32:11Z",
+            "timestamp": "2026-11-28T14:13:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Adobe $47.5 Billion in Online Spend Expected Over Black Friday + Cyber Monday",
-            "timestamp": "2026-11-25T16:58:04Z",
-            "url": "https://finnhub.io/api/news?id=3f79571447a1fe04ac6036d9495b4400dfcece111551c13ec9ed01ed2ba888ab"
+            "value": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
+            "timestamp": "2026-11-28T06:36:03Z",
+            "url": "https://finnhub.io/api/news?id=daa5d480ca75ef737969c1d84be769428122a9de21fbb011d48d97611e111e56"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T07:32:11Z",
+        "fundamentals_at": "2026-11-28T14:13:27Z",
         "price": 234.79,
         "currency": "USD",
         "change_pct": 0.842,
         "news": [
           {
-            "headline": "Adobe $47.5 Billion in Online Spend Expected Over Black Friday + Cyber Monday",
-            "url": "https://finnhub.io/api/news?id=3f79571447a1fe04ac6036d9495b4400dfcece111551c13ec9ed01ed2ba888ab",
+            "headline": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
+            "url": "https://finnhub.io/api/news?id=daa5d480ca75ef737969c1d84be769428122a9de21fbb011d48d97611e111e56",
             "source": "Yahoo",
-            "published_at": "2026-11-25T16:58:04Z",
+            "published_at": "2026-11-28T06:36:03Z",
             "primary": false,
             "symbol": "ADBE"
           },
           {
-            "headline": "How Upcoming Earnings Will Impact Adobe (ADBE) Investors",
-            "url": "https://finnhub.io/api/news?id=4557e69ae382d3dd2c39073cc55ed0358392eb7719eeffb400a3f9a982a8f3c4",
+            "headline": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+            "url": "https://finnhub.io/api/news?id=73730a7b09170d5e0e7a39034883ec3ecb59e86030746b2b05789a407cb19317",
             "source": "Yahoo",
-            "published_at": "2026-11-25T13:07:45Z",
+            "published_at": "2026-11-28T01:26:46Z",
             "primary": false,
             "symbol": "ADBE"
           }
@@ -10924,12 +10924,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 275.01,
-          "entry_floor": 247.51,
-          "exit_review_low": 352.58,
-          "exit_review_high": 417.42,
-          "bear_case": 195.78,
-          "scenario_upside_pct": 50.2,
+          "entry_ceiling": 274.13,
+          "entry_floor": 246.71,
+          "exit_review_low": 351.45,
+          "exit_review_high": 416.07,
+          "bear_case": 195.15,
+          "scenario_upside_pct": 49.7,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10942,12 +10942,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.4,
+            "trailing_pe": 12.44,
             "earnings_growth_assumed_pct": 4.09,
             "scenario_exit_pe": 17.89,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T07:32:11Z"
+            "metrics_retrieved_at": "2026-11-28T14:13:27Z"
           }
         },
         "ranking_score": 79,
@@ -14622,35 +14622,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T07:32:11Z",
+            "timestamp": "2026-11-28T14:13:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Adobe $47.5 Billion in Online Spend Expected Over Black Friday + Cyber Monday",
-            "timestamp": "2026-11-25T16:58:04Z",
-            "url": "https://finnhub.io/api/news?id=3f79571447a1fe04ac6036d9495b4400dfcece111551c13ec9ed01ed2ba888ab"
+            "value": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
+            "timestamp": "2026-11-28T06:36:03Z",
+            "url": "https://finnhub.io/api/news?id=daa5d480ca75ef737969c1d84be769428122a9de21fbb011d48d97611e111e56"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T07:32:11Z",
+        "fundamentals_at": "2026-11-28T14:13:27Z",
         "price": 234.79,
         "currency": "USD",
         "change_pct": 0.842,
         "news": [
           {
-            "headline": "Adobe $47.5 Billion in Online Spend Expected Over Black Friday + Cyber Monday",
-            "url": "https://finnhub.io/api/news?id=3f79571447a1fe04ac6036d9495b4400dfcece111551c13ec9ed01ed2ba888ab",
+            "headline": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
+            "url": "https://finnhub.io/api/news?id=daa5d480ca75ef737969c1d84be769428122a9de21fbb011d48d97611e111e56",
             "source": "Yahoo",
-            "published_at": "2026-11-25T16:58:04Z",
+            "published_at": "2026-11-28T06:36:03Z",
             "primary": false,
             "symbol": "ADBE"
           },
           {
-            "headline": "How Upcoming Earnings Will Impact Adobe (ADBE) Investors",
-            "url": "https://finnhub.io/api/news?id=4557e69ae382d3dd2c39073cc55ed0358392eb7719eeffb400a3f9a982a8f3c4",
+            "headline": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+            "url": "https://finnhub.io/api/news?id=73730a7b09170d5e0e7a39034883ec3ecb59e86030746b2b05789a407cb19317",
             "source": "Yahoo",
-            "published_at": "2026-11-25T13:07:45Z",
+            "published_at": "2026-11-28T01:26:46Z",
             "primary": false,
             "symbol": "ADBE"
           }
@@ -14660,12 +14660,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 275.01,
-          "entry_floor": 247.51,
-          "exit_review_low": 352.58,
-          "exit_review_high": 417.42,
-          "bear_case": 195.78,
-          "scenario_upside_pct": 50.2,
+          "entry_ceiling": 274.13,
+          "entry_floor": 246.71,
+          "exit_review_low": 351.45,
+          "exit_review_high": 416.07,
+          "bear_case": 195.15,
+          "scenario_upside_pct": 49.7,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14678,12 +14678,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.4,
+            "trailing_pe": 12.44,
             "earnings_growth_assumed_pct": 4.09,
             "scenario_exit_pe": 17.89,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T07:32:11Z"
+            "metrics_retrieved_at": "2026-11-28T14:13:27Z"
           }
         },
         "ranking_score": 79,
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-28T13:09:53Z",
+      "generated_at": "2026-11-28T14:13:27Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 843,
