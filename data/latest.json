@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:13:27Z",
+  "generated_at": "2026-11-28T14:58:54Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-28T14:13:27Z",
+      "checked_at": "2026-11-28T14:58:54Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-28T14:13:27Z",
+      "checked_at": "2026-11-28T14:58:54Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-28T14:13:27Z",
+      "checked_at": "2026-11-28T14:58:54Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-28T14:13:27Z",
+      "checked_at": "2026-11-28T14:58:54Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-28T14:13:27Z",
+      "checked_at": "2026-11-28T14:58:54Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-28T14:13:27Z",
+    "generated_at": "2026-11-28T14:58:54Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7331,7 +7331,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Banking",
-        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.5×; TTM revenue growth 109.0% YoY",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 13.0×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7345,35 +7345,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T09:18:34Z",
+            "timestamp": "2026-11-28T14:58:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Market Chatter: JPMorgan Projects $450 Billion in AI High-Grade Debt Issuance for 2027",
-            "timestamp": "2026-11-25T22:20:27Z",
-            "url": "https://finnhub.io/api/news?id=3b8493e0cbcd827b236329a6550a6db8f9beced1becd62a0efe19db048189586"
+            "value": "JPMorgan: A Sector Sell-Off Left It Priced At The Floor",
+            "timestamp": "2026-11-28T06:16:00Z",
+            "url": "https://finnhub.io/api/news?id=903a45e94df70fdff981f301335333640aceefbdd188107ee9dd1eba34c0fb13"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T09:18:34Z",
+        "fundamentals_at": "2026-11-28T14:58:54Z",
         "price": 322.96,
         "currency": "USD",
         "change_pct": 1.964,
         "news": [
           {
-            "headline": "Market Chatter: JPMorgan Projects $450 Billion in AI High-Grade Debt Issuance for 2027",
-            "url": "https://finnhub.io/api/news?id=3b8493e0cbcd827b236329a6550a6db8f9beced1becd62a0efe19db048189586",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T22:20:27Z",
+            "headline": "JPMorgan: A Sector Sell-Off Left It Priced At The Floor",
+            "url": "https://finnhub.io/api/news?id=903a45e94df70fdff981f301335333640aceefbdd188107ee9dd1eba34c0fb13",
+            "source": "SeekingAlpha",
+            "published_at": "2026-11-28T06:16:00Z",
             "primary": false,
             "symbol": "JPM"
           },
           {
-            "headline": "JPMorgan sees $450B in AI bond issuance in 2027",
-            "url": "https://finnhub.io/api/news?id=aec5c60df6161d6b165f82a9ab38d5a8b2b3ab60b320aafaf94b87f91c1a91cb",
+            "headline": "JPMorgan Chase & Co. (JPM) Outpaces Stock Market Gains: What You Should Know",
+            "url": "https://finnhub.io/api/news?id=6336abef1daad9bdd622fcacbb0fcb6bf7fdb443b47309e1c2ef50ea2b16888d",
             "source": "Yahoo",
-            "published_at": "2026-11-25T21:58:24Z",
+            "published_at": "2026-11-27T21:45:02Z",
             "primary": false,
             "symbol": "JPM"
           }
@@ -8567,101 +8567,14 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "NFLX",
-        "name": "Netflix, Inc.",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Media",
-        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.0×; TTM revenue growth 14.7% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$60.93",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T07:32:11Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Netflix Has 2 Growth Engines That Could Drive Its Stock Higher in 2027",
-            "timestamp": "2026-11-25T18:04:06Z",
-            "url": "https://finnhub.io/api/news?id=cf86e9286a8b28858e9b32643811cca5d26e6fed812e04000cf3c2b6cde994d3"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T07:32:11Z",
-        "price": 60.93,
-        "currency": "USD",
-        "change_pct": 2.558,
-        "news": [
-          {
-            "headline": "Netflix Has 2 Growth Engines That Could Drive Its Stock Higher in 2027",
-            "url": "https://finnhub.io/api/news?id=cf86e9286a8b28858e9b32643811cca5d26e6fed812e04000cf3c2b6cde994d3",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T18:04:06Z",
-            "primary": false,
-            "symbol": "NFLX"
-          },
-          {
-            "headline": "Netflix Stock in Focus After $380 Million Radford Studio Center Purchase",
-            "url": "https://finnhub.io/api/news?id=23c34f73cd004a8f354b2fae7bf4ebaa13fca39c08b3b054b73858eece9e73fa",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T17:00:53Z",
-            "primary": false,
-            "symbol": "NFLX"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 58.7,
-          "entry_floor": 52.83,
-          "exit_review_low": 75.26,
-          "exit_review_high": 90.56,
-          "bear_case": 40.81,
-          "scenario_upside_pct": 23.5,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 15.98,
-            "earnings_growth_assumed_pct": 6.59,
-            "scenario_exit_pe": 18.52,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T07:32:11Z"
-          }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GS",
         "name": "The Goldman Sachs Group, Inc.",
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.5×; TTM revenue growth 10.5% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.4×; TTM revenue growth 10.5% YoY",
         "risks": [
-          "Price near reported 52-week low"
+          "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
@@ -8673,35 +8586,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T09:18:34Z",
+            "timestamp": "2026-11-28T14:58:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Goldman Sachs lays out three signals stock investors should watch",
-            "timestamp": "2026-11-26T01:37:00Z",
-            "url": "https://finnhub.io/api/news?id=86e44dc5033bcd74836adb0f8c6d91c10ef5ff8037064f00a0040f2aaa9d11d4"
+            "value": "Are Goldman Sachs and Morgan Stanley “Over Earning” on the AI Boom? Both Fell 20%+ in 3 Months",
+            "timestamp": "2026-11-28T06:45:05Z",
+            "url": "https://finnhub.io/api/news?id=e3598cf7ae1ef38077ce22344627cfb3f42eac2d53ad05ad40151242fcefbb65"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T09:18:34Z",
+        "fundamentals_at": "2026-11-28T14:58:54Z",
         "price": 812.87,
         "currency": "USD",
         "change_pct": 1.478,
         "news": [
           {
-            "headline": "Goldman Sachs lays out three signals stock investors should watch",
-            "url": "https://finnhub.io/api/news?id=86e44dc5033bcd74836adb0f8c6d91c10ef5ff8037064f00a0040f2aaa9d11d4",
+            "headline": "Are Goldman Sachs and Morgan Stanley “Over Earning” on the AI Boom? Both Fell 20%+ in 3 Months",
+            "url": "https://finnhub.io/api/news?id=e3598cf7ae1ef38077ce22344627cfb3f42eac2d53ad05ad40151242fcefbb65",
             "source": "Yahoo",
-            "published_at": "2026-11-26T01:37:00Z",
+            "published_at": "2026-11-28T06:45:05Z",
             "primary": false,
             "symbol": "GS"
           },
           {
-            "headline": "Goldman Sachs Sees 52 More GW of Data Center Power in 2028. These 3 Stocks Look Best Positioned to Cash In.",
-            "url": "https://finnhub.io/api/news?id=42966e4feef66f9bd279d60051ad72fff4a612cd60c201c4c7ba9be403d0da22",
+            "headline": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
+            "url": "https://finnhub.io/api/news?id=05e1a4043d609f247eb9192831bd150479311aca96a4d6dad776924f0f786861",
             "source": "Yahoo",
-            "published_at": "2026-11-25T19:26:11Z",
+            "published_at": "2026-11-27T21:45:02Z",
             "primary": false,
             "symbol": "GS"
           }
@@ -10954,12 +10867,99 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "NFLX",
+        "name": "Netflix, Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.9×; TTM revenue growth 14.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$60.93",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-28T14:58:54Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Got $1,400? This 17%-Yielding Dividend Stock Could Pay for Your Netflix Subscription.",
+            "timestamp": "2026-11-28T13:50:02Z",
+            "url": "https://finnhub.io/api/news?id=5ce0baf1327337933ba819a52126bc7fa55500afe8d840d33293010f970e271b"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-28T14:58:54Z",
+        "price": 60.93,
+        "currency": "USD",
+        "change_pct": 2.558,
+        "news": [
+          {
+            "headline": "Got $1,400? This 17%-Yielding Dividend Stock Could Pay for Your Netflix Subscription.",
+            "url": "https://finnhub.io/api/news?id=5ce0baf1327337933ba819a52126bc7fa55500afe8d840d33293010f970e271b",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T13:50:02Z",
+            "primary": false,
+            "symbol": "NFLX"
+          },
+          {
+            "headline": "Prediction: Here's the Netflix Stock Price I Expect at the End of 2030",
+            "url": "https://finnhub.io/api/news?id=ebaae87aa6f8ecbef78e2ea8a3ab281b8c8708839a0dec1fe4dced3713f7dee4",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T10:07:02Z",
+            "primary": false,
+            "symbol": "NFLX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 55.5,
+          "entry_floor": 49.95,
+          "exit_review_low": 71.15,
+          "exit_review_high": 85.62,
+          "bear_case": 38.58,
+          "scenario_upside_pct": 16.8,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 16.9,
+            "earnings_growth_assumed_pct": 6.59,
+            "scenario_exit_pe": 18.52,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-28T14:58:54Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "BAC",
         "name": "Bank of America Corporation",
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 10.2×; TTM revenue growth 99.4% YoY",
+        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 10.6×; TTM revenue growth 99.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10973,35 +10973,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T09:18:34Z",
+            "timestamp": "2026-11-28T14:58:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Salesforce earnings to put Bank of America’s growth outlook to the test",
-            "timestamp": "2026-11-25T18:59:00Z",
-            "url": "https://finnhub.io/api/news?id=892054fe619ed3a627e2ccad04123c09aeb6fbba4a340fd83392459a7c6f325d"
+            "value": "Top Stock Reports for Alphabet, Meta & Bank of America",
+            "timestamp": "2026-11-27T18:41:00Z",
+            "url": "https://finnhub.io/api/news?id=f91b2d3ba76cb8fb0419b65518914d1a60d5f0a1610c8c71cda29eab59fb8c9a"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T09:18:34Z",
+        "fundamentals_at": "2026-11-28T14:58:54Z",
         "price": 49.07,
         "currency": "USD",
         "change_pct": 1.092,
         "news": [
           {
-            "headline": "Salesforce earnings to put Bank of America’s growth outlook to the test",
-            "url": "https://finnhub.io/api/news?id=892054fe619ed3a627e2ccad04123c09aeb6fbba4a340fd83392459a7c6f325d",
+            "headline": "Top Stock Reports for Alphabet, Meta & Bank of America",
+            "url": "https://finnhub.io/api/news?id=f91b2d3ba76cb8fb0419b65518914d1a60d5f0a1610c8c71cda29eab59fb8c9a",
             "source": "Yahoo",
-            "published_at": "2026-11-25T18:59:00Z",
+            "published_at": "2026-11-27T18:41:00Z",
             "primary": false,
             "symbol": "BAC"
           },
           {
-            "headline": "Bank Bond Losses Hit $486 Billion: How Exposed Is Bank of America?",
-            "url": "https://finnhub.io/api/news?id=c2ccda2b8976780964dd305893df3eb3b055e3349fd251bd1c0c3c9a3e4ab95d",
+            "headline": "Is Bank Of America (BAC) Reasonable After A 67% Three Year Gain?",
+            "url": "https://finnhub.io/api/news?id=fd816834565a05884993c1ce3aef66b791402ba7ab9f948904a21c75479a6a56",
             "source": "Yahoo",
-            "published_at": "2026-11-25T13:45:00Z",
+            "published_at": "2026-11-27T15:11:46Z",
             "primary": false,
             "symbol": "BAC"
           }
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-28T14:13:27Z",
+      "generated_at": "2026-11-28T14:58:54Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 843,
