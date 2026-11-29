@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:55:52Z",
+  "generated_at": "2026-11-29T16:57:59Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T15:55:52Z",
+      "checked_at": "2026-11-29T16:57:59Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T15:55:52Z",
+      "checked_at": "2026-11-29T16:57:59Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T15:55:52Z",
+      "checked_at": "2026-11-29T16:57:59Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T15:55:52Z",
+      "checked_at": "2026-11-29T16:57:59Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T15:55:52Z",
+      "checked_at": "2026-11-29T16:57:59Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T15:55:52Z",
+    "generated_at": "2026-11-29T16:57:59Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13324,6 +13324,85 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "EBAY",
+        "name": "eBay Inc.",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Retail",
+        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 23.8×; TTM revenue growth 15.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$113.33",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-29T16:57:59Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Why Is eBay (EBAY) Down 4.7% Since Last Earnings Report?",
+            "timestamp": "2026-11-27T15:30:24Z",
+            "url": "https://finnhub.io/api/news?id=2c3204cdfcb9b26b120a7854d1b2a7c447b126a16fd394f96c362f48e24d8fd9"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-29T16:57:59Z",
+        "price": 113.33,
+        "currency": "USD",
+        "change_pct": -1.913,
+        "news": [
+          {
+            "headline": "Why Is eBay (EBAY) Down 4.7% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=2c3204cdfcb9b26b120a7854d1b2a7c447b126a16fd394f96c362f48e24d8fd9",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T15:30:24Z",
+            "primary": false,
+            "symbol": "EBAY"
+          },
+          {
+            "headline": "eBay (EBAY) Stock Could Be 26% Undervalued After AI Toy Safety Scrutiny",
+            "url": "https://finnhub.io/api/news?id=667b3e30f34ec9aa489a78cf552269cab8e8778c7cff7fdaa7ab756e97b8c80c",
+            "source": "Yahoo",
+            "published_at": "2026-11-26T02:10:17Z",
+            "primary": false,
+            "symbol": "EBAY"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Unstable or unsuitable earnings, growth, valuation or liquidity inputs.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "EXE",
         "name": "Expand Energy Corporation",
         "status": "INVESTIGATE",
@@ -13795,85 +13874,6 @@
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 78,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "PSX",
-        "name": "Phillips 66",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Energy",
-        "why": "Net profit margin 7.5% (TTM); Return on equity 40.8% (TTM); Trailing P/E 7.3×; TTM revenue growth 27.5% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$242.12",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T20:56:41Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Why Is Phillips 66 (PSX) Down 13.7% Since Last Earnings Report?",
-            "timestamp": "2026-11-27T15:30:18Z",
-            "url": "https://finnhub.io/api/news?id=e408472c4b5abd82e9eabb1b43b3ffcec05b713f928bf6b29231529afc8e6fc4"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T20:56:41Z",
-        "price": 242.12,
-        "currency": "USD",
-        "change_pct": 2.558,
-        "news": [
-          {
-            "headline": "Why Is Phillips 66 (PSX) Down 13.7% Since Last Earnings Report?",
-            "url": "https://finnhub.io/api/news?id=e408472c4b5abd82e9eabb1b43b3ffcec05b713f928bf6b29231529afc8e6fc4",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T15:30:18Z",
-            "primary": false,
-            "symbol": "PSX"
-          },
-          {
-            "headline": "PBF Energy vs. Phillips 66: Which Refining Stock Holds the Edge?",
-            "url": "https://finnhub.io/api/news?id=09e40ec611d357c098d123eb3b620322be3d5a78c5758078bef2a98572f9ab5c",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T11:12:00Z",
-            "primary": false,
-            "symbol": "PSX"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Energy; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15402,10 +15402,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T15:55:52Z",
+      "generated_at": "2026-11-29T16:57:59Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1250,
+        "recorded": 1251,
         "purchase_scenarios": 108,
         "opened": 5,
         "closed": 0,
@@ -15415,10 +15415,30 @@
         "not_triggered": 0,
         "waiting": 108,
         "unverified": 0,
-        "skipped": 1142,
+        "skipped": 1143,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|DELL|QUALITY GATE NOT MET",
+          "symbol": "DELL",
+          "name": "Dell Technologies Inc",
+          "signal": "QUALITY GATE NOT MET",
+          "decision_at": "2026-11-29T16:57:59Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 316.96,
+          "buy_ceiling": 352.87,
+          "sell_review": 590.02,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 13.0×; TTM revenue growth 72.1% YoY",
+          "score": 65,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|CPT|NO RELIABLE PRICE RANGE",
           "symbol": "CPT",
@@ -17798,30 +17818,10 @@
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|CB|NO RELIABLE PRICE RANGE",
-          "symbol": "CB",
-          "name": "Chubb Limited",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 381.02,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 18.1% (TTM); Return on equity 15.2% (TTM); Trailing P/E 13.0×; TTM revenue growth 5.7% YoY",
-          "score": 78,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
         }
       ],
       "published_records": 120,
-      "legacy_research_flags": 299,
+      "legacy_research_flags": 300,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -17831,14 +17831,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-11-30",
-        "symbol": "CEG",
-        "flagged_at": "2026-11-29T12:02:12Z",
-        "reference_price": 238.1,
-        "score": 78,
-        "price_at": "2026-11-27T21:00:00Z"
-      },
       {
         "week": "2026-11-30",
         "symbol": "VST",
@@ -18229,6 +18221,14 @@
         "flagged_at": "2026-11-29T15:55:52Z",
         "reference_price": 458.3,
         "score": 79,
+        "price_at": "2026-11-27T21:00:00Z"
+      },
+      {
+        "week": "2026-11-30",
+        "symbol": "EBAY",
+        "flagged_at": "2026-11-29T16:57:59Z",
+        "reference_price": 113.33,
+        "score": 78,
         "price_at": "2026-11-27T21:00:00Z"
       }
     ],
