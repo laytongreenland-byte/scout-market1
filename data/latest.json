@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:59:59Z",
+  "generated_at": "2026-11-29T10:59:05Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T09:59:59Z",
+      "checked_at": "2026-11-29T10:59:05Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T09:59:59Z",
+      "checked_at": "2026-11-29T10:59:05Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T09:59:59Z",
+      "checked_at": "2026-11-29T10:59:05Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T09:59:59Z",
+      "checked_at": "2026-11-29T10:59:05Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T09:59:59Z",
+      "checked_at": "2026-11-29T10:59:05Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T09:59:59Z",
+    "generated_at": "2026-11-29T10:59:05Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9534,7 +9534,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 10.5×; TTM revenue growth 8.8% YoY",
+        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 10.6×; TTM revenue growth 8.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9548,39 +9548,16 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T09:19:42Z",
+            "timestamp": "2026-11-29T10:59:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "AM Best Affirms Credit Ratings of Ameriprise Financial, Inc. and Its Subsidiaries",
-            "timestamp": "2026-11-20T21:59:00Z",
-            "url": "https://finnhub.io/api/news?id=d99efb77cc48ad8ac2dae6035387b6e1f5e603675dfacf6d94649b36e9116932"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T09:19:42Z",
+        "fundamentals_at": "2026-11-29T10:59:05Z",
         "price": 507.12,
         "currency": "USD",
         "change_pct": 0.424,
-        "news": [
-          {
-            "headline": "AM Best Affirms Credit Ratings of Ameriprise Financial, Inc. and Its Subsidiaries",
-            "url": "https://finnhub.io/api/news?id=d99efb77cc48ad8ac2dae6035387b6e1f5e603675dfacf6d94649b36e9116932",
-            "source": "Yahoo",
-            "published_at": "2026-11-20T21:59:00Z",
-            "primary": false,
-            "symbol": "AMP"
-          },
-          {
-            "headline": "Ameriprise Financial, Inc. (AMP) Authorized a $5.5 Billion Buyback: What Makes the Stock Attractive?",
-            "url": "https://finnhub.io/api/news?id=7efaae8d52a06fb2a91f4f82cce944772aa14a0251a2cf57533f7c930c9eba6a",
-            "source": "Yahoo",
-            "published_at": "2026-11-20T17:21:58Z",
-            "primary": false,
-            "symbol": "AMP"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -11281,7 +11258,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.2×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11295,35 +11272,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T07:30:55Z",
+            "timestamp": "2026-11-29T10:59:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Jim Lebenthal Says This Is “a Correction, Not Something Worse.” Why He’s Buying More Alphabet",
-            "timestamp": "2026-11-26T22:07:55Z",
-            "url": "https://finnhub.io/api/news?id=cf8415427f321c22becf7ce542f6e537f7aed420bc85c95c2ceffd1485506a28"
+            "value": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+            "timestamp": "2026-11-29T09:32:02Z",
+            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T07:30:55Z",
+        "fundamentals_at": "2026-11-29T10:59:05Z",
         "price": 272.44,
         "currency": "USD",
         "change_pct": 0.539,
         "news": [
           {
-            "headline": "Jim Lebenthal Says This Is “a Correction, Not Something Worse.” Why He’s Buying More Alphabet",
-            "url": "https://finnhub.io/api/news?id=cf8415427f321c22becf7ce542f6e537f7aed420bc85c95c2ceffd1485506a28",
+            "headline": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5",
             "source": "Yahoo",
-            "published_at": "2026-11-26T22:07:55Z",
+            "published_at": "2026-11-29T09:32:02Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Alphabet Stocks Slip 2.13% as Credit Swaps Hit Record Amid $9.1 Billion Cash Burn",
-            "url": "https://finnhub.io/api/news?id=ae9e88ef1e837fac6a58973cd527b3b26ddb55424cb9fd5cbcd7dce5990d0ae3",
+            "headline": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
+            "url": "https://finnhub.io/api/news?id=0d38e7df6665b910468c0ac6899f428b278a343e40ce472617aa50527b1941b7",
             "source": "Yahoo",
-            "published_at": "2026-11-26T18:26:01Z",
+            "published_at": "2026-11-29T06:09:08Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -11333,12 +11310,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 330.57,
-          "entry_floor": 297.51,
-          "exit_review_low": 423.81,
-          "exit_review_high": 517.56,
-          "bear_case": 224.73,
-          "scenario_upside_pct": 55.6,
+          "entry_ceiling": 328.33,
+          "entry_floor": 295.5,
+          "exit_review_low": 420.94,
+          "exit_review_high": 514.06,
+          "bear_case": 223.21,
+          "scenario_upside_pct": 54.5,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11351,12 +11328,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.25,
+            "trailing_pe": 14.34,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T07:30:55Z"
+            "metrics_retrieved_at": "2026-11-29T10:59:05Z"
           }
         },
         "ranking_score": 79,
@@ -14348,93 +14325,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.2×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$272.44",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T07:30:55Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Jim Lebenthal Says This Is “a Correction, Not Something Worse.” Why He’s Buying More Alphabet",
-            "timestamp": "2026-11-26T22:07:55Z",
-            "url": "https://finnhub.io/api/news?id=cf8415427f321c22becf7ce542f6e537f7aed420bc85c95c2ceffd1485506a28"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T07:30:55Z",
-        "price": 272.44,
-        "currency": "USD",
-        "change_pct": 0.539,
-        "news": [
-          {
-            "headline": "Jim Lebenthal Says This Is “a Correction, Not Something Worse.” Why He’s Buying More Alphabet",
-            "url": "https://finnhub.io/api/news?id=cf8415427f321c22becf7ce542f6e537f7aed420bc85c95c2ceffd1485506a28",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T22:07:55Z",
-            "primary": false,
-            "symbol": "GOOG"
-          },
-          {
-            "headline": "Alphabet Stocks Slip 2.13% as Credit Swaps Hit Record Amid $9.1 Billion Cash Burn",
-            "url": "https://finnhub.io/api/news?id=ae9e88ef1e837fac6a58973cd527b3b26ddb55424cb9fd5cbcd7dce5990d0ae3",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T18:26:01Z",
-            "primary": false,
-            "symbol": "GOOG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 330.57,
-          "entry_floor": 297.51,
-          "exit_review_low": 423.81,
-          "exit_review_high": 517.56,
-          "bear_case": 224.73,
-          "scenario_upside_pct": 55.6,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.25,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T07:30:55Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14516,6 +14406,93 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-11-28T13:09:53Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$272.44",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-29T10:59:05Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+            "timestamp": "2026-11-29T09:32:02Z",
+            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-29T10:59:05Z",
+        "price": 272.44,
+        "currency": "USD",
+        "change_pct": 0.539,
+        "news": [
+          {
+            "headline": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5",
+            "source": "Yahoo",
+            "published_at": "2026-11-29T09:32:02Z",
+            "primary": false,
+            "symbol": "GOOG"
+          },
+          {
+            "headline": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
+            "url": "https://finnhub.io/api/news?id=0d38e7df6665b910468c0ac6899f428b278a343e40ce472617aa50527b1941b7",
+            "source": "Yahoo",
+            "published_at": "2026-11-29T06:09:08Z",
+            "primary": false,
+            "symbol": "GOOG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 328.33,
+          "entry_floor": 295.5,
+          "exit_review_low": 420.94,
+          "exit_review_high": 514.06,
+          "bear_case": 223.21,
+          "scenario_upside_pct": 54.5,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.34,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-29T10:59:05Z"
           }
         },
         "ranking_score": 79,
@@ -15441,7 +15418,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T09:59:59Z",
+      "generated_at": "2026-11-29T10:59:05Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 845,
