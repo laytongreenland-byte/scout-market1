@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:10:55Z",
+  "generated_at": "2026-11-29T07:24:26Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T06:10:55Z",
+      "checked_at": "2026-11-29T07:24:26Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T06:10:55Z",
+      "checked_at": "2026-11-29T07:24:26Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T06:10:55Z",
+      "checked_at": "2026-11-29T07:24:26Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T06:10:55Z",
+      "checked_at": "2026-11-29T07:24:26Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T06:10:55Z",
+      "checked_at": "2026-11-29T07:24:26Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T06:10:55Z",
+    "generated_at": "2026-11-29T07:24:26Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9305,7 +9305,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.6×; TTM revenue growth 84.1% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.8×; TTM revenue growth 84.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9319,35 +9319,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T04:16:32Z",
+            "timestamp": "2026-11-29T07:24:26Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "U.S. Bancorp Updates Date and Time of Fourth-Quarter Earnings Conference Call",
-            "timestamp": "2026-11-24T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=d07752e8b8bfee1a8e32b8397461c4ac8484820f26d39d24dd58100e285cf306"
+            "value": "How Many Shares of U.S. Bancorp, PNC or SouthState Bank Pay $1,000 a Month in Dividends?",
+            "timestamp": "2026-11-27T20:05:21Z",
+            "url": "https://finnhub.io/api/news?id=ade1c4a5b980130d3e969733f040f922b5f48a3fe23be0e7a3f2cbf2e7145569"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T04:16:32Z",
+        "fundamentals_at": "2026-11-29T07:24:26Z",
         "price": 59.29,
         "currency": "USD",
         "change_pct": 1.264,
         "news": [
           {
-            "headline": "U.S. Bancorp Updates Date and Time of Fourth-Quarter Earnings Conference Call",
-            "url": "https://finnhub.io/api/news?id=d07752e8b8bfee1a8e32b8397461c4ac8484820f26d39d24dd58100e285cf306",
+            "headline": "How Many Shares of U.S. Bancorp, PNC or SouthState Bank Pay $1,000 a Month in Dividends?",
+            "url": "https://finnhub.io/api/news?id=ade1c4a5b980130d3e969733f040f922b5f48a3fe23be0e7a3f2cbf2e7145569",
             "source": "Yahoo",
-            "published_at": "2026-11-24T14:00:00Z",
+            "published_at": "2026-11-27T20:05:21Z",
             "primary": false,
             "symbol": "USB"
           },
           {
-            "headline": "U.S. Bancorp vs. Citizens Financial: Which Dividend Stock Pays You More in 10 Years?",
-            "url": "https://finnhub.io/api/news?id=f62506505c12e3d327d4769475638640c01153fbe1eccec15d6982079091ca36",
+            "headline": "Pioneer Bancorp (PBFS) Stock Is Up 4.1% Today in Broad Market Rally",
+            "url": "https://finnhub.io/api/news?id=69678f062500d4bc65d28bc6a101439707e8be116ceb915a2c6c73db6709977b",
             "source": "Yahoo",
-            "published_at": "2026-11-23T22:26:04Z",
+            "published_at": "2026-11-27T15:00:16Z",
             "primary": false,
             "symbol": "USB"
           }
@@ -12696,7 +12696,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Utilities",
-        "why": "Net profit margin 12.8% (TTM); Return on equity 15.5% (TTM); Trailing P/E 18.9×; TTM revenue growth 37.9% YoY",
+        "why": "Net profit margin 12.8% (TTM); Return on equity 15.5% (TTM); Trailing P/E 19.2×; TTM revenue growth 37.9% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12710,35 +12710,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T03:07:46Z",
+            "timestamp": "2026-11-29T07:24:26Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth?",
-            "timestamp": "2026-11-26T15:45:00Z",
-            "url": "https://finnhub.io/api/news?id=c40a6a8971a11a5c7222a4dc524dfa61c17b71e04e9fc7d711fc6c38bd62adb6"
+            "value": "Is Constellation Energy (CEG) Below Fair Value After Its $5b Asset Sale?",
+            "timestamp": "2026-11-27T21:13:46Z",
+            "url": "https://finnhub.io/api/news?id=ab6eaf0f97b28c89a6a81cba58616d3249fb649dcc019b8a1b9e9bbd69853ea3"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T03:07:46Z",
+        "fundamentals_at": "2026-11-29T07:24:26Z",
         "price": 238.1,
         "currency": "USD",
         "change_pct": 1.199,
         "news": [
           {
-            "headline": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth?",
-            "url": "https://finnhub.io/api/news?id=c40a6a8971a11a5c7222a4dc524dfa61c17b71e04e9fc7d711fc6c38bd62adb6",
+            "headline": "Is Constellation Energy (CEG) Below Fair Value After Its $5b Asset Sale?",
+            "url": "https://finnhub.io/api/news?id=ab6eaf0f97b28c89a6a81cba58616d3249fb649dcc019b8a1b9e9bbd69853ea3",
             "source": "Yahoo",
-            "published_at": "2026-11-26T15:45:00Z",
+            "published_at": "2026-11-27T21:13:46Z",
             "primary": false,
             "symbol": "CEG"
           },
           {
-            "headline": "Constellation concludes 4.4GW natural gas-fired power plants sale",
-            "url": "https://finnhub.io/api/news?id=69b56a75e52e94ff0928e6f173040e07ae969f455fe1a771027ab3a4e7cd80db",
+            "headline": "The Nuclear Stock AI Investors Loved Is Down 33% This Year. Is Constellation Energy a Buy Now?",
+            "url": "https://finnhub.io/api/news?id=a20f0686aa2ae7c9328e0a948abc5dce5cd463affd93ef02e7f8b9471a779479",
             "source": "Yahoo",
-            "published_at": "2026-11-26T07:57:11Z",
+            "published_at": "2026-11-27T15:28:29Z",
             "primary": false,
             "symbol": "CEG"
           }
@@ -12775,7 +12775,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Utilities",
-        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 14.6×; TTM revenue growth 22.8% YoY",
+        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 14.7×; TTM revenue growth 22.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12789,35 +12789,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T03:07:46Z",
+            "timestamp": "2026-11-29T07:24:26Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "What Are Wall Street Analysts' Target Price for Vistra Corp. Stock?",
-            "timestamp": "2026-11-25T17:07:41Z",
-            "url": "https://finnhub.io/api/news?id=f7f1a1cc0b8220772a28bca86c9862beaabad6698c68ca0a791f5c220dd924ed"
+            "value": "Has Vistra Changed What You Own?",
+            "timestamp": "2026-11-27T20:40:13Z",
+            "url": "https://finnhub.io/api/news?id=707895246e6b100fa9f9282c44f826bebac33fa35ee8aefb4d109e944cc49389"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T03:07:46Z",
+        "fundamentals_at": "2026-11-29T07:24:26Z",
         "price": 122.65,
         "currency": "USD",
         "change_pct": 1.096,
         "news": [
           {
-            "headline": "What Are Wall Street Analysts' Target Price for Vistra Corp. Stock?",
-            "url": "https://finnhub.io/api/news?id=f7f1a1cc0b8220772a28bca86c9862beaabad6698c68ca0a791f5c220dd924ed",
+            "headline": "Has Vistra Changed What You Own?",
+            "url": "https://finnhub.io/api/news?id=707895246e6b100fa9f9282c44f826bebac33fa35ee8aefb4d109e944cc49389",
             "source": "Yahoo",
-            "published_at": "2026-11-25T17:07:41Z",
+            "published_at": "2026-11-27T20:40:13Z",
             "primary": false,
             "symbol": "VST"
           },
           {
-            "headline": "Vistra Has Slumped for a Year: Why Morgan Stanley Still Sees 82% Upside",
-            "url": "https://finnhub.io/api/news?id=5f62b5f7f692a5b5fe8ef1644ab71dc22abcc94f68c6d72743d7a716a6265dc3",
+            "headline": "Which Gives You More Power Demand, Exelon Or Vistra?",
+            "url": "https://finnhub.io/api/news?id=d44423c82bd27680614ba3147894676f11627f4bd909f4a520fefd323867a11d",
             "source": "Yahoo",
-            "published_at": "2026-11-25T17:01:50Z",
+            "published_at": "2026-11-27T12:16:06Z",
             "primary": false,
             "symbol": "VST"
           }
@@ -15441,7 +15441,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T06:10:55Z",
+      "generated_at": "2026-11-29T07:24:26Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 845,
