@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T05:15:42Z",
-  "status": "partial",
+  "generated_at": "2026-11-29T06:10:55Z",
+  "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -18,37 +18,37 @@
   "sources": [
     {
       "name": "NZX announcements (NZXplorer RSS)",
-      "ok": false,
-      "count": 0,
-      "checked_at": "2026-11-29T05:15:42Z",
-      "error": "TimeoutError: The read operation timed out"
+      "ok": true,
+      "count": 50,
+      "checked_at": "2026-11-29T06:10:55Z",
+      "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T05:15:42Z",
+      "checked_at": "2026-11-29T06:10:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T05:15:42Z",
+      "checked_at": "2026-11-29T06:10:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T05:15:42Z",
+      "checked_at": "2026-11-29T06:10:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T05:15:42Z",
+      "checked_at": "2026-11-29T06:10:55Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T05:15:42Z",
+    "generated_at": "2026-11-29T06:10:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9295,85 +9295,6 @@
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-11-29T02:58:44Z"
           }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "AFL",
-        "name": "Aflac Incorporated",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Insurance",
-        "why": "Net profit margin 26.9% (TTM); Return on equity 16.4% (TTM); Trailing P/E 13.0×; TTM revenue growth 13.6% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$127.44",
-            "timestamp": "2026-11-27T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T03:07:46Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Morgan Stanley Maintains Equal-Weight on Aflac, Raises Price Target to $136",
-            "timestamp": "2026-11-23T08:37:43Z",
-            "url": "https://finnhub.io/api/news?id=b7b4b44294c43e4d74680247183c15c5c55b922eb1f65a29727c06db1d00bb45"
-          }
-        ],
-        "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T03:07:46Z",
-        "price": 127.44,
-        "currency": "USD",
-        "change_pct": -0.055,
-        "news": [
-          {
-            "headline": "Morgan Stanley Maintains Equal-Weight on Aflac, Raises Price Target to $136",
-            "url": "https://finnhub.io/api/news?id=b7b4b44294c43e4d74680247183c15c5c55b922eb1f65a29727c06db1d00bb45",
-            "source": "Benzinga",
-            "published_at": "2026-11-23T08:37:43Z",
-            "primary": false,
-            "symbol": "AFL"
-          },
-          {
-            "headline": "MetLife, Prudential and Aflac Raised Their Dividends. These 3 Insurers Offer Growing Income",
-            "url": "https://finnhub.io/api/news?id=40e379ca4b32ad156b50363c029d36aff4c8a8006cbe2267e24fa0b9a18089c0",
-            "source": "Yahoo",
-            "published_at": "2026-11-22T19:07:56Z",
-            "primary": false,
-            "symbol": "AFL"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
@@ -13898,6 +13819,93 @@
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "DXCM",
+        "name": "Dexcom Inc",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Health Care",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 32.0×; TTM revenue growth 13.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$85.15",
+            "timestamp": "2026-11-27T20:40:20Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-29T05:15:42Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Dexcom Or Abbott: Which Sensor Stock Is Better?",
+            "timestamp": "2026-11-27T11:54:57Z",
+            "url": "https://finnhub.io/api/news?id=b72753c2becc5f592e9eb969f93ae3d8cc2f553451bc4a13909a474f63550f2a"
+          }
+        ],
+        "as_of": "2026-11-27T20:40:20Z",
+        "fundamentals_at": "2026-11-29T05:15:42Z",
+        "price": 85.15,
+        "currency": "USD",
+        "change_pct": 0.365,
+        "news": [
+          {
+            "headline": "Dexcom Or Abbott: Which Sensor Stock Is Better?",
+            "url": "https://finnhub.io/api/news?id=b72753c2becc5f592e9eb969f93ae3d8cc2f553451bc4a13909a474f63550f2a",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T11:54:57Z",
+            "primary": false,
+            "symbol": "DXCM"
+          },
+          {
+            "headline": "Global Wearable Healthcare Devices Market Report 2026 | Capitalize on 24.9% CAGR Through 2030 as Apple, Abbott, Medtronic and Dexcom Scale AI and Remote Monitoring",
+            "url": "https://finnhub.io/api/news?id=a1290882b7a2dbdd3e11471bc5255d1a119c3ecbeb75635fa95bcdef6deb59be",
+            "source": "Yahoo",
+            "published_at": "2026-11-26T14:18:00Z",
+            "primary": false,
+            "symbol": "DXCM"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 39.78,
+          "entry_floor": 35.8,
+          "exit_review_low": 51.0,
+          "exit_review_high": 61.08,
+          "bear_case": 27.85,
+          "scenario_upside_pct": -40.1,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T20:40:20Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 32.05,
+            "earnings_growth_assumed_pct": 5.86,
+            "scenario_exit_pe": 18.13,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-29T05:15:42Z"
+          }
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15433,7 +15441,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T05:15:42Z",
+      "generated_at": "2026-11-29T06:10:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 845,
