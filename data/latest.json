@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T04:06:01Z",
-  "status": "ok",
+  "generated_at": "2026-11-29T05:15:42Z",
+  "status": "partial",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -18,37 +18,37 @@
   "sources": [
     {
       "name": "NZX announcements (NZXplorer RSS)",
-      "ok": true,
-      "count": 50,
-      "checked_at": "2026-11-29T04:06:01Z",
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "checked_at": "2026-11-29T05:15:42Z",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T04:06:01Z",
+      "checked_at": "2026-11-29T05:15:42Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T04:06:01Z",
+      "checked_at": "2026-11-29T05:15:42Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T04:06:01Z",
+      "checked_at": "2026-11-29T05:15:42Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T04:06:01Z",
+      "checked_at": "2026-11-29T05:15:42Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T04:06:01Z",
+    "generated_at": "2026-11-29T05:15:42Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12623,35 +12623,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T00:04:27Z",
+            "timestamp": "2026-11-29T05:15:42Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
-            "timestamp": "2026-11-25T15:08:37Z",
-            "url": "https://finnhub.io/api/news?id=39242eae2fd021d367fbafb3d357e2e8d5cb9d7bacf6e48b6538716ecc3dede7"
+            "value": "Allstate's multiday outage continues, adding to list of company tech disruptions",
+            "timestamp": "2026-11-27T16:37:12Z",
+            "url": "https://finnhub.io/api/news?id=f60c7ac701a6e24a70d1466e46f682e855ab4ec741d76cf731fe220d6da38d7e"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T00:04:27Z",
+        "fundamentals_at": "2026-11-29T05:15:42Z",
         "price": 272.51,
         "currency": "USD",
         "change_pct": 0.413,
         "news": [
           {
-            "headline": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
-            "url": "https://finnhub.io/api/news?id=39242eae2fd021d367fbafb3d357e2e8d5cb9d7bacf6e48b6538716ecc3dede7",
+            "headline": "Allstate's multiday outage continues, adding to list of company tech disruptions",
+            "url": "https://finnhub.io/api/news?id=f60c7ac701a6e24a70d1466e46f682e855ab4ec741d76cf731fe220d6da38d7e",
             "source": "Yahoo",
-            "published_at": "2026-11-25T15:08:37Z",
+            "published_at": "2026-11-27T16:37:12Z",
             "primary": false,
             "symbol": "ALL"
           },
           {
-            "headline": "'Allstate suffers multi-day tech outage ahead of Thanksgiving' -TechCrunch",
-            "url": "https://finnhub.io/api/news?id=082a9534aa3fe51204c8eb27d964494d9f70eaab72456d700a2cc511e4881cb7",
-            "source": "Benzinga",
-            "published_at": "2026-11-25T11:12:55Z",
+            "headline": "Allstate roiled by tech outage over Thanksgiving week",
+            "url": "https://finnhub.io/api/news?id=d58181f03920ea363a1844f52e08b4bf7ac02025b99baa1cc439a433f006eafc",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T15:06:52Z",
             "primary": false,
             "symbol": "ALL"
           }
@@ -12688,7 +12688,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 15.1×; TTM revenue growth 5.8% YoY",
+        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 15.4×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12702,35 +12702,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T01:29:35Z",
+            "timestamp": "2026-11-29T05:15:42Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Learn Why The Bull Case For HCA Healthcare Stock Could Change Following Broker Downgrade",
-            "timestamp": "2026-11-26T16:17:36Z",
-            "url": "https://finnhub.io/api/news?id=dc98b68ced3b40ef2be1b7c477f5e1a749f06d81f676e69b892b353d991d66a7"
+            "value": "Trump Opens Door to Universal Healthcare. Could “Trumpcare” Reshape America’s $5.3 Trillion Healthcare System?",
+            "timestamp": "2026-11-27T16:52:45Z",
+            "url": "https://finnhub.io/api/news?id=b3c0b39fd6038f247897416d954ad4da0a984a42d4484f7dee7fa1133795b63b"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T01:29:35Z",
+        "fundamentals_at": "2026-11-29T05:15:42Z",
         "price": 500.97,
         "currency": "USD",
         "change_pct": 2.028,
         "news": [
           {
-            "headline": "Learn Why The Bull Case For HCA Healthcare Stock Could Change Following Broker Downgrade",
-            "url": "https://finnhub.io/api/news?id=dc98b68ced3b40ef2be1b7c477f5e1a749f06d81f676e69b892b353d991d66a7",
+            "headline": "Trump Opens Door to Universal Healthcare. Could “Trumpcare” Reshape America’s $5.3 Trillion Healthcare System?",
+            "url": "https://finnhub.io/api/news?id=b3c0b39fd6038f247897416d954ad4da0a984a42d4484f7dee7fa1133795b63b",
             "source": "Yahoo",
-            "published_at": "2026-11-26T16:17:36Z",
+            "published_at": "2026-11-27T16:52:45Z",
             "primary": false,
             "symbol": "HCA"
           },
           {
-            "headline": "Why Is HCA (HCA) Up 6% Since Last Earnings Report?",
-            "url": "https://finnhub.io/api/news?id=2fb6077e8357129c39b07576a8d756db2edea59d83c895e46201e6d4ae80c728",
+            "headline": "Global Hospital Services Market to Reach $5.6 Trillion by 2032 as Digital Health and Integrated Care Transform Delivery | HCA Healthcare, Apollo Hospitals, Bupa and Ramsay Health Care Vie for Share",
+            "url": "https://finnhub.io/api/news?id=592568ffb44866bbf3815fb4dbc0d39656949bb4c150609174f53000b32f79db",
             "source": "Yahoo",
-            "published_at": "2026-11-26T15:30:12Z",
+            "published_at": "2026-11-27T14:52:00Z",
             "primary": false,
             "symbol": "HCA"
           }
@@ -12740,12 +12740,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 434.45,
-          "entry_floor": 391.01,
-          "exit_review_low": 556.99,
-          "exit_review_high": 652.8,
-          "bear_case": 313.72,
-          "scenario_upside_pct": 11.2,
+          "entry_ceiling": 425.82,
+          "entry_floor": 383.23,
+          "exit_review_low": 545.92,
+          "exit_review_high": 639.83,
+          "bear_case": 307.48,
+          "scenario_upside_pct": 9.0,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12758,12 +12758,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.14,
+            "trailing_pe": 15.44,
             "earnings_growth_assumed_pct": 2.62,
             "scenario_exit_pe": 16.4,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T01:29:35Z"
+            "metrics_retrieved_at": "2026-11-29T05:15:42Z"
           }
         },
         "ranking_score": 78,
@@ -15433,7 +15433,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T04:06:01Z",
+      "generated_at": "2026-11-29T05:15:42Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 845,
