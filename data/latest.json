@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:02:34Z",
+  "generated_at": "2026-11-29T20:58:14Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T20:02:34Z",
+      "checked_at": "2026-11-29T20:58:14Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T20:02:34Z",
+      "checked_at": "2026-11-29T20:58:14Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T20:02:34Z",
+      "checked_at": "2026-11-29T20:58:14Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T20:02:34Z",
+      "checked_at": "2026-11-29T20:58:14Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T20:02:34Z",
+      "checked_at": "2026-11-29T20:58:14Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T20:02:34Z",
+    "generated_at": "2026-11-29T20:58:14Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9835,7 +9835,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 13.3×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 13.0×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9849,7 +9849,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T21:06:09Z",
+            "timestamp": "2026-11-29T20:58:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9860,7 +9860,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T21:06:09Z",
+        "fundamentals_at": "2026-11-29T20:58:14Z",
         "price": 103.07,
         "currency": "USD",
         "change_pct": -1.969,
@@ -9889,10 +9889,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 101.67,
           "entry_floor": 91.5,
-          "exit_review_low": 132.18,
-          "exit_review_high": 155.18,
-          "bear_case": 74.27,
-          "scenario_upside_pct": 28.2,
+          "exit_review_low": 134.83,
+          "exit_review_high": 158.3,
+          "bear_case": 75.76,
+          "scenario_upside_pct": 30.8,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9905,12 +9905,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.26,
+            "trailing_pe": 13.0,
             "earnings_growth_assumed_pct": 2.87,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T21:06:09Z"
+            "metrics_retrieved_at": "2026-11-29T20:58:14Z"
           }
         },
         "ranking_score": 82,
@@ -11416,7 +11416,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Insurance",
-        "why": "Net profit margin 18.9% (TTM); Return on equity 19.1% (TTM); Trailing P/E 9.9×; TTM revenue growth 5.6% YoY",
+        "why": "Net profit margin 18.9% (TTM); Return on equity 19.1% (TTM); Trailing P/E 10.0×; TTM revenue growth 5.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11430,7 +11430,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T21:06:09Z",
+            "timestamp": "2026-11-29T20:58:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11441,7 +11441,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T21:06:09Z",
+        "fundamentals_at": "2026-11-29T20:58:14Z",
         "price": 157.21,
         "currency": "USD",
         "change_pct": 0.97,
@@ -13493,7 +13493,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T21:06:09Z",
+            "timestamp": "2026-11-29T20:58:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -13504,7 +13504,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T21:06:09Z",
+        "fundamentals_at": "2026-11-29T20:58:14Z",
         "price": 139.58,
         "currency": "USD",
         "change_pct": -0.143,
@@ -13550,7 +13550,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Leisure Products",
-        "why": "Net profit margin 18.4% (TTM); Return on equity 136.2% (TTM); Trailing P/E 16.2×; TTM revenue growth 18.9% YoY",
+        "why": "Net profit margin 18.4% (TTM); Return on equity 136.2% (TTM); Trailing P/E 16.0×; TTM revenue growth 18.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13564,7 +13564,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T21:06:09Z",
+            "timestamp": "2026-11-29T20:58:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -13575,7 +13575,7 @@
           }
         ],
         "as_of": "2026-11-27T19:52:17Z",
-        "fundamentals_at": "2026-11-27T21:06:09Z",
+        "fundamentals_at": "2026-11-29T20:58:14Z",
         "price": 109.09,
         "currency": "USD",
         "change_pct": -1.347,
@@ -15394,7 +15394,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T20:02:34Z",
+      "generated_at": "2026-11-29T20:58:14Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1252,
