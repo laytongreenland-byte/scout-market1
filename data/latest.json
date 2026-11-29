@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:22:53Z",
+  "generated_at": "2026-11-29T02:58:44Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T01:22:53Z",
+      "checked_at": "2026-11-29T02:58:44Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T01:22:53Z",
+      "checked_at": "2026-11-29T02:58:44Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T01:22:53Z",
+      "checked_at": "2026-11-29T02:58:44Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T01:22:53Z",
+      "checked_at": "2026-11-29T02:58:44Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T01:22:53Z",
+      "checked_at": "2026-11-29T02:58:44Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T01:22:53Z",
+    "generated_at": "2026-11-29T02:58:44Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9131,7 +9131,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 20.3×; TTM revenue growth 6.8% YoY",
+        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 21.0×; TTM revenue growth 6.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9145,35 +9145,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T22:03:59Z",
+            "timestamp": "2026-11-29T02:58:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "IBM Stocks Climb 3.33% as Wedbush Starts Coverage at Outperform With $276 Target",
-            "timestamp": "2026-11-26T18:46:34Z",
-            "url": "https://finnhub.io/api/news?id=b58a5489e014ff6c7ffe7c8f80c4ce34e4f11bbc1d4bca1c2194e446eac98ab7"
+            "value": "Privacy-Enhancing Computation Market to Reach $16.49 Billion by 2030 as Data Protection Demand Accelerates - Microsoft, IBM, Cisco, and Oracle Accelerate AI, FHE, and Cloud Security",
+            "timestamp": "2026-11-27T14:36:00Z",
+            "url": "https://finnhub.io/api/news?id=eb9d9066d9a3db6a399429683ce0a97745760627727005ec4f0cc60049fd28cf"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T22:03:59Z",
+        "fundamentals_at": "2026-11-29T02:58:44Z",
         "price": 248.08,
         "currency": "USD",
         "change_pct": 1.893,
         "news": [
           {
-            "headline": "IBM Stocks Climb 3.33% as Wedbush Starts Coverage at Outperform With $276 Target",
-            "url": "https://finnhub.io/api/news?id=b58a5489e014ff6c7ffe7c8f80c4ce34e4f11bbc1d4bca1c2194e446eac98ab7",
+            "headline": "Privacy-Enhancing Computation Market to Reach $16.49 Billion by 2030 as Data Protection Demand Accelerates - Microsoft, IBM, Cisco, and Oracle Accelerate AI, FHE, and Cloud Security",
+            "url": "https://finnhub.io/api/news?id=eb9d9066d9a3db6a399429683ce0a97745760627727005ec4f0cc60049fd28cf",
             "source": "Yahoo",
-            "published_at": "2026-11-26T18:46:34Z",
+            "published_at": "2026-11-27T14:36:00Z",
             "primary": false,
             "symbol": "IBM"
           },
           {
-            "headline": "Global Hospital Asset Management Market to Reach $180.8 Billion by 2032; Benchmark IBM, Zebra Technologies, Ascom, and TeleTracking",
-            "url": "https://finnhub.io/api/news?id=8b77dade81cd8eaba972124f1b7018cfc263a7f8eb7e9df571843811481e43cc",
+            "headline": "Blockchain in Retail Global Market Report 2026 | Capitalize on 26.1% CAGR to $2.39 Billion by 2030 as IBM, SAP, Oracle, AWS and Walmart Scale BaaS, Traceability and Web3 Loyalty",
+            "url": "https://finnhub.io/api/news?id=b8bea3ea889392ee0f428010ed10176b7d1fd3a26937897776c069cbda0520cf",
             "source": "Yahoo",
-            "published_at": "2026-11-26T14:55:00Z",
+            "published_at": "2026-11-27T14:34:00Z",
             "primary": false,
             "symbol": "IBM"
           }
@@ -9183,12 +9183,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 163.82,
-          "entry_floor": 147.44,
-          "exit_review_low": 210.03,
-          "exit_review_high": 246.93,
-          "bear_case": 117.78,
-          "scenario_upside_pct": -15.3,
+          "entry_ceiling": 158.08,
+          "entry_floor": 142.27,
+          "exit_review_low": 202.66,
+          "exit_review_high": 238.27,
+          "bear_case": 113.65,
+          "scenario_upside_pct": -18.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9201,12 +9201,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.26,
+            "trailing_pe": 20.99,
             "earnings_growth_assumed_pct": 3.07,
             "scenario_exit_pe": 16.64,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T22:03:59Z"
+            "metrics_retrieved_at": "2026-11-29T02:58:44Z"
           }
         },
         "ranking_score": 82,
@@ -9218,7 +9218,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Trading Companies & Distributors",
-        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 21.1×; TTM revenue growth 9.4% YoY",
+        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 21.6×; TTM revenue growth 9.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9232,7 +9232,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T23:06:39Z",
+            "timestamp": "2026-11-29T02:58:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9243,7 +9243,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T23:06:39Z",
+        "fundamentals_at": "2026-11-29T02:58:44Z",
         "price": 1042.35,
         "currency": "USD",
         "change_pct": 2.622,
@@ -9270,12 +9270,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 693.88,
-          "entry_floor": 624.49,
-          "exit_review_low": 889.59,
-          "exit_review_high": 1054.31,
-          "bear_case": 493.22,
-          "scenario_upside_pct": -14.7,
+          "entry_ceiling": 677.67,
+          "entry_floor": 609.9,
+          "exit_review_low": 868.8,
+          "exit_review_high": 1029.67,
+          "bear_case": 481.7,
+          "scenario_upside_pct": -16.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9288,12 +9288,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.1,
+            "trailing_pe": 21.6,
             "earnings_growth_assumed_pct": 4.25,
             "scenario_exit_pe": 17.27,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T23:06:39Z"
+            "metrics_retrieved_at": "2026-11-29T02:58:44Z"
           }
         },
         "ranking_score": 82,
@@ -12457,7 +12457,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T22:03:59Z",
+            "timestamp": "2026-11-29T02:58:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12468,7 +12468,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T22:03:59Z",
+        "fundamentals_at": "2026-11-29T02:58:44Z",
         "price": 381.02,
         "currency": "USD",
         "change_pct": 0.134,
@@ -12512,6 +12512,93 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "MDT",
+        "name": "Medtronic PLC",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Health Care",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 18.3×; TTM revenue growth 9.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$95.41",
+            "timestamp": "2026-11-27T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-11-29T02:58:44Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Intuitive Surgical vs. Medtronic: Which Robotics Stock Is the Better Buy?",
+            "timestamp": "2026-11-27T16:57:00Z",
+            "url": "https://finnhub.io/api/news?id=cbc537cbfd3a9eb0a26ca7016afe088575e53fd40ab59a5846baec5423c534ab"
+          }
+        ],
+        "as_of": "2026-11-27T21:00:00Z",
+        "fundamentals_at": "2026-11-29T02:58:44Z",
+        "price": 95.41,
+        "currency": "USD",
+        "change_pct": -0.677,
+        "news": [
+          {
+            "headline": "Intuitive Surgical vs. Medtronic: Which Robotics Stock Is the Better Buy?",
+            "url": "https://finnhub.io/api/news?id=cbc537cbfd3a9eb0a26ca7016afe088575e53fd40ab59a5846baec5423c534ab",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T16:57:00Z",
+            "primary": false,
+            "symbol": "MDT"
+          },
+          {
+            "headline": "UK hospital completes world-first implantation of new Medtronic pacemaker",
+            "url": "https://finnhub.io/api/news?id=6a02d2c48b7426256b100a6875827c67b1c26d2fdd916d2d834474134f4406ee",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T14:50:04Z",
+            "primary": false,
+            "symbol": "MDT"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 72.74,
+          "entry_floor": 65.46,
+          "exit_review_low": 93.25,
+          "exit_review_high": 110.43,
+          "bear_case": 51.76,
+          "scenario_upside_pct": -2.3,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-11-27T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 18.33,
+            "earnings_growth_assumed_pct": 4.13,
+            "scenario_exit_pe": 17.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-11-29T02:58:44Z"
+          }
         },
         "ranking_score": 78,
         "rank_method": "FINANCIAL RULES"
@@ -13808,93 +13895,6 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 77,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "DXCM",
-        "name": "Dexcom Inc",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Health Care",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 31.9×; TTM revenue growth 13.0% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$85.15",
-            "timestamp": "2026-11-27T20:40:20Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T00:04:27Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Global Wearable Healthcare Devices Market Report 2026 | Capitalize on 24.9% CAGR Through 2030 as Apple, Abbott, Medtronic and Dexcom Scale AI and Remote Monitoring",
-            "timestamp": "2026-11-26T14:18:00Z",
-            "url": "https://finnhub.io/api/news?id=a1290882b7a2dbdd3e11471bc5255d1a119c3ecbeb75635fa95bcdef6deb59be"
-          }
-        ],
-        "as_of": "2026-11-27T20:40:20Z",
-        "fundamentals_at": "2026-11-27T00:04:27Z",
-        "price": 85.15,
-        "currency": "USD",
-        "change_pct": 0.365,
-        "news": [
-          {
-            "headline": "Global Wearable Healthcare Devices Market Report 2026 | Capitalize on 24.9% CAGR Through 2030 as Apple, Abbott, Medtronic and Dexcom Scale AI and Remote Monitoring",
-            "url": "https://finnhub.io/api/news?id=a1290882b7a2dbdd3e11471bc5255d1a119c3ecbeb75635fa95bcdef6deb59be",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T14:18:00Z",
-            "primary": false,
-            "symbol": "DXCM"
-          },
-          {
-            "headline": "Dexcom Announces Upcoming Conference Presentation",
-            "url": "https://finnhub.io/api/news?id=89328ea9f7d87e1c5a716e6a5b5f21365cfec27e469296f406e8d5cb0a4257b9",
-            "source": "Yahoo",
-            "published_at": "2026-11-24T13:30:00Z",
-            "primary": false,
-            "symbol": "DXCM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 39.92,
-          "entry_floor": 35.93,
-          "exit_review_low": 51.18,
-          "exit_review_high": 61.31,
-          "bear_case": 27.95,
-          "scenario_upside_pct": -39.9,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-11-27T20:40:20Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 31.93,
-            "earnings_growth_assumed_pct": 5.86,
-            "scenario_exit_pe": 18.13,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T00:04:27Z"
-          }
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
@@ -15433,7 +15433,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T01:22:53Z",
+      "generated_at": "2026-11-29T02:58:44Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 844,
@@ -17863,7 +17863,7 @@
         }
       ],
       "published_records": 120,
-      "legacy_research_flags": 204,
+      "legacy_research_flags": 205,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -17873,14 +17873,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-11-23",
-        "symbol": "JKHY",
-        "flagged_at": "2026-11-22T11:51:41Z",
-        "reference_price": 171.32,
-        "score": 79,
-        "price_at": "2026-11-20T21:00:00Z"
-      },
       {
         "week": "2026-11-23",
         "symbol": "KEY",
@@ -18271,6 +18263,14 @@
         "flagged_at": "2026-11-28T07:25:46Z",
         "reference_price": 394.25,
         "score": 86,
+        "price_at": "2026-11-27T21:00:00Z"
+      },
+      {
+        "week": "2026-11-23",
+        "symbol": "MDT",
+        "flagged_at": "2026-11-29T02:58:44Z",
+        "reference_price": 95.41,
+        "score": 78,
         "price_at": "2026-11-27T21:00:00Z"
       }
     ],
