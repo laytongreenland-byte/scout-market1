@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:02:50Z",
+  "generated_at": "2026-11-29T20:02:34Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T19:02:50Z",
+      "checked_at": "2026-11-29T20:02:34Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T19:02:50Z",
+      "checked_at": "2026-11-29T20:02:34Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T19:02:50Z",
+      "checked_at": "2026-11-29T20:02:34Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T19:02:50Z",
+      "checked_at": "2026-11-29T20:02:34Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T19:02:50Z",
+      "checked_at": "2026-11-29T20:02:34Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T19:02:50Z",
+    "generated_at": "2026-11-29T20:02:34Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9756,7 +9756,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 14.8×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 15.0×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9770,7 +9770,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T20:08:09Z",
+            "timestamp": "2026-11-29T20:02:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9781,7 +9781,7 @@
           }
         ],
         "as_of": "2026-11-27T18:40:39Z",
-        "fundamentals_at": "2026-11-27T20:08:09Z",
+        "fundamentals_at": "2026-11-29T20:02:34Z",
         "price": 30.47,
         "currency": "USD",
         "change_pct": 0.994,
@@ -9793,14 +9793,6 @@
             "published_at": "2026-11-27T15:30:14Z",
             "primary": false,
             "symbol": "GEN"
-          },
-          {
-            "headline": "Four S&P 500 Stocks Rising in a Falling Market: Pentair, AppLovin, Chipotle, and Gen Digital",
-            "url": "https://finnhub.io/api/news?id=b2d8856c10924f9b3ce0222ec94c8f246b505cbe98591a423e650d7ffa58bdb6",
-            "source": "Benzinga",
-            "published_at": "2026-11-21T18:00:05Z",
-            "primary": false,
-            "symbol": "GEN"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
@@ -9809,11 +9801,11 @@
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 24.71,
-          "entry_floor": 22.61,
-          "exit_review_low": 42.08,
-          "exit_review_high": 50.96,
-          "bear_case": 22.61,
-          "scenario_upside_pct": 38.1,
+          "entry_floor": 22.38,
+          "exit_review_low": 41.67,
+          "exit_review_high": 50.46,
+          "bear_case": 22.38,
+          "scenario_upside_pct": 36.7,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9826,12 +9818,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.84,
+            "trailing_pe": 14.99,
             "earnings_growth_assumed_pct": 7.6,
             "scenario_exit_pe": 19.05,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T20:08:09Z"
+            "metrics_retrieved_at": "2026-11-29T20:02:34Z"
           }
         },
         "ranking_score": 82,
@@ -15402,10 +15394,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T19:02:50Z",
+      "generated_at": "2026-11-29T20:02:34Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1251,
+        "recorded": 1252,
         "purchase_scenarios": 108,
         "opened": 5,
         "closed": 0,
@@ -15415,10 +15407,30 @@
         "not_triggered": 0,
         "waiting": 108,
         "unverified": 0,
-        "skipped": 1143,
+        "skipped": 1144,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|FOX|ABOVE BASE CASE",
+          "symbol": "FOX",
+          "name": "Fox Corporation",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-11-29T20:02:34Z",
+          "quote_at": "2026-11-27T19:51:20Z",
+          "reference_price": 58.87,
+          "buy_ceiling": 45.82,
+          "sell_review": 58.75,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 17.6×; TTM revenue growth 9.0% YoY",
+          "score": 75,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|DELL|QUALITY GATE NOT MET",
           "symbol": "DELL",
@@ -17795,26 +17807,6 @@
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|ONON|WAIT FOR ENTRY",
-          "symbol": "ONON",
-          "name": "On Holding AG",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 31.79,
-          "buy_ceiling": 25.09,
-          "sell_review": 32.16,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 20.2×; TTM revenue growth 16.7% YoY",
-          "score": 78,
-          "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
