@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:51:50Z",
+  "generated_at": "2026-11-29T01:22:53Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-28T23:51:50Z",
+      "checked_at": "2026-11-29T01:22:53Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-28T23:51:50Z",
+      "checked_at": "2026-11-29T01:22:53Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-28T23:51:50Z",
+      "checked_at": "2026-11-29T01:22:53Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-28T23:51:50Z",
+      "checked_at": "2026-11-29T01:22:53Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-28T23:51:50Z",
+      "checked_at": "2026-11-29T01:22:53Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-28T23:51:50Z",
+    "generated_at": "2026-11-29T01:22:53Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12356,7 +12356,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 19.9×; TTM revenue growth 16.7% YoY",
+        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 20.2×; TTM revenue growth 16.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12370,35 +12370,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-26T22:03:59Z",
+            "timestamp": "2026-11-29T01:22:53Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "On Holding: Cheap Enough To Watch, Too Fashionable To Buy",
-            "timestamp": "2026-11-25T04:18:57Z",
-            "url": "https://finnhub.io/api/news?id=4ce2d5e1c093412205d6fa887931ba29a32fe9fcd0e85e3c1623a64bc9958dfd"
+            "value": "On Holding AG (ONON) is Attracting Investor Attention: Here is What You Should Know",
+            "timestamp": "2026-11-27T13:00:04Z",
+            "url": "https://finnhub.io/api/news?id=a7887feb4f3369f5312c345c3b5d031e2c3b4c3a7065723f9501cb87c0d5435c"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-26T22:03:59Z",
+        "fundamentals_at": "2026-11-29T01:22:53Z",
         "price": 31.79,
         "currency": "USD",
         "change_pct": 0.921,
         "news": [
           {
-            "headline": "On Holding: Cheap Enough To Watch, Too Fashionable To Buy",
-            "url": "https://finnhub.io/api/news?id=4ce2d5e1c093412205d6fa887931ba29a32fe9fcd0e85e3c1623a64bc9958dfd",
-            "source": "SeekingAlpha",
-            "published_at": "2026-11-25T04:18:57Z",
+            "headline": "On Holding AG (ONON) is Attracting Investor Attention: Here is What You Should Know",
+            "url": "https://finnhub.io/api/news?id=a7887feb4f3369f5312c345c3b5d031e2c3b4c3a7065723f9501cb87c0d5435c",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T13:00:04Z",
             "primary": false,
             "symbol": "ONON"
           },
           {
-            "headline": "On Holding: Why The Marathon Boom Matters For Shareholders",
-            "url": "https://finnhub.io/api/news?id=8517782e480f6e3c3df57f1643ca12691ab8f62ed6674bd81e01d03a3453d0a5",
+            "headline": "On Holding: Cheap Enough To Watch, Too Fashionable To Buy",
+            "url": "https://finnhub.io/api/news?id=4ce2d5e1c093412205d6fa887931ba29a32fe9fcd0e85e3c1623a64bc9958dfd",
             "source": "SeekingAlpha",
-            "published_at": "2026-11-23T12:05:30Z",
+            "published_at": "2026-11-25T04:18:57Z",
             "primary": false,
             "symbol": "ONON"
           }
@@ -12408,12 +12408,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 25.44,
-          "entry_floor": 22.89,
-          "exit_review_low": 32.61,
-          "exit_review_high": 39.47,
-          "bear_case": 17.53,
-          "scenario_upside_pct": 2.6,
+          "entry_ceiling": 25.09,
+          "entry_floor": 22.58,
+          "exit_review_low": 32.16,
+          "exit_review_high": 38.93,
+          "bear_case": 17.29,
+          "scenario_upside_pct": 1.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12426,12 +12426,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.92,
+            "trailing_pe": 20.2,
             "earnings_growth_assumed_pct": 7.52,
             "scenario_exit_pe": 19.01,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-26T22:03:59Z"
+            "metrics_retrieved_at": "2026-11-29T01:22:53Z"
           }
         },
         "ranking_score": 78,
@@ -15433,7 +15433,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-28T23:51:50Z",
+      "generated_at": "2026-11-29T01:22:53Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 844,
