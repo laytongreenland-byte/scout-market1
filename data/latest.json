@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:02:12Z",
+  "generated_at": "2026-11-29T13:10:35Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T12:02:12Z",
+      "checked_at": "2026-11-29T13:10:35Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T12:02:12Z",
+      "checked_at": "2026-11-29T13:10:35Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T12:02:12Z",
+      "checked_at": "2026-11-29T13:10:35Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T12:02:12Z",
+      "checked_at": "2026-11-29T13:10:35Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T12:02:12Z",
+      "checked_at": "2026-11-29T13:10:35Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T12:02:12Z",
+    "generated_at": "2026-11-29T13:10:35Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12831,7 +12831,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.5×; TTM revenue growth 11.5% YoY",
+        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.6×; TTM revenue growth 11.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12845,35 +12845,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T12:05:56Z",
+            "timestamp": "2026-11-29T13:10:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "What Are Wall Street Analysts' Target Price for Booking Holdings Stock?",
-            "timestamp": "2026-11-26T14:34:10Z",
-            "url": "https://finnhub.io/api/news?id=93b6e92930198f7961ae67b6a47c4ae3fad4b6ad709cee0ca6a5e4706f1df419"
+            "value": "Booking vs. Uber: Which Consumer Stock Is a Better Buy for 2027?",
+            "timestamp": "2026-11-28T14:02:01Z",
+            "url": "https://finnhub.io/api/news?id=70731f9fa6861bf17f4d7eaf21185564be13eab486e691096b891b39966c5234"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T12:05:56Z",
+        "fundamentals_at": "2026-11-29T13:10:35Z",
         "price": 150.39,
         "currency": "USD",
         "change_pct": 0.595,
         "news": [
           {
-            "headline": "What Are Wall Street Analysts' Target Price for Booking Holdings Stock?",
-            "url": "https://finnhub.io/api/news?id=93b6e92930198f7961ae67b6a47c4ae3fad4b6ad709cee0ca6a5e4706f1df419",
+            "headline": "Booking vs. Uber: Which Consumer Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=70731f9fa6861bf17f4d7eaf21185564be13eab486e691096b891b39966c5234",
             "source": "Yahoo",
-            "published_at": "2026-11-26T14:34:10Z",
+            "published_at": "2026-11-28T14:02:01Z",
             "primary": false,
             "symbol": "BKNG"
           },
           {
-            "headline": "Share Buyback Could Be A Big Deal For Booking Holdings Stock",
-            "url": "https://finnhub.io/api/news?id=b1a3d050decb51a03bed37d6234e7f49ddd5fb034578a64d8cf1f3518655705a",
+            "headline": "Can Booking Holdings Stock Hit $210?",
+            "url": "https://finnhub.io/api/news?id=2dcc5c80c1f80be28be03fd7398a2b40d0f1e9a5e57e8d2600e01678e9bf16e0",
             "source": "Yahoo",
-            "published_at": "2026-11-25T12:33:52Z",
+            "published_at": "2026-11-27T12:47:35Z",
             "primary": false,
             "symbol": "BKNG"
           }
@@ -12883,12 +12883,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 141.36,
-          "entry_floor": 127.22,
-          "exit_review_low": 181.23,
-          "exit_review_high": 216.08,
-          "bear_case": 99.61,
-          "scenario_upside_pct": 20.5,
+          "entry_ceiling": 140.52,
+          "entry_floor": 126.47,
+          "exit_review_low": 180.16,
+          "exit_review_high": 214.81,
+          "bear_case": 99.02,
+          "scenario_upside_pct": 19.8,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12901,12 +12901,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.49,
+            "trailing_pe": 15.58,
             "earnings_growth_assumed_pct": 5.16,
             "scenario_exit_pe": 17.75,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T12:05:56Z"
+            "metrics_retrieved_at": "2026-11-29T13:10:35Z"
           }
         },
         "ranking_score": 78,
@@ -12932,7 +12932,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-27T12:05:56Z",
+            "timestamp": "2026-11-29T13:10:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12943,7 +12943,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-27T12:05:56Z",
+        "fundamentals_at": "2026-11-29T13:10:35Z",
         "price": 186.79,
         "currency": "USD",
         "change_pct": -0.187,
@@ -12970,12 +12970,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 124.98,
-          "entry_floor": 112.48,
-          "exit_review_low": 160.22,
-          "exit_review_high": 188.53,
-          "bear_case": 89.75,
-          "scenario_upside_pct": -14.2,
+          "entry_ceiling": 125.21,
+          "entry_floor": 112.69,
+          "exit_review_low": 160.53,
+          "exit_review_high": 188.88,
+          "bear_case": 89.92,
+          "scenario_upside_pct": -14.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12988,12 +12988,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.09,
+            "trailing_pe": 20.05,
             "earnings_growth_assumed_pct": 3.19,
             "scenario_exit_pe": 16.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-27T12:05:56Z"
+            "metrics_retrieved_at": "2026-11-29T13:10:35Z"
           }
         },
         "ranking_score": 78,
@@ -15410,7 +15410,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T12:02:12Z",
+      "generated_at": "2026-11-29T13:10:35Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1249,
