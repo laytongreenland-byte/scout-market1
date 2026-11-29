@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:58:44Z",
+  "generated_at": "2026-11-29T04:06:01Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-29T02:58:44Z",
+      "checked_at": "2026-11-29T04:06:01Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-29T02:58:44Z",
+      "checked_at": "2026-11-29T04:06:01Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-29T02:58:44Z",
+      "checked_at": "2026-11-29T04:06:01Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-29T02:58:44Z",
+      "checked_at": "2026-11-29T04:06:01Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-29T02:58:44Z",
+      "checked_at": "2026-11-29T04:06:01Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-29T02:58:44Z",
+    "generated_at": "2026-11-29T04:06:01Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15433,10 +15433,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-29T02:58:44Z",
+      "generated_at": "2026-11-29T04:06:01Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 844,
+        "recorded": 845,
         "purchase_scenarios": 80,
         "opened": 5,
         "closed": 0,
@@ -15446,10 +15446,30 @@
         "not_triggered": 0,
         "waiting": 80,
         "unverified": 0,
-        "skipped": 764,
+        "skipped": 765,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-23|ACN|ABOVE BASE CASE",
+          "symbol": "ACN",
+          "name": "Accenture PLC",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-11-29T04:06:01Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 241.84,
+          "buy_ceiling": 188.06,
+          "sell_review": 241.11,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 17.1×; TTM revenue growth 6.5% YoY",
+          "score": 75,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-23|FOXA|ABOVE BASE CASE",
           "symbol": "FOXA",
@@ -17837,26 +17857,6 @@
           "result": {
             "status": "WAITING_TO_BUY",
             "reason": "No later observed daily close has met the original buy ceiling"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-23|MPC|NO RELIABLE PRICE RANGE",
-          "symbol": "MPC",
-          "name": "Marathon Petroleum Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-11-22T11:51:41Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 367.19,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.8×; TTM revenue growth 30.6% YoY",
-          "score": 82,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
