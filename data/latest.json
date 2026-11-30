@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:33:55Z",
+  "generated_at": "2026-11-30T12:20:12Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-30T10:33:55Z",
+      "checked_at": "2026-11-30T12:20:12Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-30T10:33:55Z",
+      "checked_at": "2026-11-30T12:20:12Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-30T10:33:55Z",
+      "checked_at": "2026-11-30T12:20:12Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-30T10:33:55Z",
+      "checked_at": "2026-11-30T12:20:12Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-30T10:33:55Z",
+      "checked_at": "2026-11-30T12:20:12Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-30T10:33:55Z",
+    "generated_at": "2026-11-30T12:20:12Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7983,7 +7983,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T09:59:09Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -7994,7 +7994,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T09:59:09Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 128.02,
         "currency": "USD",
         "change_pct": -1.219,
@@ -8021,11 +8021,11 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 124.22,
-          "entry_floor": 111.8,
-          "exit_review_low": 159.26,
-          "exit_review_high": 191.12,
-          "bear_case": 86.71,
+          "entry_ceiling": 124.23,
+          "entry_floor": 111.81,
+          "exit_review_low": 159.27,
+          "exit_review_high": 191.14,
+          "bear_case": 86.72,
           "scenario_upside_pct": 24.4,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
@@ -8044,7 +8044,7 @@
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-28T09:59:09Z"
+            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
           }
         },
         "ranking_score": 86,
@@ -8056,7 +8056,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.6×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 19.2×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8070,35 +8070,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T09:59:09Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "TE Connectivity (TEL) Down 5.1% Since Last Earnings Report: Can It Rebound?",
-            "timestamp": "2026-11-27T15:30:19Z",
-            "url": "https://finnhub.io/api/news?id=7b639d6fa99de8897c5163706734c490dd8a3e7865a3650362b3e7c4c297fa05"
+            "value": "Here's How Much $100 Invested In TE Connectivity 15 Years Ago Would Be Worth Today",
+            "timestamp": "2026-11-27T19:30:16Z",
+            "url": "https://finnhub.io/api/news?id=69fa389510089d0fd1e152e74e891ce6ca399c6d0ba22015b587591b42b7ff8d"
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T09:59:09Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 217.82,
         "currency": "USD",
         "change_pct": 2.998,
         "news": [
           {
-            "headline": "TE Connectivity (TEL) Down 5.1% Since Last Earnings Report: Can It Rebound?",
-            "url": "https://finnhub.io/api/news?id=7b639d6fa99de8897c5163706734c490dd8a3e7865a3650362b3e7c4c297fa05",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T15:30:19Z",
+            "headline": "Here's How Much $100 Invested In TE Connectivity 15 Years Ago Would Be Worth Today",
+            "url": "https://finnhub.io/api/news?id=69fa389510089d0fd1e152e74e891ce6ca399c6d0ba22015b587591b42b7ff8d",
+            "source": "Benzinga",
+            "published_at": "2026-11-27T19:30:16Z",
             "primary": false,
             "symbol": "TEL"
           },
           {
-            "headline": "TE Connectivity (TEL) Stock May Be 26% Undervalued As Fiber Optic Expansion Looms",
-            "url": "https://finnhub.io/api/news?id=7f15331b23a827374b00e1fae14ef92090eb4661499d0edc095d0e78e191686f",
+            "headline": "TE Connectivity (TEL) Down 5.1% Since Last Earnings Report: Can It Rebound?",
+            "url": "https://finnhub.io/api/news?id=7b639d6fa99de8897c5163706734c490dd8a3e7865a3650362b3e7c4c297fa05",
             "source": "Yahoo",
-            "published_at": "2026-11-26T20:09:38Z",
+            "published_at": "2026-11-27T15:30:19Z",
             "primary": false,
             "symbol": "TEL"
           }
@@ -8108,12 +8108,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 181.63,
-          "entry_floor": 163.47,
-          "exit_review_low": 232.86,
-          "exit_review_high": 280.65,
-          "bear_case": 125.98,
-          "scenario_upside_pct": 6.9,
+          "entry_ceiling": 176.35,
+          "entry_floor": 158.71,
+          "exit_review_low": 226.09,
+          "exit_review_high": 272.49,
+          "bear_case": 122.31,
+          "scenario_upside_pct": 3.8,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8126,12 +8126,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.64,
+            "trailing_pe": 19.2,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-28T09:59:09Z"
+            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
           }
         },
         "ranking_score": 86,
@@ -10165,7 +10165,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T08:59:54Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -10176,7 +10176,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T08:59:54Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 164.69,
         "currency": "USD",
         "change_pct": 1.642,
@@ -10230,7 +10230,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.7×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.1×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10244,35 +10244,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T08:59:54Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
-            "timestamp": "2026-11-27T09:01:40Z",
-            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64"
+            "value": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+            "timestamp": "2026-11-28T10:08:34Z",
+            "url": "https://finnhub.io/api/news?id=151f8cc63137d56a390d4a41cc3cffb8ef7563328f791db95a37c3acfaec1325"
           }
         ],
         "as_of": "2026-11-27T18:00:29Z",
-        "fundamentals_at": "2026-11-28T08:59:54Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 222.01,
         "currency": "USD",
         "change_pct": 2.375,
         "news": [
           {
-            "headline": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
-            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64",
-            "source": "ChartMill",
-            "published_at": "2026-11-27T09:01:40Z",
+            "headline": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+            "url": "https://finnhub.io/api/news?id=151f8cc63137d56a390d4a41cc3cffb8ef7563328f791db95a37c3acfaec1325",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T10:08:34Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "NUE vs. STLD: Which US Steel Giant Deserves a Spot in Your Portfolio?",
-            "url": "https://finnhub.io/api/news?id=aeab33a0911601f929573ebb4b39573051fafdbe68335ec76072b9fc11b06ac4",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T12:23:00Z",
+            "headline": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
+            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64",
+            "source": "ChartMill",
+            "published_at": "2026-11-27T09:01:40Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -10282,12 +10282,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 225.19,
-          "entry_floor": 202.67,
-          "exit_review_low": 326.57,
-          "exit_review_high": 398.82,
-          "bear_case": 173.17,
-          "scenario_upside_pct": 47.1,
+          "entry_ceiling": 225.45,
+          "entry_floor": 202.91,
+          "exit_review_low": 319.0,
+          "exit_review_high": 389.56,
+          "bear_case": 169.16,
+          "scenario_upside_pct": 43.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10300,12 +10300,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.74,
+            "trailing_pe": 16.11,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-28T08:59:54Z"
+            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
           }
         },
         "ranking_score": 82,
@@ -11835,7 +11835,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.1% (TTM); Return on equity 20.0% (TTM); Trailing P/E 6.4×; TTM revenue growth 20.5% YoY",
+        "why": "Net profit margin 14.1% (TTM); Return on equity 20.0% (TTM); Trailing P/E 6.5×; TTM revenue growth 20.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11849,7 +11849,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T08:59:54Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11860,7 +11860,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T08:59:54Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 69.77,
         "currency": "USD",
         "change_pct": 1.513,
@@ -11928,35 +11928,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T08:59:54Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "T. Rowe Price (TROW) Stock May Be 44% Undervalued Despite ETF Launch",
-            "timestamp": "2026-11-26T02:14:50Z",
-            "url": "https://finnhub.io/api/news?id=2d9445a7b2eb0b710d571258c9eb22393bb37272218daea230398b1f2fff1fd6"
+            "value": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here’s What Happens if One Cuts",
+            "timestamp": "2026-11-28T21:20:26Z",
+            "url": "https://finnhub.io/api/news?id=8494a5583c7611c8c93e00e6a02435adc0155cf7d0a73a41eac000fbb8a2e1e8"
           }
         ],
         "as_of": "2026-11-27T20:58:10Z",
-        "fundamentals_at": "2026-11-28T08:59:54Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 106.57,
         "currency": "USD",
         "change_pct": 2.916,
         "news": [
           {
-            "headline": "T. Rowe Price (TROW) Stock May Be 44% Undervalued Despite ETF Launch",
-            "url": "https://finnhub.io/api/news?id=2d9445a7b2eb0b710d571258c9eb22393bb37272218daea230398b1f2fff1fd6",
+            "headline": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=8494a5583c7611c8c93e00e6a02435adc0155cf7d0a73a41eac000fbb8a2e1e8",
             "source": "Yahoo",
-            "published_at": "2026-11-26T02:14:50Z",
+            "published_at": "2026-11-28T21:20:26Z",
             "primary": false,
             "symbol": "TROW"
           },
           {
-            "headline": "T. Rowe Price: 3 Key Takeaways for Long-Term Investors",
-            "url": "https://finnhub.io/api/news?id=f6c24f7e6c18b34da7416fa38b56654d1e853c34719e27aecac5cec8ed72cae6",
+            "headline": "T. Rowe Price (TROW) Stock May Be 44% Undervalued Despite ETF Launch",
+            "url": "https://finnhub.io/api/news?id=2d9445a7b2eb0b710d571258c9eb22393bb37272218daea230398b1f2fff1fd6",
             "source": "Yahoo",
-            "published_at": "2026-11-24T23:35:07Z",
+            "published_at": "2026-11-26T02:14:50Z",
             "primary": false,
             "symbol": "TROW"
           }
@@ -14058,7 +14058,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.7×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.1×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14072,35 +14072,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T08:59:54Z",
+            "timestamp": "2026-11-30T12:20:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
-            "timestamp": "2026-11-27T09:01:40Z",
-            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64"
+            "value": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+            "timestamp": "2026-11-28T10:08:34Z",
+            "url": "https://finnhub.io/api/news?id=151f8cc63137d56a390d4a41cc3cffb8ef7563328f791db95a37c3acfaec1325"
           }
         ],
         "as_of": "2026-11-27T18:00:29Z",
-        "fundamentals_at": "2026-11-28T08:59:54Z",
+        "fundamentals_at": "2026-11-30T12:20:12Z",
         "price": 222.01,
         "currency": "USD",
         "change_pct": 2.375,
         "news": [
           {
-            "headline": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
-            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64",
-            "source": "ChartMill",
-            "published_at": "2026-11-27T09:01:40Z",
+            "headline": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+            "url": "https://finnhub.io/api/news?id=151f8cc63137d56a390d4a41cc3cffb8ef7563328f791db95a37c3acfaec1325",
+            "source": "Yahoo",
+            "published_at": "2026-11-28T10:08:34Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "NUE vs. STLD: Which US Steel Giant Deserves a Spot in Your Portfolio?",
-            "url": "https://finnhub.io/api/news?id=aeab33a0911601f929573ebb4b39573051fafdbe68335ec76072b9fc11b06ac4",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T12:23:00Z",
+            "headline": "Steel Dynamics (NASDAQ:STLD): Affordable Growth With Strong Earnings and Reasonable Valuation",
+            "url": "https://finnhub.io/api/news?id=0ace60fb59a0b85768229fa2fbe6d569263f9c178b677bfa3f675dd665c51e64",
+            "source": "ChartMill",
+            "published_at": "2026-11-27T09:01:40Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -14110,12 +14110,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 225.19,
-          "entry_floor": 202.67,
-          "exit_review_low": 326.57,
-          "exit_review_high": 398.82,
-          "bear_case": 173.17,
-          "scenario_upside_pct": 47.1,
+          "entry_ceiling": 225.45,
+          "entry_floor": 202.91,
+          "exit_review_low": 319.0,
+          "exit_review_high": 389.56,
+          "bear_case": 169.16,
+          "scenario_upside_pct": 43.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14128,12 +14128,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.74,
+            "trailing_pe": 16.11,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-28T08:59:54Z"
+            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
           }
         },
         "ranking_score": 82,
@@ -15402,7 +15402,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-30T10:33:55Z",
+      "generated_at": "2026-11-30T12:20:12Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1254,
