@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:09:41Z",
+  "generated_at": "2026-11-30T23:22:17Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-30T22:09:41Z",
+      "checked_at": "2026-11-30T23:22:17Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-30T22:09:41Z",
+      "checked_at": "2026-11-30T23:22:17Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-30T22:09:41Z",
+      "checked_at": "2026-11-30T23:22:17Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-30T22:09:41Z",
+      "checked_at": "2026-11-30T23:22:17Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-30T22:09:41Z",
+      "checked_at": "2026-11-30T23:22:17Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-30T22:09:41Z",
+    "generated_at": "2026-11-30T23:22:17Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7495,7 +7495,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.8×; TTM revenue growth 13.3% YoY",
+        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 14.0×; TTM revenue growth 13.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7509,35 +7509,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T17:53:38Z",
+            "timestamp": "2026-11-30T23:22:17Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet",
-            "timestamp": "2026-11-27T07:44:00Z",
-            "url": "https://finnhub.io/api/news?id=67f2e33977f3cf6f8403b5bf864e3f277bd9356569cbba4d33a0a70a5acc9b14"
+            "value": "Oil Prices Remain High: Boon for ConocoPhillips' Energy Operations?",
+            "timestamp": "2026-11-30T14:47:00Z",
+            "url": "https://finnhub.io/api/news?id=840344fd8d5dd94a42569a33ba79d2d1f06af37c9457ac67dbace2187b6d82fb"
           }
         ],
         "as_of": "2026-11-30T21:00:00Z",
-        "fundamentals_at": "2026-11-28T17:53:38Z",
+        "fundamentals_at": "2026-11-30T23:22:17Z",
         "price": 138.48,
         "currency": "USD",
         "change_pct": 1.228,
         "news": [
           {
-            "headline": "Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet",
-            "url": "https://finnhub.io/api/news?id=67f2e33977f3cf6f8403b5bf864e3f277bd9356569cbba4d33a0a70a5acc9b14",
+            "headline": "Oil Prices Remain High: Boon for ConocoPhillips' Energy Operations?",
+            "url": "https://finnhub.io/api/news?id=840344fd8d5dd94a42569a33ba79d2d1f06af37c9457ac67dbace2187b6d82fb",
             "source": "Yahoo",
-            "published_at": "2026-11-27T07:44:00Z",
+            "published_at": "2026-11-30T14:47:00Z",
             "primary": false,
             "symbol": "COP"
           },
           {
-            "headline": "ConocoPhillips (COP) Stock Could Be A Bargain After A 133% Run",
-            "url": "https://finnhub.io/api/news?id=078022a430bc3d4d8b4069310c616c9bf78e4c92c52b40631b5848cc72337fce",
+            "headline": "Chevron vs. ConocoPhillips: Which Is the Better Dividend Stock as Oil Prices Rise?",
+            "url": "https://finnhub.io/api/news?id=deb10390d21eca06c241be9d78f4b7654dc98b0e0e272a45fad315ed4027d57b",
             "source": "Yahoo",
-            "published_at": "2026-11-26T21:12:29Z",
+            "published_at": "2026-11-30T12:54:48Z",
             "primary": false,
             "symbol": "COP"
           }
@@ -7574,7 +7574,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.5×; TTM revenue growth 30.0% YoY",
+        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.4×; TTM revenue growth 30.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7588,35 +7588,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T17:53:38Z",
+            "timestamp": "2026-11-30T23:22:17Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
-            "timestamp": "2026-11-25T11:35:00Z",
-            "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd"
+            "value": "How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?",
+            "timestamp": "2026-11-29T21:50:19Z",
+            "url": "https://finnhub.io/api/news?id=b553d96fad176f1beb4c3dff738e0177bef6cdda09a6b7727eed7bfe70d98c38"
           }
         ],
         "as_of": "2026-11-30T21:00:00Z",
-        "fundamentals_at": "2026-11-28T17:53:38Z",
+        "fundamentals_at": "2026-11-30T23:22:17Z",
         "price": 151.52,
         "currency": "USD",
         "change_pct": 1.896,
         "news": [
           {
-            "headline": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
-            "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd",
+            "headline": "How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?",
+            "url": "https://finnhub.io/api/news?id=b553d96fad176f1beb4c3dff738e0177bef6cdda09a6b7727eed7bfe70d98c38",
             "source": "Yahoo",
-            "published_at": "2026-11-25T11:35:00Z",
+            "published_at": "2026-11-29T21:50:19Z",
             "primary": false,
             "symbol": "EOG"
           },
           {
-            "headline": "Earnings Upgrades Could Be A Big Deal For EOG Stock",
-            "url": "https://finnhub.io/api/news?id=f40e150cf39611815ef515bc3f2e67364a165e1457bea4c481413f9faa6ed7db",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T00:15:49Z",
+            "headline": "EOG Resources: Still A Solid Growth And Income Idea",
+            "url": "https://finnhub.io/api/news?id=564c85a37399182747ada9dad88151aedcba04ad4a6ca26ad094fa1e5739e14f",
+            "source": "SeekingAlpha",
+            "published_at": "2026-11-29T05:15:24Z",
             "primary": false,
             "symbol": "EOG"
           }
@@ -15505,7 +15505,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-30T22:09:41Z",
+      "generated_at": "2026-11-30T23:22:17Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1263,
