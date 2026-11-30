@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:55:05Z",
+  "generated_at": "2026-11-30T10:33:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-11-30T08:55:05Z",
+      "checked_at": "2026-11-30T10:33:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-11-30T08:55:05Z",
+      "checked_at": "2026-11-30T10:33:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-11-30T08:55:05Z",
+      "checked_at": "2026-11-30T10:33:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-11-30T08:55:05Z",
+      "checked_at": "2026-11-30T10:33:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-11-30T08:55:05Z",
+      "checked_at": "2026-11-30T10:33:55Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-11-30T08:55:05Z",
+    "generated_at": "2026-11-30T10:33:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11762,7 +11762,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-28T07:25:46Z",
+            "timestamp": "2026-11-30T10:33:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11773,7 +11773,7 @@
           }
         ],
         "as_of": "2026-11-27T21:00:00Z",
-        "fundamentals_at": "2026-11-28T07:25:46Z",
+        "fundamentals_at": "2026-11-30T10:33:55Z",
         "price": 315.35,
         "currency": "USD",
         "change_pct": 0.395,
@@ -11823,7 +11823,7 @@
             "scenario_exit_pe": 17.34,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-28T07:25:46Z"
+            "metrics_retrieved_at": "2026-11-30T10:33:55Z"
           }
         },
         "ranking_score": 79,
@@ -15402,10 +15402,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-11-30T08:55:05Z",
+      "generated_at": "2026-11-30T10:33:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1253,
+        "recorded": 1254,
         "purchase_scenarios": 108,
         "opened": 5,
         "closed": 0,
@@ -15415,10 +15415,30 @@
         "not_triggered": 0,
         "waiting": 108,
         "unverified": 0,
-        "skipped": 1145,
+        "skipped": 1146,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|SNDK|NO RELIABLE PRICE RANGE",
+          "symbol": "SNDK",
+          "name": "SanDisk Corporation",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-11-30T10:33:55Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 85.36,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 67.0% (TTM); Return on equity 134.3% (TTM); Trailing P/E 5.0×; TTM revenue growth 272.4% YoY",
+          "score": 61,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|NXPI|ABOVE BASE CASE",
           "symbol": "NXPI",
@@ -17792,26 +17812,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 29.6% (TTM); Return on equity 14.1% (TTM); Trailing P/E 24.0×; TTM revenue growth 12.1% YoY",
           "score": 75,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|ITW|ABOVE BASE CASE",
-          "symbol": "ITW",
-          "name": "Illinois Tool Works Inc",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 284.14,
-          "buy_ceiling": 146.17,
-          "sell_review": 187.4,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 19.4% (TTM); Return on equity 103.4% (TTM); Trailing P/E 25.0×; TTM revenue growth 4.8% YoY",
-          "score": 63,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
