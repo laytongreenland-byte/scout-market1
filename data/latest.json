@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T09:52:11Z",
+  "generated_at": "2026-12-01T12:25:13Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
     "etf_symbols": 64,
-    "quotes_fresh_this_scan": 587,
-    "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 520,
+    "quotes_fresh_this_scan": 578,
+    "quotes_unavailable_or_unverified": 9,
+    "financially_screened": 511,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-01T09:52:11Z",
+      "checked_at": "2026-12-01T12:25:13Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-01T09:52:11Z",
+      "checked_at": "2026-12-01T12:25:13Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-01T09:52:11Z",
+      "checked_at": "2026-12-01T12:25:13Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
-      "count": 587,
-      "checked_at": "2026-12-01T09:52:11Z",
-      "error": ""
+      "count": 578,
+      "checked_at": "2026-12-01T12:25:13Z",
+      "error": "ADM: HTTPError, ARES: HTTPError, AJG: HTTPError, AIZ: HTTPError, ATO: HTTPError, AZO: HTTPError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-01T09:52:11Z",
+      "checked_at": "2026-12-01T12:25:13Z",
       "error": ""
     }
   ],
@@ -3466,7 +3466,8 @@
       "change_pct": -1.209,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "ARES",
@@ -3475,7 +3476,8 @@
       "change_pct": 1.041,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "AJG",
@@ -3484,7 +3486,8 @@
       "change_pct": -0.779,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "AIZ",
@@ -3493,7 +3496,8 @@
       "change_pct": -1.265,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "ATO",
@@ -3502,7 +3506,8 @@
       "change_pct": -1.074,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "AZO",
@@ -3511,7 +3516,8 @@
       "change_pct": -3.912,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "AVY",
@@ -3520,7 +3526,8 @@
       "change_pct": -1.472,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "AXON",
@@ -3529,7 +3536,8 @@
       "change_pct": 0.82,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "BKR",
@@ -3538,7 +3546,8 @@
       "change_pct": 0.885,
       "price_at": "2026-11-30T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "BALL",
@@ -7315,11 +7324,11 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-01T09:52:11Z",
+    "generated_at": "2026-12-01T12:25:13Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 520,
+    "screened_with_financials": 511,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -15504,7 +15513,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-01T09:52:11Z",
+      "generated_at": "2026-12-01T12:25:13Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1263,
