@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:43:40Z",
+  "generated_at": "2026-12-02T13:19:44Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-02T10:43:40Z",
+      "checked_at": "2026-12-02T13:19:44Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-02T10:43:40Z",
+      "checked_at": "2026-12-02T13:19:44Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-02T10:43:40Z",
+      "checked_at": "2026-12-02T13:19:44Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-02T10:43:40Z",
+      "checked_at": "2026-12-02T13:19:44Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-02T10:43:40Z",
+      "checked_at": "2026-12-02T13:19:44Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-02T10:43:40Z",
+    "generated_at": "2026-12-02T13:19:44Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8482,7 +8482,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.6×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8496,35 +8496,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T10:59:05Z",
+            "timestamp": "2026-12-02T13:19:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "timestamp": "2026-11-29T09:32:02Z",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5"
+            "value": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "timestamp": "2026-12-02T10:26:02Z",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f"
           }
         ],
         "as_of": "2026-12-01T21:00:00Z",
-        "fundamentals_at": "2026-11-29T10:59:05Z",
+        "fundamentals_at": "2026-12-02T13:19:44Z",
         "price": 296.6,
         "currency": "USD",
         "change_pct": 1.652,
         "news": [
           {
-            "headline": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5",
+            "headline": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f",
             "source": "Yahoo",
-            "published_at": "2026-11-29T09:32:02Z",
+            "published_at": "2026-12-02T10:26:02Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-            "url": "https://finnhub.io/api/news?id=0d38e7df6665b910468c0ac6899f428b278a343e40ce472617aa50527b1941b7",
+            "headline": "Cathie Wood Just Bought $8 Million of Alphabet",
+            "url": "https://finnhub.io/api/news?id=aa37bdf6c5b416b33445d5a5c9290531e54cfc8ae4c739d44b000d2fa12fa225",
             "source": "Yahoo",
-            "published_at": "2026-11-29T06:09:08Z",
+            "published_at": "2026-12-02T09:16:22Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -8534,12 +8534,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 335.67,
-          "entry_floor": 302.1,
-          "exit_review_low": 458.27,
-          "exit_review_high": 559.65,
-          "bear_case": 243.01,
-          "scenario_upside_pct": 54.5,
+          "entry_ceiling": 327.94,
+          "entry_floor": 295.15,
+          "exit_review_low": 420.44,
+          "exit_review_high": 513.45,
+          "bear_case": 222.95,
+          "scenario_upside_pct": 41.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8552,12 +8552,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.34,
+            "trailing_pe": 15.63,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T10:59:05Z"
+            "metrics_retrieved_at": "2026-12-02T13:19:44Z"
           }
         },
         "ranking_score": 83,
@@ -9563,31 +9563,16 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T09:59:59Z",
+            "timestamp": "2026-12-02T13:19:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "SharkNinja Stock to Join the S&P 500 as AES Leaves",
-            "timestamp": "2026-11-24T00:04:00Z",
-            "url": "https://finnhub.io/api/news?id=41e659b5a29d1f1ffb8f365da0ff4974e9b2e16cfce8128e20604ba6f4e2dd34"
           }
         ],
         "as_of": "2026-12-01T21:00:00Z",
-        "fundamentals_at": "2026-11-29T09:59:59Z",
+        "fundamentals_at": "2026-12-02T13:19:44Z",
         "price": 15.04,
         "currency": "USD",
         "change_pct": 0.067,
-        "news": [
-          {
-            "headline": "SharkNinja Stock to Join the S&P 500 as AES Leaves",
-            "url": "https://finnhub.io/api/news?id=41e659b5a29d1f1ffb8f365da0ff4974e9b2e16cfce8128e20604ba6f4e2dd34",
-            "source": "Yahoo",
-            "published_at": "2026-11-24T00:04:00Z",
-            "primary": false,
-            "symbol": "AES"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -14065,7 +14050,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.6×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14079,35 +14064,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T10:59:05Z",
+            "timestamp": "2026-12-02T13:19:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "timestamp": "2026-11-29T09:32:02Z",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5"
+            "value": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "timestamp": "2026-12-02T10:26:02Z",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f"
           }
         ],
         "as_of": "2026-12-01T21:00:00Z",
-        "fundamentals_at": "2026-11-29T10:59:05Z",
+        "fundamentals_at": "2026-12-02T13:19:44Z",
         "price": 296.6,
         "currency": "USD",
         "change_pct": 1.652,
         "news": [
           {
-            "headline": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5",
+            "headline": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f",
             "source": "Yahoo",
-            "published_at": "2026-11-29T09:32:02Z",
+            "published_at": "2026-12-02T10:26:02Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-            "url": "https://finnhub.io/api/news?id=0d38e7df6665b910468c0ac6899f428b278a343e40ce472617aa50527b1941b7",
+            "headline": "Cathie Wood Just Bought $8 Million of Alphabet",
+            "url": "https://finnhub.io/api/news?id=aa37bdf6c5b416b33445d5a5c9290531e54cfc8ae4c739d44b000d2fa12fa225",
             "source": "Yahoo",
-            "published_at": "2026-11-29T06:09:08Z",
+            "published_at": "2026-12-02T09:16:22Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -14117,12 +14102,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 335.67,
-          "entry_floor": 302.1,
-          "exit_review_low": 458.27,
-          "exit_review_high": 559.65,
-          "bear_case": 243.01,
-          "scenario_upside_pct": 54.5,
+          "entry_ceiling": 327.94,
+          "entry_floor": 295.15,
+          "exit_review_low": 420.44,
+          "exit_review_high": 513.45,
+          "bear_case": 222.95,
+          "scenario_upside_pct": 41.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14135,12 +14120,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.34,
+            "trailing_pe": 15.63,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T10:59:05Z"
+            "metrics_retrieved_at": "2026-12-02T13:19:44Z"
           }
         },
         "ranking_score": 83,
@@ -14932,93 +14917,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 83,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$296.60",
-            "timestamp": "2026-12-01T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T10:59:05Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "timestamp": "2026-11-29T09:32:02Z",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5"
-          }
-        ],
-        "as_of": "2026-12-01T21:00:00Z",
-        "fundamentals_at": "2026-11-29T10:59:05Z",
-        "price": 296.6,
-        "currency": "USD",
-        "change_pct": 1.652,
-        "news": [
-          {
-            "headline": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-            "url": "https://finnhub.io/api/news?id=853e19b576ba5b273f318b8e9bf43646c0603dd59ca2daf66727c1b96f956bf5",
-            "source": "Yahoo",
-            "published_at": "2026-11-29T09:32:02Z",
-            "primary": false,
-            "symbol": "GOOG"
-          },
-          {
-            "headline": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-            "url": "https://finnhub.io/api/news?id=0d38e7df6665b910468c0ac6899f428b278a343e40ce472617aa50527b1941b7",
-            "source": "Yahoo",
-            "published_at": "2026-11-29T06:09:08Z",
-            "primary": false,
-            "symbol": "GOOG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 335.67,
-          "entry_floor": 302.1,
-          "exit_review_low": 458.27,
-          "exit_review_high": 559.65,
-          "bear_case": 243.01,
-          "scenario_upside_pct": 54.5,
-          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-01T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.34,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T10:59:05Z"
-          }
-        },
-        "ranking_score": 83,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -15100,6 +14998,93 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-11-30T18:16:24Z"
+          }
+        },
+        "ranking_score": 83,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 83,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.6×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$296.60",
+            "timestamp": "2026-12-01T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-02T13:19:44Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "timestamp": "2026-12-02T10:26:02Z",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f"
+          }
+        ],
+        "as_of": "2026-12-01T21:00:00Z",
+        "fundamentals_at": "2026-12-02T13:19:44Z",
+        "price": 296.6,
+        "currency": "USD",
+        "change_pct": 1.652,
+        "news": [
+          {
+            "headline": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+            "url": "https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T10:26:02Z",
+            "primary": false,
+            "symbol": "GOOG"
+          },
+          {
+            "headline": "Cathie Wood Just Bought $8 Million of Alphabet",
+            "url": "https://finnhub.io/api/news?id=aa37bdf6c5b416b33445d5a5c9290531e54cfc8ae4c739d44b000d2fa12fa225",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T09:16:22Z",
+            "primary": false,
+            "symbol": "GOOG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 327.94,
+          "entry_floor": 295.15,
+          "exit_review_low": 420.44,
+          "exit_review_high": 513.45,
+          "bear_case": 222.95,
+          "scenario_upside_pct": 41.8,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-01T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 15.63,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-02T13:19:44Z"
           }
         },
         "ranking_score": 83,
@@ -15669,7 +15654,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-02T10:43:40Z",
+      "generated_at": "2026-12-02T13:19:44Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1270,
