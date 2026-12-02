@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:53:54Z",
+  "generated_at": "2026-12-02T02:21:07Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-01T23:53:54Z",
+      "checked_at": "2026-12-02T02:21:07Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-01T23:53:54Z",
+      "checked_at": "2026-12-02T02:21:07Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-01T23:53:54Z",
+      "checked_at": "2026-12-02T02:21:07Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-01T23:53:54Z",
+      "checked_at": "2026-12-02T02:21:07Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-01T23:53:54Z",
+      "checked_at": "2026-12-02T02:21:07Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-01T23:53:54Z",
+    "generated_at": "2026-12-02T02:21:07Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13296,7 +13296,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Technology",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 55.4% (TTM); Trailing P/E 28.1×; TTM revenue growth 17.6% YoY",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 55.4% (TTM); Trailing P/E 27.0×; TTM revenue growth 17.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13310,35 +13310,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T05:15:42Z",
+            "timestamp": "2026-12-02T02:21:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Autodesk: 3 Key Takeaways for Long-Term Investors",
-            "timestamp": "2026-11-26T04:23:11Z",
-            "url": "https://finnhub.io/api/news?id=7c7688b8d0d6c8a66dd5d41c23da2af597a056e6b71fe32880cea685c5569cd2"
+            "value": "What Should Autodesk Holders Take From This Quarter?",
+            "timestamp": "2026-12-01T18:14:17Z",
+            "url": "https://finnhub.io/api/news?id=70699770035f8aada779132a9cf3e70f66bcff8891f74cfa3255f8e2fde3afad"
           }
         ],
         "as_of": "2026-12-01T21:00:00Z",
-        "fundamentals_at": "2026-11-29T05:15:42Z",
+        "fundamentals_at": "2026-12-02T02:21:07Z",
         "price": 247.66,
         "currency": "USD",
         "change_pct": 2.525,
         "news": [
           {
-            "headline": "Autodesk: 3 Key Takeaways for Long-Term Investors",
-            "url": "https://finnhub.io/api/news?id=7c7688b8d0d6c8a66dd5d41c23da2af597a056e6b71fe32880cea685c5569cd2",
+            "headline": "What Should Autodesk Holders Take From This Quarter?",
+            "url": "https://finnhub.io/api/news?id=70699770035f8aada779132a9cf3e70f66bcff8891f74cfa3255f8e2fde3afad",
             "source": "Yahoo",
-            "published_at": "2026-11-26T04:23:11Z",
+            "published_at": "2026-12-01T18:14:17Z",
             "primary": false,
             "symbol": "ADSK"
           },
           {
-            "headline": "Autodesk (ADSK) Stock Q3 Results Clash With Lingering Margin Doubts",
-            "url": "https://finnhub.io/api/news?id=648e2f4387956b1bde0ac8a4bc8e7bd6a7c14a09ee302a08ac577b72882f2ba4",
+            "headline": "What Did Autodesk's Quarter Change For Shareholders?",
+            "url": "https://finnhub.io/api/news?id=132184f7d0737a920979868e50c812f510d685c7b54a43c2ce32762ef451e768",
             "source": "Yahoo",
-            "published_at": "2026-11-25T23:19:57Z",
+            "published_at": "2026-11-30T13:59:09Z",
             "primary": false,
             "symbol": "ADSK"
           }
@@ -13348,12 +13348,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 142.31,
-          "entry_floor": 128.07,
-          "exit_review_low": 182.44,
-          "exit_review_high": 221.33,
-          "bear_case": 97.73,
-          "scenario_upside_pct": -26.3,
+          "entry_ceiling": 148.39,
+          "entry_floor": 133.55,
+          "exit_review_low": 190.24,
+          "exit_review_high": 230.79,
+          "bear_case": 101.91,
+          "scenario_upside_pct": -23.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13366,12 +13366,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 28.14,
+            "trailing_pe": 26.98,
             "earnings_growth_assumed_pct": 7.9,
             "scenario_exit_pe": 19.21,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T05:15:42Z"
+            "metrics_retrieved_at": "2026-12-02T02:21:07Z"
           }
         },
         "ranking_score": 77,
@@ -15669,7 +15669,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-01T23:53:54Z",
+      "generated_at": "2026-12-02T02:21:07Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1270,
