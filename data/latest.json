@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:15:23Z",
+  "generated_at": "2026-12-02T23:01:18Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-02T21:15:23Z",
+      "checked_at": "2026-12-02T23:01:18Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-02T21:15:23Z",
+      "checked_at": "2026-12-02T23:01:18Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-02T21:15:23Z",
+      "checked_at": "2026-12-02T23:01:18Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-02T21:15:23Z",
+      "checked_at": "2026-12-02T23:01:18Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-02T21:15:23Z",
+      "checked_at": "2026-12-02T23:01:18Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-02T21:15:23Z",
+    "generated_at": "2026-12-02T23:01:18Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7818,7 +7818,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Chemicals",
-        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 8.0×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 8.1×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7832,39 +7832,16 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T14:58:44Z",
+            "timestamp": "2026-12-02T23:01:18Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company",
-            "timestamp": "2026-11-24T21:10:17Z",
-            "url": "https://finnhub.io/api/news?id=e9be41b3bb74319eec08dfe65f1b4bd355740433932163d55ab6e7f82707edf9"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T14:58:44Z",
+        "fundamentals_at": "2026-12-02T23:01:18Z",
         "price": 121.36,
         "currency": "USD",
         "change_pct": 0.756,
-        "news": [
-          {
-            "headline": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company",
-            "url": "https://finnhub.io/api/news?id=e9be41b3bb74319eec08dfe65f1b4bd355740433932163d55ab6e7f82707edf9",
-            "source": "Fintel",
-            "published_at": "2026-11-24T21:10:17Z",
-            "primary": false,
-            "symbol": "CF"
-          },
-          {
-            "headline": "Mosaic Announces Agreement with CF Industries for the Sale of its Faustina Ammonia Plant",
-            "url": "https://finnhub.io/api/news?id=aad2aaa8efda284460e07b44c06e1199a93e063095d927f4b9ecf1678f2cba8f",
-            "source": "Yahoo",
-            "published_at": "2026-11-24T13:30:00Z",
-            "primary": false,
-            "symbol": "CF"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -12757,35 +12734,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T14:14:42Z",
+            "timestamp": "2026-12-02T23:01:18Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Capital One Financial (COF), What Is Behind The Latest Attention?",
-            "timestamp": "2026-11-26T05:14:55Z",
-            "url": "https://finnhub.io/api/news?id=a3c7ca46a767284db820f4db7b52f8308dad70564e8da029a98e245febeb386e"
+            "value": "Last Chance: Existing Venture X Business Cardholders Have Until Dec. 15 to Earn a $500 Capital One Business Travel Credit",
+            "timestamp": "2026-12-01T17:38:00Z",
+            "url": "https://finnhub.io/api/news?id=d0ea6935c66a6a5228c054adbf829d042ff6297ae95e5cd5de1cf6c7fd87ce88"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T14:14:42Z",
+        "fundamentals_at": "2026-12-02T23:01:18Z",
         "price": 182.88,
         "currency": "USD",
         "change_pct": 0.186,
         "news": [
           {
-            "headline": "Capital One Financial (COF), What Is Behind The Latest Attention?",
-            "url": "https://finnhub.io/api/news?id=a3c7ca46a767284db820f4db7b52f8308dad70564e8da029a98e245febeb386e",
+            "headline": "Last Chance: Existing Venture X Business Cardholders Have Until Dec. 15 to Earn a $500 Capital One Business Travel Credit",
+            "url": "https://finnhub.io/api/news?id=d0ea6935c66a6a5228c054adbf829d042ff6297ae95e5cd5de1cf6c7fd87ce88",
             "source": "Yahoo",
-            "published_at": "2026-11-26T05:14:55Z",
+            "published_at": "2026-12-01T17:38:00Z",
             "primary": false,
             "symbol": "COF"
           },
           {
-            "headline": "Ending soon: Capital One Venture welcome bonus worth $1,050 or more in travel",
-            "url": "https://finnhub.io/api/news?id=3f46cc7ae411ab0861284af488d3d6efee1d405819844b6058c6e5d9fe0ca1f0",
-            "source": "CNBC",
-            "published_at": "2026-11-24T16:46:55Z",
+            "headline": "Capital One Financial Corporation (COF) is Officially the #20 Stock Among Hedge Funds",
+            "url": "https://finnhub.io/api/news?id=0c1fb3ed514da1c96d4d3c1022715ec45ce1479d2d633c5546553eea26f48f02",
+            "source": "Yahoo",
+            "published_at": "2026-11-30T22:48:46Z",
             "primary": false,
             "symbol": "COF"
           }
@@ -15564,7 +15541,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-02T21:15:23Z",
+      "generated_at": "2026-12-02T23:01:18Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1277,
