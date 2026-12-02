@@ -2032,6 +2032,13 @@
       "price": 4.72,
       "currency": "NZD",
       "first_seen_at": "2026-12-01T11:44:16Z"
+    },
+    {
+      "symbol": "EBO",
+      "date": "2026-12-02",
+      "price": 22.4,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-02T11:41:09Z"
     }
   ],
   "calls": [
@@ -2463,7 +2470,9 @@
       "original_date": "2026-11-23",
       "reference_price": 21.08,
       "reason": "Verified NZD exchange close for 2026-11-23; issuer accounting metrics are not yet independently verified. Previous-session price movement -2.63% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 6.26,
+      "change_7d_pct_observed_on": "2026-12-02"
     },
     {
       "id": "2026-11-23|NZX|ENS|WATCH",
