@@ -26687,8 +26687,8 @@
     {
       "date": "2026-11-30",
       "symbol": "AES",
-      "price": 15.03,
-      "price_at": "2026-11-30T21:00:00Z",
+      "price": 15.04,
+      "price_at": "2026-12-01T00:00:00Z",
       "currency": "USD"
     },
     {
@@ -26932,8 +26932,8 @@
     {
       "date": "2026-11-30",
       "symbol": "TECH",
-      "price": 72.88,
-      "price_at": "2026-11-30T21:00:00Z",
+      "price": 72.99,
+      "price_at": "2026-12-01T00:00:00Z",
       "currency": "USD"
     },
     {
@@ -117945,6 +117945,27 @@
       "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 26.4×; TTM revenue growth 50.7% YoY",
       "risk": "Company-specific, sector and market drawdowns remain possible",
       "financials_retrieved_at": "2026-12-03T01:07:54Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-11-30|FTNT|NO RELIABLE PRICE RANGE",
+      "week": "2026-11-30",
+      "symbol": "FTNT",
+      "name": "Fortinet, Inc.",
+      "signal": "NO RELIABLE PRICE RANGE",
+      "decision_at": "2026-12-03T12:30:32Z",
+      "quote_at": "2026-12-02T21:00:00Z",
+      "reference_price": 147.84,
+      "score": 68,
+      "quality_status": "WATCH",
+      "buy_ceiling": null,
+      "sell_review": null,
+      "bear_case": null,
+      "why": "Net profit margin 29.0% (TTM); Return on equity 151.5% (TTM); Trailing P/E 46.8×; TTM revenue growth 20.2% YoY",
+      "risk": "High trailing earnings valuation",
+      "financials_retrieved_at": "2026-12-03T12:30:32Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
