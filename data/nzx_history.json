@@ -2039,6 +2039,34 @@
       "price": 22.4,
       "currency": "NZD",
       "first_seen_at": "2026-12-02T11:41:09Z"
+    },
+    {
+      "symbol": "MCY",
+      "date": "2026-12-03",
+      "price": 6.93,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-03T11:48:23Z"
+    },
+    {
+      "symbol": "MEE",
+      "date": "2026-12-03",
+      "price": 0.054,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-03T11:48:23Z"
+    },
+    {
+      "symbol": "MEL",
+      "date": "2026-12-03",
+      "price": 5.55,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-03T11:48:23Z"
+    },
+    {
+      "symbol": "MEX",
+      "date": "2026-12-03",
+      "price": 0.049,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-03T11:48:23Z"
     }
   ],
   "calls": [
@@ -2940,7 +2968,9 @@
       "original_date": "2026-11-24",
       "reference_price": 6.69,
       "reason": "Verified NZD exchange close for 2026-11-24; issuer accounting metrics are not yet independently verified. Previous-session price movement +1.52% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 3.59,
+      "change_7d_pct_observed_on": "2026-12-03"
     },
     {
       "id": "2026-11-23|NZX|MEE|WATCH",
@@ -2954,7 +2984,9 @@
       "original_date": "2026-11-25",
       "reference_price": 0.055,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement -5.17% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -1.82,
+      "change_7d_pct_observed_on": "2026-12-03"
     },
     {
       "id": "2026-11-23|NZX|MEL|WATCH",
@@ -2968,7 +3000,9 @@
       "original_date": "2026-11-25",
       "reference_price": 5.62,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement +2.74% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -1.25,
+      "change_7d_pct_observed_on": "2026-12-03"
     },
     {
       "id": "2026-11-23|NZX|MEX|WATCH",
@@ -2982,7 +3016,9 @@
       "original_date": "2026-11-25",
       "reference_price": 0.055,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -10.91,
+      "change_7d_pct_observed_on": "2026-12-03"
     },
     {
       "id": "2026-11-23|NZX|MFB|WATCH",
