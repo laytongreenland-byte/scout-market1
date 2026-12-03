@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:01:18Z",
+  "generated_at": "2026-12-03T01:07:54Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-02T23:01:18Z",
+      "checked_at": "2026-12-03T01:07:54Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-02T23:01:18Z",
+      "checked_at": "2026-12-03T01:07:54Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-02T23:01:18Z",
+      "checked_at": "2026-12-03T01:07:54Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-02T23:01:18Z",
+      "checked_at": "2026-12-03T01:07:54Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-02T23:01:18Z",
+      "checked_at": "2026-12-03T01:07:54Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-02T23:01:18Z",
+    "generated_at": "2026-12-03T01:07:54Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9724,7 +9724,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 11.6×; TTM revenue growth 62.7% YoY",
+        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 11.3×; TTM revenue growth 62.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9738,35 +9738,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T14:58:44Z",
+            "timestamp": "2026-12-03T01:07:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Our Citizens Financial Pick Hasn’t Paid Off Yet—Here’s Why We’re Staying With the Stock",
-            "timestamp": "2026-11-26T07:14:00Z",
-            "url": "https://finnhub.io/api/news?id=de8c2409a948e5be3ad75a2fa65a293d68379530579e3d25eecf6a3ed8210d4a"
+            "value": "The Cost of Wealth: Citizens Survey Finds Financial Disagreements Can Put Family Relationships at Risk",
+            "timestamp": "2026-11-30T17:00:00Z",
+            "url": "https://finnhub.io/api/news?id=72d194db6f0247f915ee2c24d388ce1caef2c69846b7f3d5ad55487f8d775db0"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T14:58:44Z",
+        "fundamentals_at": "2026-12-03T01:07:54Z",
         "price": 61.38,
         "currency": "USD",
         "change_pct": 0.033,
         "news": [
           {
-            "headline": "Our Citizens Financial Pick Hasn’t Paid Off Yet—Here’s Why We’re Staying With the Stock",
-            "url": "https://finnhub.io/api/news?id=de8c2409a948e5be3ad75a2fa65a293d68379530579e3d25eecf6a3ed8210d4a",
+            "headline": "The Cost of Wealth: Citizens Survey Finds Financial Disagreements Can Put Family Relationships at Risk",
+            "url": "https://finnhub.io/api/news?id=72d194db6f0247f915ee2c24d388ce1caef2c69846b7f3d5ad55487f8d775db0",
             "source": "Yahoo",
-            "published_at": "2026-11-26T07:14:00Z",
+            "published_at": "2026-11-30T17:00:00Z",
             "primary": false,
             "symbol": "CFG"
           },
           {
-            "headline": "Baird Upgrades Citizens Financial Group to Outperform from Neutral",
-            "url": "https://finnhub.io/api/news?id=3987db4b8ac2d68abc00baf31ad8e5f862a50ce96905024475c71ee9928542b3",
-            "source": "Fintel",
-            "published_at": "2026-11-24T01:04:24Z",
+            "headline": "Our Citizens Financial Pick Hasn’t Paid Off Yet—Here’s Why We’re Staying With the Stock",
+            "url": "https://finnhub.io/api/news?id=de8c2409a948e5be3ad75a2fa65a293d68379530579e3d25eecf6a3ed8210d4a",
+            "source": "Yahoo",
+            "published_at": "2026-11-26T07:14:00Z",
             "primary": false,
             "symbol": "CFG"
           }
@@ -12799,7 +12799,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Insurance",
-        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 11.1×; TTM revenue growth 6.0% YoY",
+        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 10.9×; TTM revenue growth 6.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12813,7 +12813,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T14:58:44Z",
+            "timestamp": "2026-12-03T01:07:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12824,7 +12824,7 @@
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T14:58:44Z",
+        "fundamentals_at": "2026-12-03T01:07:54Z",
         "price": 189.4,
         "currency": "USD",
         "change_pct": 0.729,
@@ -15541,10 +15541,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-02T23:01:18Z",
+      "generated_at": "2026-12-03T01:07:54Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1277,
+        "recorded": 1278,
         "purchase_scenarios": 114,
         "opened": 19,
         "closed": 0,
@@ -15554,10 +15554,30 @@
         "not_triggered": 0,
         "waiting": 114,
         "unverified": 0,
-        "skipped": 1163,
+        "skipped": 1164,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|FIX|ABOVE BASE CASE",
+          "symbol": "FIX",
+          "name": "Comfort Systems USA, Inc.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-03T01:07:54Z",
+          "quote_at": "2026-12-02T21:00:00Z",
+          "reference_price": 1243.49,
+          "buy_ceiling": 889.3,
+          "sell_review": 1140.13,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 26.4×; TTM revenue growth 50.7% YoY",
+          "score": 72,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|AMD|NO RELIABLE PRICE RANGE",
           "symbol": "AMD",
@@ -17944,26 +17964,6 @@
           "risk": "Earnings per share declining",
           "why": "Net profit margin 56.5% (TTM); Return on equity 8.2% (TTM); Trailing P/E 11.7×; TTM revenue growth 4.7% YoY",
           "score": 61,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|NTES|NO RELIABLE PRICE RANGE",
-          "symbol": "NTES",
-          "name": "NetEase, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T19:52:17Z",
-          "reference_price": 106.85,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Earnings per share declining",
-          "why": "Net profit margin 27.8% (TTM); Return on equity 19.4% (TTM); Trailing P/E 13.5×; TTM revenue growth 3.8% YoY",
-          "score": 68,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
