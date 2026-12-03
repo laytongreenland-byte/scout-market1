@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:07:54Z",
+  "generated_at": "2026-12-03T03:45:18Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-03T01:07:54Z",
+      "checked_at": "2026-12-03T03:45:18Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-03T01:07:54Z",
+      "checked_at": "2026-12-03T03:45:18Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-03T01:07:54Z",
+      "checked_at": "2026-12-03T03:45:18Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-03T01:07:54Z",
+      "checked_at": "2026-12-03T03:45:18Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-03T01:07:54Z",
+      "checked_at": "2026-12-03T03:45:18Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-03T01:07:54Z",
+    "generated_at": "2026-12-03T03:45:18Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12878,7 +12878,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Technology",
-        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 13.0×; TTM revenue growth 72.1% YoY",
+        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 14.8×; TTM revenue growth 72.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12892,35 +12892,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T16:57:59Z",
+            "timestamp": "2026-12-03T03:45:18Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Dell Technologies Inc. (DELL): AI Server Boom Could Drive Further Upside",
-            "timestamp": "2026-11-29T13:18:05Z",
-            "url": "https://finnhub.io/api/news?id=cb72ad0364096df305076be2351cf46465bc25657b53e1bbd53c4143ee5f7a6d"
+            "value": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?",
+            "timestamp": "2026-12-02T18:11:44Z",
+            "url": "https://finnhub.io/api/news?id=c6e39a972b6ea4690ee2aef92ebec15d4373ce58d79a4a8674542e20451c3264"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T16:57:59Z",
+        "fundamentals_at": "2026-12-03T03:45:18Z",
         "price": 357.15,
         "currency": "USD",
         "change_pct": 1.173,
         "news": [
           {
-            "headline": "Dell Technologies Inc. (DELL): AI Server Boom Could Drive Further Upside",
-            "url": "https://finnhub.io/api/news?id=cb72ad0364096df305076be2351cf46465bc25657b53e1bbd53c4143ee5f7a6d",
+            "headline": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?",
+            "url": "https://finnhub.io/api/news?id=c6e39a972b6ea4690ee2aef92ebec15d4373ce58d79a4a8674542e20451c3264",
             "source": "Yahoo",
-            "published_at": "2026-11-29T13:18:05Z",
+            "published_at": "2026-12-02T18:11:44Z",
             "primary": false,
             "symbol": "DELL"
           },
           {
-            "headline": "Dell Technologies (DELL) Pauses AI Server Shipments To Southeast Asia",
-            "url": "https://finnhub.io/api/news?id=d2ec2392c9a36bf03fc05411d35c1aa83dbddb232106b7e7e13622aec8eeb623",
+            "headline": "Why Is Dell Stock Going Up?",
+            "url": "https://finnhub.io/api/news?id=92f23af2f397bbc07ad7880cc6998719d82306b9db2f2bba221a23c0a58e686f",
             "source": "Yahoo",
-            "published_at": "2026-11-28T19:07:14Z",
+            "published_at": "2026-12-02T16:52:49Z",
             "primary": false,
             "symbol": "DELL"
           }
@@ -12931,11 +12931,11 @@
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 352.87,
-          "entry_floor": 352.55,
-          "exit_review_low": 664.83,
-          "exit_review_high": 811.91,
-          "bear_case": 352.55,
-          "scenario_upside_pct": 86.1,
+          "entry_floor": 317.58,
+          "exit_review_low": 585.8,
+          "exit_review_high": 715.39,
+          "bear_case": 310.64,
+          "scenario_upside_pct": 64.0,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12948,12 +12948,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.0,
+            "trailing_pe": 14.75,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T16:57:59Z"
+            "metrics_retrieved_at": "2026-12-03T03:45:18Z"
           }
         },
         "ranking_score": 78,
@@ -15541,7 +15541,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-03T01:07:54Z",
+      "generated_at": "2026-12-03T03:45:18Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1278,
