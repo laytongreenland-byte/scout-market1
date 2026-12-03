@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:31:42Z",
+  "generated_at": "2026-12-03T09:54:06Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-03T06:31:42Z",
+      "checked_at": "2026-12-03T09:54:06Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-03T06:31:42Z",
+      "checked_at": "2026-12-03T09:54:06Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-03T06:31:42Z",
+      "checked_at": "2026-12-03T09:54:06Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-03T06:31:42Z",
+      "checked_at": "2026-12-03T09:54:06Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-03T06:31:42Z",
+      "checked_at": "2026-12-03T09:54:06Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-03T06:31:42Z",
+    "generated_at": "2026-12-03T09:54:06Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9803,7 +9803,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.9×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.3×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9817,35 +9817,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T17:54:48Z",
+            "timestamp": "2026-12-03T09:54:06Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "$1000 Invested In Expedia Group 20 Years Ago Would Be Worth This Much Today",
-            "timestamp": "2026-11-27T16:45:52Z",
-            "url": "https://finnhub.io/api/news?id=fdf67f708215945b364e5ae349b504357efc05696663ae0bed9feb2626f7954b"
+            "value": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "timestamp": "2026-12-02T16:45:02Z",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T17:54:48Z",
+        "fundamentals_at": "2026-12-03T09:54:06Z",
         "price": 254.43,
         "currency": "USD",
         "change_pct": 2.322,
         "news": [
           {
-            "headline": "$1000 Invested In Expedia Group 20 Years Ago Would Be Worth This Much Today",
-            "url": "https://finnhub.io/api/news?id=fdf67f708215945b364e5ae349b504357efc05696663ae0bed9feb2626f7954b",
-            "source": "Benzinga",
-            "published_at": "2026-11-27T16:45:52Z",
+            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T16:45:02Z",
             "primary": false,
             "symbol": "EXPE"
           },
           {
-            "headline": "Expedia Bets On Kiwi.com to Revive Slowing Flight Booking Business",
-            "url": "https://finnhub.io/api/news?id=a71d7bf1acbac3062eba1b612ed4aa577cab00ef2a83587774aed64ce8e9ffe1",
-            "source": "Benzinga",
-            "published_at": "2026-11-25T14:20:46Z",
+            "headline": "EXPE or ABNB: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=82b708e18190f8374a11f6916b282d8d1a4ec356c8e3ea79c0e293213bac5b95",
+            "source": "Yahoo",
+            "published_at": "2026-11-30T15:40:03Z",
             "primary": false,
             "symbol": "EXPE"
           }
@@ -9857,10 +9857,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 263.67,
           "entry_floor": 237.3,
-          "exit_review_low": 351.09,
-          "exit_review_high": 420.38,
-          "bear_case": 191.79,
-          "scenario_upside_pct": 38.0,
+          "exit_review_low": 340.58,
+          "exit_review_high": 407.8,
+          "bear_case": 186.05,
+          "scenario_upside_pct": 33.9,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9873,12 +9873,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.88,
+            "trailing_pe": 14.31,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T17:54:48Z"
+            "metrics_retrieved_at": "2026-12-03T09:54:06Z"
           }
         },
         "ranking_score": 82,
@@ -13044,7 +13044,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.3×; TTM revenue growth 29.1% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.4×; TTM revenue growth 29.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13058,35 +13058,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T17:54:48Z",
+            "timestamp": "2026-12-03T09:54:06Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Is Expand Energy (EXE) Down 5.2% Since Last Earnings Report?",
-            "timestamp": "2026-11-26T15:30:10Z",
-            "url": "https://finnhub.io/api/news?id=cc2d708eb4d7c104ec3e6e9ae97cbd992d7943426569f0a30f2e845639a7b5f2"
+            "value": "Evercore ISI Group Initiates Coverage On Expand Energy with In-Line Rating, Announces Price Target of $103",
+            "timestamp": "2026-12-01T09:40:05Z",
+            "url": "https://finnhub.io/api/news?id=1b5f01b5673b44cf277fffb5122f24a1dc6079895c1c50d6bc3e57713cb2a2da"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T17:54:48Z",
+        "fundamentals_at": "2026-12-03T09:54:06Z",
         "price": 87.66,
         "currency": "USD",
         "change_pct": -0.137,
         "news": [
           {
-            "headline": "Why Is Expand Energy (EXE) Down 5.2% Since Last Earnings Report?",
-            "url": "https://finnhub.io/api/news?id=cc2d708eb4d7c104ec3e6e9ae97cbd992d7943426569f0a30f2e845639a7b5f2",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T15:30:10Z",
+            "headline": "Evercore ISI Group Initiates Coverage On Expand Energy with In-Line Rating, Announces Price Target of $103",
+            "url": "https://finnhub.io/api/news?id=1b5f01b5673b44cf277fffb5122f24a1dc6079895c1c50d6bc3e57713cb2a2da",
+            "source": "Benzinga",
+            "published_at": "2026-12-01T09:40:05Z",
             "primary": false,
             "symbol": "EXE"
           },
           {
-            "headline": "Expand Energy (EXE) Stock Is Up 5.1% Today Without Company News",
-            "url": "https://finnhub.io/api/news?id=945ba67f8113796d5e99f57f87d1a9a04ffba06ed8937bd6b628eaaec811b766",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T18:00:17Z",
+            "headline": "Raymond James Maintains Strong Buy on Expand Energy, Lowers Price Target to $138",
+            "url": "https://finnhub.io/api/news?id=88236547d09672f36822e0714d652b5cd286a1d38d788990dabdf9f14d43fa3b",
+            "source": "Benzinga",
+            "published_at": "2026-11-30T13:54:43Z",
             "primary": false,
             "symbol": "EXE"
           }
@@ -14042,7 +14042,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.9×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.3×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14056,35 +14056,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-29T17:54:48Z",
+            "timestamp": "2026-12-03T09:54:06Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "$1000 Invested In Expedia Group 20 Years Ago Would Be Worth This Much Today",
-            "timestamp": "2026-11-27T16:45:52Z",
-            "url": "https://finnhub.io/api/news?id=fdf67f708215945b364e5ae349b504357efc05696663ae0bed9feb2626f7954b"
+            "value": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "timestamp": "2026-12-02T16:45:02Z",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f"
           }
         ],
         "as_of": "2026-12-02T21:00:00Z",
-        "fundamentals_at": "2026-11-29T17:54:48Z",
+        "fundamentals_at": "2026-12-03T09:54:06Z",
         "price": 254.43,
         "currency": "USD",
         "change_pct": 2.322,
         "news": [
           {
-            "headline": "$1000 Invested In Expedia Group 20 Years Ago Would Be Worth This Much Today",
-            "url": "https://finnhub.io/api/news?id=fdf67f708215945b364e5ae349b504357efc05696663ae0bed9feb2626f7954b",
-            "source": "Benzinga",
-            "published_at": "2026-11-27T16:45:52Z",
+            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T16:45:02Z",
             "primary": false,
             "symbol": "EXPE"
           },
           {
-            "headline": "Expedia Bets On Kiwi.com to Revive Slowing Flight Booking Business",
-            "url": "https://finnhub.io/api/news?id=a71d7bf1acbac3062eba1b612ed4aa577cab00ef2a83587774aed64ce8e9ffe1",
-            "source": "Benzinga",
-            "published_at": "2026-11-25T14:20:46Z",
+            "headline": "EXPE or ABNB: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=82b708e18190f8374a11f6916b282d8d1a4ec356c8e3ea79c0e293213bac5b95",
+            "source": "Yahoo",
+            "published_at": "2026-11-30T15:40:03Z",
             "primary": false,
             "symbol": "EXPE"
           }
@@ -14096,10 +14096,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 263.67,
           "entry_floor": 237.3,
-          "exit_review_low": 351.09,
-          "exit_review_high": 420.38,
-          "bear_case": 191.79,
-          "scenario_upside_pct": 38.0,
+          "exit_review_low": 340.58,
+          "exit_review_high": 407.8,
+          "bear_case": 186.05,
+          "scenario_upside_pct": 33.9,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14112,12 +14112,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.88,
+            "trailing_pe": 14.31,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-29T17:54:48Z"
+            "metrics_retrieved_at": "2026-12-03T09:54:06Z"
           }
         },
         "ranking_score": 82,
@@ -15541,7 +15541,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-03T06:31:42Z",
+      "generated_at": "2026-12-03T09:54:06Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1278,
