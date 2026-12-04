@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T02:28:28Z",
+  "generated_at": "2026-12-04T04:28:07Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
     "etf_symbols": 64,
-    "quotes_fresh_this_scan": 587,
-    "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 520,
+    "quotes_fresh_this_scan": 585,
+    "quotes_unavailable_or_unverified": 2,
+    "financially_screened": 518,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-04T02:28:28Z",
+      "checked_at": "2026-12-04T04:28:07Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-04T02:28:28Z",
+      "checked_at": "2026-12-04T04:28:07Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-04T02:28:28Z",
+      "checked_at": "2026-12-04T04:28:07Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
-      "count": 587,
-      "checked_at": "2026-12-04T02:28:28Z",
-      "error": ""
+      "count": 585,
+      "checked_at": "2026-12-04T04:28:07Z",
+      "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-04T02:28:28Z",
+      "checked_at": "2026-12-04T04:28:07Z",
       "error": ""
     }
   ],
@@ -3259,7 +3259,8 @@
       "change_pct": 0.067,
       "price_at": "2026-12-01T00:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "A",
@@ -3574,7 +3575,8 @@
       "change_pct": 0.151,
       "price_at": "2026-12-01T00:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "XYZ",
@@ -7315,11 +7317,11 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-04T02:28:28Z",
+    "generated_at": "2026-12-04T04:28:07Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 520,
+    "screened_with_financials": 518,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -7882,7 +7884,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 12.6×; TTM revenue growth 32.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 12.7×; TTM revenue growth 32.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7896,35 +7898,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T03:12:44Z",
+            "timestamp": "2026-12-04T04:28:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Northern Trust (NTRS) Reasonable After A 134% Three Year Run?",
-            "timestamp": "2026-11-26T11:11:43Z",
-            "url": "https://finnhub.io/api/news?id=cace9b5e66e2dd0bc2654724ff95be2a5a8a3be9a8be92236e15a8f856cb45f6"
+            "value": "Alyson Wise Joins Northern Trust Wealth Management as Director of Rising Gen",
+            "timestamp": "2026-12-02T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=81629e24ded34f5b7a654ab5ad36ccc7d56ec811ec7f327415aed33d096c2d5a"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T03:12:44Z",
+        "fundamentals_at": "2026-12-04T04:28:07Z",
         "price": 170.37,
         "currency": "USD",
         "change_pct": -1.281,
         "news": [
           {
-            "headline": "Is Northern Trust (NTRS) Reasonable After A 134% Three Year Run?",
-            "url": "https://finnhub.io/api/news?id=cace9b5e66e2dd0bc2654724ff95be2a5a8a3be9a8be92236e15a8f856cb45f6",
+            "headline": "Alyson Wise Joins Northern Trust Wealth Management as Director of Rising Gen",
+            "url": "https://finnhub.io/api/news?id=81629e24ded34f5b7a654ab5ad36ccc7d56ec811ec7f327415aed33d096c2d5a",
             "source": "Yahoo",
-            "published_at": "2026-11-26T11:11:43Z",
+            "published_at": "2026-12-02T14:00:00Z",
             "primary": false,
             "symbol": "NTRS"
           },
           {
-            "headline": "Northern Trust (NTRS) Heads To Goldman Conference, Is It Still Below Fair Value?",
-            "url": "https://finnhub.io/api/news?id=03e829ea8851bde2242a28ba341a0b2a8b8edc7bc4f3e8229d34a9efeda68c7a",
+            "headline": "Northern Trust's 2027 Wealth Planning Outlook Examines the Changing Demands of Managing Family Wealth",
+            "url": "https://finnhub.io/api/news?id=210dab2b58fb8f8a8d3c9e3541fa23af789790eea4d306cf0c19b015480c1d4b",
             "source": "Yahoo",
-            "published_at": "2026-11-26T09:16:26Z",
+            "published_at": "2026-11-30T17:00:00Z",
             "primary": false,
             "symbol": "NTRS"
           }
@@ -9355,62 +9357,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "AES",
-        "name": "The AES Corporation",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Utilities",
-        "why": "Net profit margin 13.2% (TTM); Return on equity 37.3% (TTM); Trailing P/E 6.0×; TTM revenue growth 12.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$15.04",
-            "timestamp": "2026-12-01T00:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T13:19:44Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          }
-        ],
-        "as_of": "2026-12-01T00:00:00Z",
-        "fundamentals_at": "2026-12-02T13:19:44Z",
-        "price": 15.04,
-        "currency": "USD",
-        "change_pct": 0.067,
-        "news": [],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Utilities; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-01T00:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "AMP",
         "name": "Ameriprise Financial Inc",
         "status": "INVESTIGATE",
@@ -9898,7 +9844,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 16.1×; TTM revenue growth 21.8% YoY",
+        "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 16.3×; TTM revenue growth 21.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9912,35 +9858,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T04:30:34Z",
+            "timestamp": "2026-12-04T04:28:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Should You Invest in Nucor (NUE) Based on Bullish Wall Street Views?",
-            "timestamp": "2026-11-26T13:30:02Z",
-            "url": "https://finnhub.io/api/news?id=69d9137916d90906df2471bc40f9e242b3819578033478173f67b92b5930d567"
+            "value": "Nucor (NUE) Earnings Are Back In Focus, Is The Stock Still 14% Undervalued?",
+            "timestamp": "2026-12-04T03:11:55Z",
+            "url": "https://finnhub.io/api/news?id=dd0e8cae3747ccf1e39f9b5013e1e3056bbc6beba08ba67b4f90290736f7125b"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T04:30:34Z",
+        "fundamentals_at": "2026-12-04T04:28:07Z",
         "price": 262.9,
         "currency": "USD",
         "change_pct": 1.612,
         "news": [
           {
-            "headline": "Should You Invest in Nucor (NUE) Based on Bullish Wall Street Views?",
-            "url": "https://finnhub.io/api/news?id=69d9137916d90906df2471bc40f9e242b3819578033478173f67b92b5930d567",
+            "headline": "Nucor (NUE) Earnings Are Back In Focus, Is The Stock Still 14% Undervalued?",
+            "url": "https://finnhub.io/api/news?id=dd0e8cae3747ccf1e39f9b5013e1e3056bbc6beba08ba67b4f90290736f7125b",
             "source": "Yahoo",
-            "published_at": "2026-11-26T13:30:02Z",
+            "published_at": "2026-12-04T03:11:55Z",
             "primary": false,
             "symbol": "NUE"
           },
           {
-            "headline": "Nucor (NYSE:NUE): A GARP Steel Stock With Sustainable Growth and a Strong Balance Sheet",
-            "url": "https://finnhub.io/api/news?id=527081ec46f98ba7b69a0a208f51d0f506f73c5c1b0d037e48774dfe545b8e34",
-            "source": "ChartMill",
-            "published_at": "2026-11-26T13:11:14Z",
+            "headline": "Can NUE's Capacity Expansion Power the Next Growth Wave?",
+            "url": "https://finnhub.io/api/news?id=cf1f756309dcadae9c819e55994119542d9e2521195cd2470e7db4a331531111",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T14:02:00Z",
             "primary": false,
             "symbol": "NUE"
           }
@@ -9952,10 +9898,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 221.35,
           "entry_floor": 199.22,
-          "exit_review_low": 360.95,
-          "exit_review_high": 440.8,
-          "bear_case": 191.4,
-          "scenario_upside_pct": 37.3,
+          "exit_review_low": 356.15,
+          "exit_review_high": 434.94,
+          "bear_case": 188.86,
+          "scenario_upside_pct": 35.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9968,12 +9914,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.06,
+            "trailing_pe": 16.28,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.23,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-30T04:30:34Z"
+            "metrics_retrieved_at": "2026-12-04T04:28:07Z"
           }
         },
         "ranking_score": 82,
@@ -11187,7 +11133,7 @@
         "status": "WATCH",
         "score": 79,
         "industry": "Semiconductors",
-        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.8×; TTM revenue growth 14.6% YoY",
+        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 20.6×; TTM revenue growth 14.6% YoY",
         "risks": [
           "Large one-session price move (+8.8%)"
         ],
@@ -11201,35 +11147,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T04:30:34Z",
+            "timestamp": "2026-12-04T04:28:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-            "timestamp": "2026-11-27T11:02:04Z",
-            "url": "https://finnhub.io/api/news?id=2e1444eea87ce9f8e43743682faccde760fde9ce546da9bd6c16447575a0f38f"
+            "value": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+            "timestamp": "2026-12-03T21:12:27Z",
+            "url": "https://finnhub.io/api/news?id=1861d4eae4acd17a7ddce26d023f9ffdab814585b03d36f67e82c59f93ccb729"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T04:30:34Z",
+        "fundamentals_at": "2026-12-04T04:28:07Z",
         "price": 286.82,
         "currency": "USD",
         "change_pct": 8.846,
         "news": [
           {
-            "headline": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-            "url": "https://finnhub.io/api/news?id=2e1444eea87ce9f8e43743682faccde760fde9ce546da9bd6c16447575a0f38f",
+            "headline": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+            "url": "https://finnhub.io/api/news?id=1861d4eae4acd17a7ddce26d023f9ffdab814585b03d36f67e82c59f93ccb729",
             "source": "Yahoo",
-            "published_at": "2026-11-27T11:02:04Z",
+            "published_at": "2026-12-03T21:12:27Z",
             "primary": false,
             "symbol": "NXPI"
           },
           {
-            "headline": "NXP Semiconductors (NASDAQ:NXPI): Strong Growth and a High-Quality Technical Setup",
-            "url": "https://finnhub.io/api/news?id=1174392b229c5b4f5cdb3e6e94712539fff6fc573f52681b51c2c99eed696d2d",
-            "source": "ChartMill",
-            "published_at": "2026-11-27T09:41:02Z",
+            "headline": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy?",
+            "url": "https://finnhub.io/api/news?id=8d136e322985f5a50638e551283dbba5a3324fb7d4553e563799453f8fbbe79a",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T11:45:12Z",
             "primary": false,
             "symbol": "NXPI"
           }
@@ -11239,12 +11185,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 222.94,
-          "entry_floor": 200.65,
-          "exit_review_low": 285.82,
-          "exit_review_high": 343.85,
-          "bear_case": 155.05,
-          "scenario_upside_pct": -0.3,
+          "entry_ceiling": 214.21,
+          "entry_floor": 192.79,
+          "exit_review_low": 274.63,
+          "exit_review_high": 330.38,
+          "bear_case": 148.98,
+          "scenario_upside_pct": -4.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11257,12 +11203,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.77,
+            "trailing_pe": 20.58,
             "earnings_growth_assumed_pct": 6.55,
             "scenario_exit_pe": 18.49,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-30T04:30:34Z"
+            "metrics_retrieved_at": "2026-12-04T04:28:07Z"
           }
         },
         "ranking_score": 79,
@@ -13844,6 +13790,93 @@
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ROST",
+        "name": "Ross Stores Inc",
+        "status": "INVESTIGATE",
+        "score": 76,
+        "industry": "Retail",
+        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 26.7×; TTM revenue growth 14.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$206.81",
+            "timestamp": "2026-12-03T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-01T09:52:11Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Ross Stores (NASDAQ:ROST) Fits the Quality Investing Lens",
+            "timestamp": "2026-11-28T13:50:39Z",
+            "url": "https://finnhub.io/api/news?id=a081f4cee9ea0db24b5c4171b609b15a91a403750ee2ad8e1b58a111f422dc6b"
+          }
+        ],
+        "as_of": "2026-12-03T21:00:00Z",
+        "fundamentals_at": "2026-12-01T09:52:11Z",
+        "price": 206.81,
+        "currency": "USD",
+        "change_pct": -0.39,
+        "news": [
+          {
+            "headline": "Ross Stores (NASDAQ:ROST) Fits the Quality Investing Lens",
+            "url": "https://finnhub.io/api/news?id=a081f4cee9ea0db24b5c4171b609b15a91a403750ee2ad8e1b58a111f422dc6b",
+            "source": "ChartMill",
+            "published_at": "2026-11-28T13:50:39Z",
+            "primary": false,
+            "symbol": "ROST"
+          },
+          {
+            "headline": "Ross Stores is copying TJX's playbook, says Guggenheim's Simeon Siegel",
+            "url": "https://finnhub.io/api/news?id=9a715cf1c09314129be2b902b678f3ebaa113e668ac14d2cde5f36156cd4a42d",
+            "source": "CNBC",
+            "published_at": "2026-11-27T14:42:12Z",
+            "primary": false,
+            "symbol": "ROST"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 117.98,
+          "entry_floor": 106.18,
+          "exit_review_low": 151.26,
+          "exit_review_high": 181.69,
+          "bear_case": 82.24,
+          "scenario_upside_pct": -26.9,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-03T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 26.69,
+            "earnings_growth_assumed_pct": 6.31,
+            "scenario_exit_pe": 18.36,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-01T09:52:11Z"
+          }
+        },
+        "ranking_score": 76,
+        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15631,7 +15664,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-04T02:28:28Z",
+      "generated_at": "2026-12-04T04:28:07Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1283,
