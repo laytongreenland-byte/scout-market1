@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:10:41Z",
+  "generated_at": "2026-12-04T12:16:19Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-04T11:10:41Z",
+      "checked_at": "2026-12-04T12:16:19Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-04T11:10:41Z",
+      "checked_at": "2026-12-04T12:16:19Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-04T11:10:41Z",
+      "checked_at": "2026-12-04T12:16:19Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-04T11:10:41Z",
+      "checked_at": "2026-12-04T12:16:19Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-04T11:10:41Z",
+      "checked_at": "2026-12-04T12:16:19Z",
       "error": ""
     }
   ],
@@ -7317,7 +7317,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-04T11:10:41Z",
+    "generated_at": "2026-12-04T12:16:19Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8050,7 +8050,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.6×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 16.0×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8064,35 +8064,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T12:20:12Z",
+            "timestamp": "2026-12-04T12:16:19Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Tapestry Eyes Further Growth in China & Europe With Coach",
-            "timestamp": "2026-11-27T12:09:00Z",
-            "url": "https://finnhub.io/api/news?id=67b335830fc2eddf56fdd0e5959350eb0b49bdc55cb26e1a5b9aeb31e4608ca4"
+            "value": "Zacks.com featured highlights include Powell Industries, Brinker International, Tapestry and Sterling Infrastructure",
+            "timestamp": "2026-12-02T07:34:00Z",
+            "url": "https://finnhub.io/api/news?id=4cc1a8afdb650a07b39a8de6bf45ef0338f060eb17ec65fd30647258b84c2ffc"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T12:20:12Z",
+        "fundamentals_at": "2026-12-04T12:16:19Z",
         "price": 131.94,
         "currency": "USD",
         "change_pct": 0.236,
         "news": [
           {
-            "headline": "Tapestry Eyes Further Growth in China & Europe With Coach",
-            "url": "https://finnhub.io/api/news?id=67b335830fc2eddf56fdd0e5959350eb0b49bdc55cb26e1a5b9aeb31e4608ca4",
+            "headline": "Zacks.com featured highlights include Powell Industries, Brinker International, Tapestry and Sterling Infrastructure",
+            "url": "https://finnhub.io/api/news?id=4cc1a8afdb650a07b39a8de6bf45ef0338f060eb17ec65fd30647258b84c2ffc",
             "source": "Yahoo",
-            "published_at": "2026-11-27T12:09:00Z",
+            "published_at": "2026-12-02T07:34:00Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Tapestry (TPR) Stock May Be 26% Undervalued On Cash Flow",
-            "url": "https://finnhub.io/api/news?id=b10b843b7c5a288285e8cf638f3d99a3d3031b9d6f55220d65821223fd5de00a",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T08:08:40Z",
+            "headline": "Tapestry (NYSE:TPR): High Growth Momentum Meets a Breakout Setup",
+            "url": "https://finnhub.io/api/news?id=02aad7aba4be1637ae5c73a54a57a0e8217135e2939bb8e60774375e876c81e9",
+            "source": "ChartMill",
+            "published_at": "2026-12-01T11:51:00Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -8102,12 +8102,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 128.04,
-          "entry_floor": 115.23,
-          "exit_review_low": 164.15,
-          "exit_review_high": 196.99,
-          "bear_case": 89.37,
-          "scenario_upside_pct": 24.4,
+          "entry_ceiling": 124.8,
+          "entry_floor": 112.32,
+          "exit_review_low": 160.0,
+          "exit_review_high": 192.01,
+          "bear_case": 87.11,
+          "scenario_upside_pct": 21.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8120,12 +8120,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.6,
+            "trailing_pe": 16.0,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
+            "metrics_retrieved_at": "2026-12-04T12:16:19Z"
           }
         },
         "ranking_score": 86,
@@ -8137,7 +8137,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 19.2×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.8×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8151,35 +8151,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T12:20:12Z",
+            "timestamp": "2026-12-04T12:16:19Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Here's How Much $100 Invested In TE Connectivity 15 Years Ago Would Be Worth Today",
-            "timestamp": "2026-11-27T19:30:16Z",
-            "url": "https://finnhub.io/api/news?id=69fa389510089d0fd1e152e74e891ce6ca399c6d0ba22015b587591b42b7ff8d"
+            "value": "Asia-Pacific Single Pair Ethernet Market Forecast to Grow from $1,418.5 Million (2024) to $3,819.3 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden & Other Key Players",
+            "timestamp": "2026-12-03T16:35:00Z",
+            "url": "https://finnhub.io/api/news?id=af2e24982259109beac6540cbe47a18919f5f0866fbfeb0e2a964b5567dd1959"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T12:20:12Z",
+        "fundamentals_at": "2026-12-04T12:16:19Z",
         "price": 216.41,
         "currency": "USD",
         "change_pct": 1.61,
         "news": [
           {
-            "headline": "Here's How Much $100 Invested In TE Connectivity 15 Years Ago Would Be Worth Today",
-            "url": "https://finnhub.io/api/news?id=69fa389510089d0fd1e152e74e891ce6ca399c6d0ba22015b587591b42b7ff8d",
-            "source": "Benzinga",
-            "published_at": "2026-11-27T19:30:16Z",
+            "headline": "Asia-Pacific Single Pair Ethernet Market Forecast to Grow from $1,418.5 Million (2024) to $3,819.3 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden & Other Key Players",
+            "url": "https://finnhub.io/api/news?id=af2e24982259109beac6540cbe47a18919f5f0866fbfeb0e2a964b5567dd1959",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T16:35:00Z",
             "primary": false,
             "symbol": "TEL"
           },
           {
-            "headline": "TE Connectivity (TEL) Down 5.1% Since Last Earnings Report: Can It Rebound?",
-            "url": "https://finnhub.io/api/news?id=7b639d6fa99de8897c5163706734c490dd8a3e7865a3650362b3e7c4c297fa05",
+            "headline": "North America Single Pair Ethernet Market Forecast to Grow from $518.1 Million (2024) to $1,268.5 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden, Analog Devices & Other Key Players",
+            "url": "https://finnhub.io/api/news?id=5655f8acfcf9cca940e8a27b12d1c0bd0520e951a1e3f7dd9af65ca040a2f6d9",
             "source": "Yahoo",
-            "published_at": "2026-11-27T15:30:19Z",
+            "published_at": "2026-12-03T16:34:00Z",
             "primary": false,
             "symbol": "TEL"
           }
@@ -8189,12 +8189,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 175.21,
-          "entry_floor": 157.69,
-          "exit_review_low": 224.62,
-          "exit_review_high": 270.72,
-          "bear_case": 121.52,
-          "scenario_upside_pct": 3.8,
+          "entry_ceiling": 179.19,
+          "entry_floor": 161.27,
+          "exit_review_low": 229.73,
+          "exit_review_high": 276.87,
+          "bear_case": 124.28,
+          "scenario_upside_pct": 6.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8207,12 +8207,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.2,
+            "trailing_pe": 18.77,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-30T12:20:12Z"
+            "metrics_retrieved_at": "2026-12-04T12:16:19Z"
           }
         },
         "ranking_score": 86,
@@ -11299,7 +11299,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 10.4×; TTM revenue growth 6.9% YoY",
+        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 10.0×; TTM revenue growth 6.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11313,35 +11313,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T12:20:12Z",
+            "timestamp": "2026-12-04T12:16:19Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here’s What Happens if One Cuts",
-            "timestamp": "2026-11-28T21:20:26Z",
-            "url": "https://finnhub.io/api/news?id=8494a5583c7611c8c93e00e6a02435adc0155cf7d0a73a41eac000fbb8a2e1e8"
+            "value": "What T. Rowe Price Shares Fund Close Means For Shareholders",
+            "timestamp": "2026-12-04T10:16:21Z",
+            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T12:20:12Z",
+        "fundamentals_at": "2026-12-04T12:16:19Z",
         "price": 104.54,
         "currency": "USD",
         "change_pct": 0.51,
         "news": [
           {
-            "headline": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://finnhub.io/api/news?id=8494a5583c7611c8c93e00e6a02435adc0155cf7d0a73a41eac000fbb8a2e1e8",
+            "headline": "What T. Rowe Price Shares Fund Close Means For Shareholders",
+            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8",
             "source": "Yahoo",
-            "published_at": "2026-11-28T21:20:26Z",
+            "published_at": "2026-12-04T10:16:21Z",
             "primary": false,
             "symbol": "TROW"
           },
           {
-            "headline": "T. Rowe Price (TROW) Stock May Be 44% Undervalued Despite ETF Launch",
-            "url": "https://finnhub.io/api/news?id=2d9445a7b2eb0b710d571258c9eb22393bb37272218daea230398b1f2fff1fd6",
+            "headline": "T. Rowe Price Group (TROW) On Its New Private Fund And A Fair Value Debate",
+            "url": "https://finnhub.io/api/news?id=0c73188295178e71e81a15e9b545d1e8dbc8bd33d19c7efc40029b1b6b93a419",
             "source": "Yahoo",
-            "published_at": "2026-11-26T02:14:50Z",
+            "published_at": "2026-12-04T09:13:07Z",
             "primary": false,
             "symbol": "TROW"
           }
@@ -15656,7 +15656,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-04T11:10:41Z",
+      "generated_at": "2026-12-04T12:16:19Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1284,
