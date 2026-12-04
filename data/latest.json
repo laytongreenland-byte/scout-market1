@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:16:19Z",
+  "generated_at": "2026-12-04T13:39:42Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-04T12:16:19Z",
+      "checked_at": "2026-12-04T13:39:42Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-04T12:16:19Z",
+      "checked_at": "2026-12-04T13:39:42Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-04T12:16:19Z",
+      "checked_at": "2026-12-04T13:39:42Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-04T12:16:19Z",
+      "checked_at": "2026-12-04T13:39:42Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-04T12:16:19Z",
+      "checked_at": "2026-12-04T13:39:42Z",
       "error": ""
     }
   ],
@@ -7317,7 +7317,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-04T12:16:19Z",
+    "generated_at": "2026-12-04T13:39:42Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10092,93 +10092,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "TWLO",
-        "name": "Twilio Inc.",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Technology",
-        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.8×; TTM revenue growth 19.1% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$192.28",
-            "timestamp": "2026-12-03T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T13:38:24Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Can Rising Adoption of AI Agents Boost Twilio's Messaging Business?",
-            "timestamp": "2026-11-27T12:50:00Z",
-            "url": "https://finnhub.io/api/news?id=b7f4f8d461e299f60937126ecf68128fa85b7ed793a805d192ec251a71598e82"
-          }
-        ],
-        "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T13:38:24Z",
-        "price": 192.28,
-        "currency": "USD",
-        "change_pct": -0.938,
-        "news": [
-          {
-            "headline": "Can Rising Adoption of AI Agents Boost Twilio's Messaging Business?",
-            "url": "https://finnhub.io/api/news?id=b7f4f8d461e299f60937126ecf68128fa85b7ed793a805d192ec251a71598e82",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T12:50:00Z",
-            "primary": false,
-            "symbol": "TWLO"
-          },
-          {
-            "headline": "Twilio: Solid Results, But AI Disruption And Valuation Risks Remain",
-            "url": "https://finnhub.io/api/news?id=0d5f75ab08cf72622d55c12ce54a24d83efb02aec9281b797dedc19973d61581",
-            "source": "SeekingAlpha",
-            "published_at": "2026-11-26T21:10:20Z",
-            "primary": false,
-            "symbol": "TWLO"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 146.5,
-          "entry_floor": 131.85,
-          "exit_review_low": 187.83,
-          "exit_review_high": 228.83,
-          "bear_case": 99.97,
-          "scenario_upside_pct": -2.3,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-03T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 21.77,
-            "earnings_growth_assumed_pct": 8.6,
-            "scenario_exit_pe": 19.58,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-11-30T13:38:24Z"
-          }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "META",
         "name": "Meta Platforms, Inc.",
         "status": "INVESTIGATE",
@@ -11368,6 +11281,93 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "TWLO",
+        "name": "Twilio Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Technology",
+        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 23.6×; TTM revenue growth 19.1% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$192.28",
+            "timestamp": "2026-12-03T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-04T13:39:42Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
+            "timestamp": "2026-12-03T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832"
+          }
+        ],
+        "as_of": "2026-12-03T21:00:00Z",
+        "fundamentals_at": "2026-12-04T13:39:42Z",
+        "price": 192.28,
+        "currency": "USD",
+        "change_pct": -0.938,
+        "news": [
+          {
+            "headline": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
+            "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T14:00:00Z",
+            "primary": false,
+            "symbol": "TWLO"
+          },
+          {
+            "headline": "Twilio Inc. (TWLO) Is a Trending Stock: Facts to Know Before Betting on It",
+            "url": "https://finnhub.io/api/news?id=60091e1c522056a74ed042d9688dcfedc9cc61d75d63334d666d6c92e3768c5b",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T13:00:03Z",
+            "primary": false,
+            "symbol": "TWLO"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 134.95,
+          "entry_floor": 121.45,
+          "exit_review_low": 173.01,
+          "exit_review_high": 210.78,
+          "bear_case": 92.08,
+          "scenario_upside_pct": -10.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-03T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.63,
+            "earnings_growth_assumed_pct": 8.6,
+            "scenario_exit_pe": 19.58,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-04T13:39:42Z"
+          }
         },
         "ranking_score": 79,
         "rank_method": "FINANCIAL RULES"
@@ -15656,7 +15656,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-04T12:16:19Z",
+      "generated_at": "2026-12-04T13:39:42Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1284,
