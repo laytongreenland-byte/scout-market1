@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:00:58Z",
+  "generated_at": "2026-12-03T23:56:00Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-03T22:00:58Z",
+      "checked_at": "2026-12-03T23:56:00Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-03T22:00:58Z",
+      "checked_at": "2026-12-03T23:56:00Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-03T22:00:58Z",
+      "checked_at": "2026-12-03T23:56:00Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-03T22:00:58Z",
+      "checked_at": "2026-12-03T23:56:00Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-03T22:00:58Z",
+      "checked_at": "2026-12-03T23:56:00Z",
       "error": ""
     }
   ],
@@ -7315,7 +7315,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-03T22:00:58Z",
+    "generated_at": "2026-12-03T23:56:00Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9740,7 +9740,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 10.3×; TTM revenue growth 86.2% YoY",
+        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 86.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9754,35 +9754,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-11-30T01:29:24Z",
+            "timestamp": "2026-12-03T23:56:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Are Wall Street Analysts Bullish on M&T Bank Stock?",
-            "timestamp": "2026-11-26T11:11:23Z",
-            "url": "https://finnhub.io/api/news?id=f9a8249d157abdff37e9b35e6b2363be29e2f1dca5b3cb6cef91a155c7193bab"
+            "value": "Regional bank outlook: valuations, margins, and a top pick",
+            "timestamp": "2026-12-01T21:19:22Z",
+            "url": "https://finnhub.io/api/news?id=06f0bc3910171b267e5b687ef5df489f8a51cb673245e4c3a8935f60c446eb62"
           }
         ],
         "as_of": "2026-12-03T21:00:00Z",
-        "fundamentals_at": "2026-11-30T01:29:24Z",
+        "fundamentals_at": "2026-12-03T23:56:00Z",
         "price": 208.37,
         "currency": "USD",
         "change_pct": -1.592,
         "news": [
           {
-            "headline": "Are Wall Street Analysts Bullish on M&T Bank Stock?",
-            "url": "https://finnhub.io/api/news?id=f9a8249d157abdff37e9b35e6b2363be29e2f1dca5b3cb6cef91a155c7193bab",
+            "headline": "Regional bank outlook: valuations, margins, and a top pick",
+            "url": "https://finnhub.io/api/news?id=06f0bc3910171b267e5b687ef5df489f8a51cb673245e4c3a8935f60c446eb62",
             "source": "Yahoo",
-            "published_at": "2026-11-26T11:11:23Z",
+            "published_at": "2026-12-01T21:19:22Z",
             "primary": false,
             "symbol": "MTB"
           },
           {
-            "headline": "3 US Bank Stocks Facing The Biggest Fed Rate Test",
-            "url": "https://finnhub.io/api/news?id=8fc3f5286f553400fbd970b5084ec9428f28de0f511cfc250ecfe759f9065c0d",
+            "headline": "Are Wall Street Analysts Bullish on M&T Bank Stock?",
+            "url": "https://finnhub.io/api/news?id=f9a8249d157abdff37e9b35e6b2363be29e2f1dca5b3cb6cef91a155c7193bab",
             "source": "Yahoo",
-            "published_at": "2026-11-26T05:16:43Z",
+            "published_at": "2026-11-26T11:11:23Z",
             "primary": false,
             "symbol": "MTB"
           }
@@ -15639,7 +15639,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-03T22:00:58Z",
+      "generated_at": "2026-12-03T23:56:00Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1282,
