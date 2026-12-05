@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:59:56Z",
+  "generated_at": "2026-12-05T13:15:06Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T11:59:56Z",
+      "checked_at": "2026-12-05T13:15:06Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T11:59:56Z",
+      "checked_at": "2026-12-05T13:15:06Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T11:59:56Z",
+      "checked_at": "2026-12-05T13:15:06Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T11:59:56Z",
+      "checked_at": "2026-12-05T13:15:06Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T11:59:56Z",
+      "checked_at": "2026-12-05T13:15:06Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T11:59:56Z",
+    "generated_at": "2026-12-05T13:15:06Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11973,7 +11973,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.4×; TTM revenue growth 5.8% YoY",
+        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.5×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11987,35 +11987,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T02:21:07Z",
+            "timestamp": "2026-12-05T13:15:06Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Trump Opens Door to Universal Healthcare. Could “Trumpcare” Reshape America’s $5.3 Trillion Healthcare System?",
-            "timestamp": "2026-11-27T16:52:45Z",
-            "url": "https://finnhub.io/api/news?id=b3c0b39fd6038f247897416d954ad4da0a984a42d4484f7dee7fa1133795b63b"
+            "value": "Is HCA Healthcare Stock Underperforming the Dow?",
+            "timestamp": "2026-12-03T07:15:09Z",
+            "url": "https://finnhub.io/api/news?id=9a1c913271dd74452438bb66012207fc1ae7e42e136e47d6c061f26dd2c60438"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T02:21:07Z",
+        "fundamentals_at": "2026-12-05T13:15:06Z",
         "price": 470.63,
         "currency": "USD",
         "change_pct": 1.883,
         "news": [
           {
-            "headline": "Trump Opens Door to Universal Healthcare. Could “Trumpcare” Reshape America’s $5.3 Trillion Healthcare System?",
-            "url": "https://finnhub.io/api/news?id=b3c0b39fd6038f247897416d954ad4da0a984a42d4484f7dee7fa1133795b63b",
+            "headline": "Is HCA Healthcare Stock Underperforming the Dow?",
+            "url": "https://finnhub.io/api/news?id=9a1c913271dd74452438bb66012207fc1ae7e42e136e47d6c061f26dd2c60438",
             "source": "Yahoo",
-            "published_at": "2026-11-27T16:52:45Z",
+            "published_at": "2026-12-03T07:15:09Z",
             "primary": false,
             "symbol": "HCA"
           },
           {
-            "headline": "Global Hospital Services Market to Reach $5.6 Trillion by 2032 as Digital Health and Integrated Care Transform Delivery | HCA Healthcare, Apollo Hospitals, Bupa and Ramsay Health Care Vie for Share",
-            "url": "https://finnhub.io/api/news?id=592568ffb44866bbf3815fb4dbc0d39656949bb4c150609174f53000b32f79db",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T14:52:00Z",
+            "headline": "Reported November 30, 'CMS warns Medicare Advantage plans on star ratings suits' - Modern Healthcare",
+            "url": "https://finnhub.io/api/news?id=820bc7ede9122088039935a2192893d7af9242971e23580f9125fd86431a3d8f",
+            "source": "Benzinga",
+            "published_at": "2026-12-01T11:25:03Z",
             "primary": false,
             "symbol": "HCA"
           }
@@ -12025,12 +12025,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 427.84,
-          "entry_floor": 385.05,
-          "exit_review_low": 548.51,
-          "exit_review_high": 642.87,
-          "bear_case": 308.94,
-          "scenario_upside_pct": 16.5,
+          "entry_ceiling": 425.7,
+          "entry_floor": 383.13,
+          "exit_review_low": 545.77,
+          "exit_review_high": 639.65,
+          "bear_case": 307.4,
+          "scenario_upside_pct": 16.0,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12043,12 +12043,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.44,
+            "trailing_pe": 14.51,
             "earnings_growth_assumed_pct": 2.62,
             "scenario_exit_pe": 16.4,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-02T02:21:07Z"
+            "metrics_retrieved_at": "2026-12-05T13:15:06Z"
           }
         },
         "ranking_score": 78,
@@ -15326,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T11:59:56Z",
+      "generated_at": "2026-12-05T13:15:06Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1288,
