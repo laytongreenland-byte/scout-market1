@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:04:17Z",
+  "generated_at": "2026-12-05T11:59:56Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T11:04:17Z",
+      "checked_at": "2026-12-05T11:59:56Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T11:04:17Z",
+      "checked_at": "2026-12-05T11:59:56Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T11:04:17Z",
+      "checked_at": "2026-12-05T11:59:56Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T11:04:17Z",
+      "checked_at": "2026-12-05T11:59:56Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T11:04:17Z",
+      "checked_at": "2026-12-05T11:59:56Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T11:04:17Z",
+    "generated_at": "2026-12-05T11:59:56Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11894,7 +11894,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Insurance",
-        "why": "Net profit margin 16.6% (TTM); Return on equity 36.3% (TTM); Trailing P/E 5.6×; TTM revenue growth 5.1% YoY",
+        "why": "Net profit margin 16.6% (TTM); Return on equity 36.3% (TTM); Trailing P/E 5.7×; TTM revenue growth 5.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11908,35 +11908,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T23:53:54Z",
+            "timestamp": "2026-12-05T11:59:56Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Allstate’s tech outage enters second week as some systems come back online",
-            "timestamp": "2026-11-30T23:27:25Z",
-            "url": "https://finnhub.io/api/news?id=b5631c78997af0b43f865a6abebb819fb4039ad9202250d6cf3a36af3dcab834"
+            "value": "Musk Says Tesla’s FSD Is “7 Times Safer” Than Human Drivers. That’s a Long-Term Risk for Progressive and Allstate",
+            "timestamp": "2026-12-04T17:24:27Z",
+            "url": "https://finnhub.io/api/news?id=13cc41e35a005281cfe25f4881740bca8483738b43f8ff8a82395ad3915e1e65"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T23:53:54Z",
+        "fundamentals_at": "2026-12-05T11:59:56Z",
         "price": 267.39,
         "currency": "USD",
         "change_pct": 1.723,
         "news": [
           {
-            "headline": "Allstate’s tech outage enters second week as some systems come back online",
-            "url": "https://finnhub.io/api/news?id=b5631c78997af0b43f865a6abebb819fb4039ad9202250d6cf3a36af3dcab834",
+            "headline": "Musk Says Tesla’s FSD Is “7 Times Safer” Than Human Drivers. That’s a Long-Term Risk for Progressive and Allstate",
+            "url": "https://finnhub.io/api/news?id=13cc41e35a005281cfe25f4881740bca8483738b43f8ff8a82395ad3915e1e65",
             "source": "Yahoo",
-            "published_at": "2026-11-30T23:27:25Z",
+            "published_at": "2026-12-04T17:24:27Z",
             "primary": false,
             "symbol": "ALL"
           },
           {
-            "headline": "Allstate's multiday outage continues, adding to list of company tech disruptions",
-            "url": "https://finnhub.io/api/news?id=f60c7ac701a6e24a70d1466e46f682e855ab4ec741d76cf731fe220d6da38d7e",
+            "headline": "Why Is Allstate (ALL) Down 1.5% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=a833bef9a9fba887da087b928b642ff5fff82ab397f492194442575a6fdd31da",
             "source": "Yahoo",
-            "published_at": "2026-11-27T16:37:12Z",
+            "published_at": "2026-12-04T15:30:17Z",
             "primary": false,
             "symbol": "ALL"
           }
@@ -13040,7 +13040,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Health Care",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 31.1×; TTM revenue growth 13.0% YoY",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 26.9×; TTM revenue growth 13.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13054,35 +13054,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T23:53:54Z",
+            "timestamp": "2026-12-05T11:59:56Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook",
-            "timestamp": "2026-12-01T17:54:42Z",
-            "url": "https://finnhub.io/api/news?id=d0226341af870eeb89af36bcbb97c91e0928731606cace1dbff7f338aaed74b5"
+            "value": "DexCom (DXCM) Medicare Draft Could Cut Its CGM Market By 30% To 40%",
+            "timestamp": "2026-12-05T08:16:59Z",
+            "url": "https://finnhub.io/api/news?id=14b0f01c54122b9ebc303f47260c749814d049fccfffe9dd74a9628382ba6471"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T23:53:54Z",
+        "fundamentals_at": "2026-12-05T11:59:56Z",
         "price": 72.52,
         "currency": "USD",
         "change_pct": 1.37,
         "news": [
           {
-            "headline": "Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook",
-            "url": "https://finnhub.io/api/news?id=d0226341af870eeb89af36bcbb97c91e0928731606cace1dbff7f338aaed74b5",
+            "headline": "DexCom (DXCM) Medicare Draft Could Cut Its CGM Market By 30% To 40%",
+            "url": "https://finnhub.io/api/news?id=14b0f01c54122b9ebc303f47260c749814d049fccfffe9dd74a9628382ba6471",
             "source": "Yahoo",
-            "published_at": "2026-12-01T17:54:42Z",
+            "published_at": "2026-12-05T08:16:59Z",
             "primary": false,
             "symbol": "DXCM"
           },
           {
-            "headline": "DexCom: 3 Key Takeaways for Long-Term Investors",
-            "url": "https://finnhub.io/api/news?id=b256ce22f70fbaf214ea8231e3ae5bc53f801b10bc6ca5ec90ecc7703894d036",
+            "headline": "DexCom Expects Medicare Coverage Decision by Year-End, Sees Potential 2027 Growth Boost",
+            "url": "https://finnhub.io/api/news?id=bdba7b2ec1d756cc4c372dac5ea4e17a7e8da00ab11284cda1a625d90ff55671",
             "source": "Yahoo",
-            "published_at": "2026-11-29T21:18:41Z",
+            "published_at": "2026-12-05T06:12:06Z",
             "primary": false,
             "symbol": "DXCM"
           }
@@ -13092,12 +13092,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 34.96,
-          "entry_floor": 31.47,
-          "exit_review_low": 44.82,
-          "exit_review_high": 53.69,
-          "bear_case": 24.47,
-          "scenario_upside_pct": -38.2,
+          "entry_ceiling": 40.32,
+          "entry_floor": 36.29,
+          "exit_review_low": 51.7,
+          "exit_review_high": 61.92,
+          "bear_case": 28.23,
+          "scenario_upside_pct": -28.7,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13110,12 +13110,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 31.05,
+            "trailing_pe": 26.92,
             "earnings_growth_assumed_pct": 5.86,
             "scenario_exit_pe": 18.13,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T23:53:54Z"
+            "metrics_retrieved_at": "2026-12-05T11:59:56Z"
           }
         },
         "ranking_score": 77,
@@ -13127,7 +13127,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Technology",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 55.4% (TTM); Trailing P/E 27.0×; TTM revenue growth 17.6% YoY",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 55.4% (TTM); Trailing P/E 26.5×; TTM revenue growth 17.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13141,35 +13141,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T02:21:07Z",
+            "timestamp": "2026-12-05T11:59:56Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "What Should Autodesk Holders Take From This Quarter?",
-            "timestamp": "2026-12-01T18:14:17Z",
-            "url": "https://finnhub.io/api/news?id=70699770035f8aada779132a9cf3e70f66bcff8891f74cfa3255f8e2fde3afad"
+            "value": "Autodesk CFO Sees Strong Renewals Supporting Growth, Warns Against Reading Into Q4 Billings",
+            "timestamp": "2026-12-05T11:12:09Z",
+            "url": "https://finnhub.io/api/news?id=7ff6b8c625492c026d880592e7702ecce8f332d2bc24f2cea40b62e720824ab0"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T02:21:07Z",
+        "fundamentals_at": "2026-12-05T11:59:56Z",
         "price": 241.85,
         "currency": "USD",
         "change_pct": 2.003,
         "news": [
           {
-            "headline": "What Should Autodesk Holders Take From This Quarter?",
-            "url": "https://finnhub.io/api/news?id=70699770035f8aada779132a9cf3e70f66bcff8891f74cfa3255f8e2fde3afad",
+            "headline": "Autodesk CFO Sees Strong Renewals Supporting Growth, Warns Against Reading Into Q4 Billings",
+            "url": "https://finnhub.io/api/news?id=7ff6b8c625492c026d880592e7702ecce8f332d2bc24f2cea40b62e720824ab0",
             "source": "Yahoo",
-            "published_at": "2026-12-01T18:14:17Z",
+            "published_at": "2026-12-05T11:12:09Z",
             "primary": false,
             "symbol": "ADSK"
           },
           {
-            "headline": "What Did Autodesk's Quarter Change For Shareholders?",
-            "url": "https://finnhub.io/api/news?id=132184f7d0737a920979868e50c812f510d685c7b54a43c2ce32762ef451e768",
+            "headline": "Can Autodesk Stock Rally 50% After This Dip?",
+            "url": "https://finnhub.io/api/news?id=e3167fdb89f5b75a3d77a13d34a27795d2d514dbf1e04a964c5d90410e823716",
             "source": "Yahoo",
-            "published_at": "2026-11-30T13:59:09Z",
+            "published_at": "2026-12-04T11:36:41Z",
             "primary": false,
             "symbol": "ADSK"
           }
@@ -13179,12 +13179,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 144.9,
-          "entry_floor": 130.41,
-          "exit_review_low": 185.77,
-          "exit_review_high": 225.37,
-          "bear_case": 99.52,
-          "scenario_upside_pct": -23.2,
+          "entry_ceiling": 147.63,
+          "entry_floor": 132.87,
+          "exit_review_low": 189.27,
+          "exit_review_high": 229.61,
+          "bear_case": 101.39,
+          "scenario_upside_pct": -21.7,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13197,12 +13197,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 26.98,
+            "trailing_pe": 26.49,
             "earnings_growth_assumed_pct": 7.9,
             "scenario_exit_pe": 19.21,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-02T02:21:07Z"
+            "metrics_retrieved_at": "2026-12-05T11:59:56Z"
           }
         },
         "ranking_score": 77,
@@ -15326,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T11:04:17Z",
+      "generated_at": "2026-12-05T11:59:56Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1288,
@@ -15336,8 +15336,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 8,
-        "waiting": 111,
+        "not_triggered": 9,
+        "waiting": 110,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17764,6 +17764,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|YUM|WAIT FOR ENTRY",
+          "symbol": "YUM",
+          "name": "Yum! Brands, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T11:15:24Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 159.33,
+          "buy_ceiling": 152.2,
+          "sell_review": 232.09,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 39.1% (TTM); Return on equity 117.6% (TTM); Trailing P/E 12.3×; TTM revenue growth 9.1% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|BMY|WAIT FOR ENTRY",
           "symbol": "BMY",
           "name": "Bristol-Myers Squibb Company",
@@ -17940,7 +17962,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 128,
+      "published_records": 129,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
