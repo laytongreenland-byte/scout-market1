@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:19:00Z",
+  "generated_at": "2026-12-05T07:24:28Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T05:19:00Z",
+      "checked_at": "2026-12-05T07:24:28Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T05:19:00Z",
+      "checked_at": "2026-12-05T07:24:28Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T05:19:00Z",
+      "checked_at": "2026-12-05T07:24:28Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T05:19:00Z",
+      "checked_at": "2026-12-05T07:24:28Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T05:19:00Z",
+      "checked_at": "2026-12-05T07:24:28Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T05:19:00Z",
+    "generated_at": "2026-12-05T07:24:28Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10232,7 +10232,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 12.2×; TTM revenue growth 18.2% YoY",
+        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 12.0×; TTM revenue growth 18.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10246,39 +10246,16 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T18:07:57Z",
+            "timestamp": "2026-12-05T07:24:28Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Why Is EQT (EQT) Down 8.3% Since Last Earnings Report?",
-            "timestamp": "2026-11-26T15:30:10Z",
-            "url": "https://finnhub.io/api/news?id=9cb2138487f701f5f67cda1d9303865fa7c7e9175a1fddaf85547fe3a83afc2e"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T18:07:57Z",
+        "fundamentals_at": "2026-12-05T07:24:28Z",
         "price": 50.19,
         "currency": "USD",
         "change_pct": -2.335,
-        "news": [
-          {
-            "headline": "Why Is EQT (EQT) Down 8.3% Since Last Earnings Report?",
-            "url": "https://finnhub.io/api/news?id=9cb2138487f701f5f67cda1d9303865fa7c7e9175a1fddaf85547fe3a83afc2e",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T15:30:10Z",
-            "primary": false,
-            "symbol": "EQT"
-          },
-          {
-            "headline": "EQT (EQT) Stock Is Up 4.8% Today as Energy Stocks Rally",
-            "url": "https://finnhub.io/api/news?id=98e901eacf12fad4b6e990b9a27c43dce279362889188e0075d16ebdc18516f4",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T19:15:17Z",
-            "primary": false,
-            "symbol": "EQT"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -11580,99 +11557,12 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "YUM",
-        "name": "Yum! Brands, Inc.",
-        "status": "INVESTIGATE",
-        "score": 78,
-        "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 39.1% (TTM); Return on equity 117.6% (TTM); Trailing P/E 12.7×; TTM revenue growth 9.1% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$168.60",
-            "timestamp": "2026-12-04T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T15:24:42Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "ETFs Are Net Sellers of Yum! Brands (YUM) on Monday",
-            "timestamp": "2026-11-25T11:03:11Z",
-            "url": "https://finnhub.io/api/news?id=2204db5f04367a4cebc9886206146f500780036a955db8c24567dbe7128f2c04"
-          }
-        ],
-        "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T15:24:42Z",
-        "price": 168.6,
-        "currency": "USD",
-        "change_pct": 1.0,
-        "news": [
-          {
-            "headline": "ETFs Are Net Sellers of Yum! Brands (YUM) on Monday",
-            "url": "https://finnhub.io/api/news?id=2204db5f04367a4cebc9886206146f500780036a955db8c24567dbe7128f2c04",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T11:03:11Z",
-            "primary": false,
-            "symbol": "YUM"
-          },
-          {
-            "headline": "BNP Paribas Initiates Coverage of Yum! Brands at Outperform",
-            "url": "https://finnhub.io/api/news?id=8773969965de55778115884ae0f0799a0e85c25396bd47aa09cd5f76faa4ea8a",
-            "source": "Fintel",
-            "published_at": "2026-11-25T01:33:23Z",
-            "primary": false,
-            "symbol": "YUM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 152.2,
-          "entry_floor": 136.98,
-          "exit_review_low": 238.18,
-          "exit_review_high": 282.02,
-          "bear_case": 132.23,
-          "scenario_upside_pct": 41.3,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-04T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 12.67,
-            "earnings_growth_assumed_pct": 4.11,
-            "scenario_exit_pe": 17.19,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T15:24:42Z"
-          }
-        },
-        "ranking_score": 78,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "AXP",
         "name": "American Express Company",
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.0% YoY",
+        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 9.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11686,35 +11576,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T15:24:42Z",
+            "timestamp": "2026-12-05T07:24:28Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "American Express and Raffles City Singapore Open Interlude, a New Lifestyle Space",
-            "timestamp": "2026-12-01T05:00:00Z",
-            "url": "https://finnhub.io/api/news?id=0224fcf900cb385794fcfccd242773f3e98a68bdd18304eb692b4a3d8e478c11"
+            "value": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
+            "timestamp": "2026-12-04T22:10:17Z",
+            "url": "https://finnhub.io/api/news?id=ecad9c32ee931fa16fba959807321aa29e44733dcc592e1b188af0c0a3fd8ba2"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T15:24:42Z",
+        "fundamentals_at": "2026-12-05T07:24:28Z",
         "price": 309.04,
         "currency": "USD",
         "change_pct": -1.284,
         "news": [
           {
-            "headline": "American Express and Raffles City Singapore Open Interlude, a New Lifestyle Space",
-            "url": "https://finnhub.io/api/news?id=0224fcf900cb385794fcfccd242773f3e98a68bdd18304eb692b4a3d8e478c11",
+            "headline": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
+            "url": "https://finnhub.io/api/news?id=ecad9c32ee931fa16fba959807321aa29e44733dcc592e1b188af0c0a3fd8ba2",
             "source": "Yahoo",
-            "published_at": "2026-12-01T05:00:00Z",
+            "published_at": "2026-12-04T22:10:17Z",
             "primary": false,
             "symbol": "AXP"
           },
           {
-            "headline": "Is American Express Stock Underperforming the Dow?",
-            "url": "https://finnhub.io/api/news?id=c18f0752807ef8750548b398047c615fc5fb57de81b3e44e2634742907b82bef",
+            "headline": "Should You Buy American Express Stock at About 15 Times the Earnings It Expects This Year?",
+            "url": "https://finnhub.io/api/news?id=306ae45cf0e648688e4e4f9f679c86e75fc5ccb8101638f4fae9cb92706330fd",
             "source": "Yahoo",
-            "published_at": "2026-11-30T13:25:48Z",
+            "published_at": "2026-12-04T21:10:02Z",
             "primary": false,
             "symbol": "AXP"
           }
@@ -13831,6 +13721,85 @@
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "AON",
+        "name": "Aon PLC",
+        "status": "INVESTIGATE",
+        "score": 76,
+        "industry": "Insurance",
+        "why": "Net profit margin 22.2% (TTM); Return on equity 40.5% (TTM); Trailing P/E 18.5×; TTM revenue growth 3.8% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$333.37",
+            "timestamp": "2026-12-04T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-01T22:03:43Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "$1000 Invested In Aon 15 Years Ago Would Be Worth This Much Today",
+            "timestamp": "2026-11-30T10:30:16Z",
+            "url": "https://finnhub.io/api/news?id=eb7b43e39cb5cd652ffa3938c95e5dd78e017c570bc2cf90edd5445a83c4ba7b"
+          }
+        ],
+        "as_of": "2026-12-04T21:00:00Z",
+        "fundamentals_at": "2026-12-01T22:03:43Z",
+        "price": 333.37,
+        "currency": "USD",
+        "change_pct": -0.448,
+        "news": [
+          {
+            "headline": "$1000 Invested In Aon 15 Years Ago Would Be Worth This Much Today",
+            "url": "https://finnhub.io/api/news?id=eb7b43e39cb5cd652ffa3938c95e5dd78e017c570bc2cf90edd5445a83c4ba7b",
+            "source": "Benzinga",
+            "published_at": "2026-11-30T10:30:16Z",
+            "primary": false,
+            "symbol": "AON"
+          },
+          {
+            "headline": "Here's Why Investors Should Stay Neutral on AON Stock for Now",
+            "url": "https://finnhub.io/api/news?id=3a19880af0bdf0ca90716f820262e52938249647d9bd640e4e4b44baf59b249e",
+            "source": "Yahoo",
+            "published_at": "2026-11-27T16:15:00Z",
+            "primary": false,
+            "symbol": "AON"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-04T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 76,
+        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15357,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T05:19:00Z",
+      "generated_at": "2026-12-05T07:24:28Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1286,
