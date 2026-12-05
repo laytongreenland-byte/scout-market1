@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:03:24Z",
+  "generated_at": "2026-12-05T20:03:37Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T19:03:24Z",
+      "checked_at": "2026-12-05T20:03:37Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T19:03:24Z",
+      "checked_at": "2026-12-05T20:03:37Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T19:03:24Z",
+      "checked_at": "2026-12-05T20:03:37Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T19:03:24Z",
+      "checked_at": "2026-12-05T20:03:37Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T19:03:24Z",
+      "checked_at": "2026-12-05T20:03:37Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T19:03:24Z",
+    "generated_at": "2026-12-05T20:03:37Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12076,7 +12076,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.5×; TTM revenue growth 11.5% YoY",
+        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.7×; TTM revenue growth 11.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12090,35 +12090,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T21:15:23Z",
+            "timestamp": "2026-12-05T20:03:37Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Booking Holdings (BKNG) Stock Sees Fair Value Cut After Analysts Trim Targets Following Guidance",
-            "timestamp": "2026-12-02T18:09:34Z",
-            "url": "https://finnhub.io/api/news?id=907ff77adef4a93a6540b6d82d86c95f7e2e2efa773bb1bd3075af95f6f4a6bb"
+            "value": "Do You Really Understand Booking Holdings Stock's Risk?",
+            "timestamp": "2026-12-04T12:19:13Z",
+            "url": "https://finnhub.io/api/news?id=cea0771a235d1416c2e7068c418dd224f1cf813fd460752226dda89c1446ebd6"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T21:15:23Z",
+        "fundamentals_at": "2026-12-05T20:03:37Z",
         "price": 150.5,
         "currency": "USD",
         "change_pct": 1.744,
         "news": [
           {
-            "headline": "Booking Holdings (BKNG) Stock Sees Fair Value Cut After Analysts Trim Targets Following Guidance",
-            "url": "https://finnhub.io/api/news?id=907ff77adef4a93a6540b6d82d86c95f7e2e2efa773bb1bd3075af95f6f4a6bb",
+            "headline": "Do You Really Understand Booking Holdings Stock's Risk?",
+            "url": "https://finnhub.io/api/news?id=cea0771a235d1416c2e7068c418dd224f1cf813fd460752226dda89c1446ebd6",
             "source": "Yahoo",
-            "published_at": "2026-12-02T18:09:34Z",
+            "published_at": "2026-12-04T12:19:13Z",
             "primary": false,
             "symbol": "BKNG"
           },
           {
-            "headline": "Should You Buy Booking Stock At This Price?",
-            "url": "https://finnhub.io/api/news?id=3ca40df43ff846e55fbb9c35b9db3a7de8099437ab284a3ca378c9d22896764d",
+            "headline": "Booking vs. Shopify: Which Consumer Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=525fccca41f9696858ff6e3c4861962dfaac653759e2ee6cde7d1ad51b644f1b",
             "source": "Yahoo",
-            "published_at": "2026-12-02T15:07:53Z",
+            "published_at": "2026-12-03T16:24:32Z",
             "primary": false,
             "symbol": "BKNG"
           }
@@ -12128,12 +12128,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 141.46,
-          "entry_floor": 127.32,
-          "exit_review_low": 181.36,
-          "exit_review_high": 216.24,
-          "bear_case": 99.68,
-          "scenario_upside_pct": 20.5,
+          "entry_ceiling": 139.14,
+          "entry_floor": 125.23,
+          "exit_review_low": 178.39,
+          "exit_review_high": 212.69,
+          "bear_case": 98.05,
+          "scenario_upside_pct": 18.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12146,12 +12146,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.49,
+            "trailing_pe": 15.75,
             "earnings_growth_assumed_pct": 5.16,
             "scenario_exit_pe": 17.75,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-02T21:15:23Z"
+            "metrics_retrieved_at": "2026-12-05T20:03:37Z"
           }
         },
         "ranking_score": 78,
@@ -15342,7 +15342,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T19:03:24Z",
+      "generated_at": "2026-12-05T20:03:37Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
