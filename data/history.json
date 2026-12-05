@@ -126395,6 +126395,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-11-30|INTU|WAIT FOR ENTRY",
+      "week": "2026-11-30",
+      "symbol": "INTU",
+      "name": "Intuit Inc.",
+      "signal": "WAIT FOR ENTRY",
+      "decision_at": "2026-12-05T11:04:17Z",
+      "quote_at": "2026-12-04T21:00:00Z",
+      "reference_price": 276.65,
+      "score": 76,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 276.53,
+      "sell_review": 354.53,
+      "bear_case": 193.78,
+      "why": "Net profit margin 22.0% (TTM); Return on equity 25.0% (TTM); Trailing P/E 14.9×; TTM revenue growth 12.8% YoY",
+      "risk": "Large drawdown: recovery is not assured",
+      "financials_retrieved_at": "2026-12-05T11:04:17Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }

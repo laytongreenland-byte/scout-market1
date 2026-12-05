@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:04:00Z",
+  "generated_at": "2026-12-05T11:04:17Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T10:04:00Z",
+      "checked_at": "2026-12-05T11:04:17Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T10:04:00Z",
+      "checked_at": "2026-12-05T11:04:17Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T10:04:00Z",
+      "checked_at": "2026-12-05T11:04:17Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T10:04:00Z",
+      "checked_at": "2026-12-05T11:04:17Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T10:04:00Z",
+      "checked_at": "2026-12-05T11:04:17Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T10:04:00Z",
+    "generated_at": "2026-12-05T11:04:17Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13742,35 +13742,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T22:03:43Z",
+            "timestamp": "2026-12-05T11:04:17Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "$1000 Invested In Aon 15 Years Ago Would Be Worth This Much Today",
-            "timestamp": "2026-11-30T10:30:16Z",
-            "url": "https://finnhub.io/api/news?id=eb7b43e39cb5cd652ffa3938c95e5dd78e017c570bc2cf90edd5445a83c4ba7b"
+            "value": "Can Rising Healthcare Costs Fuel Aon's Health Solutions Growth?",
+            "timestamp": "2026-12-03T14:25:00Z",
+            "url": "https://finnhub.io/api/news?id=ee12c33dffb04e1d677f03c93474de543fffa29a800a542a3c2f6ea2270f20d7"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T22:03:43Z",
+        "fundamentals_at": "2026-12-05T11:04:17Z",
         "price": 333.37,
         "currency": "USD",
         "change_pct": -0.448,
         "news": [
           {
-            "headline": "$1000 Invested In Aon 15 Years Ago Would Be Worth This Much Today",
-            "url": "https://finnhub.io/api/news?id=eb7b43e39cb5cd652ffa3938c95e5dd78e017c570bc2cf90edd5445a83c4ba7b",
-            "source": "Benzinga",
-            "published_at": "2026-11-30T10:30:16Z",
+            "headline": "Can Rising Healthcare Costs Fuel Aon's Health Solutions Growth?",
+            "url": "https://finnhub.io/api/news?id=ee12c33dffb04e1d677f03c93474de543fffa29a800a542a3c2f6ea2270f20d7",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T14:25:00Z",
             "primary": false,
             "symbol": "AON"
           },
           {
-            "headline": "Here's Why Investors Should Stay Neutral on AON Stock for Now",
-            "url": "https://finnhub.io/api/news?id=3a19880af0bdf0ca90716f820262e52938249647d9bd640e4e4b44baf59b249e",
+            "headline": "Medical Cost Growth in Canada Expected to Slow in 2027, Remains More Than Three Times Inflation, Aon Reports",
+            "url": "https://finnhub.io/api/news?id=7cbea948bcc3ed16849564703e3f03ed15826a54bf7d05e5558616344ed3bd03",
             "source": "Yahoo",
-            "published_at": "2026-11-27T16:15:00Z",
+            "published_at": "2026-12-02T13:30:00Z",
             "primary": false,
             "symbol": "AON"
           }
@@ -15326,23 +15326,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T10:04:00Z",
+      "generated_at": "2026-12-05T11:04:17Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1287,
-        "purchase_scenarios": 118,
+        "recorded": 1288,
+        "purchase_scenarios": 119,
         "opened": 24,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 8,
-        "waiting": 110,
+        "waiting": 111,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|INTU|WAIT FOR ENTRY",
+          "symbol": "INTU",
+          "name": "Intuit Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-05T11:04:17Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 276.65,
+          "buy_ceiling": 276.53,
+          "sell_review": 354.53,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 22.0% (TTM); Return on equity 25.0% (TTM); Trailing P/E 14.9×; TTM revenue growth 12.8% YoY",
+          "score": 76,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|MDT|WAIT FOR ENTRY",
           "symbol": "MDT",
@@ -17736,26 +17756,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 26.8×; TTM revenue growth 14.0% YoY",
           "score": 76,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|SCHW|NO RELIABLE PRICE RANGE",
-          "symbol": "SCHW",
-          "name": "The Charles Schwab Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 94.06,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.3×; TTM revenue growth 12.3% YoY",
-          "score": 83,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
