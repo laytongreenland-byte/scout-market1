@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:57:29Z",
+  "generated_at": "2026-12-05T21:55:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T20:57:29Z",
+      "checked_at": "2026-12-05T21:55:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T20:57:29Z",
+      "checked_at": "2026-12-05T21:55:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T20:57:29Z",
+      "checked_at": "2026-12-05T21:55:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T20:57:29Z",
+      "checked_at": "2026-12-05T21:55:55Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T20:57:29Z",
+      "checked_at": "2026-12-05T21:55:55Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T20:57:29Z",
+    "generated_at": "2026-12-05T21:55:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7748,16 +7748,31 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T23:01:18Z",
+            "timestamp": "2026-12-05T21:55:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "CF Industries (NYSE:CF): A Quality Stock With Strong Cash Flow and Attractive Valuation",
+            "timestamp": "2026-12-04T11:20:42Z",
+            "url": "https://finnhub.io/api/news?id=672d2defd89b3c6091d2374f7baaefc38b252e6b7f82fa4f31637a3e5264b2c9"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T23:01:18Z",
+        "fundamentals_at": "2026-12-05T21:55:55Z",
         "price": 120.31,
         "currency": "USD",
         "change_pct": 0.058,
-        "news": [],
+        "news": [
+          {
+            "headline": "CF Industries (NYSE:CF): A Quality Stock With Strong Cash Flow and Attractive Valuation",
+            "url": "https://finnhub.io/api/news?id=672d2defd89b3c6091d2374f7baaefc38b252e6b7f82fa4f31637a3e5264b2c9",
+            "source": "ChartMill",
+            "published_at": "2026-12-04T11:20:42Z",
+            "primary": false,
+            "symbol": "CF"
+          }
+        ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -9268,7 +9283,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 11.3×; TTM revenue growth 62.7% YoY",
+        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 11.1×; TTM revenue growth 62.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9282,35 +9297,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T01:07:54Z",
+            "timestamp": "2026-12-05T21:55:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "The Cost of Wealth: Citizens Survey Finds Financial Disagreements Can Put Family Relationships at Risk",
-            "timestamp": "2026-11-30T17:00:00Z",
-            "url": "https://finnhub.io/api/news?id=72d194db6f0247f915ee2c24d388ce1caef2c69846b7f3d5ad55487f8d775db0"
+            "value": "Importance of Local Banking Highlighted by Citizens Bank Executive",
+            "timestamp": "2026-12-04T21:34:20Z",
+            "url": "https://finnhub.io/api/news?id=8380357e958fac70f600cf6fddbb63351e3bf62a735a4cb8c78d99dd05782e62"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T01:07:54Z",
+        "fundamentals_at": "2026-12-05T21:55:55Z",
         "price": 59.25,
         "currency": "USD",
         "change_pct": -1.234,
         "news": [
           {
-            "headline": "The Cost of Wealth: Citizens Survey Finds Financial Disagreements Can Put Family Relationships at Risk",
-            "url": "https://finnhub.io/api/news?id=72d194db6f0247f915ee2c24d388ce1caef2c69846b7f3d5ad55487f8d775db0",
+            "headline": "Importance of Local Banking Highlighted by Citizens Bank Executive",
+            "url": "https://finnhub.io/api/news?id=8380357e958fac70f600cf6fddbb63351e3bf62a735a4cb8c78d99dd05782e62",
             "source": "Yahoo",
-            "published_at": "2026-11-30T17:00:00Z",
+            "published_at": "2026-12-04T21:34:20Z",
             "primary": false,
             "symbol": "CFG"
           },
           {
-            "headline": "Our Citizens Financial Pick Hasn’t Paid Off Yet—Here’s Why We’re Staying With the Stock",
-            "url": "https://finnhub.io/api/news?id=de8c2409a948e5be3ad75a2fa65a293d68379530579e3d25eecf6a3ed8210d4a",
+            "headline": "The Cost of Wealth: Citizens Survey Finds Financial Disagreements Can Put Family Relationships at Risk",
+            "url": "https://finnhub.io/api/news?id=72d194db6f0247f915ee2c24d388ce1caef2c69846b7f3d5ad55487f8d775db0",
             "source": "Yahoo",
-            "published_at": "2026-11-26T07:14:00Z",
+            "published_at": "2026-11-30T17:00:00Z",
             "primary": false,
             "symbol": "CFG"
           }
@@ -12351,35 +12366,27 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T01:07:54Z",
+            "timestamp": "2026-12-05T21:55:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Is Cincinnati Financial (CINF) Up 4.9% Since Last Earnings Report?",
-            "timestamp": "2026-11-25T15:30:03Z",
-            "url": "https://finnhub.io/api/news?id=98cb4c8b53ffd0299ecaa3d8d5a4e93055837d094e0212adc1a37cf5c6863cbc"
+            "value": "CINF's Underwriting Discipline to Aid Profitability Despite Cat Losses",
+            "timestamp": "2026-12-04T15:30:00Z",
+            "url": "https://finnhub.io/api/news?id=2faa217543903a9299e664ba3d0855252390262b478e1e36053e9b3c2115cb1d"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T01:07:54Z",
+        "fundamentals_at": "2026-12-05T21:55:55Z",
         "price": 188.6,
         "currency": "USD",
         "change_pct": 1.088,
         "news": [
           {
-            "headline": "Why Is Cincinnati Financial (CINF) Up 4.9% Since Last Earnings Report?",
-            "url": "https://finnhub.io/api/news?id=98cb4c8b53ffd0299ecaa3d8d5a4e93055837d094e0212adc1a37cf5c6863cbc",
+            "headline": "CINF's Underwriting Discipline to Aid Profitability Despite Cat Losses",
+            "url": "https://finnhub.io/api/news?id=2faa217543903a9299e664ba3d0855252390262b478e1e36053e9b3c2115cb1d",
             "source": "Yahoo",
-            "published_at": "2026-11-25T15:30:03Z",
-            "primary": false,
-            "symbol": "CINF"
-          },
-          {
-            "headline": "What Are Wall Street Analysts' Target Price for Cincinnati Financial Stock?",
-            "url": "https://finnhub.io/api/news?id=e46bbb9b1493863ccc9d7f95bedf93649412f99f76cb0ae9fd6dd2c7e27c367d",
-            "source": "Yahoo",
-            "published_at": "2026-11-25T13:01:39Z",
+            "published_at": "2026-12-04T15:30:00Z",
             "primary": false,
             "symbol": "CINF"
           }
@@ -15342,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T20:57:29Z",
+      "generated_at": "2026-12-05T21:55:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
@@ -15352,8 +15359,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 13,
-        "waiting": 107,
+        "not_triggered": 14,
+        "waiting": 106,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17780,6 +17787,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|BKNG|WAIT FOR ENTRY",
+          "symbol": "BKNG",
+          "name": "Booking Holdings Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T21:05:16Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 144.91,
+          "buy_ceiling": 136.8,
+          "sell_review": 175.38,
+          "risk": "Price near reported 52-week low",
+          "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.4×; TTM revenue growth 11.5% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|HCA|WAIT FOR ENTRY",
           "symbol": "HCA",
           "name": "HCA Healthcare, Inc.",
@@ -18066,7 +18095,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 133,
+      "published_records": 134,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
