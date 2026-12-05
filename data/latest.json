@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:55:55Z",
+  "generated_at": "2026-12-05T22:54:38Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T21:55:55Z",
+      "checked_at": "2026-12-05T22:54:38Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T21:55:55Z",
+      "checked_at": "2026-12-05T22:54:38Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T21:55:55Z",
+      "checked_at": "2026-12-05T22:54:38Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T21:55:55Z",
+      "checked_at": "2026-12-05T22:54:38Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T21:55:55Z",
+      "checked_at": "2026-12-05T22:54:38Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T21:55:55Z",
+    "generated_at": "2026-12-05T22:54:38Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10477,7 +10477,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 23.1×; TTM revenue growth 21.2% YoY",
+        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 23.9×; TTM revenue growth 21.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10491,35 +10491,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T03:45:18Z",
+            "timestamp": "2026-12-05T22:54:38Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Corpay: The BILL Acquisition Isn't The Reason I'm Bullish",
-            "timestamp": "2026-11-30T08:43:16Z",
-            "url": "https://finnhub.io/api/news?id=263d756ab683b9d8241a75297c7ac79fef0c2139266b6f1df3900221b2f7f735"
+            "value": "Corpay (CPAY) Up 3.7% Since Last Earnings Report: Can It Continue?",
+            "timestamp": "2026-12-04T15:30:31Z",
+            "url": "https://finnhub.io/api/news?id=ed291a67090a91bc041677fb3a359bb613774a31952dd8564bcb752e55b196ae"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T03:45:18Z",
+        "fundamentals_at": "2026-12-05T22:54:38Z",
         "price": 465.63,
         "currency": "USD",
         "change_pct": 0.449,
         "news": [
           {
-            "headline": "Corpay: The BILL Acquisition Isn't The Reason I'm Bullish",
-            "url": "https://finnhub.io/api/news?id=263d756ab683b9d8241a75297c7ac79fef0c2139266b6f1df3900221b2f7f735",
-            "source": "SeekingAlpha",
-            "published_at": "2026-11-30T08:43:16Z",
+            "headline": "Corpay (CPAY) Up 3.7% Since Last Earnings Report: Can It Continue?",
+            "url": "https://finnhub.io/api/news?id=ed291a67090a91bc041677fb3a359bb613774a31952dd8564bcb752e55b196ae",
+            "source": "Yahoo",
+            "published_at": "2026-12-04T15:30:31Z",
             "primary": false,
             "symbol": "CPAY"
           },
           {
-            "headline": "Corpay CEO Ron Clarke Unloads $85.3 Million of Stock Outside a 10b5-1 Plan",
-            "url": "https://finnhub.io/api/news?id=7fb4edc7c0e7640dc6bf95a463167f10e5089710a483fb17904d2843b5a03d5d",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T18:02:11Z",
+            "headline": "Here’s How Much You Would Have Made Owning Corpay Stock In The Last 20 Years",
+            "url": "https://finnhub.io/api/news?id=27ffadd5402d8eac3af0672f279e89d37e82bc9258d53ead589904fdc7c23ed4",
+            "source": "Benzinga",
+            "published_at": "2026-12-02T16:30:15Z",
             "primary": false,
             "symbol": "CPAY"
           }
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T21:55:55Z",
+      "generated_at": "2026-12-05T22:54:38Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
