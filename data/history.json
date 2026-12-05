@@ -102241,7 +102241,13 @@
       "financials_retrieved_at": "2026-11-20T16:04:55Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-04",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-11-16|MNST|ABOVE BASE CASE",
@@ -126431,6 +126437,27 @@
       "why": "Net profit margin 22.0% (TTM); Return on equity 25.0% (TTM); Trailing P/E 14.9×; TTM revenue growth 12.8% YoY",
       "risk": "Large drawdown: recovery is not assured",
       "financials_retrieved_at": "2026-12-05T11:04:17Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-11-30|NEM|WAIT FOR ENTRY",
+      "week": "2026-11-30",
+      "symbol": "NEM",
+      "name": "Newmont Corporation",
+      "signal": "WAIT FOR ENTRY",
+      "decision_at": "2026-12-05T16:58:50Z",
+      "quote_at": "2026-12-04T21:00:00Z",
+      "reference_price": 114.43,
+      "score": 83,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 111.97,
+      "sell_review": 200.41,
+      "bear_case": 106.27,
+      "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 12.9×; TTM revenue growth 23.7% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-05T16:58:50Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"

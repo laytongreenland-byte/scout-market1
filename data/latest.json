@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:56:31Z",
+  "generated_at": "2026-12-05T16:58:50Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T15:56:31Z",
+      "checked_at": "2026-12-05T16:58:50Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T15:56:31Z",
+      "checked_at": "2026-12-05T16:58:50Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T15:56:31Z",
+      "checked_at": "2026-12-05T16:58:50Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T15:56:31Z",
+      "checked_at": "2026-12-05T16:58:50Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T15:56:31Z",
+      "checked_at": "2026-12-05T16:58:50Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T15:56:31Z",
+    "generated_at": "2026-12-05T16:58:50Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8375,7 +8375,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.9×; TTM revenue growth 23.7% YoY",
+        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 12.9×; TTM revenue growth 23.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8389,35 +8389,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T10:43:40Z",
+            "timestamp": "2026-12-05T16:58:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "What Could Lift Newmont Stock From Here?",
-            "timestamp": "2026-12-01T13:26:49Z",
-            "url": "https://finnhub.io/api/news?id=8a6a90448c81f6a60b4b6f82ebc0f3947552534afc6f2f3dce6b4d2c1e5b52e5"
+            "value": "3 ETFs That Hold Newmont Very Differently After Its Record Quarter",
+            "timestamp": "2026-12-04T17:10:32Z",
+            "url": "https://finnhub.io/api/news?id=c3ae849440259c4aba56feef2c4053cd569d7c7f1ea40ccd20db2ac6ae21e5c3"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T10:43:40Z",
+        "fundamentals_at": "2026-12-05T16:58:50Z",
         "price": 114.43,
         "currency": "USD",
         "change_pct": 3.239,
         "news": [
           {
-            "headline": "What Could Lift Newmont Stock From Here?",
-            "url": "https://finnhub.io/api/news?id=8a6a90448c81f6a60b4b6f82ebc0f3947552534afc6f2f3dce6b4d2c1e5b52e5",
+            "headline": "3 ETFs That Hold Newmont Very Differently After Its Record Quarter",
+            "url": "https://finnhub.io/api/news?id=c3ae849440259c4aba56feef2c4053cd569d7c7f1ea40ccd20db2ac6ae21e5c3",
             "source": "Yahoo",
-            "published_at": "2026-12-01T13:26:49Z",
+            "published_at": "2026-12-04T17:10:32Z",
             "primary": false,
             "symbol": "NEM"
           },
           {
-            "headline": "Investors Heavily Search Newmont Corporation (NEM): Here is What You Need to Know",
-            "url": "https://finnhub.io/api/news?id=0d22a17cf8729d777e3f4538e07cc352ea6fa9fc8fe1749ed5f6a8d0e240041e",
-            "source": "Yahoo",
-            "published_at": "2026-11-30T13:00:05Z",
+            "headline": "Why Is Newmont Stock Surging Friday?",
+            "url": "https://finnhub.io/api/news?id=1cf63fde9524bbc14c621ae92f9ddc9906de0a3ef301bbe759e1c67ad7ba4096",
+            "source": "Benzinga",
+            "published_at": "2026-12-04T12:45:16Z",
             "primary": false,
             "symbol": "NEM"
           }
@@ -8426,14 +8426,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Scenario mathematics produced inconsistent or unusable levels.",
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 111.97,
+          "entry_floor": 106.27,
+          "exit_review_low": 200.41,
+          "exit_review_high": 244.74,
+          "bear_case": 106.27,
+          "scenario_upside_pct": 75.1,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -8443,7 +8443,15 @@
             "Finnhub US share quote",
             "Finnhub P/E, growth and 52-week range"
           ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 12.88,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.7,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-05T16:58:50Z"
+          }
         },
         "ranking_score": 83,
         "rank_method": "FINANCIAL RULES"
@@ -13214,7 +13222,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 38.9% (TTM); Trailing P/E 34.3×; TTM revenue growth 16.7% YoY",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 38.9% (TTM); Trailing P/E 33.6×; TTM revenue growth 16.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13228,35 +13236,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T13:19:44Z",
+            "timestamp": "2026-12-05T16:58:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Brian Chesky Reveals How Berkshire Shareholders Sparked Warren Buffett’s Interest In Airbnb",
-            "timestamp": "2026-12-02T11:07:14Z",
-            "url": "https://finnhub.io/api/news?id=0f0ed0be1eb78fee71962a33312890183736fc323d203fa1e730fb775698ef15"
+            "value": "Does Airbnb (ABNB) Still Look About Right After New Growth Bets?",
+            "timestamp": "2026-12-05T15:13:33Z",
+            "url": "https://finnhub.io/api/news?id=d3c1a32fc1956b485579fc0f7d39f1d830956fd3a2a517cb88727d111395a39d"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T13:19:44Z",
+        "fundamentals_at": "2026-12-05T16:58:50Z",
         "price": 180.46,
         "currency": "USD",
         "change_pct": -0.944,
         "news": [
           {
-            "headline": "Brian Chesky Reveals How Berkshire Shareholders Sparked Warren Buffett’s Interest In Airbnb",
-            "url": "https://finnhub.io/api/news?id=0f0ed0be1eb78fee71962a33312890183736fc323d203fa1e730fb775698ef15",
+            "headline": "Does Airbnb (ABNB) Still Look About Right After New Growth Bets?",
+            "url": "https://finnhub.io/api/news?id=d3c1a32fc1956b485579fc0f7d39f1d830956fd3a2a517cb88727d111395a39d",
             "source": "Yahoo",
-            "published_at": "2026-12-02T11:07:14Z",
+            "published_at": "2026-12-05T15:13:33Z",
             "primary": false,
             "symbol": "ABNB"
           },
           {
-            "headline": "Did Earnings Beat Just Shift Airbnb's (ABNB) Investment Narrative?",
-            "url": "https://finnhub.io/api/news?id=39a019a2d46bc1d8aca4d2d66bff2ab4b97bb47472963f925f9993b630fb8044",
+            "headline": "Airbnb (ABNB) Draws Buffett Spotlight, Is The Upside Already Priced In?",
+            "url": "https://finnhub.io/api/news?id=d6dac9e586fb939dff378cead26e996559ba6d8c8300fe19d72ea9dd2de5d662",
             "source": "Yahoo",
-            "published_at": "2026-12-01T19:11:17Z",
+            "published_at": "2026-12-05T11:18:57Z",
             "primary": false,
             "symbol": "ABNB"
           }
@@ -13266,12 +13274,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 83.72,
-          "entry_floor": 75.35,
-          "exit_review_low": 107.33,
-          "exit_review_high": 129.89,
-          "bear_case": 57.71,
-          "scenario_upside_pct": -40.5,
+          "entry_ceiling": 85.62,
+          "entry_floor": 77.06,
+          "exit_review_low": 109.77,
+          "exit_review_high": 132.84,
+          "bear_case": 59.02,
+          "scenario_upside_pct": -39.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13284,12 +13292,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 34.34,
+            "trailing_pe": 33.58,
             "earnings_growth_assumed_pct": 7.5,
             "scenario_exit_pe": 19.0,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-02T13:19:44Z"
+            "metrics_retrieved_at": "2026-12-05T16:58:50Z"
           }
         },
         "ranking_score": 77,
@@ -15326,23 +15334,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T15:56:31Z",
+      "generated_at": "2026-12-05T16:58:50Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1288,
-        "purchase_scenarios": 119,
+        "recorded": 1289,
+        "purchase_scenarios": 120,
         "opened": 24,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 11,
+        "not_triggered": 12,
         "waiting": 108,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|NEM|WAIT FOR ENTRY",
+          "symbol": "NEM",
+          "name": "Newmont Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-05T16:58:50Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 114.43,
+          "buy_ceiling": 111.97,
+          "sell_review": 200.41,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 12.9×; TTM revenue growth 23.7% YoY",
+          "score": 83,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|INTU|WAIT FOR ENTRY",
           "symbol": "INTU",
@@ -17744,21 +17772,23 @@
           "currency": "USD"
         },
         {
-          "id": "2026-11-30|ROST|ABOVE BASE CASE",
-          "symbol": "ROST",
-          "name": "Ross Stores Inc",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T20:21:01Z",
-          "reference_price": 224.21,
-          "buy_ceiling": 127.56,
-          "sell_review": 163.53,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 26.8×; TTM revenue growth 14.0% YoY",
-          "score": 76,
+          "id": "2026-11-16|INTU|WAIT FOR ENTRY",
+          "symbol": "INTU",
+          "name": "Intuit Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T16:04:55Z",
+          "quote_at": "2026-11-20T16:07:47Z",
+          "reference_price": 280.66,
+          "buy_ceiling": 232.68,
+          "sell_review": 298.31,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 21.3% (TTM); Return on equity 23.4% (TTM); Trailing P/E 18.3×; TTM revenue growth 13.9% YoY",
+          "score": 69,
           "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 9
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
@@ -18006,7 +18036,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 131,
+      "published_records": 132,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
