@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:03:49Z",
+  "generated_at": "2026-12-05T00:02:09Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-04T23:03:49Z",
+      "checked_at": "2026-12-05T00:02:09Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-04T23:03:49Z",
+      "checked_at": "2026-12-05T00:02:09Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-04T23:03:49Z",
+      "checked_at": "2026-12-05T00:02:09Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-04T23:03:49Z",
+      "checked_at": "2026-12-05T00:02:09Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-04T23:03:49Z",
+      "checked_at": "2026-12-05T00:02:09Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-04T23:03:49Z",
+    "generated_at": "2026-12-05T00:02:09Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7655,7 +7655,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.7×; TTM revenue growth 16.6% YoY",
+        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.6×; TTM revenue growth 16.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7669,35 +7669,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T01:56:59Z",
+            "timestamp": "2026-12-05T00:02:09Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "DVN vs. OXY: Which Oil Stock Offers Stronger Growth Prospects Now?",
-            "timestamp": "2026-11-30T12:44:00Z",
-            "url": "https://finnhub.io/api/news?id=02e10398c172c5f4cd6fe179b97efc509ef61af4784c0795bc5310f08b81d658"
+            "value": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+            "timestamp": "2026-12-04T15:40:02Z",
+            "url": "https://finnhub.io/api/news?id=c629138b91ddcc5a87f430ae6f6f9d0dc5ec68d8ad986c236e174f0ad3240991"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T01:56:59Z",
+        "fundamentals_at": "2026-12-05T00:02:09Z",
         "price": 54.56,
         "currency": "USD",
         "change_pct": -0.8,
         "news": [
           {
-            "headline": "DVN vs. OXY: Which Oil Stock Offers Stronger Growth Prospects Now?",
-            "url": "https://finnhub.io/api/news?id=02e10398c172c5f4cd6fe179b97efc509ef61af4784c0795bc5310f08b81d658",
+            "headline": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=c629138b91ddcc5a87f430ae6f6f9d0dc5ec68d8ad986c236e174f0ad3240991",
             "source": "Yahoo",
-            "published_at": "2026-11-30T12:44:00Z",
+            "published_at": "2026-12-04T15:40:02Z",
             "primary": false,
             "symbol": "OXY"
           },
           {
-            "headline": "Occidental Petroleum Corporation (OXY) is Attracting Investor Attention: Here is What You Should Know",
-            "url": "https://finnhub.io/api/news?id=176a2b6c974ca290e4fe6b186d1108f41c7eb6dea29d35412e7f2f0fde3bbcd3",
+            "headline": "Are Investors Undervaluing Occidental Petroleum (OXY) Right Now?",
+            "url": "https://finnhub.io/api/news?id=50e0efeeeebb1aa717b668e1e5dcf06c004f5976342b84fcee005e9b4bd69661",
             "source": "Yahoo",
-            "published_at": "2026-11-27T13:00:02Z",
+            "published_at": "2026-12-04T13:40:03Z",
             "primary": false,
             "symbol": "OXY"
           }
@@ -13672,7 +13672,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Real Estate",
-        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 16.9×; TTM revenue growth 16.2% YoY",
+        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 16.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13686,35 +13686,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T01:56:59Z",
+            "timestamp": "2026-12-05T00:02:09Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here’s What Happens if One Cuts",
-            "timestamp": "2026-11-29T00:20:28Z",
-            "url": "https://finnhub.io/api/news?id=5896650d219acaf6f359c8fb821a1b1acf1b89621c462f3cbdbf83a93b925b83"
+            "value": "Simon Property Group (SPG), What Is Behind The Latest Attention?",
+            "timestamp": "2026-12-04T21:12:49Z",
+            "url": "https://finnhub.io/api/news?id=ae82711dc3a02fdc04321c4570d79b4cc14886295e563b889bc8e3f2352f680a"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T01:56:59Z",
+        "fundamentals_at": "2026-12-05T00:02:09Z",
         "price": 232.59,
         "currency": "USD",
         "change_pct": 0.889,
         "news": [
           {
-            "headline": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://finnhub.io/api/news?id=5896650d219acaf6f359c8fb821a1b1acf1b89621c462f3cbdbf83a93b925b83",
+            "headline": "Simon Property Group (SPG), What Is Behind The Latest Attention?",
+            "url": "https://finnhub.io/api/news?id=ae82711dc3a02fdc04321c4570d79b4cc14886295e563b889bc8e3f2352f680a",
             "source": "Yahoo",
-            "published_at": "2026-11-29T00:20:28Z",
+            "published_at": "2026-12-04T21:12:49Z",
             "primary": false,
             "symbol": "SPG"
           },
           {
-            "headline": "Simon Pursues Zaytinya Eviction Over $2M in Unpaid Rent",
-            "url": "https://finnhub.io/api/news?id=ccdf3138148a45ff5b5378ba59e1385f8ed31380b4b2fa60507baa129d2e4d34",
+            "headline": "Simon Property Group (SPG) Plans Desert Hills Expansion To More Than 200 Stores",
+            "url": "https://finnhub.io/api/news?id=2440c93a7f4a0a585c7f4a222f8ad0f5a52b2820eb0afefdb9bfd0dd8745c4c3",
             "source": "Yahoo",
-            "published_at": "2026-11-27T18:47:25Z",
+            "published_at": "2026-12-04T20:15:17Z",
             "primary": false,
             "symbol": "SPG"
           }
@@ -15357,10 +15357,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-04T23:03:49Z",
+      "generated_at": "2026-12-05T00:02:09Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1285,
+        "recorded": 1286,
         "purchase_scenarios": 117,
         "opened": 24,
         "closed": 0,
@@ -15370,10 +15370,30 @@
         "not_triggered": 0,
         "waiting": 117,
         "unverified": 0,
-        "skipped": 1168,
+        "skipped": 1169,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|GEV|ABOVE BASE CASE",
+          "symbol": "GEV",
+          "name": "GE Vernova Inc.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-05T00:02:09Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 785.17,
+          "buy_ceiling": 584.75,
+          "sell_review": 749.68,
+          "risk": "Large one-session price move (-6.7%)",
+          "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 21.5×; TTM revenue growth 16.9% YoY",
+          "score": 72,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|ORCL|WAIT FOR ENTRY",
           "symbol": "ORCL",
@@ -17767,26 +17787,6 @@
           "risk": "Large drawdown: recovery is not assured",
           "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.3×; TTM revenue growth 4.2% YoY",
           "score": 66,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|WMB|NO RELIABLE PRICE RANGE",
-          "symbol": "WMB",
-          "name": "The Williams Companies, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 67.13,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 25.0% (TTM); Return on equity 22.9% (TTM); Trailing P/E 26.3×; TTM revenue growth 8.8% YoY",
-          "score": 73,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
