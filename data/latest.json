@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:10:29Z",
+  "generated_at": "2026-12-05T04:15:27Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T03:10:29Z",
+      "checked_at": "2026-12-05T04:15:27Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T03:10:29Z",
+      "checked_at": "2026-12-05T04:15:27Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T03:10:29Z",
+      "checked_at": "2026-12-05T04:15:27Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T03:10:29Z",
+      "checked_at": "2026-12-05T04:15:27Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T03:10:29Z",
+      "checked_at": "2026-12-05T04:15:27Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T03:10:29Z",
+    "generated_at": "2026-12-05T04:15:27Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8296,7 +8296,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Financial Services",
-        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.2×; TTM revenue growth 12.3% YoY",
+        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 14.7×; TTM revenue growth 12.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8310,35 +8310,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T09:52:11Z",
+            "timestamp": "2026-12-05T04:15:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is The Charles Schwab Corporation (SCHW) A Bargain?",
-            "timestamp": "2026-11-29T13:16:35Z",
-            "url": "https://finnhub.io/api/news?id=8e1ba2e405c08a83e6b3c3274a9d1e8fa7e6c26e276eef9cb591a651b5d3647b"
+            "value": "Boomers Tell Charles Schwab It Takes $943,000 Just to Feel Comfortable and $2.8 Million to Feel Wealthy. The Fed’s New Data Shows What Retirees Actually Have",
+            "timestamp": "2026-12-04T09:13:01Z",
+            "url": "https://finnhub.io/api/news?id=040b20b173f81dc7e1ad45479c00e5ffe90b2195c56764edede2eb56fe7a0e73"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T09:52:11Z",
+        "fundamentals_at": "2026-12-05T04:15:27Z",
         "price": 89.89,
         "currency": "USD",
         "change_pct": -0.707,
         "news": [
           {
-            "headline": "Is The Charles Schwab Corporation (SCHW) A Bargain?",
-            "url": "https://finnhub.io/api/news?id=8e1ba2e405c08a83e6b3c3274a9d1e8fa7e6c26e276eef9cb591a651b5d3647b",
+            "headline": "Boomers Tell Charles Schwab It Takes $943,000 Just to Feel Comfortable and $2.8 Million to Feel Wealthy. The Fed’s New Data Shows What Retirees Actually Have",
+            "url": "https://finnhub.io/api/news?id=040b20b173f81dc7e1ad45479c00e5ffe90b2195c56764edede2eb56fe7a0e73",
             "source": "Yahoo",
-            "published_at": "2026-11-29T13:16:35Z",
+            "published_at": "2026-12-04T09:13:01Z",
             "primary": false,
             "symbol": "SCHW"
           },
           {
-            "headline": "Here's How Much $1000 Invested In Charles Schwab 15 Years Ago Would Be Worth Today",
-            "url": "https://finnhub.io/api/news?id=2f5e63afd1dde6955e24c89f8c10df72a92e0f3c6479df2f30209ae3983a6663",
-            "source": "Benzinga",
-            "published_at": "2026-11-27T19:45:15Z",
+            "headline": "10 Big Funds Bought Charles Schwab Last Quarter, While 11 Sold. Who’s Right?",
+            "url": "https://finnhub.io/api/news?id=271f1feda73538c3dda8a8095d9db6bcab6c5a4f639195bd9bd87d185b4d3b95",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T14:27:19Z",
             "primary": false,
             "symbol": "SCHW"
           }
@@ -13751,7 +13751,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Retail",
-        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 26.7×; TTM revenue growth 14.0% YoY",
+        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 24.8×; TTM revenue growth 14.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13765,7 +13765,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T09:52:11Z",
+            "timestamp": "2026-12-05T04:15:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -13776,7 +13776,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T09:52:11Z",
+        "fundamentals_at": "2026-12-05T04:15:27Z",
         "price": 205.03,
         "currency": "USD",
         "change_pct": -0.861,
@@ -13803,12 +13803,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 116.97,
-          "entry_floor": 105.27,
-          "exit_review_low": 149.96,
-          "exit_review_high": 180.13,
-          "bear_case": 81.53,
-          "scenario_upside_pct": -26.9,
+          "entry_ceiling": 125.95,
+          "entry_floor": 113.36,
+          "exit_review_low": 161.48,
+          "exit_review_high": 193.97,
+          "bear_case": 87.8,
+          "scenario_upside_pct": -21.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13821,12 +13821,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 26.69,
+            "trailing_pe": 24.78,
             "earnings_growth_assumed_pct": 6.31,
             "scenario_exit_pe": 18.36,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T09:52:11Z"
+            "metrics_retrieved_at": "2026-12-05T04:15:27Z"
           }
         },
         "ranking_score": 76,
@@ -14272,93 +14272,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "HON",
-        "name": "Honeywell International Inc.",
-        "status": "WATCH",
-        "score": 66,
-        "industry": "Industrial Conglomerates",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.3×; TTM revenue growth 4.2% YoY",
-        "risks": [
-          "Large drawdown: recovery is not assured"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$232.74",
-            "timestamp": "2026-12-04T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T09:52:11Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Honeywell and 3M Both Raised Their 2026 Outlooks, but Their Dividends Are Heading in Opposite Directions",
-            "timestamp": "2026-11-30T17:47:04Z",
-            "url": "https://finnhub.io/api/news?id=8f5ace75299c496e366aa5a07aec3f6a8d96cc4b222c06aa984843a656fdbb0a"
-          }
-        ],
-        "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T09:52:11Z",
-        "price": 232.74,
-        "currency": "USD",
-        "change_pct": -1.93,
-        "news": [
-          {
-            "headline": "Honeywell and 3M Both Raised Their 2026 Outlooks, but Their Dividends Are Heading in Opposite Directions",
-            "url": "https://finnhub.io/api/news?id=8f5ace75299c496e366aa5a07aec3f6a8d96cc4b222c06aa984843a656fdbb0a",
-            "source": "Yahoo",
-            "published_at": "2026-11-30T17:47:04Z",
-            "primary": false,
-            "symbol": "HON"
-          },
-          {
-            "headline": "Cathie Wood and 11 Other Big Funds Sold Honeywell International Last Quarter, While 5 Bought. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=21a0faad92e9a93053e504f5a831b1e504188ab9950fb053e863d1462bf18cf6",
-            "source": "Yahoo",
-            "published_at": "2026-11-30T14:28:33Z",
-            "primary": false,
-            "symbol": "HON"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 287.8,
-          "entry_floor": 259.02,
-          "exit_review_low": 368.97,
-          "exit_review_high": 430.19,
-          "bear_case": 209.33,
-          "scenario_upside_pct": 58.5,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-04T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 10.28,
-            "earnings_growth_assumed_pct": 1.88,
-            "scenario_exit_pe": 16.0,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T09:52:11Z"
-          }
-        },
-        "ranking_score": 66,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "ADBE",
         "name": "Adobe Inc",
         "status": "INVESTIGATE",
@@ -14443,6 +14356,93 @@
           }
         },
         "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "HON",
+        "name": "Honeywell International Inc.",
+        "status": "WATCH",
+        "score": 66,
+        "industry": "Industrial Conglomerates",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.7×; TTM revenue growth 4.2% YoY",
+        "risks": [
+          "Large drawdown: recovery is not assured"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$232.74",
+            "timestamp": "2026-12-04T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-05T04:15:27Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Is Honeywell As Cheap As It Looks Against Peers?",
+            "timestamp": "2026-12-05T02:09:57Z",
+            "url": "https://finnhub.io/api/news?id=ad388fe396440f96e926f1d2dd5a47d940ecb8bdbb6d7c2ee4ab03e2419b603e"
+          }
+        ],
+        "as_of": "2026-12-04T21:00:00Z",
+        "fundamentals_at": "2026-12-05T04:15:27Z",
+        "price": 232.74,
+        "currency": "USD",
+        "change_pct": -1.93,
+        "news": [
+          {
+            "headline": "Is Honeywell As Cheap As It Looks Against Peers?",
+            "url": "https://finnhub.io/api/news?id=ad388fe396440f96e926f1d2dd5a47d940ecb8bdbb6d7c2ee4ab03e2419b603e",
+            "source": "Yahoo",
+            "published_at": "2026-12-05T02:09:57Z",
+            "primary": false,
+            "symbol": "HON"
+          },
+          {
+            "headline": "Here is Why Honeywell International (HON) Has Been Subject to Short Sellers’ Interest",
+            "url": "https://finnhub.io/api/news?id=1fe14e5a1ffc83d1b6bee4f3e035a846fbd8d8ee5f0748e73a50a4adf1086a6a",
+            "source": "Yahoo",
+            "published_at": "2026-12-05T01:50:34Z",
+            "primary": false,
+            "symbol": "HON"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 277.08,
+          "entry_floor": 249.37,
+          "exit_review_low": 355.23,
+          "exit_review_high": 414.17,
+          "bear_case": 201.53,
+          "scenario_upside_pct": 52.6,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-04T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 10.68,
+            "earnings_growth_assumed_pct": 1.88,
+            "scenario_exit_pe": 16.0,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-05T04:15:27Z"
+          }
+        },
+        "ranking_score": 66,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -15357,7 +15357,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T03:10:29Z",
+      "generated_at": "2026-12-05T04:15:27Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1286,
