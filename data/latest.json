@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:02:20Z",
+  "generated_at": "2026-12-05T10:04:00Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T09:02:20Z",
+      "checked_at": "2026-12-05T10:04:00Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T09:02:20Z",
+      "checked_at": "2026-12-05T10:04:00Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T09:02:20Z",
+      "checked_at": "2026-12-05T10:04:00Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T09:02:20Z",
+      "checked_at": "2026-12-05T10:04:00Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T09:02:20Z",
+      "checked_at": "2026-12-05T10:04:00Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T09:02:20Z",
+    "generated_at": "2026-12-05T10:04:00Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8936,7 +8936,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 20.8×; TTM revenue growth 6.8% YoY",
+        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 23.4×; TTM revenue growth 6.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8950,35 +8950,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T20:11:26Z",
+            "timestamp": "2026-12-05T10:04:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion",
-            "timestamp": "2026-12-01T19:09:06Z",
-            "url": "https://finnhub.io/api/news?id=ae5daa9ed02a1d035dc1c6ac610b653615bcc2ef1e0e0028b21ccdd61b02c64c"
+            "value": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+            "timestamp": "2026-12-05T02:47:00Z",
+            "url": "https://finnhub.io/api/news?id=1b717d2ecbf7e814e61e4ed19f2ded7865577964e8c86b29cb2ae27077e65b09"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T20:11:26Z",
+        "fundamentals_at": "2026-12-05T10:04:00Z",
         "price": 270.61,
         "currency": "USD",
         "change_pct": -1.478,
         "news": [
           {
-            "headline": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion",
-            "url": "https://finnhub.io/api/news?id=ae5daa9ed02a1d035dc1c6ac610b653615bcc2ef1e0e0028b21ccdd61b02c64c",
+            "headline": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+            "url": "https://finnhub.io/api/news?id=1b717d2ecbf7e814e61e4ed19f2ded7865577964e8c86b29cb2ae27077e65b09",
             "source": "Yahoo",
-            "published_at": "2026-12-01T19:09:06Z",
+            "published_at": "2026-12-05T02:47:00Z",
             "primary": false,
             "symbol": "IBM"
           },
           {
-            "headline": "IBM and Red Hat Accelerate Cloud Security with Lightwell Network on AWS Marketplace",
-            "url": "https://finnhub.io/api/news?id=a03e684b6ffe1eee047d6ef9e84923dfa0de02c8c91f1d7c1693c9290f7a8e42",
+            "headline": "International Business Machines (IBM) is Amongst the Worst Names Within DJIA Index",
+            "url": "https://finnhub.io/api/news?id=6f38259301550bef330dfdeddd37984eb0c6a27777bba659bee9e9813f716298",
             "source": "Yahoo",
-            "published_at": "2026-12-01T16:00:00Z",
+            "published_at": "2026-12-05T01:45:03Z",
             "primary": false,
             "symbol": "IBM"
           }
@@ -8988,12 +8988,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 173.67,
-          "entry_floor": 156.31,
-          "exit_review_low": 222.66,
-          "exit_review_high": 261.78,
-          "bear_case": 124.86,
-          "scenario_upside_pct": -17.7,
+          "entry_ceiling": 155.01,
+          "entry_floor": 139.51,
+          "exit_review_low": 198.73,
+          "exit_review_high": 233.65,
+          "bear_case": 111.45,
+          "scenario_upside_pct": -26.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9006,12 +9006,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.84,
+            "trailing_pe": 23.35,
             "earnings_growth_assumed_pct": 3.07,
             "scenario_exit_pe": 16.64,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T20:11:26Z"
+            "metrics_retrieved_at": "2026-12-05T10:04:00Z"
           }
         },
         "ranking_score": 82,
@@ -11641,7 +11641,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 19.7×; TTM revenue growth 16.7% YoY",
+        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 20.1×; TTM revenue growth 16.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11655,35 +11655,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T20:11:26Z",
+            "timestamp": "2026-12-05T10:04:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Does On Holding AG (ONON) Have a Long Growth Runway?",
-            "timestamp": "2026-11-30T14:45:42Z",
-            "url": "https://finnhub.io/api/news?id=e6633c079b289a1f5873dd52ed93776513131fac81d234d559269bf2d245f449"
+            "value": "Colgate-Palmolive vs. On Holding: Which Stock Is a Better Buy for 2027?",
+            "timestamp": "2026-12-04T22:10:02Z",
+            "url": "https://finnhub.io/api/news?id=eb3d1e97d92defc8159db301434fc28b85a0271c8cf2fa4dcd9faa50e611c0c8"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T20:11:26Z",
+        "fundamentals_at": "2026-12-05T10:04:00Z",
         "price": 31.01,
         "currency": "USD",
         "change_pct": -1.462,
         "news": [
           {
-            "headline": "Does On Holding AG (ONON) Have a Long Growth Runway?",
-            "url": "https://finnhub.io/api/news?id=e6633c079b289a1f5873dd52ed93776513131fac81d234d559269bf2d245f449",
+            "headline": "Colgate-Palmolive vs. On Holding: Which Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=eb3d1e97d92defc8159db301434fc28b85a0271c8cf2fa4dcd9faa50e611c0c8",
             "source": "Yahoo",
-            "published_at": "2026-11-30T14:45:42Z",
+            "published_at": "2026-12-04T22:10:02Z",
             "primary": false,
             "symbol": "ONON"
           },
           {
-            "headline": "On Holding AG (ONON) is Attracting Investor Attention: Here is What You Should Know",
-            "url": "https://finnhub.io/api/news?id=a7887feb4f3369f5312c345c3b5d031e2c3b4c3a7065723f9501cb87c0d5435c",
+            "headline": "VSXY or ONON: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=39e27dbdd747359f5618cbce2031a1c03e3501cbe83807ec16decd39e063730d",
             "source": "Yahoo",
-            "published_at": "2026-11-27T13:00:04Z",
+            "published_at": "2026-12-04T15:40:03Z",
             "primary": false,
             "symbol": "ONON"
           }
@@ -11693,12 +11693,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 25.08,
-          "entry_floor": 22.57,
-          "exit_review_low": 32.15,
-          "exit_review_high": 38.91,
-          "bear_case": 17.28,
-          "scenario_upside_pct": 3.7,
+          "entry_ceiling": 24.56,
+          "entry_floor": 22.11,
+          "exit_review_low": 31.49,
+          "exit_review_high": 38.11,
+          "bear_case": 16.93,
+          "scenario_upside_pct": 1.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11711,12 +11711,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.71,
+            "trailing_pe": 20.13,
             "earnings_growth_assumed_pct": 7.52,
             "scenario_exit_pe": 19.01,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T20:11:26Z"
+            "metrics_retrieved_at": "2026-12-05T10:04:00Z"
           }
         },
         "ranking_score": 78,
@@ -11742,35 +11742,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T20:11:26Z",
+            "timestamp": "2026-12-05T10:04:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Chubb Limited (CB) Is a Trending Stock: Facts to Know Before Betting on It",
-            "timestamp": "2026-11-25T13:00:04Z",
-            "url": "https://finnhub.io/api/news?id=4d98a2d9ea6d4da46c994c748ac35a5eab39f8f547b56ed3c9c0d3205bf3000c"
+            "value": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on De",
+            "timestamp": "2026-12-02T21:15:00Z",
+            "url": "https://finnhub.io/api/news?id=dacda5efa180c30fe083d7b94b0f31b9c5100fef0ac37c00a3e8a58a5470d533"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T20:11:26Z",
+        "fundamentals_at": "2026-12-05T10:04:00Z",
         "price": 377.29,
         "currency": "USD",
         "change_pct": 0.915,
         "news": [
           {
-            "headline": "Chubb Limited (CB) Is a Trending Stock: Facts to Know Before Betting on It",
-            "url": "https://finnhub.io/api/news?id=4d98a2d9ea6d4da46c994c748ac35a5eab39f8f547b56ed3c9c0d3205bf3000c",
+            "headline": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on De",
+            "url": "https://finnhub.io/api/news?id=dacda5efa180c30fe083d7b94b0f31b9c5100fef0ac37c00a3e8a58a5470d533",
             "source": "Yahoo",
-            "published_at": "2026-11-25T13:00:04Z",
+            "published_at": "2026-12-02T21:15:00Z",
             "primary": false,
             "symbol": "CB"
           },
           {
-            "headline": "Chubb (CB) Stock May Be 44% Undervalued After Accounting Lawsuit",
-            "url": "https://finnhub.io/api/news?id=2ca7d3e60205378f5cbad7523b2468cdee2baf7574eacb3f5f59b9d1a18df0c1",
+            "headline": "Chubb Survey Finds Majority of Affluent North Americans Have No Estate-Transfer Plan; Nearly Four in 10 Lack Cyber Insurance",
+            "url": "https://finnhub.io/api/news?id=4669a7f0b50f70c79079e67f43cd5c90248e94c43c08c5a8544503fb0599eeba",
             "source": "Yahoo",
-            "published_at": "2026-11-24T15:15:58Z",
+            "published_at": "2026-12-02T14:00:00Z",
             "primary": false,
             "symbol": "CB"
           }
@@ -11807,7 +11807,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 18.3×; TTM revenue growth 9.2% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 9.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11821,35 +11821,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T20:11:26Z",
+            "timestamp": "2026-12-05T10:04:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Veterinary Endoscopy Systems Market Intelligence Report 2026-2030: Capitalize on 8.7% CAGR with Johnson & Johnson, Medtronic, Fujifilm, Stryker, and Boston Scientific",
-            "timestamp": "2026-12-01T14:37:00Z",
-            "url": "https://finnhub.io/api/news?id=ba6572c847f8ce0ec1e717c7e72d69c8100fe9505f267d89c90a07f7d4299707"
+            "value": "Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic",
+            "timestamp": "2026-12-04T14:37:00Z",
+            "url": "https://finnhub.io/api/news?id=8cea27d850c18a59794d75227252ab25f60c07d2f1f6a3580f07919404a38af1"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T20:11:26Z",
+        "fundamentals_at": "2026-12-05T10:04:00Z",
         "price": 94.06,
         "currency": "USD",
         "change_pct": 1.172,
         "news": [
           {
-            "headline": "Veterinary Endoscopy Systems Market Intelligence Report 2026-2030: Capitalize on 8.7% CAGR with Johnson & Johnson, Medtronic, Fujifilm, Stryker, and Boston Scientific",
-            "url": "https://finnhub.io/api/news?id=ba6572c847f8ce0ec1e717c7e72d69c8100fe9505f267d89c90a07f7d4299707",
+            "headline": "Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic",
+            "url": "https://finnhub.io/api/news?id=8cea27d850c18a59794d75227252ab25f60c07d2f1f6a3580f07919404a38af1",
             "source": "Yahoo",
-            "published_at": "2026-12-01T14:37:00Z",
+            "published_at": "2026-12-04T14:37:00Z",
             "primary": false,
             "symbol": "MDT"
           },
           {
-            "headline": "FDA approves Medtronic’s hypertension catheter",
-            "url": "https://finnhub.io/api/news?id=243c7717cd89cbe514d7368b730274ec19b1d77f2a7ce9c6777dee80c6b09cc0",
+            "headline": "Can Medtronic's Spyral+ FDA Approval Accelerate Hypertension Growth?",
+            "url": "https://finnhub.io/api/news?id=1493d13268e8352ab0f748e7540ea5093f0badcd83b92f41f67c203a5afef867",
             "source": "Yahoo",
-            "published_at": "2026-12-01T10:14:23Z",
+            "published_at": "2026-12-04T12:24:00Z",
             "primary": false,
             "symbol": "MDT"
           }
@@ -11858,14 +11858,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 71.71,
-          "entry_floor": 64.54,
-          "exit_review_low": 91.93,
-          "exit_review_high": 108.87,
-          "bear_case": 51.03,
-          "scenario_upside_pct": -2.3,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 76.75,
+          "entry_floor": 69.08,
+          "exit_review_low": 98.4,
+          "exit_review_high": 116.53,
+          "bear_case": 54.62,
+          "scenario_upside_pct": 4.6,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -11877,12 +11877,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.33,
+            "trailing_pe": 17.12,
             "earnings_growth_assumed_pct": 4.13,
             "scenario_exit_pe": 17.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T20:11:26Z"
+            "metrics_retrieved_at": "2026-12-05T10:04:00Z"
           }
         },
         "ranking_score": 78,
@@ -12953,7 +12953,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Communications",
-        "why": "Net profit margin 22.3% (TTM); Return on equity 30.1% (TTM); Trailing P/E 25.9×; TTM revenue growth 16.1% YoY",
+        "why": "Net profit margin 22.3% (TTM); Return on equity 30.1% (TTM); Trailing P/E 28.8×; TTM revenue growth 16.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12967,35 +12967,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T22:03:43Z",
+            "timestamp": "2026-12-05T10:04:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Has Cisco's Story Changed Since You Bought It?",
-            "timestamp": "2026-12-01T18:29:08Z",
-            "url": "https://finnhub.io/api/news?id=fa1fda5b17028b74b8f998e57975ded59cfdc0383110273b5be0b27527343d07"
+            "value": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
+            "timestamp": "2026-12-05T09:12:57Z",
+            "url": "https://finnhub.io/api/news?id=a11e6e5f633eaa51a5ef07d030279f11a36a69eae447f154f87b184dfaa164f4"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T22:03:43Z",
+        "fundamentals_at": "2026-12-05T10:04:00Z",
         "price": 109.46,
         "currency": "USD",
         "change_pct": 0.367,
         "news": [
           {
-            "headline": "Has Cisco's Story Changed Since You Bought It?",
-            "url": "https://finnhub.io/api/news?id=fa1fda5b17028b74b8f998e57975ded59cfdc0383110273b5be0b27527343d07",
+            "headline": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
+            "url": "https://finnhub.io/api/news?id=a11e6e5f633eaa51a5ef07d030279f11a36a69eae447f154f87b184dfaa164f4",
             "source": "Yahoo",
-            "published_at": "2026-12-01T18:29:08Z",
+            "published_at": "2026-12-05T09:12:57Z",
             "primary": false,
             "symbol": "CSCO"
           },
           {
-            "headline": "Cisco Systems Stock Looks Attractive to Value Players - What Are Some Good CSCO Plays?",
-            "url": "https://finnhub.io/api/news?id=c1f51d18f10e53b8bc33dc6d0192fd39f4b8ffa108ef5764c4381cccca4b19bd",
+            "headline": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
+            "url": "https://finnhub.io/api/news?id=e55373dc7386b7e37c2d098a794b681663a25f4a9b6c10c356287feb1cef0cf7",
             "source": "Yahoo",
-            "published_at": "2026-12-01T13:30:03Z",
+            "published_at": "2026-12-04T21:19:54Z",
             "primary": false,
             "symbol": "CSCO"
           }
@@ -13005,12 +13005,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 66.72,
-          "entry_floor": 60.05,
-          "exit_review_low": 85.54,
-          "exit_review_high": 103.34,
-          "bear_case": 46.11,
-          "scenario_upside_pct": -21.9,
+          "entry_ceiling": 59.82,
+          "entry_floor": 53.83,
+          "exit_review_low": 76.69,
+          "exit_review_high": 92.64,
+          "bear_case": 41.34,
+          "scenario_upside_pct": -29.9,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13023,12 +13023,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 25.86,
+            "trailing_pe": 28.85,
             "earnings_growth_assumed_pct": 7.22,
             "scenario_exit_pe": 18.85,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-01T22:03:43Z"
+            "metrics_retrieved_at": "2026-12-05T10:04:00Z"
           }
         },
         "ranking_score": 77,
@@ -15326,23 +15326,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T09:02:20Z",
+      "generated_at": "2026-12-05T10:04:00Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1286,
-        "purchase_scenarios": 117,
+        "recorded": 1287,
+        "purchase_scenarios": 118,
         "opened": 24,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 8,
-        "waiting": 109,
+        "waiting": 110,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-11-30|MDT|WAIT FOR ENTRY",
+          "symbol": "MDT",
+          "name": "Medtronic PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-05T10:04:00Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 94.06,
+          "buy_ceiling": 76.75,
+          "sell_review": 98.4,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 9.2% YoY",
+          "score": 78,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-11-30|GEV|ABOVE BASE CASE",
           "symbol": "GEV",
@@ -17736,26 +17756,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.3×; TTM revenue growth 12.3% YoY",
           "score": 83,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-30|HON|QUALITY GATE NOT MET",
-          "symbol": "HON",
-          "name": "Honeywell International Inc.",
-          "signal": "QUALITY GATE NOT MET",
-          "decision_at": "2026-11-29T12:02:12Z",
-          "quote_at": "2026-11-27T21:00:00Z",
-          "reference_price": 228.48,
-          "buy_ceiling": 282.53,
-          "sell_review": 362.22,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.3×; TTM revenue growth 4.2% YoY",
-          "score": 66,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

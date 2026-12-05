@@ -126374,6 +126374,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-11-30|MDT|WAIT FOR ENTRY",
+      "week": "2026-11-30",
+      "symbol": "MDT",
+      "name": "Medtronic PLC",
+      "signal": "WAIT FOR ENTRY",
+      "decision_at": "2026-12-05T10:04:00Z",
+      "quote_at": "2026-12-04T21:00:00Z",
+      "reference_price": 94.06,
+      "score": 78,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 76.75,
+      "sell_review": 98.4,
+      "bear_case": 54.62,
+      "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 9.2% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-05T10:04:00Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
