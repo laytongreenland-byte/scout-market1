@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:20:35Z",
+  "generated_at": "2026-12-05T15:56:31Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T14:20:35Z",
+      "checked_at": "2026-12-05T15:56:31Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T14:20:35Z",
+      "checked_at": "2026-12-05T15:56:31Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T14:20:35Z",
+      "checked_at": "2026-12-05T15:56:31Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T14:20:35Z",
+      "checked_at": "2026-12-05T15:56:31Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T14:20:35Z",
+      "checked_at": "2026-12-05T15:56:31Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T14:20:35Z",
+    "generated_at": "2026-12-05T15:56:31Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9102,7 +9102,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 28.8% (TTM); Return on equity 12.6% (TTM); Trailing P/E 11.0×; TTM revenue growth 72.3% YoY",
+        "why": "Net profit margin 28.8% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.8×; TTM revenue growth 72.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9116,35 +9116,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T07:35:36Z",
+            "timestamp": "2026-12-05T15:56:31Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "PNC (PNC) Stock Could Be A Bargain On Its 75% Run",
-            "timestamp": "2026-12-02T00:19:19Z",
-            "url": "https://finnhub.io/api/news?id=264286262bea3efdcccc16015818ff309eab1912cb2a8041fab3e9388dfd8540"
+            "value": "How Many Shares of Fifth Third Bancorp, PNC or Prosperity Bancshares Pay $1,000 a Month in Dividends?",
+            "timestamp": "2026-12-04T19:45:37Z",
+            "url": "https://finnhub.io/api/news?id=f5688f44954468430032afcd7c2b2213db35a160085e6b2d3fae31fd1a742947"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T07:35:36Z",
+        "fundamentals_at": "2026-12-05T15:56:31Z",
         "price": 212.82,
         "currency": "USD",
         "change_pct": -0.728,
         "news": [
           {
-            "headline": "PNC (PNC) Stock Could Be A Bargain On Its 75% Run",
-            "url": "https://finnhub.io/api/news?id=264286262bea3efdcccc16015818ff309eab1912cb2a8041fab3e9388dfd8540",
+            "headline": "How Many Shares of Fifth Third Bancorp, PNC or Prosperity Bancshares Pay $1,000 a Month in Dividends?",
+            "url": "https://finnhub.io/api/news?id=f5688f44954468430032afcd7c2b2213db35a160085e6b2d3fae31fd1a742947",
             "source": "Yahoo",
-            "published_at": "2026-12-02T00:19:19Z",
+            "published_at": "2026-12-04T19:45:37Z",
             "primary": false,
             "symbol": "PNC"
           },
           {
-            "headline": "What Is PNC Financial Services Group (PNC) Early Pay And Why Does It Matter?",
-            "url": "https://finnhub.io/api/news?id=1bae2010764dc6951b29184d2ed4059f155d01eea5d158a34d6ed9fa41c59fdf",
+            "headline": "PNC Financial shares in focus after Morgan Stanley trims price target",
+            "url": "https://finnhub.io/api/news?id=dbc9bc093132dcf9f036d7056c77bd22ac3988ce056c0233e92187817430a227",
             "source": "Yahoo",
-            "published_at": "2026-12-01T22:12:58Z",
+            "published_at": "2026-12-04T16:09:00Z",
             "primary": false,
             "symbol": "PNC"
           }
@@ -15326,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T14:20:35Z",
+      "generated_at": "2026-12-05T15:56:31Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1288,
@@ -15336,8 +15336,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 10,
-        "waiting": 109,
+        "not_triggered": 11,
+        "waiting": 108,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17764,6 +17764,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|ACN|WAIT FOR ENTRY",
+          "symbol": "ACN",
+          "name": "Accenture PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T15:04:23Z",
+          "quote_at": "2026-11-20T15:07:06Z",
+          "reference_price": 226.74,
+          "buy_ceiling": 187.44,
+          "sell_review": 240.31,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 16.1×; TTM revenue growth 6.5% YoY",
+          "score": 72,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|ONON|WAIT FOR ENTRY",
           "symbol": "ONON",
           "name": "On Holding AG",
@@ -17984,7 +18006,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 130,
+      "published_records": 131,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
