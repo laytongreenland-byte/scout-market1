@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:15:06Z",
+  "generated_at": "2026-12-05T14:20:35Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T13:15:06Z",
+      "checked_at": "2026-12-05T14:20:35Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T13:15:06Z",
+      "checked_at": "2026-12-05T14:20:35Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T13:15:06Z",
+      "checked_at": "2026-12-05T14:20:35Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T13:15:06Z",
+      "checked_at": "2026-12-05T14:20:35Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T13:15:06Z",
+      "checked_at": "2026-12-05T14:20:35Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T13:15:06Z",
+    "generated_at": "2026-12-05T14:20:35Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9023,7 +9023,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.7×; TTM revenue growth 84.1% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.5×; TTM revenue growth 84.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9037,35 +9037,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T07:35:36Z",
+            "timestamp": "2026-12-05T14:20:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "PNC Offers Faster Dividend Growth, but U.S. Bancorp Has a Bigger Capital Cushion",
-            "timestamp": "2026-12-01T13:17:22Z",
-            "url": "https://finnhub.io/api/news?id=7b82261801d44473583fe4db89c1b53ca4f2ec163ea9053106cb39a24f830c49"
+            "value": "U.S. Bancorp Stock: Is USB Outperforming the Financial Services Sector?",
+            "timestamp": "2026-12-04T13:32:39Z",
+            "url": "https://finnhub.io/api/news?id=a69939fbb2b5612c91f95154aa785097b745bfe84fa5b065970ebe8824803d0c"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T07:35:36Z",
+        "fundamentals_at": "2026-12-05T14:20:35Z",
         "price": 56.72,
         "currency": "USD",
         "change_pct": -0.386,
         "news": [
           {
-            "headline": "PNC Offers Faster Dividend Growth, but U.S. Bancorp Has a Bigger Capital Cushion",
-            "url": "https://finnhub.io/api/news?id=7b82261801d44473583fe4db89c1b53ca4f2ec163ea9053106cb39a24f830c49",
+            "headline": "U.S. Bancorp Stock: Is USB Outperforming the Financial Services Sector?",
+            "url": "https://finnhub.io/api/news?id=a69939fbb2b5612c91f95154aa785097b745bfe84fa5b065970ebe8824803d0c",
             "source": "Yahoo",
-            "published_at": "2026-12-01T13:17:22Z",
+            "published_at": "2026-12-04T13:32:39Z",
             "primary": false,
             "symbol": "USB"
           },
           {
-            "headline": "U.S. Bancorp or RLI: Only One Gets My Dividend Dollars for the Next 10 Years",
-            "url": "https://finnhub.io/api/news?id=6e6b36541e643f8431afcf011116f41b3124fcb19f583e839d8c4b21127bd730",
-            "source": "Yahoo",
-            "published_at": "2026-11-30T14:45:42Z",
+            "headline": "Morgan Stanley Maintains Equal-Weight on U.S. Bancorp, Raises Price Target to $70",
+            "url": "https://finnhub.io/api/news?id=19d1ed443ccae178c55d07fecb6bc58c7f9289be1bdb91297654a37a078ccb19",
+            "source": "Benzinga",
+            "published_at": "2026-12-04T10:15:58Z",
             "primary": false,
             "symbol": "USB"
           }
@@ -10288,7 +10288,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Utilities",
-        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 15.5×; TTM revenue growth 22.8% YoY",
+        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 15.4×; TTM revenue growth 22.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10302,35 +10302,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-02T07:35:36Z",
+            "timestamp": "2026-12-05T14:20:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
-            "timestamp": "2026-12-01T13:00:00Z",
-            "url": "https://finnhub.io/api/news?id=3e2443f02573521df15e661de24f66973eda1140b0029bf5a7cbfc233f82ab53"
+            "value": "What Would A Texas Data Center Slowdown Do To Vistra Stock?",
+            "timestamp": "2026-12-04T12:44:28Z",
+            "url": "https://finnhub.io/api/news?id=dc66d438689d18f68cdd591308452d83cf8ca3a3fd573245e3776eba26ec3620"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-02T07:35:36Z",
+        "fundamentals_at": "2026-12-05T14:20:35Z",
         "price": 129.05,
         "currency": "USD",
         "change_pct": -3.492,
         "news": [
           {
-            "headline": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
-            "url": "https://finnhub.io/api/news?id=3e2443f02573521df15e661de24f66973eda1140b0029bf5a7cbfc233f82ab53",
+            "headline": "What Would A Texas Data Center Slowdown Do To Vistra Stock?",
+            "url": "https://finnhub.io/api/news?id=dc66d438689d18f68cdd591308452d83cf8ca3a3fd573245e3776eba26ec3620",
             "source": "Yahoo",
-            "published_at": "2026-12-01T13:00:00Z",
+            "published_at": "2026-12-04T12:44:28Z",
             "primary": false,
             "symbol": "VST"
           },
           {
-            "headline": "Enphase Energy Partners With Vistra To Expand Whole-Home Battery System Accessibility For Texas Homeowners",
-            "url": "https://finnhub.io/api/news?id=93170bfe8577679c392da5ba680e6196d91921f79ab179ff405b03c870dba9a2",
-            "source": "Benzinga",
-            "published_at": "2026-12-01T09:01:53Z",
+            "headline": "George Soros, David Tepper and 2 Other Famous Investors Own Vistra. Here’s Who Sold Recently",
+            "url": "https://finnhub.io/api/news?id=89c1d85c733af8a7ba44b4e022605235a753c3092aface78e1c2a1c4d8a8b3f7",
+            "source": "Yahoo",
+            "published_at": "2026-12-04T12:19:33Z",
             "primary": false,
             "symbol": "VST"
           }
@@ -15326,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T13:15:06Z",
+      "generated_at": "2026-12-05T14:20:35Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1288,
@@ -15336,8 +15336,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 9,
-        "waiting": 110,
+        "not_triggered": 10,
+        "waiting": 109,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17764,6 +17764,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|ONON|WAIT FOR ENTRY",
+          "symbol": "ONON",
+          "name": "On Holding AG",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T13:23:07Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 30.82,
+          "buy_ceiling": 24.91,
+          "sell_review": 31.94,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 19.7×; TTM revenue growth 16.7% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|YUM|WAIT FOR ENTRY",
           "symbol": "YUM",
           "name": "Yum! Brands, Inc.",
@@ -17962,7 +17984,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 129,
+      "published_records": 130,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
