@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:02:09Z",
+  "generated_at": "2026-12-05T01:36:22Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T00:02:09Z",
+      "checked_at": "2026-12-05T01:36:22Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T00:02:09Z",
+      "checked_at": "2026-12-05T01:36:22Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T00:02:09Z",
+      "checked_at": "2026-12-05T01:36:22Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T00:02:09Z",
+      "checked_at": "2026-12-05T01:36:22Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T00:02:09Z",
+      "checked_at": "2026-12-05T01:36:22Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T00:02:09Z",
+    "generated_at": "2026-12-05T01:36:22Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8620,7 +8620,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.7×; TTM revenue growth 30.6% YoY",
+        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 7.0×; TTM revenue growth 30.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8634,35 +8634,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T04:11:27Z",
+            "timestamp": "2026-12-05T01:36:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Crude Is Sliding But Diesel Isn’t—What That Means for Valero and Marathon",
-            "timestamp": "2026-11-27T16:05:00Z",
-            "url": "https://finnhub.io/api/news?id=6896492427f416efd0f98bce05b347f880fd501acf64bd0f2502ef8644727775"
+            "value": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
+            "timestamp": "2026-12-04T15:46:26Z",
+            "url": "https://finnhub.io/api/news?id=a847d9a864faaf3778e3b7816481a0b339086c1da48d5fe8071f9b1f7cddc17e"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T04:11:27Z",
+        "fundamentals_at": "2026-12-05T01:36:22Z",
         "price": 376.21,
         "currency": "USD",
         "change_pct": 0.114,
         "news": [
           {
-            "headline": "Crude Is Sliding But Diesel Isn’t—What That Means for Valero and Marathon",
-            "url": "https://finnhub.io/api/news?id=6896492427f416efd0f98bce05b347f880fd501acf64bd0f2502ef8644727775",
+            "headline": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
+            "url": "https://finnhub.io/api/news?id=a847d9a864faaf3778e3b7816481a0b339086c1da48d5fe8071f9b1f7cddc17e",
             "source": "Yahoo",
-            "published_at": "2026-11-27T16:05:00Z",
+            "published_at": "2026-12-04T15:46:26Z",
             "primary": false,
             "symbol": "MPC"
           },
           {
-            "headline": "Marathon Petroleum (NYSE:MPC) Meets All Eight Growth Rules with Strong Fundamental Momentum",
-            "url": "https://finnhub.io/api/news?id=27ea0cec2ec578216715bd1f257f41e83d650133180c520244d0ec6f2b33b45a",
-            "source": "ChartMill",
-            "published_at": "2026-11-27T13:30:54Z",
+            "headline": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
+            "url": "https://finnhub.io/api/news?id=006d30992ab72506b4025eb5574000f55e6f7ac4ba7ea8f23db33604cc3b5ccc",
+            "source": "Yahoo",
+            "published_at": "2026-12-03T21:14:34Z",
             "primary": false,
             "symbol": "MPC"
           }
@@ -8699,7 +8699,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 72.7% YoY",
+        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.7×; TTM revenue growth 72.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8713,35 +8713,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T04:11:27Z",
+            "timestamp": "2026-12-05T01:36:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Wells Fargo’s $510 Target Says Palo Alto Networks’ Selloff Went Too Far",
-            "timestamp": "2026-12-01T00:33:22Z",
-            "url": "https://finnhub.io/api/news?id=514ab9faeb89898f0080495f2c36dd30ee6e1482e0492c41720f008bef6cbdd4"
+            "value": "T-Mobile Stock Faces a New Starlink Threat. Wells Fargo Is Getting Cautious",
+            "timestamp": "2026-12-04T16:08:53Z",
+            "url": "https://finnhub.io/api/news?id=5990c31b79587a547456261b5957ea6ff62a578891544fac58f45e028b32b5ce"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T04:11:27Z",
+        "fundamentals_at": "2026-12-05T01:36:22Z",
         "price": 80.59,
         "currency": "USD",
         "change_pct": -0.58,
         "news": [
           {
-            "headline": "Wells Fargo’s $510 Target Says Palo Alto Networks’ Selloff Went Too Far",
-            "url": "https://finnhub.io/api/news?id=514ab9faeb89898f0080495f2c36dd30ee6e1482e0492c41720f008bef6cbdd4",
+            "headline": "T-Mobile Stock Faces a New Starlink Threat. Wells Fargo Is Getting Cautious",
+            "url": "https://finnhub.io/api/news?id=5990c31b79587a547456261b5957ea6ff62a578891544fac58f45e028b32b5ce",
             "source": "Yahoo",
-            "published_at": "2026-12-01T00:33:22Z",
+            "published_at": "2026-12-04T16:08:53Z",
             "primary": false,
             "symbol": "WFC"
           },
           {
-            "headline": "Why Wells Fargo Is Betting on 32% Upside in FedEx Freight Stock",
-            "url": "https://finnhub.io/api/news?id=9383ce90711f373340d82254a2e69889210588380b09f9fa53e14fd92d17daba",
+            "headline": "KR Stock Edges Higher In Premarket As Analysts Split On Kroger’s Recovery — Wells Fargo And Stifel Revise Price Targets",
+            "url": "https://finnhub.io/api/news?id=d3e1e79f3838e511ce75a481dcb50b2cebc58d4bdf3f4b15aae33adffd53db47",
             "source": "Yahoo",
-            "published_at": "2026-11-30T21:15:49Z",
+            "published_at": "2026-12-04T12:45:32Z",
             "primary": false,
             "symbol": "WFC"
           }
@@ -8778,7 +8778,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 7.1×; TTM revenue growth 24.6% YoY",
+        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 7.5×; TTM revenue growth 24.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8792,35 +8792,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-01T06:30:44Z",
+            "timestamp": "2026-12-05T01:36:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Valero Energy: Strong Profits, But The Cyclical Peak May Be Near",
-            "timestamp": "2026-11-28T07:54:33Z",
-            "url": "https://finnhub.io/api/news?id=91dee4ced8adb71c48325b8ef9393151750179d37304abc1a1204ddd3f74466b"
+            "value": "Valero Completes Previously Announced Acquisition of LyondellBasell’s Former Houston Refinery",
+            "timestamp": "2026-12-04T13:30:00Z",
+            "url": "https://finnhub.io/api/news?id=122bbf0e6891f245c0d5838eb4d6f57f9e57055c2371e04303755c7904a09800"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-01T06:30:44Z",
+        "fundamentals_at": "2026-12-05T01:36:22Z",
         "price": 356.38,
         "currency": "USD",
         "change_pct": -0.135,
         "news": [
           {
-            "headline": "Valero Energy: Strong Profits, But The Cyclical Peak May Be Near",
-            "url": "https://finnhub.io/api/news?id=91dee4ced8adb71c48325b8ef9393151750179d37304abc1a1204ddd3f74466b",
-            "source": "SeekingAlpha",
-            "published_at": "2026-11-28T07:54:33Z",
+            "headline": "Valero Completes Previously Announced Acquisition of LyondellBasell’s Former Houston Refinery",
+            "url": "https://finnhub.io/api/news?id=122bbf0e6891f245c0d5838eb4d6f57f9e57055c2371e04303755c7904a09800",
+            "source": "Yahoo",
+            "published_at": "2026-12-04T13:30:00Z",
             "primary": false,
             "symbol": "VLO"
           },
           {
-            "headline": "Crude Is Sliding But Diesel Isn’t—What That Means for Valero and Marathon",
-            "url": "https://finnhub.io/api/news?id=6896492427f416efd0f98bce05b347f880fd501acf64bd0f2502ef8644727775",
-            "source": "Yahoo",
-            "published_at": "2026-11-27T16:05:00Z",
+            "headline": "Here’s How Much You Would Have Made Owning Valero Energy Stock In The Last 15 Years",
+            "url": "https://finnhub.io/api/news?id=5bf73ff70da735931a71542797a837fac65414ea080b789ea7916b02147b6873",
+            "source": "Benzinga",
+            "published_at": "2026-12-03T17:45:25Z",
             "primary": false,
             "symbol": "VLO"
           }
@@ -15357,7 +15357,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T00:02:09Z",
+      "generated_at": "2026-12-05T01:36:22Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1286,
