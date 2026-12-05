@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:24:28Z",
+  "generated_at": "2026-12-05T09:02:20Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T07:24:28Z",
+      "checked_at": "2026-12-05T09:02:20Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T07:24:28Z",
+      "checked_at": "2026-12-05T09:02:20Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T07:24:28Z",
+      "checked_at": "2026-12-05T09:02:20Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T07:24:28Z",
+      "checked_at": "2026-12-05T09:02:20Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T07:24:28Z",
+      "checked_at": "2026-12-05T09:02:20Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T07:24:28Z",
+    "generated_at": "2026-12-05T09:02:20Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15326,7 +15326,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T07:24:28Z",
+      "generated_at": "2026-12-05T09:02:20Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1286,
@@ -15336,8 +15336,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 0,
-        "waiting": 117,
+        "not_triggered": 8,
+        "waiting": 109,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17762,9 +17762,185 @@
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|BMY|WAIT FOR ENTRY",
+          "symbol": "BMY",
+          "name": "Bristol-Myers Squibb Company",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T08:06:57Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 58.34,
+          "buy_ceiling": 56.95,
+          "sell_review": 74.11,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 12.8×; TTM revenue growth 4.2% YoY",
+          "score": 73,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|META|WAIT FOR ENTRY",
+          "symbol": "META",
+          "name": "Meta Platforms, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 596.22,
+          "buy_ceiling": 523.16,
+          "sell_review": 670.72,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 20.9×; TTM revenue growth 27.5% YoY",
+          "score": 80,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|CRM|WAIT FOR ENTRY",
+          "symbol": "CRM",
+          "name": "Salesforce, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 183.31,
+          "buy_ceiling": 163.93,
+          "sell_review": 210.16,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 22.0% (TTM); Return on equity 20.2% (TTM); Trailing P/E 16.2×; TTM revenue growth 11.2% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|NFLX|WAIT FOR ENTRY",
+          "symbol": "NFLX",
+          "name": "Netflix, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 58.46,
+          "buy_ceiling": 54.48,
+          "sell_review": 69.85,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.5×; TTM revenue growth 14.7% YoY",
+          "score": 73,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|CAT|WAIT FOR ENTRY",
+          "symbol": "CAT",
+          "name": "Caterpillar Inc",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 537.37,
+          "buy_ceiling": 433.28,
+          "sell_review": 555.49,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 20.9×; TTM revenue growth 20.3% YoY",
+          "score": 73,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|GEV|WAIT FOR ENTRY",
+          "symbol": "GEV",
+          "name": "GE Vernova Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 756.28,
+          "buy_ceiling": 613.69,
+          "sell_review": 786.78,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 19.7×; TTM revenue growth 16.9% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|FOXA|WAIT FOR ENTRY",
+          "symbol": "FOXA",
+          "name": "Fox Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 63.72,
+          "buy_ceiling": 50.62,
+          "sell_review": 64.9,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 17.2×; TTM revenue growth 9.0% YoY",
+          "score": 72,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|GRAB|WAIT FOR ENTRY",
+          "symbol": "GRAB",
+          "name": "Grab Holdings Limited",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-20T07:48:44Z",
+          "quote_at": "2026-11-19T21:00:00Z",
+          "reference_price": 2.93,
+          "buy_ceiling": 2.52,
+          "sell_review": 3.23,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 14.8% (TTM); Return on equity 8.8% (TTM); Trailing P/E 20.3×; TTM revenue growth 22.9% YoY",
+          "score": 61,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
         }
       ],
-      "published_records": 120,
+      "published_records": 128,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
