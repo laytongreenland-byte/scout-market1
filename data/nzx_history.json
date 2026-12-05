@@ -2067,6 +2067,41 @@
       "price": 0.049,
       "currency": "NZD",
       "first_seen_at": "2026-12-03T11:48:23Z"
+    },
+    {
+      "symbol": "SDL",
+      "date": "2026-12-04",
+      "price": 0.66,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-05T10:20:50Z"
+    },
+    {
+      "symbol": "SEK",
+      "date": "2026-12-04",
+      "price": 5.1,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-05T10:20:50Z"
+    },
+    {
+      "symbol": "SKC",
+      "date": "2026-12-04",
+      "price": 0.69,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-05T10:20:50Z"
+    },
+    {
+      "symbol": "SKL",
+      "date": "2026-12-04",
+      "price": 8.05,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-05T10:20:50Z"
+    },
+    {
+      "symbol": "SKO",
+      "date": "2026-12-04",
+      "price": 1.435,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-05T10:20:50Z"
     }
   ],
   "calls": [
@@ -3438,7 +3473,9 @@
       "original_date": "2026-11-24",
       "reference_price": 0.635,
       "reason": "Verified NZD exchange close for 2026-11-24; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.79% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 3.94,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-23|NZX|SEK|WATCH",
@@ -3452,7 +3489,9 @@
       "original_date": "2026-11-25",
       "reference_price": 5.1,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 0.0,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-23|NZX|AFC|WATCH",
@@ -3494,7 +3533,9 @@
       "original_date": "2026-11-26",
       "reference_price": 0.71,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement -1.39% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -2.82,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-23|NZX|SKL|WATCH",
@@ -3508,7 +3549,9 @@
       "original_date": "2026-11-26",
       "reference_price": 7.87,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement -1.62% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 2.29,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-23|NZX|SKO|WATCH",
@@ -3522,7 +3565,9 @@
       "original_date": "2026-11-26",
       "reference_price": 1.22,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 17.62,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-23|NZX|SKT|WATCH",
@@ -5272,7 +5317,9 @@
       "original_date": "2026-11-27",
       "reference_price": 0.635,
       "reason": "Verified NZD exchange close for 2026-11-27; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 3.94,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-30|NZX|SEK|WATCH",
@@ -5286,7 +5333,9 @@
       "original_date": "2026-11-25",
       "reference_price": 5.1,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 0.0,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-30|NZX|SKC|WATCH",
@@ -5300,7 +5349,9 @@
       "original_date": "2026-11-26",
       "reference_price": 0.71,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement -1.39% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -2.82,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-30|NZX|SKL|WATCH",
@@ -5314,7 +5365,9 @@
       "original_date": "2026-11-26",
       "reference_price": 7.87,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement -1.62% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 2.29,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-30|NZX|SKO|WATCH",
@@ -5328,7 +5381,9 @@
       "original_date": "2026-11-26",
       "reference_price": 1.22,
       "reason": "Verified NZD exchange close for 2026-11-26; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.00% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 17.62,
+      "change_7d_pct_observed_on": "2026-12-04"
     },
     {
       "id": "2026-11-30|NZX|SKT|WATCH",
@@ -5763,8 +5818,8 @@
       "financials_at": "2026-11-24T10:27:05.800229Z",
       "financial_period": "ANNUAL 2026",
       "result": {
-        "status": "WAITING_TO_BUY",
-        "reason": "No subsequent observed close has met frozen entry ceiling"
+        "status": "NO_ENTRY",
+        "reason": "Entry ceiling not seen in 14-day observation window"
       }
     },
     {
