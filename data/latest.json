@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:23:48Z",
+  "generated_at": "2026-12-06T02:59:49Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T01:23:48Z",
+      "checked_at": "2026-12-06T02:59:49Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T01:23:48Z",
+      "checked_at": "2026-12-06T02:59:49Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T01:23:48Z",
+      "checked_at": "2026-12-06T02:59:49Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T01:23:48Z",
+      "checked_at": "2026-12-06T02:59:49Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T01:23:48Z",
+      "checked_at": "2026-12-06T02:59:49Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T01:23:48Z",
+    "generated_at": "2026-12-06T02:59:49Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14699,70 +14699,70 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "ROK",
-        "name": "Rockwell Automation Inc",
-        "status": "INVESTIGATE",
-        "score": 86,
-        "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 18.0×; TTM revenue growth 87.6% YoY",
+        "symbol": "FICO",
+        "name": "Fair Isaac Corporation",
+        "status": "WATCH",
+        "score": 73,
+        "industry": "Technology",
+        "why": "Net profit margin 32.9% (TTM); Return on equity 145.7% (TTM); Trailing P/E 16.7×; TTM revenue growth 27.3% YoY",
         "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
+          "Large drawdown: recovery is not assured"
         ],
         "evidence": [
           {
             "label": "Quote (USD)",
-            "value": "$402.62",
+            "value": "$653.46",
             "timestamp": "2026-12-04T21:00:00Z",
             "url": "https://finnhub.io/docs/api/quote"
           },
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T09:23:24Z",
+            "timestamp": "2026-12-06T02:59:49Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "timestamp": "2026-12-04T08:15:35Z",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a"
+            "value": "Fair Isaac (FICO) Down 6.3% Since Last Earnings Report: Can It Rebound?",
+            "timestamp": "2026-12-04T15:30:33Z",
+            "url": "https://finnhub.io/api/news?id=edbfd000241062f4dbfce8046ee2bdd8b031f9232c5a1ec3dfdc832ac45c9df4"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T09:23:24Z",
-        "price": 402.62,
+        "fundamentals_at": "2026-12-06T02:59:49Z",
+        "price": 653.46,
         "currency": "USD",
-        "change_pct": -1.059,
+        "change_pct": -1.469,
         "news": [
           {
-            "headline": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a",
+            "headline": "Fair Isaac (FICO) Down 6.3% Since Last Earnings Report: Can It Rebound?",
+            "url": "https://finnhub.io/api/news?id=edbfd000241062f4dbfce8046ee2bdd8b031f9232c5a1ec3dfdc832ac45c9df4",
             "source": "Yahoo",
-            "published_at": "2026-12-04T08:15:35Z",
+            "published_at": "2026-12-04T15:30:33Z",
             "primary": false,
-            "symbol": "ROK"
+            "symbol": "FICO"
           },
           {
-            "headline": "Will Plex Client Win Change Rockwell Automation (ROK) Narrative",
-            "url": "https://finnhub.io/api/news?id=7b550b2a7b06c9b8c716ee219a4e564ff83bd7e73c2bc6bce121b6fce1652de4",
+            "headline": "Is FICO Stock Worth The Wait?",
+            "url": "https://finnhub.io/api/news?id=327250936e2da908ba8e60253a2e072d8165bf6d4e682d3ac18d7b506c324d41",
             "source": "Yahoo",
-            "published_at": "2026-12-04T03:15:37Z",
+            "published_at": "2026-12-03T12:44:36Z",
             "primary": false,
-            "symbol": "ROK"
+            "symbol": "FICO"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 422.44,
-          "entry_floor": 380.2,
-          "exit_review_low": 541.81,
-          "exit_review_high": 661.67,
-          "bear_case": 287.31,
-          "scenario_upside_pct": 34.6,
-          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 715.83,
+          "entry_floor": 644.25,
+          "exit_review_low": 917.74,
+          "exit_review_high": 1120.75,
+          "bear_case": 486.65,
+          "scenario_upside_pct": 40.4,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -14774,15 +14774,15 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.98,
+            "trailing_pe": 16.73,
             "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
+            "scenario_exit_pe": 21.56,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T09:23:24Z"
+            "metrics_retrieved_at": "2026-12-06T02:59:49Z"
           }
         },
-        "ranking_score": 86,
+        "ranking_score": 73,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T01:23:48Z",
+      "generated_at": "2026-12-06T02:59:49Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
