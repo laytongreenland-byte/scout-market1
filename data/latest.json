@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:09:39Z",
+  "generated_at": "2026-12-06T07:23:47Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T06:09:39Z",
+      "checked_at": "2026-12-06T07:23:47Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T06:09:39Z",
+      "checked_at": "2026-12-06T07:23:47Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T06:09:39Z",
+      "checked_at": "2026-12-06T07:23:47Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T06:09:39Z",
+      "checked_at": "2026-12-06T07:23:47Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T06:09:39Z",
+      "checked_at": "2026-12-06T07:23:47Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T06:09:39Z",
+    "generated_at": "2026-12-06T07:23:47Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9536,9 +9536,9 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 9.7×; TTM revenue growth 57.1% YoY",
+        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 9.6×; TTM revenue growth 57.1% YoY",
         "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
+          "Price near reported 52-week low"
         ],
         "evidence": [
           {
@@ -9550,35 +9550,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T22:00:58Z",
+            "timestamp": "2026-12-06T07:23:47Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A 72-Year-Old With $750,000 in HP, KeyCorp and H&R Block Collects $2,539 a Month in Dividends. How Safe Is Each Check?",
-            "timestamp": "2026-12-03T18:50:37Z",
-            "url": "https://finnhub.io/api/news?id=f186d5072a5a6e76187cacdc6c9a7f239de231df55a0317e2185a62009982e83"
+            "value": "KEY INVESTMENT SERVICES NAMED A WINNER OF THE 2026 THINKADVISOR LUMINARIES AWARD FOR BROKER-DEALER INNOVATION",
+            "timestamp": "2026-12-04T14:04:00Z",
+            "url": "https://finnhub.io/api/news?id=57a0d059814c69560d6b3ef629378ad3f23581fbba7e2199671f1c978450b0d5"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T22:00:58Z",
+        "fundamentals_at": "2026-12-06T07:23:47Z",
         "price": 19.22,
         "currency": "USD",
         "change_pct": -1.284,
         "news": [
           {
-            "headline": "A 72-Year-Old With $750,000 in HP, KeyCorp and H&R Block Collects $2,539 a Month in Dividends. How Safe Is Each Check?",
-            "url": "https://finnhub.io/api/news?id=f186d5072a5a6e76187cacdc6c9a7f239de231df55a0317e2185a62009982e83",
+            "headline": "KEY INVESTMENT SERVICES NAMED A WINNER OF THE 2026 THINKADVISOR LUMINARIES AWARD FOR BROKER-DEALER INNOVATION",
+            "url": "https://finnhub.io/api/news?id=57a0d059814c69560d6b3ef629378ad3f23581fbba7e2199671f1c978450b0d5",
             "source": "Yahoo",
-            "published_at": "2026-12-03T18:50:37Z",
+            "published_at": "2026-12-04T14:04:00Z",
             "primary": false,
             "symbol": "KEY"
           },
           {
-            "headline": "KEYCORP TO PRESENT AT THE GOLDMAN SACHS FINANCIAL SERVICES CONFERENCE",
-            "url": "https://finnhub.io/api/news?id=059431795febdc55c9bf57c8889837b20089c7f26683add04ab7dca24325de82",
+            "headline": "A 72-Year-Old With $750,000 in HP, KeyCorp and H&R Block Collects $2,539 a Month in Dividends. How Safe Is Each Check?",
+            "url": "https://finnhub.io/api/news?id=f186d5072a5a6e76187cacdc6c9a7f239de231df55a0317e2185a62009982e83",
             "source": "Yahoo",
-            "published_at": "2026-12-01T13:00:00Z",
+            "published_at": "2026-12-03T18:50:37Z",
             "primary": false,
             "symbol": "KEY"
           }
@@ -10714,7 +10714,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 24.5% (TTM); Trailing P/E 23.1×; TTM revenue growth 7.5% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 24.5% (TTM); Trailing P/E 23.4×; TTM revenue growth 7.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10728,7 +10728,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T22:00:58Z",
+            "timestamp": "2026-12-06T07:23:47Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -10739,7 +10739,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T22:00:58Z",
+        "fundamentals_at": "2026-12-06T07:23:47Z",
         "price": 174.54,
         "currency": "USD",
         "change_pct": 1.095,
@@ -15372,7 +15372,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T06:09:39Z",
+      "generated_at": "2026-12-06T07:23:47Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
@@ -15382,8 +15382,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 16,
-        "waiting": 104,
+        "not_triggered": 17,
+        "waiting": 103,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17810,6 +17810,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|PODD|WAIT FOR ENTRY",
+          "symbol": "PODD",
+          "name": "Insulet Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T07:19:33Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 133.17,
+          "buy_ceiling": 108.91,
+          "sell_review": 139.62,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 13.4% (TTM); Return on equity 17.4% (TTM); Trailing P/E 22.2×; TTM revenue growth 26.5% YoY",
+          "score": 69,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|GEN|WAIT FOR ENTRY",
           "symbol": "GEN",
           "name": "Gen Digital Inc.",
@@ -18162,7 +18184,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 136,
+      "published_records": 137,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
