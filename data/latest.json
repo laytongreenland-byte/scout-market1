@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:54:41Z",
+  "generated_at": "2026-12-06T19:02:29Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T17:54:41Z",
+      "checked_at": "2026-12-06T19:02:29Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T17:54:41Z",
+      "checked_at": "2026-12-06T19:02:29Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T17:54:41Z",
+      "checked_at": "2026-12-06T19:02:29Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T17:54:41Z",
+      "checked_at": "2026-12-06T19:02:29Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T17:54:41Z",
+      "checked_at": "2026-12-06T19:02:29Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T17:54:41Z",
+    "generated_at": "2026-12-06T19:02:29Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14095,7 +14095,7 @@
         "status": "WATCH",
         "score": 70,
         "industry": "Technology",
-        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 10.6×; TTM revenue growth 43.0% YoY",
+        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 43.0% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -14109,7 +14109,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T17:15:38Z",
+            "timestamp": "2026-12-06T19:02:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -14120,7 +14120,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T17:15:38Z",
+        "fundamentals_at": "2026-12-06T19:02:29Z",
         "price": 315.64,
         "currency": "USD",
         "change_pct": -4.288,
@@ -14147,12 +14147,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 475.64,
-          "entry_floor": 428.08,
-          "exit_review_low": 721.38,
-          "exit_review_high": 880.96,
-          "bear_case": 382.53,
-          "scenario_upside_pct": 128.5,
+          "entry_ceiling": 476.44,
+          "entry_floor": 428.8,
+          "exit_review_low": 725.75,
+          "exit_review_high": 886.3,
+          "bear_case": 384.85,
+          "scenario_upside_pct": 129.9,
           "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14165,12 +14165,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 10.59,
+            "trailing_pe": 10.52,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T17:15:38Z"
+            "metrics_retrieved_at": "2026-12-06T19:02:29Z"
           }
         },
         "ranking_score": 70,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T17:54:41Z",
+      "generated_at": "2026-12-06T19:02:29Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
