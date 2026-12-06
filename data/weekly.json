@@ -1,8 +1,95 @@
 {
-  "week_start": "2026-11-30",
-  "generated_at": "2026-11-29T12:02:12Z",
+  "week_start": "2026-12-07",
+  "generated_at": "2026-12-06T11:00:22Z",
   "method_version": 4,
   "shortlist": [
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc",
+      "status": "INVESTIGATE",
+      "score": 86,
+      "industry": "Retail",
+      "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 21.1×; TTM revenue growth 15.3% YoY",
+      "risks": [
+        "Company-specific, sector and market drawdowns remain possible"
+      ],
+      "evidence": [
+        {
+          "label": "Quote (USD)",
+          "value": "$254.52",
+          "timestamp": "2026-12-04T21:00:00Z",
+          "url": "https://finnhub.io/docs/api/quote"
+        },
+        {
+          "label": "Finnhub financial metrics",
+          "value": "5/5 fields; retrieval time, not accounting period",
+          "timestamp": "2026-12-04T18:12:38Z",
+          "url": "https://finnhub.io/docs/api/stock-metrics"
+        },
+        {
+          "label": "Latest company-related article",
+          "value": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
+          "timestamp": "2026-12-04T17:45:26Z",
+          "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a"
+        }
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "fundamentals_at": "2026-12-04T18:12:38Z",
+      "price": 254.52,
+      "currency": "USD",
+      "change_pct": -1.646,
+      "news": [
+        {
+          "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
+          "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+          "source": "Yahoo",
+          "published_at": "2026-12-04T17:45:26Z",
+          "primary": false,
+          "symbol": "AMZN"
+        },
+        {
+          "headline": "Amazon cuts hundreds more jobs, hits popular reading platform",
+          "url": "https://finnhub.io/api/news?id=eb657d4653d6262891322072cbf90af34b35631b0a469033d330f30108eff070",
+          "source": "Yahoo",
+          "published_at": "2026-12-04T17:17:00Z",
+          "primary": false,
+          "symbol": "AMZN"
+        }
+      ],
+      "data_quality": "Measured 5/5 core fields",
+      "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+      "price_plan": {
+        "method_version": 1,
+        "signal": "ABOVE BASE CASE",
+        "entry_ceiling": 188.28,
+        "entry_floor": 169.45,
+        "exit_review_low": 241.38,
+        "exit_review_high": 291.05,
+        "bear_case": 130.5,
+        "scenario_upside_pct": -5.2,
+        "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+        "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+        "horizon": "Illustrative 12-month scenario, not a return forecast",
+        "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+        "currency": "USD",
+        "as_of": "2026-12-04T21:00:00Z",
+        "basis": [
+          "Finnhub US share quote",
+          "Finnhub P/E, growth and 52-week range"
+        ],
+        "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+        "assumptions": {
+          "trailing_pe": 21.06,
+          "earnings_growth_assumed_pct": 6.91,
+          "scenario_exit_pe": 18.68,
+          "valuation_haircut_pct": 22,
+          "market_range_entry_cap": "52-week low + 50% of observed range",
+          "metrics_retrieved_at": "2026-12-04T18:12:38Z"
+        }
+      },
+      "ranking_score": 86,
+      "rank_method": "FINANCIAL RULES"
+    },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
@@ -16,42 +103,42 @@
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$322.96",
-          "timestamp": "2026-11-27T21:00:00Z",
+          "value": "$317.85",
+          "timestamp": "2026-12-04T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-11-28T14:58:54Z",
+          "timestamp": "2026-12-04T19:18:57Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "JPMorgan: A Sector Sell-Off Left It Priced At The Floor",
-          "timestamp": "2026-11-28T06:16:00Z",
-          "url": "https://finnhub.io/api/news?id=903a45e94df70fdff981f301335333640aceefbdd188107ee9dd1eba34c0fb13"
+          "value": "JPMorgan nears potential €250 million Paris office sale to tenant Barclays -report",
+          "timestamp": "2026-12-04T17:18:00Z",
+          "url": "https://finnhub.io/api/news?id=d47a4a629cc933e32a21b0634fd6a732fc10d2d9fb5ae28965071af01258997a"
         }
       ],
-      "as_of": "2026-11-27T21:00:00Z",
-      "fundamentals_at": "2026-11-28T14:58:54Z",
-      "price": 322.96,
+      "as_of": "2026-12-04T21:00:00Z",
+      "fundamentals_at": "2026-12-04T19:18:57Z",
+      "price": 317.85,
       "currency": "USD",
-      "change_pct": 1.964,
+      "change_pct": -0.954,
       "news": [
         {
-          "headline": "JPMorgan: A Sector Sell-Off Left It Priced At The Floor",
-          "url": "https://finnhub.io/api/news?id=903a45e94df70fdff981f301335333640aceefbdd188107ee9dd1eba34c0fb13",
-          "source": "SeekingAlpha",
-          "published_at": "2026-11-28T06:16:00Z",
+          "headline": "JPMorgan nears potential €250 million Paris office sale to tenant Barclays -report",
+          "url": "https://finnhub.io/api/news?id=d47a4a629cc933e32a21b0634fd6a732fc10d2d9fb5ae28965071af01258997a",
+          "source": "Yahoo",
+          "published_at": "2026-12-04T17:18:00Z",
           "primary": false,
           "symbol": "JPM"
         },
         {
-          "headline": "JPMorgan Chase & Co. (JPM) Outpaces Stock Market Gains: What You Should Know",
-          "url": "https://finnhub.io/api/news?id=6336abef1daad9bdd622fcacbb0fcb6bf7fdb443b47309e1c2ef50ea2b16888d",
+          "headline": "Dimon Says JPMorgan Can Deploy Capital at “Very Attractive Returns.” Buybacks Just Fell to $664 Million",
+          "url": "https://finnhub.io/api/news?id=67fdb2b0821821854873bd65b2d46fb7b8f747139442b91f97b09b3e0e7761bc",
           "source": "Yahoo",
-          "published_at": "2026-11-27T21:45:02Z",
+          "published_at": "2026-12-04T13:54:36Z",
           "primary": false,
           "symbol": "JPM"
         }
@@ -72,7 +159,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-11-27T21:00:00Z",
+        "as_of": "2026-12-04T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -88,49 +175,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Energy",
-      "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.8×; TTM revenue growth 13.3% YoY",
+      "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 14.4×; TTM revenue growth 13.3% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$136.80",
-          "timestamp": "2026-11-27T21:00:00Z",
+          "value": "$137.33",
+          "timestamp": "2026-12-04T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-11-28T17:53:38Z",
+          "timestamp": "2026-12-04T23:03:49Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet",
-          "timestamp": "2026-11-27T07:44:00Z",
-          "url": "https://finnhub.io/api/news?id=67f2e33977f3cf6f8403b5bf864e3f277bd9356569cbba4d33a0a70a5acc9b14"
+          "value": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
+          "timestamp": "2026-12-04T20:22:53Z",
+          "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372"
         }
       ],
-      "as_of": "2026-11-27T21:00:00Z",
-      "fundamentals_at": "2026-11-28T17:53:38Z",
-      "price": 136.8,
+      "as_of": "2026-12-04T21:00:00Z",
+      "fundamentals_at": "2026-12-04T23:03:49Z",
+      "price": 137.33,
       "currency": "USD",
-      "change_pct": 1.318,
+      "change_pct": -0.131,
       "news": [
         {
-          "headline": "Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet",
-          "url": "https://finnhub.io/api/news?id=67f2e33977f3cf6f8403b5bf864e3f277bd9356569cbba4d33a0a70a5acc9b14",
+          "headline": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
+          "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372",
           "source": "Yahoo",
-          "published_at": "2026-11-27T07:44:00Z",
+          "published_at": "2026-12-04T20:22:53Z",
           "primary": false,
           "symbol": "COP"
         },
         {
-          "headline": "ConocoPhillips (COP) Stock Could Be A Bargain After A 133% Run",
-          "url": "https://finnhub.io/api/news?id=078022a430bc3d4d8b4069310c616c9bf78e4c92c52b40631b5848cc72337fce",
+          "headline": "ConocoPhillips (COP) Is Up 0.50% in One Week: What You Should Know",
+          "url": "https://finnhub.io/api/news?id=4138f7e92ca0575b4bc19cb3780f3638455cd1d2dd89fdd34321a5f13e61de4d",
           "source": "Yahoo",
-          "published_at": "2026-11-26T21:12:29Z",
+          "published_at": "2026-12-04T16:00:02Z",
           "primary": false,
           "symbol": "COP"
         }
@@ -151,7 +238,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-11-27T21:00:00Z",
+        "as_of": "2026-12-04T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -167,49 +254,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Energy",
-      "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.5×; TTM revenue growth 30.0% YoY",
+      "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.6×; TTM revenue growth 30.0% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$148.70",
-          "timestamp": "2026-11-27T21:00:00Z",
+          "value": "$149.91",
+          "timestamp": "2026-12-04T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-11-28T17:53:38Z",
+          "timestamp": "2026-12-04T23:03:49Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
-          "timestamp": "2026-11-25T11:35:00Z",
-          "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd"
+          "value": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
+          "timestamp": "2026-12-04T20:22:53Z",
+          "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372"
         }
       ],
-      "as_of": "2026-11-27T21:00:00Z",
-      "fundamentals_at": "2026-11-28T17:53:38Z",
-      "price": 148.7,
+      "as_of": "2026-12-04T21:00:00Z",
+      "fundamentals_at": "2026-12-04T23:03:49Z",
+      "price": 149.91,
       "currency": "USD",
-      "change_pct": 0.263,
+      "change_pct": 0.107,
       "news": [
         {
-          "headline": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
-          "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd",
+          "headline": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
+          "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372",
           "source": "Yahoo",
-          "published_at": "2026-11-25T11:35:00Z",
+          "published_at": "2026-12-04T20:22:53Z",
           "primary": false,
           "symbol": "EOG"
         },
         {
-          "headline": "Earnings Upgrades Could Be A Big Deal For EOG Stock",
-          "url": "https://finnhub.io/api/news?id=f40e150cf39611815ef515bc3f2e67364a165e1457bea4c481413f9faa6ed7db",
+          "headline": "Is EOG Resources Stock Outperforming the S&P 500?",
+          "url": "https://finnhub.io/api/news?id=1a7333d570ca5985e564e9155c0c37488fbda7d22a80c254232f5c9efc75e6e8",
           "source": "Yahoo",
-          "published_at": "2026-11-25T00:15:49Z",
+          "published_at": "2026-12-04T13:44:54Z",
           "primary": false,
           "symbol": "EOG"
         }
@@ -230,86 +317,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-11-27T21:00:00Z",
-        "basis": [
-          "Finnhub US share quote",
-          "Finnhub P/E, growth and 52-week range"
-        ],
-        "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-      },
-      "ranking_score": 86,
-      "rank_method": "FINANCIAL RULES"
-    },
-    {
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "status": "INVESTIGATE",
-      "score": 86,
-      "industry": "Financial Services",
-      "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.1×; TTM revenue growth 12.0% YoY",
-      "risks": [
-        "Company-specific, sector and market drawdowns remain possible"
-      ],
-      "evidence": [
-        {
-          "label": "Quote (USD)",
-          "value": "$170.88",
-          "timestamp": "2026-11-27T21:00:00Z",
-          "url": "https://finnhub.io/docs/api/quote"
-        },
-        {
-          "label": "Finnhub financial metrics",
-          "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-11-28T20:56:41Z",
-          "url": "https://finnhub.io/docs/api/stock-metrics"
-        },
-        {
-          "label": "Latest company-related article",
-          "value": "Is Morgan Stanley (MS) Fully Priced For Its Capital Returns?",
-          "timestamp": "2026-11-28T08:09:48Z",
-          "url": "https://finnhub.io/api/news?id=cd4a2a9d13576a54ffaeff8674fceff23e79b9dbe1502f34de8415ae18c3c262"
-        }
-      ],
-      "as_of": "2026-11-27T21:00:00Z",
-      "fundamentals_at": "2026-11-28T20:56:41Z",
-      "price": 170.88,
-      "currency": "USD",
-      "change_pct": 1.987,
-      "news": [
-        {
-          "headline": "Is Morgan Stanley (MS) Fully Priced For Its Capital Returns?",
-          "url": "https://finnhub.io/api/news?id=cd4a2a9d13576a54ffaeff8674fceff23e79b9dbe1502f34de8415ae18c3c262",
-          "source": "Yahoo",
-          "published_at": "2026-11-28T08:09:48Z",
-          "primary": false,
-          "symbol": "MS"
-        },
-        {
-          "headline": "Morgan Stanley (MS) Tapped For Potential Japan Business Deal Review",
-          "url": "https://finnhub.io/api/news?id=37b839737b6c1257db49cdfe05c3af273e74a1a652754d9a6e3d58ca8dc72697",
-          "source": "Yahoo",
-          "published_at": "2026-11-28T06:09:25Z",
-          "primary": false,
-          "symbol": "MS"
-        }
-      ],
-      "data_quality": "Measured 5/5 core fields",
-      "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-      "price_plan": {
-        "method_version": 1,
-        "signal": "NO RELIABLE PRICE RANGE",
-        "entry_ceiling": null,
-        "entry_floor": null,
-        "exit_review_low": null,
-        "exit_review_high": null,
-        "bear_case": null,
-        "scenario_upside_pct": null,
-        "reason": "Sector-specific valuation required for Financial Services; earnings multiple scenario withheld.",
-        "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-        "horizon": "Illustrative 12-month scenario, not a return forecast",
-        "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-        "currency": "USD",
-        "as_of": "2026-11-27T21:00:00Z",
+        "as_of": "2026-12-04T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -325,49 +333,41 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Chemicals",
-      "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.9×; TTM revenue growth 17.9% YoY",
+      "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 8.1×; TTM revenue growth 17.9% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$119.50",
-          "timestamp": "2026-11-27T21:00:00Z",
+          "value": "$120.31",
+          "timestamp": "2026-12-04T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-11-27T13:26:42Z",
+          "timestamp": "2026-12-05T21:55:55Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company",
-          "timestamp": "2026-11-24T21:10:17Z",
-          "url": "https://finnhub.io/api/news?id=e9be41b3bb74319eec08dfe65f1b4bd355740433932163d55ab6e7f82707edf9"
+          "value": "CF Industries (NYSE:CF): A Quality Stock With Strong Cash Flow and Attractive Valuation",
+          "timestamp": "2026-12-04T11:20:42Z",
+          "url": "https://finnhub.io/api/news?id=672d2defd89b3c6091d2374f7baaefc38b252e6b7f82fa4f31637a3e5264b2c9"
         }
       ],
-      "as_of": "2026-11-27T21:00:00Z",
-      "fundamentals_at": "2026-11-27T13:26:42Z",
-      "price": 119.5,
+      "as_of": "2026-12-04T21:00:00Z",
+      "fundamentals_at": "2026-12-05T21:55:55Z",
+      "price": 120.31,
       "currency": "USD",
-      "change_pct": 1.702,
+      "change_pct": 0.058,
       "news": [
         {
-          "headline": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company",
-          "url": "https://finnhub.io/api/news?id=e9be41b3bb74319eec08dfe65f1b4bd355740433932163d55ab6e7f82707edf9",
-          "source": "Fintel",
-          "published_at": "2026-11-24T21:10:17Z",
-          "primary": false,
-          "symbol": "CF"
-        },
-        {
-          "headline": "Mosaic Announces Agreement with CF Industries for the Sale of its Faustina Ammonia Plant",
-          "url": "https://finnhub.io/api/news?id=aad2aaa8efda284460e07b44c06e1199a93e063095d927f4b9ecf1678f2cba8f",
-          "source": "Yahoo",
-          "published_at": "2026-11-24T13:30:00Z",
+          "headline": "CF Industries (NYSE:CF): A Quality Stock With Strong Cash Flow and Attractive Valuation",
+          "url": "https://finnhub.io/api/news?id=672d2defd89b3c6091d2374f7baaefc38b252e6b7f82fa4f31637a3e5264b2c9",
+          "source": "ChartMill",
+          "published_at": "2026-12-04T11:20:42Z",
           "primary": false,
           "symbol": "CF"
         }
@@ -388,7 +388,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-11-27T21:00:00Z",
+        "as_of": "2026-12-04T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
