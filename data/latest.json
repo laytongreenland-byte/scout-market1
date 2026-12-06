@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:59:49Z",
+  "generated_at": "2026-12-06T04:07:10Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T02:59:49Z",
+      "checked_at": "2026-12-06T04:07:10Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T02:59:49Z",
+      "checked_at": "2026-12-06T04:07:10Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T02:59:49Z",
+      "checked_at": "2026-12-06T04:07:10Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T02:59:49Z",
+      "checked_at": "2026-12-06T04:07:10Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T02:59:49Z",
+      "checked_at": "2026-12-06T04:07:10Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T02:59:49Z",
+    "generated_at": "2026-12-06T04:07:10Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10551,6 +10551,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "GEN",
+        "name": "Gen Digital Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Technology",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 15.9×; TTM revenue growth 16.9% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$32.27",
+            "timestamp": "2026-12-04T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-06T04:07:10Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Cipher Digital Inc. (CIFR) Down 15.4% Since Last Earnings Report: Can It Rebound?",
+            "timestamp": "2026-12-02T15:30:08Z",
+            "url": "https://finnhub.io/api/news?id=d83b5607cb6a922b8a232c4fbf9dd2cca4a4eb6922d8b701b17a82fc776ab738"
+          }
+        ],
+        "as_of": "2026-12-04T21:00:00Z",
+        "fundamentals_at": "2026-12-06T04:07:10Z",
+        "price": 32.27,
+        "currency": "USD",
+        "change_pct": 3.033,
+        "news": [
+          {
+            "headline": "Cipher Digital Inc. (CIFR) Down 15.4% Since Last Earnings Report: Can It Rebound?",
+            "url": "https://finnhub.io/api/news?id=d83b5607cb6a922b8a232c4fbf9dd2cca4a4eb6922d8b701b17a82fc776ab738",
+            "source": "Yahoo",
+            "published_at": "2026-12-02T15:30:08Z",
+            "primary": false,
+            "symbol": "GEN"
+          },
+          {
+            "headline": "Are You Overpaying For Gen Digital Stock Versus Its Rivals?",
+            "url": "https://finnhub.io/api/news?id=13ef47c3bf51f317ee4525de1c905fe975aca3654b2c1b0c87b2f831e2160c15",
+            "source": "Yahoo",
+            "published_at": "2026-12-01T16:13:04Z",
+            "primary": false,
+            "symbol": "GEN"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 25.12,
+          "entry_floor": 22.61,
+          "exit_review_low": 41.67,
+          "exit_review_high": 50.46,
+          "bear_case": 22.38,
+          "scenario_upside_pct": 29.1,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-04T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 15.87,
+            "earnings_growth_assumed_pct": 7.6,
+            "scenario_exit_pe": 19.05,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-06T04:07:10Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GL",
         "name": "Globe Life Inc.",
         "status": "INVESTIGATE",
@@ -13744,85 +13831,6 @@
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "AON",
-        "name": "Aon PLC",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Insurance",
-        "why": "Net profit margin 22.2% (TTM); Return on equity 40.5% (TTM); Trailing P/E 18.5×; TTM revenue growth 3.8% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$333.37",
-            "timestamp": "2026-12-04T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-05T11:04:17Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Can Rising Healthcare Costs Fuel Aon's Health Solutions Growth?",
-            "timestamp": "2026-12-03T14:25:00Z",
-            "url": "https://finnhub.io/api/news?id=ee12c33dffb04e1d677f03c93474de543fffa29a800a542a3c2f6ea2270f20d7"
-          }
-        ],
-        "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-05T11:04:17Z",
-        "price": 333.37,
-        "currency": "USD",
-        "change_pct": -0.448,
-        "news": [
-          {
-            "headline": "Can Rising Healthcare Costs Fuel Aon's Health Solutions Growth?",
-            "url": "https://finnhub.io/api/news?id=ee12c33dffb04e1d677f03c93474de543fffa29a800a542a3c2f6ea2270f20d7",
-            "source": "Yahoo",
-            "published_at": "2026-12-03T14:25:00Z",
-            "primary": false,
-            "symbol": "AON"
-          },
-          {
-            "headline": "Medical Cost Growth in Canada Expected to Slow in 2027, Remains More Than Three Times Inflation, Aon Reports",
-            "url": "https://finnhub.io/api/news?id=7cbea948bcc3ed16849564703e3f03ed15826a54bf7d05e5558616344ed3bd03",
-            "source": "Yahoo",
-            "published_at": "2026-12-02T13:30:00Z",
-            "primary": false,
-            "symbol": "AON"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-04T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15349,7 +15357,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T02:59:49Z",
+      "generated_at": "2026-12-06T04:07:10Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
@@ -15359,8 +15367,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 14,
-        "waiting": 106,
+        "not_triggered": 15,
+        "waiting": 105,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17787,6 +17795,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|FOX|WAIT FOR ENTRY",
+          "symbol": "FOX",
+          "name": "Fox Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T03:59:33Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 56.14,
+          "buy_ceiling": 45.37,
+          "sell_review": 58.17,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 16.9×; TTM revenue growth 9.0% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-04",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|BKNG|WAIT FOR ENTRY",
           "symbol": "BKNG",
           "name": "Booking Holdings Inc.",
@@ -18095,7 +18125,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 134,
+      "published_records": 135,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
