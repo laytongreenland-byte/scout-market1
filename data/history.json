@@ -105805,7 +105805,13 @@
       "financials_retrieved_at": "2026-11-21T09:55:53Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-05",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-11-16|MAS|ABOVE BASE CASE",
