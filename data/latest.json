@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:07:10Z",
+  "generated_at": "2026-12-06T05:15:04Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T04:07:10Z",
+      "checked_at": "2026-12-06T05:15:04Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T04:07:10Z",
+      "checked_at": "2026-12-06T05:15:04Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T04:07:10Z",
+      "checked_at": "2026-12-06T05:15:04Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T04:07:10Z",
+      "checked_at": "2026-12-06T05:15:04Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T04:07:10Z",
+      "checked_at": "2026-12-06T05:15:04Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T04:07:10Z",
+    "generated_at": "2026-12-06T05:15:04Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9449,7 +9449,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 13.0×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 12.7×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9463,35 +9463,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T15:41:16Z",
+            "timestamp": "2026-12-06T05:15:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Wedbush Maintains Outperform on GoDaddy, Lowers Price Target to $135",
-            "timestamp": "2026-12-03T10:25:57Z",
-            "url": "https://finnhub.io/api/news?id=423572fd9d738ee8f6be811d2440e5bbb5dbb8e37b02906a281e5b1c3e05b962"
+            "value": "Morgan Stanley Maintains Equal-Weight on GoDaddy, Raises Price Target to $109",
+            "timestamp": "2026-12-03T13:16:29Z",
+            "url": "https://finnhub.io/api/news?id=d718a8cb19027e26755a3e9f4b6bdcd342251b2d77bac20dbc5820f2705f29fb"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T15:41:16Z",
+        "fundamentals_at": "2026-12-06T05:15:04Z",
         "price": 100.62,
         "currency": "USD",
         "change_pct": 2.517,
         "news": [
           {
-            "headline": "Wedbush Maintains Outperform on GoDaddy, Lowers Price Target to $135",
-            "url": "https://finnhub.io/api/news?id=423572fd9d738ee8f6be811d2440e5bbb5dbb8e37b02906a281e5b1c3e05b962",
+            "headline": "Morgan Stanley Maintains Equal-Weight on GoDaddy, Raises Price Target to $109",
+            "url": "https://finnhub.io/api/news?id=d718a8cb19027e26755a3e9f4b6bdcd342251b2d77bac20dbc5820f2705f29fb",
             "source": "Benzinga",
-            "published_at": "2026-12-03T10:25:57Z",
+            "published_at": "2026-12-03T13:16:29Z",
             "primary": false,
             "symbol": "GDDY"
           },
           {
-            "headline": "GoDaddy Expands AI Push, Brings Domain and Hosting Services to ChatGPT",
-            "url": "https://finnhub.io/api/news?id=783d71d3968ecfae7195e06f541ad96dd6c7d2b338422ef47e8fe2f3a2d973cb",
-            "source": "Yahoo",
-            "published_at": "2026-12-03T02:30:06Z",
+            "headline": "B. Riley Securities Maintains Buy on GoDaddy, Lowers Price Target to $165",
+            "url": "https://finnhub.io/api/news?id=32d72903178405ceff88cbc2b292f28a0374decb32f0003d47e6515b2f0ce433",
+            "source": "Benzinga",
+            "published_at": "2026-12-03T11:54:17Z",
             "primary": false,
             "symbol": "GDDY"
           }
@@ -9503,10 +9503,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 101.67,
           "entry_floor": 91.5,
-          "exit_review_low": 131.38,
-          "exit_review_high": 154.25,
-          "bear_case": 73.82,
-          "scenario_upside_pct": 30.6,
+          "exit_review_low": 134.83,
+          "exit_review_high": 158.3,
+          "bear_case": 75.76,
+          "scenario_upside_pct": 34.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9519,12 +9519,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.02,
+            "trailing_pe": 12.69,
             "earnings_growth_assumed_pct": 2.87,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-03T15:41:16Z"
+            "metrics_retrieved_at": "2026-12-06T05:15:04Z"
           }
         },
         "ranking_score": 82,
@@ -10643,7 +10643,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Insurance",
-        "why": "Net profit margin 18.9% (TTM); Return on equity 19.1% (TTM); Trailing P/E 9.7×; TTM revenue growth 5.6% YoY",
+        "why": "Net profit margin 18.9% (TTM); Return on equity 19.1% (TTM); Trailing P/E 9.8×; TTM revenue growth 5.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10657,16 +10657,31 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T15:41:16Z",
+            "timestamp": "2026-12-06T05:15:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "AM Best Affirms Credit Ratings of Globe Life Inc. and Its Subsidiaries",
+            "timestamp": "2026-12-04T19:42:00Z",
+            "url": "https://finnhub.io/api/news?id=0fe436a73c4b9f68d6c577c2e9e8f8c4e11aede721502f0e07977d2c73ae3177"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T15:41:16Z",
+        "fundamentals_at": "2026-12-06T05:15:04Z",
         "price": 154.41,
         "currency": "USD",
         "change_pct": 0.234,
-        "news": [],
+        "news": [
+          {
+            "headline": "AM Best Affirms Credit Ratings of Globe Life Inc. and Its Subsidiaries",
+            "url": "https://finnhub.io/api/news?id=0fe436a73c4b9f68d6c577c2e9e8f8c4e11aede721502f0e07977d2c73ae3177",
+            "source": "Yahoo",
+            "published_at": "2026-12-04T19:42:00Z",
+            "primary": false,
+            "symbol": "GL"
+          }
+        ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -12682,7 +12697,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T15:41:16Z",
+            "timestamp": "2026-12-06T05:15:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12693,7 +12708,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T15:41:16Z",
+        "fundamentals_at": "2026-12-06T05:15:04Z",
         "price": 134.47,
         "currency": "USD",
         "change_pct": 0.239,
@@ -12761,35 +12776,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T15:41:16Z",
+            "timestamp": "2026-12-06T05:15:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Hasbro (HAS) Could Be 69% Below Fair Value As Earnings Beat Lifts Gaming Case",
-            "timestamp": "2026-12-03T10:07:42Z",
-            "url": "https://finnhub.io/api/news?id=d0884eb8d5f6c4bf72648db849c9665c7ad6b800c30dad388096b1040d04f54f"
+            "value": "Hasbro (HAS) Stock Sees Modest Fair Value Lift As Analysts Raise Targets",
+            "timestamp": "2026-12-04T04:33:40Z",
+            "url": "https://finnhub.io/api/news?id=1ade128fbfc2ef0e725dda2e1cb99584e4e58b12e36ba1a11be0c087fd72a751"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T15:41:16Z",
+        "fundamentals_at": "2026-12-06T05:15:04Z",
         "price": 112.62,
         "currency": "USD",
         "change_pct": 0.679,
         "news": [
           {
-            "headline": "Hasbro (HAS) Could Be 69% Below Fair Value As Earnings Beat Lifts Gaming Case",
-            "url": "https://finnhub.io/api/news?id=d0884eb8d5f6c4bf72648db849c9665c7ad6b800c30dad388096b1040d04f54f",
+            "headline": "Hasbro (HAS) Stock Sees Modest Fair Value Lift As Analysts Raise Targets",
+            "url": "https://finnhub.io/api/news?id=1ade128fbfc2ef0e725dda2e1cb99584e4e58b12e36ba1a11be0c087fd72a751",
             "source": "Yahoo",
-            "published_at": "2026-12-03T10:07:42Z",
+            "published_at": "2026-12-04T04:33:40Z",
             "primary": false,
             "symbol": "HAS"
           },
           {
-            "headline": "Hasbro vs. Mattel: value and momentum compared heading into the holidays",
-            "url": "https://finnhub.io/api/news?id=85de4d0582ea9d85577ce8e645cef3ea25d977856c363314f78f19ea1c2b2994",
+            "headline": "Hasbro (HAS) Stock May Be Reasonable After Magic Growth Call",
+            "url": "https://finnhub.io/api/news?id=abd92c13504f3acfb64def9c21b71ec3a58222f644e6363b84c195ec6003017a",
             "source": "Yahoo",
-            "published_at": "2026-12-02T21:19:59Z",
+            "published_at": "2026-12-03T20:12:53Z",
             "primary": false,
             "symbol": "HAS"
           }
@@ -14014,7 +14029,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 13.0×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 18.6% (TTM); Return on equity 660.9% (TTM); Trailing P/E 12.7×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14028,35 +14043,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T15:41:16Z",
+            "timestamp": "2026-12-06T05:15:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Wedbush Maintains Outperform on GoDaddy, Lowers Price Target to $135",
-            "timestamp": "2026-12-03T10:25:57Z",
-            "url": "https://finnhub.io/api/news?id=423572fd9d738ee8f6be811d2440e5bbb5dbb8e37b02906a281e5b1c3e05b962"
+            "value": "Morgan Stanley Maintains Equal-Weight on GoDaddy, Raises Price Target to $109",
+            "timestamp": "2026-12-03T13:16:29Z",
+            "url": "https://finnhub.io/api/news?id=d718a8cb19027e26755a3e9f4b6bdcd342251b2d77bac20dbc5820f2705f29fb"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T15:41:16Z",
+        "fundamentals_at": "2026-12-06T05:15:04Z",
         "price": 100.62,
         "currency": "USD",
         "change_pct": 2.517,
         "news": [
           {
-            "headline": "Wedbush Maintains Outperform on GoDaddy, Lowers Price Target to $135",
-            "url": "https://finnhub.io/api/news?id=423572fd9d738ee8f6be811d2440e5bbb5dbb8e37b02906a281e5b1c3e05b962",
+            "headline": "Morgan Stanley Maintains Equal-Weight on GoDaddy, Raises Price Target to $109",
+            "url": "https://finnhub.io/api/news?id=d718a8cb19027e26755a3e9f4b6bdcd342251b2d77bac20dbc5820f2705f29fb",
             "source": "Benzinga",
-            "published_at": "2026-12-03T10:25:57Z",
+            "published_at": "2026-12-03T13:16:29Z",
             "primary": false,
             "symbol": "GDDY"
           },
           {
-            "headline": "GoDaddy Expands AI Push, Brings Domain and Hosting Services to ChatGPT",
-            "url": "https://finnhub.io/api/news?id=783d71d3968ecfae7195e06f541ad96dd6c7d2b338422ef47e8fe2f3a2d973cb",
-            "source": "Yahoo",
-            "published_at": "2026-12-03T02:30:06Z",
+            "headline": "B. Riley Securities Maintains Buy on GoDaddy, Lowers Price Target to $165",
+            "url": "https://finnhub.io/api/news?id=32d72903178405ceff88cbc2b292f28a0374decb32f0003d47e6515b2f0ce433",
+            "source": "Benzinga",
+            "published_at": "2026-12-03T11:54:17Z",
             "primary": false,
             "symbol": "GDDY"
           }
@@ -14068,10 +14083,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 101.67,
           "entry_floor": 91.5,
-          "exit_review_low": 131.38,
-          "exit_review_high": 154.25,
-          "bear_case": 73.82,
-          "scenario_upside_pct": 30.6,
+          "exit_review_low": 134.83,
+          "exit_review_high": 158.3,
+          "bear_case": 75.76,
+          "scenario_upside_pct": 34.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14084,12 +14099,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.02,
+            "trailing_pe": 12.69,
             "earnings_growth_assumed_pct": 2.87,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-03T15:41:16Z"
+            "metrics_retrieved_at": "2026-12-06T05:15:04Z"
           }
         },
         "ranking_score": 82,
@@ -15357,7 +15372,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T04:07:10Z",
+      "generated_at": "2026-12-06T05:15:04Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
@@ -15367,8 +15382,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 15,
-        "waiting": 105,
+        "not_triggered": 16,
+        "waiting": 104,
         "unverified": 0,
         "skipped": 1169,
         "benchmark_beaten": 0
@@ -17795,6 +17810,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|GEN|WAIT FOR ENTRY",
+          "symbol": "GEN",
+          "name": "Gen Digital Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T05:03:10Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 29.19,
+          "buy_ceiling": 24.71,
+          "sell_review": 41.32,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 14.5×; TTM revenue growth 16.9% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|FOX|WAIT FOR ENTRY",
           "symbol": "FOX",
           "name": "Fox Corporation",
@@ -18125,7 +18162,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 135,
+      "published_records": 136,
       "legacy_research_flags": 316,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
