@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:57:11Z",
+  "generated_at": "2026-12-06T13:09:50Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T11:57:11Z",
+      "checked_at": "2026-12-06T13:09:50Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T11:57:11Z",
+      "checked_at": "2026-12-06T13:09:50Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T11:57:11Z",
+      "checked_at": "2026-12-06T13:09:50Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T11:57:11Z",
+      "checked_at": "2026-12-06T13:09:50Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T11:57:11Z",
+      "checked_at": "2026-12-06T13:09:50Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T11:57:11Z",
+    "generated_at": "2026-12-06T13:09:50Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9866,35 +9866,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T06:12:12Z",
+            "timestamp": "2026-12-06T13:09:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Paychex (PAYX) Is Getting Attention Again, So What Is Behind It?",
-            "timestamp": "2026-12-04T05:20:03Z",
-            "url": "https://finnhub.io/api/news?id=21b19e535e8af6d084365362636718419e85602c8a53deaaa2d67447d78cf9b4"
+            "value": "A Small Business Stock Worth Buying: Paychex",
+            "timestamp": "2026-12-04T21:51:10Z",
+            "url": "https://finnhub.io/api/news?id=ced76a255958e3be9ce4f205b58d96f41c5c8bb14a7803573331c96bd165f5cb"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T06:12:12Z",
+        "fundamentals_at": "2026-12-06T13:09:50Z",
         "price": 116.29,
         "currency": "USD",
         "change_pct": 0.859,
         "news": [
           {
-            "headline": "Paychex (PAYX) Is Getting Attention Again, So What Is Behind It?",
-            "url": "https://finnhub.io/api/news?id=21b19e535e8af6d084365362636718419e85602c8a53deaaa2d67447d78cf9b4",
+            "headline": "A Small Business Stock Worth Buying: Paychex",
+            "url": "https://finnhub.io/api/news?id=ced76a255958e3be9ce4f205b58d96f41c5c8bb14a7803573331c96bd165f5cb",
             "source": "Yahoo",
-            "published_at": "2026-12-04T05:20:03Z",
+            "published_at": "2026-12-04T21:51:10Z",
             "primary": false,
             "symbol": "PAYX"
           },
           {
-            "headline": "How AI Plus Human Advisors Will Impact Paychex (PAYX) Stock",
-            "url": "https://finnhub.io/api/news?id=cbb1cf8b40a2f323760dd0f565cd891cdadd4c81b5a5e7cfb48297038725e667",
+            "headline": "Here's Why Investors Should Add Paychex Stock to Your Portfolio",
+            "url": "https://finnhub.io/api/news?id=057eda177a163584fc7dfe9da073ef204ed2bdf89b23ffd51009e5a7d2a528ec",
             "source": "Yahoo",
-            "published_at": "2026-12-04T04:32:31Z",
+            "published_at": "2026-12-04T15:44:00Z",
             "primary": false,
             "symbol": "PAYX"
           }
@@ -9904,12 +9904,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 76.08,
-          "entry_floor": 68.47,
-          "exit_review_low": 97.54,
-          "exit_review_high": 115.82,
-          "bear_case": 53.93,
-          "scenario_upside_pct": -16.1,
+          "entry_ceiling": 75.9,
+          "entry_floor": 68.31,
+          "exit_review_low": 97.31,
+          "exit_review_high": 115.55,
+          "bear_case": 53.81,
+          "scenario_upside_pct": -16.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9922,12 +9922,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.87,
+            "trailing_pe": 22.92,
             "earnings_growth_assumed_pct": 4.53,
             "scenario_exit_pe": 18.35,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T06:12:12Z"
+            "metrics_retrieved_at": "2026-12-06T13:09:50Z"
           }
         },
         "ranking_score": 80,
@@ -15364,7 +15364,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T11:57:11Z",
+      "generated_at": "2026-12-06T13:09:50Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
