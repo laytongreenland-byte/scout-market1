@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:52:33Z",
+  "generated_at": "2026-12-06T01:23:48Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-05T23:52:33Z",
+      "checked_at": "2026-12-06T01:23:48Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-05T23:52:33Z",
+      "checked_at": "2026-12-06T01:23:48Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-05T23:52:33Z",
+      "checked_at": "2026-12-06T01:23:48Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-05T23:52:33Z",
+      "checked_at": "2026-12-06T01:23:48Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-05T23:52:33Z",
+      "checked_at": "2026-12-06T01:23:48Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-05T23:52:33Z",
+    "generated_at": "2026-12-06T01:23:48Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9362,7 +9362,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.3×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.5×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9376,35 +9376,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T09:54:06Z",
+            "timestamp": "2026-12-06T01:23:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-            "timestamp": "2026-12-02T16:45:02Z",
-            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f"
+            "value": "Why Is Expedia (EXPE) Down 7.2% Since Last Earnings Report?",
+            "timestamp": "2026-12-04T15:30:33Z",
+            "url": "https://finnhub.io/api/news?id=e6d7cefc29d433a05a8b4bf1a85a8d27d0315eb85acaea9d65b13b2a5c4f04dd"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T09:54:06Z",
+        "fundamentals_at": "2026-12-06T01:23:48Z",
         "price": 258.23,
         "currency": "USD",
         "change_pct": 2.083,
         "news": [
           {
-            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
+            "headline": "Why Is Expedia (EXPE) Down 7.2% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=e6d7cefc29d433a05a8b4bf1a85a8d27d0315eb85acaea9d65b13b2a5c4f04dd",
             "source": "Yahoo",
-            "published_at": "2026-12-02T16:45:02Z",
+            "published_at": "2026-12-04T15:30:33Z",
             "primary": false,
             "symbol": "EXPE"
           },
           {
-            "headline": "EXPE or ABNB: Which Is the Better Value Stock Right Now?",
-            "url": "https://finnhub.io/api/news?id=82b708e18190f8374a11f6916b282d8d1a4ec356c8e3ea79c0e293213bac5b95",
+            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
             "source": "Yahoo",
-            "published_at": "2026-11-30T15:40:03Z",
+            "published_at": "2026-12-02T16:45:02Z",
             "primary": false,
             "symbol": "EXPE"
           }
@@ -9416,10 +9416,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 263.67,
           "entry_floor": 237.3,
-          "exit_review_low": 345.67,
-          "exit_review_high": 413.89,
-          "bear_case": 188.83,
-          "scenario_upside_pct": 33.9,
+          "exit_review_low": 340.31,
+          "exit_review_high": 407.48,
+          "bear_case": 185.9,
+          "scenario_upside_pct": 31.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9432,12 +9432,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.31,
+            "trailing_pe": 14.53,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-03T09:54:06Z"
+            "metrics_retrieved_at": "2026-12-06T01:23:48Z"
           }
         },
         "ranking_score": 82,
@@ -12502,7 +12502,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.4×; TTM revenue growth 29.1% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.1×; TTM revenue growth 29.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12516,7 +12516,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T09:54:06Z",
+            "timestamp": "2026-12-06T01:23:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12527,7 +12527,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T09:54:06Z",
+        "fundamentals_at": "2026-12-06T01:23:48Z",
         "price": 84.7,
         "currency": "USD",
         "change_pct": -1.615,
@@ -13919,7 +13919,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.3×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.5×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13933,35 +13933,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-03T09:54:06Z",
+            "timestamp": "2026-12-06T01:23:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-            "timestamp": "2026-12-02T16:45:02Z",
-            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f"
+            "value": "Why Is Expedia (EXPE) Down 7.2% Since Last Earnings Report?",
+            "timestamp": "2026-12-04T15:30:33Z",
+            "url": "https://finnhub.io/api/news?id=e6d7cefc29d433a05a8b4bf1a85a8d27d0315eb85acaea9d65b13b2a5c4f04dd"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-03T09:54:06Z",
+        "fundamentals_at": "2026-12-06T01:23:48Z",
         "price": 258.23,
         "currency": "USD",
         "change_pct": 2.083,
         "news": [
           {
-            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
+            "headline": "Why Is Expedia (EXPE) Down 7.2% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=e6d7cefc29d433a05a8b4bf1a85a8d27d0315eb85acaea9d65b13b2a5c4f04dd",
             "source": "Yahoo",
-            "published_at": "2026-12-02T16:45:02Z",
+            "published_at": "2026-12-04T15:30:33Z",
             "primary": false,
             "symbol": "EXPE"
           },
           {
-            "headline": "EXPE or ABNB: Which Is the Better Value Stock Right Now?",
-            "url": "https://finnhub.io/api/news?id=82b708e18190f8374a11f6916b282d8d1a4ec356c8e3ea79c0e293213bac5b95",
+            "headline": "Is Expedia (EXPE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+            "url": "https://finnhub.io/api/news?id=442d9ccc6438c06b64363fb69c2e1b3e1e83961b136561c0518090648b9f677f",
             "source": "Yahoo",
-            "published_at": "2026-11-30T15:40:03Z",
+            "published_at": "2026-12-02T16:45:02Z",
             "primary": false,
             "symbol": "EXPE"
           }
@@ -13973,10 +13973,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 263.67,
           "entry_floor": 237.3,
-          "exit_review_low": 345.67,
-          "exit_review_high": 413.89,
-          "bear_case": 188.83,
-          "scenario_upside_pct": 33.9,
+          "exit_review_low": 340.31,
+          "exit_review_high": 407.48,
+          "bear_case": 185.9,
+          "scenario_upside_pct": 31.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13989,12 +13989,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.31,
+            "trailing_pe": 14.53,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-03T09:54:06Z"
+            "metrics_retrieved_at": "2026-12-06T01:23:48Z"
           }
         },
         "ranking_score": 82,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-05T23:52:33Z",
+      "generated_at": "2026-12-06T01:23:48Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1289,
