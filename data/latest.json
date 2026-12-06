@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:58:51Z",
+  "generated_at": "2026-12-06T15:56:34Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T14:58:51Z",
+      "checked_at": "2026-12-06T15:56:34Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T14:58:51Z",
+      "checked_at": "2026-12-06T15:56:34Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T14:58:51Z",
+      "checked_at": "2026-12-06T15:56:34Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T14:58:51Z",
+      "checked_at": "2026-12-06T15:56:34Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T14:58:51Z",
+      "checked_at": "2026-12-06T15:56:34Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T14:58:51Z",
+    "generated_at": "2026-12-06T15:56:34Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8477,7 +8477,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 16.0×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.6×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8491,35 +8491,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T12:16:19Z",
+            "timestamp": "2026-12-06T15:56:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Zacks.com featured highlights include Powell Industries, Brinker International, Tapestry and Sterling Infrastructure",
-            "timestamp": "2026-12-02T07:34:00Z",
-            "url": "https://finnhub.io/api/news?id=4cc1a8afdb650a07b39a8de6bf45ef0338f060eb17ec65fd30647258b84c2ffc"
+            "value": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
+            "timestamp": "2026-12-06T08:00:00Z",
+            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T12:16:19Z",
+        "fundamentals_at": "2026-12-06T15:56:34Z",
         "price": 128.29,
         "currency": "USD",
         "change_pct": -2.766,
         "news": [
           {
-            "headline": "Zacks.com featured highlights include Powell Industries, Brinker International, Tapestry and Sterling Infrastructure",
-            "url": "https://finnhub.io/api/news?id=4cc1a8afdb650a07b39a8de6bf45ef0338f060eb17ec65fd30647258b84c2ffc",
+            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
+            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
             "source": "Yahoo",
-            "published_at": "2026-12-02T07:34:00Z",
+            "published_at": "2026-12-06T08:00:00Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Tapestry (NYSE:TPR): High Growth Momentum Meets a Breakout Setup",
-            "url": "https://finnhub.io/api/news?id=02aad7aba4be1637ae5c73a54a57a0e8217135e2939bb8e60774375e876c81e9",
-            "source": "ChartMill",
-            "published_at": "2026-12-01T11:51:00Z",
+            "headline": "$1000 Invested In Tapestry 5 Years Ago Would Be Worth This Much Today",
+            "url": "https://finnhub.io/api/news?id=1bf44c14de7428906e62ffd3172a9cb3703058f72b69eeeb7b7d17473866dddf",
+            "source": "Benzinga",
+            "published_at": "2026-12-03T10:30:32Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -8529,12 +8529,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 121.35,
-          "entry_floor": 109.21,
-          "exit_review_low": 155.58,
-          "exit_review_high": 186.7,
-          "bear_case": 84.7,
-          "scenario_upside_pct": 21.3,
+          "entry_ceiling": 124.23,
+          "entry_floor": 111.81,
+          "exit_review_low": 159.27,
+          "exit_review_high": 191.14,
+          "bear_case": 86.72,
+          "scenario_upside_pct": 24.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8547,12 +8547,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.0,
+            "trailing_pe": 15.63,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T12:16:19Z"
+            "metrics_retrieved_at": "2026-12-06T15:56:34Z"
           }
         },
         "ranking_score": 83,
@@ -9773,7 +9773,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 12.1×; TTM revenue growth 181.2% YoY",
+        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 12.0×; TTM revenue growth 181.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9787,35 +9787,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T11:10:41Z",
+            "timestamp": "2026-12-06T15:56:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "State Street Completes First Transactions Through FICC’s Collateral-in-Lieu Service",
-            "timestamp": "2026-12-01T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=06fe47ce03a94ee252c83932747f7971f4b8e4e6a5ad5c8ab9a88c2ae650975a"
+            "value": "Morgan Stanley Maintains Overweight on State Street, Raises Price Target to $203",
+            "timestamp": "2026-12-04T10:11:22Z",
+            "url": "https://finnhub.io/api/news?id=6abb0bdf999681d6a2ae45e5bf8e0e5690b8efe3da5167af9da632e5246467bf"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T11:10:41Z",
+        "fundamentals_at": "2026-12-06T15:56:34Z",
         "price": 163.19,
         "currency": "USD",
         "change_pct": -0.639,
         "news": [
           {
-            "headline": "State Street Completes First Transactions Through FICC’s Collateral-in-Lieu Service",
-            "url": "https://finnhub.io/api/news?id=06fe47ce03a94ee252c83932747f7971f4b8e4e6a5ad5c8ab9a88c2ae650975a",
-            "source": "Yahoo",
-            "published_at": "2026-12-01T14:00:00Z",
+            "headline": "Morgan Stanley Maintains Overweight on State Street, Raises Price Target to $203",
+            "url": "https://finnhub.io/api/news?id=6abb0bdf999681d6a2ae45e5bf8e0e5690b8efe3da5167af9da632e5246467bf",
+            "source": "Benzinga",
+            "published_at": "2026-12-04T10:11:22Z",
             "primary": false,
             "symbol": "STT"
           },
           {
-            "headline": "State Street to Speak at the Goldman Sachs Financial Services Conference",
-            "url": "https://finnhub.io/api/news?id=df4be99defa08eda87ef9ef05bb8147b0e2dae4e2b3c15451461ee8adc83bdcf",
+            "headline": "State Street Completes First Transactions Through FICC’s Collateral-in-Lieu Service",
+            "url": "https://finnhub.io/api/news?id=06fe47ce03a94ee252c83932747f7971f4b8e4e6a5ad5c8ab9a88c2ae650975a",
             "source": "Yahoo",
-            "published_at": "2026-11-30T21:30:00Z",
+            "published_at": "2026-12-01T14:00:00Z",
             "primary": false,
             "symbol": "STT"
           }
@@ -11015,7 +11015,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.2×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.9×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11029,35 +11029,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T11:10:41Z",
+            "timestamp": "2026-12-06T15:56:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Steel Dynamics (STLD) Still Cheap After A 297% Five Year Run?",
-            "timestamp": "2026-12-04T06:14:28Z",
-            "url": "https://finnhub.io/api/news?id=7ccc19b7559f936ac9e48c0fb3a6416d4c3deb994de414bb5bc282e9832404c2"
+            "value": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
+            "timestamp": "2026-12-04T13:13:39Z",
+            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T11:10:41Z",
+        "fundamentals_at": "2026-12-06T15:56:34Z",
         "price": 232.91,
         "currency": "USD",
         "change_pct": 3.479,
         "news": [
           {
-            "headline": "Is Steel Dynamics (STLD) Still Cheap After A 297% Five Year Run?",
-            "url": "https://finnhub.io/api/news?id=7ccc19b7559f936ac9e48c0fb3a6416d4c3deb994de414bb5bc282e9832404c2",
+            "headline": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
+            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334",
             "source": "Yahoo",
-            "published_at": "2026-12-04T06:14:28Z",
+            "published_at": "2026-12-04T13:13:39Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "Steel Dynamics (STLD) Falls More Steeply Than Broader Market: What Investors Need to Know",
-            "url": "https://finnhub.io/api/news?id=5fd838d7417eb99672eeb244c22ad3547cec886728b31ddf46290c04c1e570f3",
+            "headline": "Is Data Center Construction Altering The Investment Case For Steel Dynamics (STLD)?",
+            "url": "https://finnhub.io/api/news?id=c1f708c65340480ff6e169cc6e78edbec6cf0ad34248fa7d288b146f0f390e40",
             "source": "Yahoo",
-            "published_at": "2026-12-02T22:15:02Z",
+            "published_at": "2026-12-04T12:12:46Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -11069,10 +11069,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 332.96,
-          "exit_review_high": 406.62,
-          "bear_case": 176.56,
-          "scenario_upside_pct": 43.0,
+          "exit_review_low": 319.0,
+          "exit_review_high": 389.56,
+          "bear_case": 169.16,
+          "scenario_upside_pct": 37.0,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11085,12 +11085,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.19,
+            "trailing_pe": 16.9,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T11:10:41Z"
+            "metrics_retrieved_at": "2026-12-06T15:56:34Z"
           }
         },
         "ranking_score": 79,
@@ -11102,7 +11102,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.1% (TTM); Return on equity 20.0% (TTM); Trailing P/E 6.3×; TTM revenue growth 20.5% YoY",
+        "why": "Net profit margin 14.1% (TTM); Return on equity 20.0% (TTM); Trailing P/E 6.2×; TTM revenue growth 20.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11116,7 +11116,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T11:10:41Z",
+            "timestamp": "2026-12-06T15:56:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11127,7 +11127,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T11:10:41Z",
+        "fundamentals_at": "2026-12-06T15:56:34Z",
         "price": 66.01,
         "currency": "USD",
         "change_pct": -0.811,
@@ -11181,7 +11181,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 10.0×; TTM revenue growth 6.9% YoY",
+        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 10.2×; TTM revenue growth 6.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11195,35 +11195,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T12:16:19Z",
+            "timestamp": "2026-12-06T15:56:34Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "What T. Rowe Price Shares Fund Close Means For Shareholders",
-            "timestamp": "2026-12-04T10:16:21Z",
-            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8"
+            "value": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts",
+            "timestamp": "2026-12-06T12:05:29Z",
+            "url": "https://finnhub.io/api/news?id=cfa8f606f7bdae740e29f9c9442e15f089c577f52ff26c2dddb9fd3514beec4f"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T12:16:19Z",
+        "fundamentals_at": "2026-12-06T15:56:34Z",
         "price": 104.38,
         "currency": "USD",
         "change_pct": -0.153,
         "news": [
           {
-            "headline": "What T. Rowe Price Shares Fund Close Means For Shareholders",
-            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8",
+            "headline": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=cfa8f606f7bdae740e29f9c9442e15f089c577f52ff26c2dddb9fd3514beec4f",
             "source": "Yahoo",
-            "published_at": "2026-12-04T10:16:21Z",
+            "published_at": "2026-12-06T12:05:29Z",
             "primary": false,
             "symbol": "TROW"
           },
           {
-            "headline": "T. Rowe Price Group (TROW) On Its New Private Fund And A Fair Value Debate",
-            "url": "https://finnhub.io/api/news?id=0c73188295178e71e81a15e9b545d1e8dbc8bd33d19c7efc40029b1b6b93a419",
+            "headline": "What T. Rowe Price Shares Fund Close Means For Shareholders",
+            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8",
             "source": "Yahoo",
-            "published_at": "2026-12-04T09:13:07Z",
+            "published_at": "2026-12-04T10:16:21Z",
             "primary": false,
             "symbol": "TROW"
           }
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T14:58:51Z",
+      "generated_at": "2026-12-06T15:56:34Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
