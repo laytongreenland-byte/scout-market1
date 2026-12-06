@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:02:29Z",
+  "generated_at": "2026-12-06T20:02:24Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T19:02:29Z",
+      "checked_at": "2026-12-06T20:02:24Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T19:02:29Z",
+      "checked_at": "2026-12-06T20:02:24Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T19:02:29Z",
+      "checked_at": "2026-12-06T20:02:24Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T19:02:29Z",
+      "checked_at": "2026-12-06T20:02:24Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T19:02:29Z",
+      "checked_at": "2026-12-06T20:02:24Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T19:02:29Z",
+    "generated_at": "2026-12-06T20:02:24Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7331,7 +7331,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Retail",
-        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 21.1×; TTM revenue growth 15.3% YoY",
+        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 20.4×; TTM revenue growth 15.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7345,35 +7345,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T18:12:38Z",
+            "timestamp": "2026-12-06T20:02:24Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "timestamp": "2026-12-04T17:45:26Z",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a"
+            "value": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "timestamp": "2026-12-06T15:21:21Z",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T18:12:38Z",
+        "fundamentals_at": "2026-12-06T20:02:24Z",
         "price": 254.52,
         "currency": "USD",
         "change_pct": -1.646,
         "news": [
           {
-            "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+            "headline": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:26Z",
+            "published_at": "2026-12-06T15:21:21Z",
             "primary": false,
             "symbol": "AMZN"
           },
           {
-            "headline": "Amazon cuts hundreds more jobs, hits popular reading platform",
-            "url": "https://finnhub.io/api/news?id=eb657d4653d6262891322072cbf90af34b35631b0a469033d330f30108eff070",
+            "headline": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
+            "url": "https://finnhub.io/api/news?id=d60a713ec0821c8e830a228c04dd6ffb978c35bf5a851bd0efc66aced1b147a5",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:17:00Z",
+            "published_at": "2026-12-06T15:09:28Z",
             "primary": false,
             "symbol": "AMZN"
           }
@@ -7383,12 +7383,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 188.28,
-          "entry_floor": 169.45,
-          "exit_review_low": 241.38,
-          "exit_review_high": 291.05,
-          "bear_case": 130.5,
-          "scenario_upside_pct": -5.2,
+          "entry_ceiling": 194.16,
+          "entry_floor": 174.74,
+          "exit_review_low": 248.92,
+          "exit_review_high": 300.14,
+          "bear_case": 134.58,
+          "scenario_upside_pct": -2.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7401,12 +7401,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.06,
+            "trailing_pe": 20.42,
             "earnings_growth_assumed_pct": 6.91,
             "scenario_exit_pe": 18.68,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T18:12:38Z"
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
           }
         },
         "ranking_score": 86,
@@ -8145,7 +8145,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 22.0×; TTM revenue growth 27.5% YoY",
+        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 21.3×; TTM revenue growth 27.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8159,35 +8159,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T18:12:38Z",
+            "timestamp": "2026-12-06T20:02:24Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
-            "timestamp": "2026-12-04T17:10:53Z",
-            "url": "https://finnhub.io/api/news?id=8ee9e4972894bc150d704aaf0e78502515260077d206c9f8f3842dac347fcb45"
+            "value": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+            "timestamp": "2026-12-06T17:33:59Z",
+            "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T18:12:38Z",
+        "fundamentals_at": "2026-12-06T20:02:24Z",
         "price": 625.7,
         "currency": "USD",
         "change_pct": -0.288,
         "news": [
           {
-            "headline": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
-            "url": "https://finnhub.io/api/news?id=8ee9e4972894bc150d704aaf0e78502515260077d206c9f8f3842dac347fcb45",
+            "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+            "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:10:53Z",
+            "published_at": "2026-12-06T17:33:59Z",
             "primary": false,
             "symbol": "META"
           },
           {
-            "headline": "Videowise Partners with Meta to Help Brands Run Live Shopping Streams as Ads",
-            "url": "https://finnhub.io/api/news?id=c8231bb814af7cfa3e5bcee3d7fa9a4538cf9198c9141fa4632347b0489a98ad",
+            "headline": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
+            "url": "https://finnhub.io/api/news?id=ed092a369d99c4717d9ff5d7859e81aefb3d84ddccf447a981b7a0780f0b3682",
             "source": "Yahoo",
-            "published_at": "2026-12-04T16:06:00Z",
+            "published_at": "2026-12-06T17:20:46Z",
             "primary": false,
             "symbol": "META"
           }
@@ -8197,12 +8197,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 523.61,
-          "entry_floor": 471.25,
-          "exit_review_low": 671.29,
-          "exit_review_high": 819.79,
-          "bear_case": 355.97,
-          "scenario_upside_pct": 7.3,
+          "entry_ceiling": 540.85,
+          "entry_floor": 486.76,
+          "exit_review_low": 693.39,
+          "exit_review_high": 846.78,
+          "bear_case": 367.69,
+          "scenario_upside_pct": 10.8,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8215,12 +8215,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.96,
+            "trailing_pe": 21.26,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.61,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T18:12:38Z"
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
           }
         },
         "ranking_score": 83,
@@ -9844,6 +9844,93 @@
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 82,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "status": "INVESTIGATE",
+        "score": 80,
+        "industry": "Technology",
+        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 23.4×; TTM revenue growth 17.9% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$450.00",
+            "timestamp": "2026-12-04T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-06T20:02:24Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+            "timestamp": "2026-12-06T17:33:59Z",
+            "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96"
+          }
+        ],
+        "as_of": "2026-12-04T21:00:00Z",
+        "fundamentals_at": "2026-12-06T20:02:24Z",
+        "price": 450.0,
+        "currency": "USD",
+        "change_pct": -3.663,
+        "news": [
+          {
+            "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+            "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T17:33:59Z",
+            "primary": false,
+            "symbol": "MSFT"
+          },
+          {
+            "headline": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+            "url": "https://finnhub.io/api/news?id=d0b8a784687e95bb79dd6f6ad146b2a08a9a4495dffc359dffbd69445eece772",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T16:36:52Z",
+            "primary": false,
+            "symbol": "MSFT"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 312.44,
+          "entry_floor": 281.19,
+          "exit_review_low": 400.56,
+          "exit_review_high": 486.42,
+          "bear_case": 214.26,
+          "scenario_upside_pct": -11.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-04T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.43,
+            "earnings_growth_assumed_pct": 8.06,
+            "scenario_exit_pe": 19.3,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
+          }
+        },
+        "ranking_score": 80,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -13403,7 +13490,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.2×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.9×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13417,35 +13504,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T18:12:38Z",
+            "timestamp": "2026-12-06T20:02:24Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "timestamp": "2026-12-04T17:45:26Z",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a"
+            "value": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "timestamp": "2026-12-06T15:21:21Z",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T18:12:38Z",
+        "fundamentals_at": "2026-12-06T20:02:24Z",
         "price": 285.39,
         "currency": "USD",
         "change_pct": -2.167,
         "news": [
           {
-            "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+            "headline": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:26Z",
+            "published_at": "2026-12-06T15:21:21Z",
             "primary": false,
             "symbol": "GOOGL"
           },
           {
-            "headline": "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?",
-            "url": "https://finnhub.io/api/news?id=120549002d33eb3c06dd1b99e9e6e3f8bb884d38a27a74021464f545dfa4d7ea",
+            "headline": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
+            "url": "https://finnhub.io/api/news?id=99a4aa848b672074536a3d01283a5f80d28fbb28f0b839769c2b1e62fb19d22d",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:05:02Z",
+            "published_at": "2026-12-06T10:52:02Z",
             "primary": false,
             "symbol": "GOOGL"
           }
@@ -13455,12 +13542,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 324.19,
-          "entry_floor": 291.77,
-          "exit_review_low": 415.63,
-          "exit_review_high": 507.57,
-          "bear_case": 220.4,
-          "scenario_upside_pct": 45.6,
+          "entry_ceiling": 331.37,
+          "entry_floor": 298.23,
+          "exit_review_low": 424.83,
+          "exit_review_high": 518.81,
+          "bear_case": 225.28,
+          "scenario_upside_pct": 48.9,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13473,12 +13560,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.22,
+            "trailing_pe": 14.89,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T18:12:38Z"
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
           }
         },
         "ranking_score": 76,
@@ -13733,93 +13820,6 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "ROST",
-        "name": "Ross Stores Inc",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Retail",
-        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 24.8×; TTM revenue growth 14.0% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$205.03",
-            "timestamp": "2026-12-04T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-05T04:15:27Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Ross Stores (NASDAQ:ROST) Fits the Quality Investing Lens",
-            "timestamp": "2026-11-28T13:50:39Z",
-            "url": "https://finnhub.io/api/news?id=a081f4cee9ea0db24b5c4171b609b15a91a403750ee2ad8e1b58a111f422dc6b"
-          }
-        ],
-        "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-05T04:15:27Z",
-        "price": 205.03,
-        "currency": "USD",
-        "change_pct": -0.861,
-        "news": [
-          {
-            "headline": "Ross Stores (NASDAQ:ROST) Fits the Quality Investing Lens",
-            "url": "https://finnhub.io/api/news?id=a081f4cee9ea0db24b5c4171b609b15a91a403750ee2ad8e1b58a111f422dc6b",
-            "source": "ChartMill",
-            "published_at": "2026-11-28T13:50:39Z",
-            "primary": false,
-            "symbol": "ROST"
-          },
-          {
-            "headline": "Ross Stores is copying TJX's playbook, says Guggenheim's Simeon Siegel",
-            "url": "https://finnhub.io/api/news?id=9a715cf1c09314129be2b902b678f3ebaa113e668ac14d2cde5f36156cd4a42d",
-            "source": "CNBC",
-            "published_at": "2026-11-27T14:42:12Z",
-            "primary": false,
-            "symbol": "ROST"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 125.95,
-          "entry_floor": 113.36,
-          "exit_review_low": 161.48,
-          "exit_review_high": 193.97,
-          "bear_case": 87.8,
-          "scenario_upside_pct": -21.2,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-04T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 24.78,
-            "earnings_growth_assumed_pct": 6.31,
-            "scenario_exit_pe": 18.36,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-05T04:15:27Z"
-          }
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
@@ -14177,6 +14177,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "status": "WATCH",
+        "score": 72,
+        "industry": "Semiconductors",
+        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 14.8×; TTM revenue growth 93.3% YoY",
+        "risks": [
+          "Large one-session price move (-7.8%)"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$138.81",
+            "timestamp": "2026-12-04T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-06T20:02:24Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
+            "timestamp": "2026-12-06T18:21:23Z",
+            "url": "https://finnhub.io/api/news?id=6a10f15cd1fb622bd4e76bc051ba7fcbf5e92e566a1f77caabfc55b14ab5f14d"
+          }
+        ],
+        "as_of": "2026-12-04T21:00:00Z",
+        "fundamentals_at": "2026-12-06T20:02:24Z",
+        "price": 138.81,
+        "currency": "USD",
+        "change_pct": -7.81,
+        "news": [
+          {
+            "headline": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
+            "url": "https://finnhub.io/api/news?id=6a10f15cd1fb622bd4e76bc051ba7fcbf5e92e566a1f77caabfc55b14ab5f14d",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T18:21:23Z",
+            "primary": false,
+            "symbol": "NVDA"
+          },
+          {
+            "headline": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
+            "url": "https://finnhub.io/api/news?id=2996834e10d032db48319828e79688e9a8d8b0349793c9a8739ead1f22df3a01",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T18:11:02Z",
+            "primary": false,
+            "symbol": "NVDA"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 177.2,
+          "entry_floor": 159.48,
+          "exit_review_low": 227.18,
+          "exit_review_high": 277.43,
+          "bear_case": 120.47,
+          "scenario_upside_pct": 63.7,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-04T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.79,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
+          }
+        },
+        "ranking_score": 72,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "DECK",
         "name": "Deckers Outdoor Corporation",
         "status": "WATCH",
@@ -14438,56 +14525,56 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "status": "WATCH",
-        "score": 69,
-        "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 16.2×; TTM revenue growth 93.3% YoY",
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 76,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.9×; TTM revenue growth 22.2% YoY",
         "risks": [
-          "Large one-session price move (-7.8%)"
+          "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
             "label": "Quote (USD)",
-            "value": "$138.81",
+            "value": "$285.39",
             "timestamp": "2026-12-04T21:00:00Z",
             "url": "https://finnhub.io/docs/api/quote"
           },
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T18:12:38Z",
+            "timestamp": "2026-12-06T20:02:24Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Congress Just Put Nvidia in the Crosshairs, Yet Billionaire Lee Ainslie Loaded Up and I’m Following",
-            "timestamp": "2026-12-04T17:45:34Z",
-            "url": "https://finnhub.io/api/news?id=c3153535e678d932aa5cb08147bf9ed7145dd977494d7689217711147421dcce"
+            "value": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "timestamp": "2026-12-06T15:21:21Z",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T18:12:38Z",
-        "price": 138.81,
+        "fundamentals_at": "2026-12-06T20:02:24Z",
+        "price": 285.39,
         "currency": "USD",
-        "change_pct": -7.81,
+        "change_pct": -2.167,
         "news": [
           {
-            "headline": "Congress Just Put Nvidia in the Crosshairs, Yet Billionaire Lee Ainslie Loaded Up and I’m Following",
-            "url": "https://finnhub.io/api/news?id=c3153535e678d932aa5cb08147bf9ed7145dd977494d7689217711147421dcce",
+            "headline": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+            "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:34Z",
+            "published_at": "2026-12-06T15:21:21Z",
             "primary": false,
-            "symbol": "NVDA"
+            "symbol": "GOOGL"
           },
           {
-            "headline": "Why Nvidia Stock Just Dropped Again",
-            "url": "https://finnhub.io/api/news?id=b9f10a71c09a7a1547e4dd5b48b0beb8f2233d6b02ee376bc8547d2ca80f393a",
+            "headline": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
+            "url": "https://finnhub.io/api/news?id=99a4aa848b672074536a3d01283a5f80d28fbb28f0b839769c2b1e62fb19d22d",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:02Z",
+            "published_at": "2026-12-06T10:52:02Z",
             "primary": false,
-            "symbol": "NVDA"
+            "symbol": "GOOGL"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
@@ -14495,12 +14582,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 162.12,
-          "entry_floor": 145.91,
-          "exit_review_low": 207.85,
-          "exit_review_high": 253.82,
-          "bear_case": 110.22,
-          "scenario_upside_pct": 49.7,
+          "entry_ceiling": 331.37,
+          "entry_floor": 298.23,
+          "exit_review_low": 424.83,
+          "exit_review_high": 518.81,
+          "bear_case": 225.28,
+          "scenario_upside_pct": 48.9,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14513,15 +14600,15 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.16,
+            "trailing_pe": 14.89,
             "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
+            "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T18:12:38Z"
+            "metrics_retrieved_at": "2026-12-06T20:02:24Z"
           }
         },
-        "ranking_score": 69,
+        "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -14606,93 +14693,6 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-05T17:55:35Z"
-          }
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.2×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$285.39",
-            "timestamp": "2026-12-04T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T18:12:38Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "timestamp": "2026-12-04T17:45:26Z",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a"
-          }
-        ],
-        "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T18:12:38Z",
-        "price": 285.39,
-        "currency": "USD",
-        "change_pct": -2.167,
-        "news": [
-          {
-            "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-            "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:26Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          },
-          {
-            "headline": "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?",
-            "url": "https://finnhub.io/api/news?id=120549002d33eb3c06dd1b99e9e6e3f8bb884d38a27a74021464f545dfa4d7ea",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T17:05:02Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 324.19,
-          "entry_floor": 291.77,
-          "exit_review_low": 415.63,
-          "exit_review_high": 507.57,
-          "bear_case": 220.4,
-          "scenario_upside_pct": 45.6,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-04T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 15.22,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T18:12:38Z"
           }
         },
         "ranking_score": 76,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T19:02:29Z",
+      "generated_at": "2026-12-06T20:02:24Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
@@ -18340,7 +18340,7 @@
         }
       ],
       "published_records": 146,
-      "legacy_research_flags": 405,
+      "legacy_research_flags": 406,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -18350,14 +18350,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-12-07",
-        "symbol": "HCA",
-        "flagged_at": "2026-12-06T11:00:22Z",
-        "reference_price": 470.63,
-        "score": 78,
-        "price_at": "2026-12-04T21:00:00Z"
-      },
       {
         "week": "2026-12-07",
         "symbol": "VST",
@@ -18748,6 +18740,14 @@
         "flagged_at": "2026-12-06T11:00:22Z",
         "reference_price": 332.15,
         "score": 76,
+        "price_at": "2026-12-04T21:00:00Z"
+      },
+      {
+        "week": "2026-12-07",
+        "symbol": "MSFT",
+        "flagged_at": "2026-12-06T20:02:24Z",
+        "reference_price": 450.0,
+        "score": 80,
         "price_at": "2026-12-04T21:00:00Z"
       }
     ],
