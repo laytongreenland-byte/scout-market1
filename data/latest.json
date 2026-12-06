@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:00:22Z",
+  "generated_at": "2026-12-06T11:57:11Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T11:00:22Z",
+      "checked_at": "2026-12-06T11:57:11Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T11:00:22Z",
+      "checked_at": "2026-12-06T11:57:11Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T11:00:22Z",
+      "checked_at": "2026-12-06T11:57:11Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T11:00:22Z",
+      "checked_at": "2026-12-06T11:57:11Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T11:00:22Z",
+      "checked_at": "2026-12-06T11:57:11Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T11:00:22Z",
+    "generated_at": "2026-12-06T11:57:11Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10872,7 +10872,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Semiconductors",
-        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 20.6×; TTM revenue growth 14.6% YoY",
+        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 21.0×; TTM revenue growth 14.6% YoY",
         "risks": [
           "Large one-session price move (-6.4%)"
         ],
@@ -10886,35 +10886,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T04:28:07Z",
+            "timestamp": "2026-12-06T11:57:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
-            "timestamp": "2026-12-03T21:12:27Z",
-            "url": "https://finnhub.io/api/news?id=1861d4eae4acd17a7ddce26d023f9ffdab814585b03d36f67e82c59f93ccb729"
+            "value": "NXP Semiconductors (NASDAQ:NXPI): Affordable Growth With Room for Error",
+            "timestamp": "2026-12-04T13:01:23Z",
+            "url": "https://finnhub.io/api/news?id=501d1867c0bb577e7b82747b6da1b2006fcd0ad03455122fd9253c6502f262c3"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T04:28:07Z",
+        "fundamentals_at": "2026-12-06T11:57:11Z",
         "price": 268.6,
         "currency": "USD",
         "change_pct": -6.352,
         "news": [
           {
-            "headline": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
-            "url": "https://finnhub.io/api/news?id=1861d4eae4acd17a7ddce26d023f9ffdab814585b03d36f67e82c59f93ccb729",
-            "source": "Yahoo",
-            "published_at": "2026-12-03T21:12:27Z",
+            "headline": "NXP Semiconductors (NASDAQ:NXPI): Affordable Growth With Room for Error",
+            "url": "https://finnhub.io/api/news?id=501d1867c0bb577e7b82747b6da1b2006fcd0ad03455122fd9253c6502f262c3",
+            "source": "ChartMill",
+            "published_at": "2026-12-04T13:01:23Z",
             "primary": false,
             "symbol": "NXPI"
           },
           {
-            "headline": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy?",
-            "url": "https://finnhub.io/api/news?id=8d136e322985f5a50638e551283dbba5a3324fb7d4553e563799453f8fbbe79a",
+            "headline": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=2cdee87796cd07a84fd5ecbe5196d962115e2fbd4fb5fdc0b5f250526c0cfe39",
             "source": "Yahoo",
-            "published_at": "2026-12-03T11:45:12Z",
+            "published_at": "2026-12-04T12:03:55Z",
             "primary": false,
             "symbol": "NXPI"
           }
@@ -10924,12 +10924,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 200.6,
-          "entry_floor": 180.54,
-          "exit_review_low": 257.18,
-          "exit_review_high": 309.4,
-          "bear_case": 139.51,
-          "scenario_upside_pct": -4.3,
+          "entry_ceiling": 196.8,
+          "entry_floor": 177.12,
+          "exit_review_low": 252.31,
+          "exit_review_high": 303.53,
+          "bear_case": 136.87,
+          "scenario_upside_pct": -6.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10942,12 +10942,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.58,
+            "trailing_pe": 20.97,
             "earnings_growth_assumed_pct": 6.55,
             "scenario_exit_pe": 18.49,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T04:28:07Z"
+            "metrics_retrieved_at": "2026-12-06T11:57:11Z"
           }
         },
         "ranking_score": 79,
@@ -15364,7 +15364,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T11:00:22Z",
+      "generated_at": "2026-12-06T11:57:11Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
@@ -15374,8 +15374,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 18,
-        "waiting": 130,
+        "not_triggered": 20,
+        "waiting": 128,
         "unverified": 0,
         "skipped": 1532,
         "benchmark_beaten": 0
@@ -17782,6 +17782,50 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|NUE|WAIT FOR ENTRY",
+          "symbol": "NUE",
+          "name": "Nucor Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T11:53:30Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 239.62,
+          "buy_ceiling": 216.85,
+          "sell_review": 350.09,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 15.1×; TTM revenue growth 21.8% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|NXPI|WAIT FOR ENTRY",
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors NV",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T11:53:30Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 235.15,
+          "buy_ceiling": 183.82,
+          "sell_review": 235.66,
+          "risk": "Large one-session price move (-6.6%)",
+          "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.7×; TTM revenue growth 14.6% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|MLM|WAIT FOR ENTRY",
           "symbol": "MLM",
           "name": "Martin Marietta Materials, Inc.",
@@ -18178,7 +18222,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 138,
+      "published_records": 140,
       "legacy_research_flags": 405,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
