@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:13:05Z",
+  "generated_at": "2026-12-06T14:58:51Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T14:13:05Z",
+      "checked_at": "2026-12-06T14:58:51Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T14:13:05Z",
+      "checked_at": "2026-12-06T14:58:51Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T14:13:05Z",
+      "checked_at": "2026-12-06T14:58:51Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T14:13:05Z",
+      "checked_at": "2026-12-06T14:58:51Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T14:13:05Z",
+      "checked_at": "2026-12-06T14:58:51Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T14:13:05Z",
+    "generated_at": "2026-12-06T14:58:51Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T14:13:05Z",
+      "generated_at": "2026-12-06T14:58:51Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
@@ -15359,8 +15359,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 21,
-        "waiting": 127,
+        "not_triggered": 23,
+        "waiting": 125,
         "unverified": 0,
         "skipped": 1532,
         "benchmark_beaten": 0
@@ -17767,6 +17767,50 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|RCL|WAIT FOR ENTRY",
+          "symbol": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T14:58:01Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 296.48,
+          "buy_ceiling": 240.21,
+          "sell_review": 307.96,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 17.4×; TTM revenue growth 9.7% YoY",
+          "score": 76,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|STX|WAIT FOR ENTRY",
+          "symbol": "STX",
+          "name": "Seagate Technology Holdings PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T14:58:01Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 457.01,
+          "buy_ceiling": 361.44,
+          "sell_review": 463.38,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 31.9% (TTM); Return on equity 245.1% (TTM); Trailing P/E 23.9×; TTM revenue growth 44.4% YoY",
+          "score": 66,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|PPG|WAIT FOR ENTRY",
           "symbol": "PPG",
           "name": "PPG Industries, Inc.",
@@ -18229,7 +18273,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 141,
+      "published_records": 143,
       "legacy_research_flags": 405,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
