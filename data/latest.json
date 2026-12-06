@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:56:34Z",
+  "generated_at": "2026-12-06T16:57:47Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T15:56:34Z",
+      "checked_at": "2026-12-06T16:57:47Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T15:56:34Z",
+      "checked_at": "2026-12-06T16:57:47Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T15:56:34Z",
+      "checked_at": "2026-12-06T16:57:47Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T15:56:34Z",
+      "checked_at": "2026-12-06T16:57:47Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T15:56:34Z",
+      "checked_at": "2026-12-06T16:57:47Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T15:56:34Z",
+    "generated_at": "2026-12-06T16:57:47Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8058,7 +8058,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.8×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 19.1×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8072,7 +8072,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T12:16:19Z",
+            "timestamp": "2026-12-06T16:57:47Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -8083,7 +8083,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T12:16:19Z",
+        "fundamentals_at": "2026-12-06T16:57:47Z",
         "price": 216.61,
         "currency": "USD",
         "change_pct": 0.092,
@@ -8110,12 +8110,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 179.35,
-          "entry_floor": 161.42,
-          "exit_review_low": 229.94,
-          "exit_review_high": 277.13,
-          "bear_case": 124.4,
-          "scenario_upside_pct": 6.2,
+          "entry_ceiling": 176.35,
+          "entry_floor": 158.71,
+          "exit_review_low": 226.09,
+          "exit_review_high": 272.48,
+          "bear_case": 122.31,
+          "scenario_upside_pct": 4.4,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8128,12 +8128,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.77,
+            "trailing_pe": 19.09,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T12:16:19Z"
+            "metrics_retrieved_at": "2026-12-06T16:57:47Z"
           }
         },
         "ranking_score": 86,
@@ -11260,7 +11260,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 23.6×; TTM revenue growth 19.1% YoY",
+        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 22.9×; TTM revenue growth 19.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11274,35 +11274,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T13:39:42Z",
+            "timestamp": "2026-12-06T16:57:47Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
-            "timestamp": "2026-12-03T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832"
+            "value": "Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance",
+            "timestamp": "2026-12-04T16:08:55Z",
+            "url": "https://finnhub.io/api/news?id=822044dfa5c2a4f66c1b6dfe21ecbc0fed4115fe00157bfe20d1528781da7386"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T13:39:42Z",
+        "fundamentals_at": "2026-12-06T16:57:47Z",
         "price": 188.73,
         "currency": "USD",
         "change_pct": -1.846,
         "news": [
           {
-            "headline": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
-            "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832",
+            "headline": "Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance",
+            "url": "https://finnhub.io/api/news?id=822044dfa5c2a4f66c1b6dfe21ecbc0fed4115fe00157bfe20d1528781da7386",
             "source": "Yahoo",
-            "published_at": "2026-12-03T14:00:00Z",
+            "published_at": "2026-12-04T16:08:55Z",
             "primary": false,
             "symbol": "TWLO"
           },
           {
-            "headline": "Twilio Inc. (TWLO) Is a Trending Stock: Facts to Know Before Betting on It",
-            "url": "https://finnhub.io/api/news?id=60091e1c522056a74ed042d9688dcfedc9cc61d75d63334d666d6c92e3768c5b",
+            "headline": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
+            "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832",
             "source": "Yahoo",
-            "published_at": "2026-12-03T13:00:03Z",
+            "published_at": "2026-12-03T14:00:00Z",
             "primary": false,
             "symbol": "TWLO"
           }
@@ -11312,12 +11312,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 132.46,
-          "entry_floor": 119.21,
-          "exit_review_low": 169.82,
-          "exit_review_high": 206.89,
-          "bear_case": 90.38,
-          "scenario_upside_pct": -10.0,
+          "entry_ceiling": 136.41,
+          "entry_floor": 122.77,
+          "exit_review_low": 174.89,
+          "exit_review_high": 213.07,
+          "bear_case": 93.08,
+          "scenario_upside_pct": -7.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11330,12 +11330,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 23.63,
+            "trailing_pe": 22.95,
             "earnings_growth_assumed_pct": 8.6,
             "scenario_exit_pe": 19.58,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T13:39:42Z"
+            "metrics_retrieved_at": "2026-12-06T16:57:47Z"
           }
         },
         "ranking_score": 79,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T15:56:34Z",
+      "generated_at": "2026-12-06T16:57:47Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
@@ -15359,8 +15359,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 23,
-        "waiting": 125,
+        "not_triggered": 26,
+        "waiting": 122,
         "unverified": 0,
         "skipped": 1532,
         "benchmark_beaten": 0
@@ -17767,6 +17767,72 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|TPR|ENTRY CANDIDATE",
+          "symbol": "TPR",
+          "name": "Tapestry, Inc.",
+          "signal": "ENTRY CANDIDATE",
+          "decision_at": "2026-11-21T16:55:12Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 120.02,
+          "buy_ceiling": 121.62,
+          "sell_review": 155.92,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.9×; TTM revenue growth 13.7% YoY",
+          "score": 83,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|TEL|WAIT FOR ENTRY",
+          "symbol": "TEL",
+          "name": "TE Connectivity PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T16:55:12Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 199.97,
+          "buy_ceiling": 166.96,
+          "sell_review": 214.06,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.6×; TTM revenue growth 15.2% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-16|TER|WAIT FOR ENTRY",
+          "symbol": "TER",
+          "name": "Teradyne, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T16:55:12Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 204.775,
+          "buy_ceiling": 163.13,
+          "sell_review": 209.15,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 27.5% (TTM); Return on equity 42.0% (TTM); Trailing P/E 23.7×; TTM revenue growth 74.9% YoY",
+          "score": 66,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|RCL|WAIT FOR ENTRY",
           "symbol": "RCL",
           "name": "Royal Caribbean Cruises Ltd.",
@@ -18273,7 +18339,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 143,
+      "published_records": 146,
       "legacy_research_flags": 405,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
