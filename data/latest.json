@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:09:50Z",
+  "generated_at": "2026-12-06T14:13:05Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T13:09:50Z",
+      "checked_at": "2026-12-06T14:13:05Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T13:09:50Z",
+      "checked_at": "2026-12-06T14:13:05Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T13:09:50Z",
+      "checked_at": "2026-12-06T14:13:05Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T13:09:50Z",
+      "checked_at": "2026-12-06T14:13:05Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T13:09:50Z",
+      "checked_at": "2026-12-06T14:13:05Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T13:09:50Z",
+    "generated_at": "2026-12-06T14:13:05Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7971,7 +7971,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 18.0×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7985,35 +7985,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T09:23:24Z",
+            "timestamp": "2026-12-06T14:13:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "timestamp": "2026-12-04T08:15:35Z",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a"
+            "value": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
+            "timestamp": "2026-12-04T19:17:00Z",
+            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T09:23:24Z",
+        "fundamentals_at": "2026-12-06T14:13:05Z",
         "price": 402.62,
         "currency": "USD",
         "change_pct": -1.059,
         "news": [
           {
-            "headline": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a",
+            "headline": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
+            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9",
             "source": "Yahoo",
-            "published_at": "2026-12-04T08:15:35Z",
+            "published_at": "2026-12-04T19:17:00Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Will Plex Client Win Change Rockwell Automation (ROK) Narrative",
-            "url": "https://finnhub.io/api/news?id=7b550b2a7b06c9b8c716ee219a4e564ff83bd7e73c2bc6bce121b6fce1652de4",
+            "headline": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
+            "url": "https://finnhub.io/api/news?id=0f13c6d58bf9dcf561aed2206e95379548bccbb28a11e5ca3c428d7816133c7e",
             "source": "Yahoo",
-            "published_at": "2026-12-04T03:15:37Z",
+            "published_at": "2026-12-04T11:13:43Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -8025,10 +8025,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 422.44,
           "entry_floor": 380.2,
-          "exit_review_low": 541.81,
-          "exit_review_high": 661.67,
-          "bear_case": 287.31,
-          "scenario_upside_pct": 34.6,
+          "exit_review_low": 544.99,
+          "exit_review_high": 665.55,
+          "bear_case": 289.0,
+          "scenario_upside_pct": 35.4,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8041,12 +8041,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.98,
+            "trailing_pe": 17.88,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T09:23:24Z"
+            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
           }
         },
         "ranking_score": 86,
@@ -10959,7 +10959,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 10.0×; TTM revenue growth 45.4% YoY",
+        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 9.8×; TTM revenue growth 45.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10973,12 +10973,12 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T09:23:24Z",
+            "timestamp": "2026-12-06T14:13:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T09:23:24Z",
+        "fundamentals_at": "2026-12-06T14:13:05Z",
         "price": 26.43,
         "currency": "USD",
         "change_pct": -0.264,
@@ -12833,7 +12833,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 22.2×; TTM revenue growth 12.8% YoY",
+        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 22.1×; TTM revenue growth 12.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12847,42 +12847,27 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T07:36:08Z",
+            "timestamp": "2026-12-06T14:13:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Are Wall Street Analysts Predicting Ralph Lauren Stock Will Climb or Sink?",
-            "timestamp": "2026-11-26T13:09:53Z",
-            "url": "https://finnhub.io/api/news?id=b86ec4ec070aa43491479b1857b58f1988ded4c08345fc4e32356b0921c9c77c"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T07:36:08Z",
+        "fundamentals_at": "2026-12-06T14:13:05Z",
         "price": 399.97,
         "currency": "USD",
         "change_pct": -1.135,
-        "news": [
-          {
-            "headline": "Are Wall Street Analysts Predicting Ralph Lauren Stock Will Climb or Sink?",
-            "url": "https://finnhub.io/api/news?id=b86ec4ec070aa43491479b1857b58f1988ded4c08345fc4e32356b0921c9c77c",
-            "source": "Yahoo",
-            "published_at": "2026-11-26T13:09:53Z",
-            "primary": false,
-            "symbol": "RL"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 268.04,
-          "entry_floor": 241.24,
-          "exit_review_low": 343.64,
-          "exit_review_high": 411.3,
-          "bear_case": 187.82,
-          "scenario_upside_pct": -14.1,
+          "entry_ceiling": 270.27,
+          "entry_floor": 243.24,
+          "exit_review_low": 346.49,
+          "exit_review_high": 414.72,
+          "bear_case": 189.38,
+          "scenario_upside_pct": -13.4,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12895,12 +12880,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.24,
+            "trailing_pe": 22.06,
             "earnings_growth_assumed_pct": 5.75,
             "scenario_exit_pe": 18.07,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T07:36:08Z"
+            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
           }
         },
         "ranking_score": 78,
@@ -12926,35 +12911,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T07:36:08Z",
+            "timestamp": "2026-12-06T14:13:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "RJF Ups Dividend, Renews Buyback: Can It Sustain Shareholder Returns?",
-            "timestamp": "2026-12-03T13:52:00Z",
-            "url": "https://finnhub.io/api/news?id=f2473b0c441c10545d6214a69508837bde6aa0e95c4f861ee893fbcee6a9a0f5"
+            "value": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
+            "timestamp": "2026-12-04T19:32:42Z",
+            "url": "https://finnhub.io/api/news?id=bf05a316e4a765881f283de71e273ddc7031b7191f3aa715509f154dc9d9303e"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T07:36:08Z",
+        "fundamentals_at": "2026-12-06T14:13:05Z",
         "price": 161.64,
         "currency": "USD",
         "change_pct": -0.284,
         "news": [
           {
-            "headline": "RJF Ups Dividend, Renews Buyback: Can It Sustain Shareholder Returns?",
-            "url": "https://finnhub.io/api/news?id=f2473b0c441c10545d6214a69508837bde6aa0e95c4f861ee893fbcee6a9a0f5",
+            "headline": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
+            "url": "https://finnhub.io/api/news?id=bf05a316e4a765881f283de71e273ddc7031b7191f3aa715509f154dc9d9303e",
             "source": "Yahoo",
-            "published_at": "2026-12-03T13:52:00Z",
+            "published_at": "2026-12-04T19:32:42Z",
             "primary": false,
             "symbol": "RJF"
           },
           {
-            "headline": "RingCentral to Participate at Wells Fargo and Raymond James Conferences",
-            "url": "https://finnhub.io/api/news?id=7eb0628a0e2e7c51c92c35f159ebe4a0f0ec7c1ae3d9c36d9527b7836d0d10fc",
+            "headline": "RJF Ups Dividend, Renews Buyback: Can It Sustain Shareholder Returns?",
+            "url": "https://finnhub.io/api/news?id=f2473b0c441c10545d6214a69508837bde6aa0e95c4f861ee893fbcee6a9a0f5",
             "source": "Yahoo",
-            "published_at": "2026-12-03T13:00:00Z",
+            "published_at": "2026-12-03T13:52:00Z",
             "primary": false,
             "symbol": "RJF"
           }
@@ -13847,7 +13832,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 18.0×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13861,35 +13846,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T09:23:24Z",
+            "timestamp": "2026-12-06T14:13:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "timestamp": "2026-12-04T08:15:35Z",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a"
+            "value": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
+            "timestamp": "2026-12-04T19:17:00Z",
+            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T09:23:24Z",
+        "fundamentals_at": "2026-12-06T14:13:05Z",
         "price": 402.62,
         "currency": "USD",
         "change_pct": -1.059,
         "news": [
           {
-            "headline": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-            "url": "https://finnhub.io/api/news?id=a91551dda37c3ad9afcc0a6a3109be6d1544f32d22dc94d5cc9d0b3c005a299a",
+            "headline": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
+            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9",
             "source": "Yahoo",
-            "published_at": "2026-12-04T08:15:35Z",
+            "published_at": "2026-12-04T19:17:00Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Will Plex Client Win Change Rockwell Automation (ROK) Narrative",
-            "url": "https://finnhub.io/api/news?id=7b550b2a7b06c9b8c716ee219a4e564ff83bd7e73c2bc6bce121b6fce1652de4",
+            "headline": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
+            "url": "https://finnhub.io/api/news?id=0f13c6d58bf9dcf561aed2206e95379548bccbb28a11e5ca3c428d7816133c7e",
             "source": "Yahoo",
-            "published_at": "2026-12-04T03:15:37Z",
+            "published_at": "2026-12-04T11:13:43Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -13901,10 +13886,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 422.44,
           "entry_floor": 380.2,
-          "exit_review_low": 541.81,
-          "exit_review_high": 661.67,
-          "bear_case": 287.31,
-          "scenario_upside_pct": 34.6,
+          "exit_review_low": 544.99,
+          "exit_review_high": 665.55,
+          "bear_case": 289.0,
+          "scenario_upside_pct": 35.4,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13917,12 +13902,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.98,
+            "trailing_pe": 17.88,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T09:23:24Z"
+            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
           }
         },
         "ranking_score": 86,
@@ -15364,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T13:09:50Z",
+      "generated_at": "2026-12-06T14:13:05Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1680,
@@ -15374,8 +15359,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 20,
-        "waiting": 128,
+        "not_triggered": 21,
+        "waiting": 127,
         "unverified": 0,
         "skipped": 1532,
         "benchmark_beaten": 0
@@ -17782,6 +17767,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|PPG|WAIT FOR ENTRY",
+          "symbol": "PPG",
+          "name": "PPG Industries, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-21T14:07:02Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 117.12,
+          "buy_ceiling": 92.83,
+          "sell_review": 119.01,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.7×; TTM revenue growth 6.4% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-05",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|NUE|WAIT FOR ENTRY",
           "symbol": "NUE",
           "name": "Nucor Corporation",
@@ -18222,7 +18229,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 140,
+      "published_records": 141,
       "legacy_research_flags": 405,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",

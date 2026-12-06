@@ -124133,7 +124133,13 @@
       "financials_retrieved_at": "2026-11-21T14:07:02Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-05",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-11-16|PPL|NO RELIABLE PRICE RANGE",
