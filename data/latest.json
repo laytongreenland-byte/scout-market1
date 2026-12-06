@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T20:58:37Z",
-  "status": "ok",
+  "generated_at": "2026-12-06T21:57:37Z",
+  "status": "partial",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T20:58:37Z",
+      "checked_at": "2026-12-06T21:57:37Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": true,
-      "count": 20,
-      "checked_at": "2026-12-06T20:58:37Z",
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "checked_at": "2026-12-06T21:57:37Z",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T20:58:37Z",
+      "checked_at": "2026-12-06T21:57:37Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T20:58:37Z",
+      "checked_at": "2026-12-06T21:57:37Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T20:58:37Z",
+      "checked_at": "2026-12-06T21:57:37Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T20:58:37Z",
+    "generated_at": "2026-12-06T21:57:37Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7418,7 +7418,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Banking",
-        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 13.0×; TTM revenue growth 109.0% YoY",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.8×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7432,35 +7432,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T19:18:57Z",
+            "timestamp": "2026-12-06T21:57:37Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "JPMorgan nears potential €250 million Paris office sale to tenant Barclays -report",
-            "timestamp": "2026-12-04T17:18:00Z",
-            "url": "https://finnhub.io/api/news?id=d47a4a629cc933e32a21b0634fd6a732fc10d2d9fb5ae28965071af01258997a"
+            "value": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
+            "timestamp": "2026-12-05T11:35:00Z",
+            "url": "https://finnhub.io/api/news?id=84cfa86e8ae972053126d4e61f7ea92cd442e9d7dc9263119405a38536a9cbfd"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T19:18:57Z",
+        "fundamentals_at": "2026-12-06T21:57:37Z",
         "price": 317.85,
         "currency": "USD",
         "change_pct": -0.954,
         "news": [
           {
-            "headline": "JPMorgan nears potential €250 million Paris office sale to tenant Barclays -report",
-            "url": "https://finnhub.io/api/news?id=d47a4a629cc933e32a21b0634fd6a732fc10d2d9fb5ae28965071af01258997a",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T17:18:00Z",
+            "headline": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
+            "url": "https://finnhub.io/api/news?id=84cfa86e8ae972053126d4e61f7ea92cd442e9d7dc9263119405a38536a9cbfd",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-05T11:35:00Z",
             "primary": false,
             "symbol": "JPM"
           },
           {
-            "headline": "Dimon Says JPMorgan Can Deploy Capital at “Very Attractive Returns.” Buybacks Just Fell to $664 Million",
-            "url": "https://finnhub.io/api/news?id=67fdb2b0821821854873bd65b2d46fb7b8f747139442b91f97b09b3e0e7761bc",
+            "headline": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
+            "url": "https://finnhub.io/api/news?id=e53a28ca095f65dfff8da23dc9aa8f268aed1088897584900387f7ffd898e883",
             "source": "Yahoo",
-            "published_at": "2026-12-04T13:54:36Z",
+            "published_at": "2026-12-04T20:47:56Z",
             "primary": false,
             "symbol": "JPM"
           }
@@ -10113,7 +10113,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 10.2×; TTM revenue growth 99.4% YoY",
+        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 10.1×; TTM revenue growth 99.4% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10127,35 +10127,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T20:59:49Z",
+            "timestamp": "2026-12-06T21:57:37Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade",
-            "timestamp": "2026-12-04T17:45:08Z",
-            "url": "https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c"
+            "value": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
+            "timestamp": "2026-12-06T18:31:11Z",
+            "url": "https://finnhub.io/api/news?id=1adf58a149cb08a4c574fa02613ecfd8333024e014cb5ddc36c76c2ca9d0510e"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T20:59:49Z",
+        "fundamentals_at": "2026-12-06T21:57:37Z",
         "price": 46.8,
         "currency": "USD",
         "change_pct": -1.453,
         "news": [
           {
-            "headline": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade",
-            "url": "https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c",
+            "headline": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
+            "url": "https://finnhub.io/api/news?id=1adf58a149cb08a4c574fa02613ecfd8333024e014cb5ddc36c76c2ca9d0510e",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:45:08Z",
+            "published_at": "2026-12-06T18:31:11Z",
             "primary": false,
             "symbol": "BAC"
           },
           {
-            "headline": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy.",
-            "url": "https://finnhub.io/api/news?id=065688b81db02f929e682362c3ddaa91d5b9cc02c556cb1ff062d46796c11967",
+            "headline": "Is Morgan Stanley Wrong to Give Up on Bank of America? Wall Street Still Sees $62",
+            "url": "https://finnhub.io/api/news?id=a3967f39f5c8b8e933579db08c263195d4ec53bf4279b2ba648ed265802ef6c1",
             "source": "Yahoo",
-            "published_at": "2026-12-04T16:00:17Z",
+            "published_at": "2026-12-06T04:58:48Z",
             "primary": false,
             "symbol": "BAC"
           }
@@ -10192,7 +10192,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 11.0×; TTM revenue growth 10.5% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.7×; TTM revenue growth 10.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10206,35 +10206,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T20:59:49Z",
+            "timestamp": "2026-12-06T21:57:37Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Goldman Sachs sees early signs of AI taking American jobs",
-            "timestamp": "2026-12-04T17:47:00Z",
-            "url": "https://finnhub.io/api/news?id=cbfed274fa1f00269ebd6c2aae0b55b43ca2212db005f94541791cfc1941875b"
+            "value": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+            "timestamp": "2026-12-06T15:37:00Z",
+            "url": "https://finnhub.io/api/news?id=ae1d5e1302f556315b43b065a0701b9d99a8c200e06c351a841be0d9c0af52cf"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T20:59:49Z",
+        "fundamentals_at": "2026-12-06T21:57:37Z",
         "price": 819.5,
         "currency": "USD",
         "change_pct": -2.738,
         "news": [
           {
-            "headline": "Goldman Sachs sees early signs of AI taking American jobs",
-            "url": "https://finnhub.io/api/news?id=cbfed274fa1f00269ebd6c2aae0b55b43ca2212db005f94541791cfc1941875b",
+            "headline": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+            "url": "https://finnhub.io/api/news?id=ae1d5e1302f556315b43b065a0701b9d99a8c200e06c351a841be0d9c0af52cf",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:47:00Z",
+            "published_at": "2026-12-06T15:37:00Z",
             "primary": false,
             "symbol": "GS"
           },
           {
-            "headline": "Goldman Says Buy SpaceX-Linked Bonds While Selling Data Center Debt. Here’s What Sets SpaceX Apart",
-            "url": "https://finnhub.io/api/news?id=8fcadc23c117375a1ca73bedcd689eb1731c1cece253a2dbc8a21ccc42f71b9a",
+            "headline": "What Is Goldman Sachs (GS) Signaling With Private Liquidity And Electronic MBS Trading?",
+            "url": "https://finnhub.io/api/news?id=4941795f68030aad6bb6f47fbcc303383a80005adf03348f6259ec38136bc995",
             "source": "Yahoo",
-            "published_at": "2026-12-04T17:05:41Z",
+            "published_at": "2026-12-06T13:07:53Z",
             "primary": false,
             "symbol": "GS"
           }
@@ -13577,7 +13577,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 32.4% (TTM); Return on equity 95.1% (TTM); Trailing P/E 21.9×; TTM revenue growth 5.8% YoY",
+        "why": "Net profit margin 32.4% (TTM); Return on equity 95.1% (TTM); Trailing P/E 22.3×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13591,7 +13591,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T19:18:57Z",
+            "timestamp": "2026-12-06T21:57:37Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -13602,7 +13602,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T19:18:57Z",
+        "fundamentals_at": "2026-12-06T21:57:37Z",
         "price": 284.64,
         "currency": "USD",
         "change_pct": 1.295,
@@ -13629,12 +13629,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 170.77,
-          "entry_floor": 153.69,
-          "exit_review_low": 218.94,
-          "exit_review_high": 256.56,
-          "bear_case": 123.34,
-          "scenario_upside_pct": -23.1,
+          "entry_ceiling": 167.15,
+          "entry_floor": 150.43,
+          "exit_review_low": 214.29,
+          "exit_review_high": 251.12,
+          "bear_case": 120.72,
+          "scenario_upside_pct": -24.7,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13647,12 +13647,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.86,
+            "trailing_pe": 22.34,
             "earnings_growth_assumed_pct": 2.6,
             "scenario_exit_pe": 16.39,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T19:18:57Z"
+            "metrics_retrieved_at": "2026-12-06T21:57:37Z"
           }
         },
         "ranking_score": 76,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T20:58:37Z",
+      "generated_at": "2026-12-06T21:57:37Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1681,
