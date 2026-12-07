@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:54:28Z",
+  "generated_at": "2026-12-07T10:30:05Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-07T08:54:28Z",
+      "checked_at": "2026-12-07T10:30:05Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-07T08:54:28Z",
+      "checked_at": "2026-12-07T10:30:05Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-07T08:54:28Z",
+      "checked_at": "2026-12-07T10:30:05Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-07T08:54:28Z",
+      "checked_at": "2026-12-07T10:30:05Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-07T08:54:28Z",
+      "checked_at": "2026-12-07T10:30:05Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-07T08:54:28Z",
+    "generated_at": "2026-12-07T10:30:05Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11772,7 +11772,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 9.0% YoY",
+        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 16.9×; TTM revenue growth 9.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11786,35 +11786,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-05T07:24:28Z",
+            "timestamp": "2026-12-07T10:30:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
-            "timestamp": "2026-12-04T22:10:17Z",
-            "url": "https://finnhub.io/api/news?id=ecad9c32ee931fa16fba959807321aa29e44733dcc592e1b188af0c0a3fd8ba2"
+            "value": "10 Big Funds Bought American Express Last Quarter, While 6 Sold. Who’s Right?",
+            "timestamp": "2026-12-06T13:34:56Z",
+            "url": "https://finnhub.io/api/news?id=be670a8d7f01ade463d692380403fc1a169518ad25fc63bcc21491e2459cc8a5"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-05T07:24:28Z",
+        "fundamentals_at": "2026-12-07T10:30:05Z",
         "price": 309.04,
         "currency": "USD",
         "change_pct": -1.284,
         "news": [
           {
-            "headline": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
-            "url": "https://finnhub.io/api/news?id=ecad9c32ee931fa16fba959807321aa29e44733dcc592e1b188af0c0a3fd8ba2",
+            "headline": "10 Big Funds Bought American Express Last Quarter, While 6 Sold. Who’s Right?",
+            "url": "https://finnhub.io/api/news?id=be670a8d7f01ade463d692380403fc1a169518ad25fc63bcc21491e2459cc8a5",
             "source": "Yahoo",
-            "published_at": "2026-12-04T22:10:17Z",
+            "published_at": "2026-12-06T13:34:56Z",
             "primary": false,
             "symbol": "AXP"
           },
           {
-            "headline": "Should You Buy American Express Stock at About 15 Times the Earnings It Expects This Year?",
-            "url": "https://finnhub.io/api/news?id=306ae45cf0e648688e4e4f9f679c86e75fc5ccb8101638f4fae9cb92706330fd",
+            "headline": "Mastercard Lifted Its Quarterly Dividend 15%. Visa and American Express Have Raised Theirs at Double-Digit Rates Too",
+            "url": "https://finnhub.io/api/news?id=3caf2bce7f376b87e0bbb4652a9ec51ceee3d81b8e7752cde2f8c3a75ef97a5b",
             "source": "Yahoo",
-            "published_at": "2026-12-04T21:10:02Z",
+            "published_at": "2026-12-04T22:39:46Z",
             "primary": false,
             "symbol": "AXP"
           }
@@ -15347,7 +15347,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-07T08:54:28Z",
+      "generated_at": "2026-12-07T10:30:05Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1684,
@@ -15357,8 +15357,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 27,
-        "waiting": 122,
+        "not_triggered": 28,
+        "waiting": 121,
         "unverified": 0,
         "skipped": 1535,
         "benchmark_beaten": 0
@@ -17765,6 +17765,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-16|CMI|WAIT FOR ENTRY",
+          "symbol": "CMI",
+          "name": "Cummins Inc",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-22T09:55:50Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 403.61,
+          "buy_ceiling": 323.13,
+          "sell_review": 414.27,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 9.3% (TTM); Return on equity 26.1% (TTM); Trailing P/E 16.7×; TTM revenue growth 6.7% YoY",
+          "score": 65,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-06",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-16|NOC|WAIT FOR ENTRY",
           "symbol": "NOC",
           "name": "Northrop Grumman Corp",
@@ -18359,7 +18381,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 147,
+      "published_records": 148,
       "legacy_research_flags": 407,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
