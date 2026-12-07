@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:56:47Z",
+  "generated_at": "2026-12-06T23:55:03Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T22:56:47Z",
+      "checked_at": "2026-12-06T23:55:03Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T22:56:47Z",
+      "checked_at": "2026-12-06T23:55:03Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T22:56:47Z",
+      "checked_at": "2026-12-06T23:55:03Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T22:56:47Z",
+      "checked_at": "2026-12-06T23:55:03Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T22:56:47Z",
+      "checked_at": "2026-12-06T23:55:03Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T22:56:47Z",
+    "generated_at": "2026-12-06T23:55:03Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7497,7 +7497,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 14.4×; TTM revenue growth 13.3% YoY",
+        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 14.0×; TTM revenue growth 13.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7511,35 +7511,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T23:03:49Z",
+            "timestamp": "2026-12-06T23:55:03Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
-            "timestamp": "2026-12-04T20:22:53Z",
-            "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372"
+            "value": "Oil is Down, But Shorting OTM ConocoPhillips Puts and Spreads Work Here",
+            "timestamp": "2026-12-06T14:30:03Z",
+            "url": "https://finnhub.io/api/news?id=4ac376ebda771728a6ab64f0b57b0734d9e49960cdd2cb7c52ed7787b457e093"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T23:03:49Z",
+        "fundamentals_at": "2026-12-06T23:55:03Z",
         "price": 137.33,
         "currency": "USD",
         "change_pct": -0.131,
         "news": [
           {
-            "headline": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
-            "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372",
+            "headline": "Oil is Down, But Shorting OTM ConocoPhillips Puts and Spreads Work Here",
+            "url": "https://finnhub.io/api/news?id=4ac376ebda771728a6ab64f0b57b0734d9e49960cdd2cb7c52ed7787b457e093",
             "source": "Yahoo",
-            "published_at": "2026-12-04T20:22:53Z",
+            "published_at": "2026-12-06T14:30:03Z",
             "primary": false,
             "symbol": "COP"
           },
           {
-            "headline": "ConocoPhillips (COP) Is Up 0.50% in One Week: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=4138f7e92ca0575b4bc19cb3780f3638455cd1d2dd89fdd34321a5f13e61de4d",
+            "headline": "How Many Shares of Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
+            "url": "https://finnhub.io/api/news?id=13da351d6d3bd84793eba6eea80b8574c2b604d03077a0383507a38f3833ddf2",
             "source": "Yahoo",
-            "published_at": "2026-12-04T16:00:02Z",
+            "published_at": "2026-12-05T18:05:23Z",
             "primary": false,
             "symbol": "COP"
           }
@@ -11687,7 +11687,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Beverages",
-        "why": "Net profit margin 11.1% (TTM); Return on equity 50.6% (TTM); Trailing P/E 17.5×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 11.1% (TTM); Return on equity 50.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11701,35 +11701,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T21:59:49Z",
+            "timestamp": "2026-12-06T23:55:03Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Kimberly-Clark vs. PepsiCo: Which Stock Is a Better Buy for 2027?",
-            "timestamp": "2026-12-04T16:38:56Z",
-            "url": "https://finnhub.io/api/news?id=be2af89590f777a072393f3b8dcd25b36edea07c5c79cf87ad91ddca25d142cd"
+            "value": "An $850,000 Portfolio in Atlantic Union Bankshares, PepsiCo and Extra Space Storage Pays $36,219 a Year in Dividends. Here’s What Happens if One Cuts",
+            "timestamp": "2026-12-05T23:35:46Z",
+            "url": "https://finnhub.io/api/news?id=b388966e52bea30fddc035e516aa27bcb22d1a0a6995f05ab5618d9a295f74a5"
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T21:59:49Z",
+        "fundamentals_at": "2026-12-06T23:55:03Z",
         "price": 138.17,
         "currency": "USD",
         "change_pct": -0.961,
         "news": [
           {
-            "headline": "Kimberly-Clark vs. PepsiCo: Which Stock Is a Better Buy for 2027?",
-            "url": "https://finnhub.io/api/news?id=be2af89590f777a072393f3b8dcd25b36edea07c5c79cf87ad91ddca25d142cd",
+            "headline": "An $850,000 Portfolio in Atlantic Union Bankshares, PepsiCo and Extra Space Storage Pays $36,219 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=b388966e52bea30fddc035e516aa27bcb22d1a0a6995f05ab5618d9a295f74a5",
             "source": "Yahoo",
-            "published_at": "2026-12-04T16:38:56Z",
+            "published_at": "2026-12-05T23:35:46Z",
             "primary": false,
             "symbol": "PEP"
           },
           {
-            "headline": "Extruded Products Market Forecast to Grow from $76.2 Billion (2026) to $113.2 Billion by 2033, Profiling PepsiCo, Nestlé, General Mills, Mondelez & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=a994d2276408db979f239b489726962f414df8785be838784535604a823064ca",
+            "headline": "Chipotle Mexican Grill vs. PepsiCo: Which Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=5185965bfd3c1616b37db74d464115d0aa93e163d2c3926ecd6bb7bc30722e12",
             "source": "Yahoo",
-            "published_at": "2026-12-04T15:47:00Z",
+            "published_at": "2026-12-05T22:23:18Z",
             "primary": false,
             "symbol": "PEP"
           }
@@ -11739,12 +11739,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 104.83,
-          "entry_floor": 94.35,
-          "exit_review_low": 134.4,
-          "exit_review_high": 157.78,
-          "bear_case": 75.52,
-          "scenario_upside_pct": -2.7,
+          "entry_ceiling": 106.04,
+          "entry_floor": 95.44,
+          "exit_review_low": 135.95,
+          "exit_review_high": 159.6,
+          "bear_case": 76.39,
+          "scenario_upside_pct": -1.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11757,12 +11757,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.48,
+            "trailing_pe": 17.28,
             "earnings_growth_assumed_pct": 2.86,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T21:59:49Z"
+            "metrics_retrieved_at": "2026-12-06T23:55:03Z"
           }
         },
         "ranking_score": 78,
@@ -15349,10 +15349,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T22:56:47Z",
+      "generated_at": "2026-12-06T23:55:03Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1681,
+        "recorded": 1683,
         "purchase_scenarios": 148,
         "opened": 24,
         "closed": 0,
@@ -15362,10 +15362,50 @@
         "not_triggered": 26,
         "waiting": 122,
         "unverified": 0,
-        "skipped": 1533,
+        "skipped": 1535,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|PG|NO RELIABLE PRICE RANGE",
+          "symbol": "PG",
+          "name": "The Procter & Gamble Company",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-06T23:55:03Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 175.88,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 18.2% (TTM); Return on equity 29.6% (TTM); Trailing P/E 25.4×; TTM revenue growth 3.5% YoY",
+          "score": 58,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-12-07|EQIX|NO RELIABLE PRICE RANGE",
+          "symbol": "EQIX",
+          "name": "Equinix, Inc.",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-06T23:55:03Z",
+          "quote_at": "2026-12-04T21:00:00Z",
+          "reference_price": 1014.52,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "High trailing earnings valuation",
+          "why": "Net profit margin 16.4% (TTM); Return on equity 11.5% (TTM); Trailing P/E 60.9×; TTM revenue growth 11.1% YoY",
+          "score": 59,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|ORCL|QUALITY GATE NOT MET",
           "symbol": "ORCL",
@@ -17719,46 +17759,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 13.6% (TTM); Return on equity 36.1% (TTM); Trailing P/E 29.4×; TTM revenue growth 10.3% YoY",
           "score": 66,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|SO|NO RELIABLE PRICE RANGE",
-          "symbol": "SO",
-          "name": "Southern Co",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 95.82,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.7% (TTM); Return on equity 12.9% (TTM); Trailing P/E 22.6×; TTM revenue growth 8.2% YoY",
-          "score": 71,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|IBM|ABOVE BASE CASE",
-          "symbol": "IBM",
-          "name": "International Business Machines Corporation",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 270.61,
-          "buy_ceiling": 155.01,
-          "sell_review": 198.73,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 23.4×; TTM revenue growth 6.8% YoY",
-          "score": 82,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
