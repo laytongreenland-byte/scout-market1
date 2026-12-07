@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:55:03Z",
+  "generated_at": "2026-12-07T01:26:58Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-06T23:55:03Z",
+      "checked_at": "2026-12-07T01:26:58Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-06T23:55:03Z",
+      "checked_at": "2026-12-07T01:26:58Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-06T23:55:03Z",
+      "checked_at": "2026-12-07T01:26:58Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 585,
-      "checked_at": "2026-12-06T23:55:03Z",
+      "checked_at": "2026-12-07T01:26:58Z",
       "error": "AES: ValueError, TECH: ValueError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-06T23:55:03Z",
+      "checked_at": "2026-12-07T01:26:58Z",
       "error": ""
     }
   ],
@@ -7318,7 +7318,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-06T23:55:03Z",
+    "generated_at": "2026-12-07T01:26:58Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7576,7 +7576,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.6×; TTM revenue growth 30.0% YoY",
+        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.5×; TTM revenue growth 30.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7590,7 +7590,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T23:03:49Z",
+            "timestamp": "2026-12-07T01:26:58Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -7601,7 +7601,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T23:03:49Z",
+        "fundamentals_at": "2026-12-07T01:26:58Z",
         "price": 149.91,
         "currency": "USD",
         "change_pct": 0.107,
@@ -14356,7 +14356,7 @@
         "status": "WATCH",
         "score": 75,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.0% (TTM); Return on equity 43.6% (TTM); Trailing P/E 10.3×; TTM revenue growth 6.3% YoY",
+        "why": "Net profit margin 19.0% (TTM); Return on equity 43.6% (TTM); Trailing P/E 10.1×; TTM revenue growth 6.3% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -14370,7 +14370,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-04T23:03:49Z",
+            "timestamp": "2026-12-07T01:26:58Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -14381,7 +14381,7 @@
           }
         ],
         "as_of": "2026-12-04T21:00:00Z",
-        "fundamentals_at": "2026-12-04T23:03:49Z",
+        "fundamentals_at": "2026-12-07T01:26:58Z",
         "price": 80.31,
         "currency": "USD",
         "change_pct": -0.827,
@@ -14410,10 +14410,10 @@
           "signal": "QUALITY GATE NOT MET",
           "entry_ceiling": 99.75,
           "entry_floor": 89.77,
-          "exit_review_low": 133.02,
-          "exit_review_high": 156.15,
-          "bear_case": 74.75,
-          "scenario_upside_pct": 65.6,
+          "exit_review_low": 134.91,
+          "exit_review_high": 158.37,
+          "bear_case": 75.81,
+          "scenario_upside_pct": 68.0,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14426,12 +14426,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 10.26,
+            "trailing_pe": 10.11,
             "earnings_growth_assumed_pct": 2.85,
             "scenario_exit_pe": 16.52,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-04T23:03:49Z"
+            "metrics_retrieved_at": "2026-12-07T01:26:58Z"
           }
         },
         "ranking_score": 75,
@@ -15349,7 +15349,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-06T23:55:03Z",
+      "generated_at": "2026-12-07T01:26:58Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1683,
