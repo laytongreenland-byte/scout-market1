@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:13:44Z",
+  "generated_at": "2026-12-07T23:18:12Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-07T22:13:44Z",
+      "checked_at": "2026-12-07T23:18:12Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-07T22:13:44Z",
+      "checked_at": "2026-12-07T23:18:12Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-07T22:13:44Z",
+      "checked_at": "2026-12-07T23:18:12Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-07T22:13:44Z",
+      "checked_at": "2026-12-07T23:18:12Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-07T22:13:44Z",
+      "checked_at": "2026-12-07T23:18:12Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-07T22:13:44Z",
+    "generated_at": "2026-12-07T23:18:12Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-07T22:13:44Z",
+      "generated_at": "2026-12-07T23:18:12Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1697,
@@ -15445,8 +15445,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 58,
-        "waiting": 94,
+        "not_triggered": 59,
+        "waiting": 93,
         "unverified": 0,
         "skipped": 1545,
         "benchmark_beaten": 0
@@ -17856,6 +17856,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-23|FIX|WAIT FOR ENTRY",
+          "symbol": "FIX",
+          "name": "Comfort Systems USA, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-22T22:52:47Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 1042.47,
+          "buy_ceiling": 880.35,
+          "sell_review": 1128.66,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 22.4×; TTM revenue growth 50.7% YoY",
+          "score": 65,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-06",
+            "session_count": 9
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-23|APP|WAIT FOR ENTRY",
           "symbol": "APP",
           "name": "AppLovin Corporation",
@@ -19132,7 +19154,7 @@
           "currency": "USD"
         }
       ],
-      "published_records": 178,
+      "published_records": 179,
       "legacy_research_flags": 414,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
