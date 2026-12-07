@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:28:50Z",
+  "generated_at": "2026-12-07T08:54:28Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-07T06:28:50Z",
+      "checked_at": "2026-12-07T08:54:28Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-07T06:28:50Z",
+      "checked_at": "2026-12-07T08:54:28Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-07T06:28:50Z",
+      "checked_at": "2026-12-07T08:54:28Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-07T06:28:50Z",
+      "checked_at": "2026-12-07T08:54:28Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-07T06:28:50Z",
+      "checked_at": "2026-12-07T08:54:28Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-07T06:28:50Z",
+    "generated_at": "2026-12-07T08:54:28Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15347,7 +15347,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-07T06:28:50Z",
+      "generated_at": "2026-12-07T08:54:28Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1684,
@@ -18360,7 +18360,7 @@
         }
       ],
       "published_records": 147,
-      "legacy_research_flags": 406,
+      "legacy_research_flags": 407,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -18370,14 +18370,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-12-07",
-        "symbol": "VST",
-        "flagged_at": "2026-12-06T11:00:22Z",
-        "reference_price": 129.05,
-        "score": 79,
-        "price_at": "2026-12-04T21:00:00Z"
-      },
       {
         "week": "2026-12-07",
         "symbol": "USB",
@@ -18768,6 +18760,14 @@
         "flagged_at": "2026-12-06T20:02:24Z",
         "reference_price": 450.0,
         "score": 80,
+        "price_at": "2026-12-04T21:00:00Z"
+      },
+      {
+        "week": "2026-12-07",
+        "symbol": "REGN",
+        "flagged_at": "2026-12-07T08:54:28Z",
+        "reference_price": 1018.84,
+        "score": 76,
         "price_at": "2026-12-04T21:00:00Z"
       }
     ],
