@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:14:43Z",
+  "generated_at": "2026-12-08T13:34:06Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-08T12:14:43Z",
+      "checked_at": "2026-12-08T13:34:06Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-08T12:14:43Z",
+      "checked_at": "2026-12-08T13:34:06Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-08T12:14:43Z",
+      "checked_at": "2026-12-08T13:34:06Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-08T12:14:43Z",
+      "checked_at": "2026-12-08T13:34:06Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-08T12:14:43Z",
+      "checked_at": "2026-12-08T13:34:06Z",
       "error": ""
     }
   ],
@@ -5994,17 +5994,6 @@
   ],
   "events": [
     {
-      "id": "8729d327350494f638c2",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Net Asset Value(s)",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
       "id": "a363d0fbccfc253f6a71",
       "type": "NZX",
       "ticker": null,
@@ -6269,6 +6258,28 @@
       "sentiment": "neutral"
     },
     {
+      "id": "cfa2b202d02e32b7fa5b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HFL] Issue of Equity",
+      "published_at": "2026-12-08T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "8729d327350494f638c2",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TEM] Net Asset Value(s)",
+      "published_at": "2026-12-07T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
       "id": "1d837e085d8806deb8aa",
       "type": "NZX",
       "ticker": null,
@@ -6473,17 +6484,6 @@
       "title": "[BIT] Net Asset Value(s)",
       "published_at": "2026-12-07T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cfa2b202d02e32b7fa5b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HFL] Issue of Equity",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-08T12:14:43Z",
+    "generated_at": "2026-12-08T13:34:06Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13322,7 +13322,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Consumer products",
-        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 27.7×; TTM revenue growth 13.6% YoY",
+        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 27.9×; TTM revenue growth 13.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13336,35 +13336,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T04:07:10Z",
+            "timestamp": "2026-12-08T13:34:06Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-            "timestamp": "2026-12-04T14:38:00Z",
-            "url": "https://finnhub.io/api/news?id=807294cff63f1bd381db4fb3652e8847e1ea484af86b8fd9165aedf4515a35a1"
+            "value": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
+            "timestamp": "2026-12-08T11:59:00Z",
+            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6"
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-06T04:07:10Z",
+        "fundamentals_at": "2026-12-08T13:34:06Z",
         "price": 286.69,
         "currency": "USD",
         "change_pct": -1.148,
         "news": [
           {
-            "headline": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-            "url": "https://finnhub.io/api/news?id=807294cff63f1bd381db4fb3652e8847e1ea484af86b8fd9165aedf4515a35a1",
+            "headline": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
+            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6",
             "source": "Yahoo",
-            "published_at": "2026-12-04T14:38:00Z",
+            "published_at": "2026-12-08T11:59:00Z",
             "primary": false,
             "symbol": "GRMN"
           },
           {
-            "headline": "Management Raised the Bar For Garmin Stock; Does The Chart Agree?",
-            "url": "https://finnhub.io/api/news?id=7a204e055121b910f1c70370a53ac5d3fd34f5eef4a33ada5bf8c9edb6fbb111",
+            "headline": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
+            "url": "https://finnhub.io/api/news?id=807294cff63f1bd381db4fb3652e8847e1ea484af86b8fd9165aedf4515a35a1",
             "source": "Yahoo",
-            "published_at": "2026-12-03T12:46:46Z",
+            "published_at": "2026-12-04T14:38:00Z",
             "primary": false,
             "symbol": "GRMN"
           }
@@ -13374,12 +13374,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 156.42,
-          "entry_floor": 140.78,
-          "exit_review_low": 200.53,
-          "exit_review_high": 240.59,
-          "bear_case": 109.22,
-          "scenario_upside_pct": -30.1,
+          "entry_ceiling": 155.04,
+          "entry_floor": 139.54,
+          "exit_review_low": 198.77,
+          "exit_review_high": 238.48,
+          "bear_case": 108.27,
+          "scenario_upside_pct": -30.7,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13392,12 +13392,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 27.7,
+            "trailing_pe": 27.95,
             "earnings_growth_assumed_pct": 6.12,
             "scenario_exit_pe": 18.26,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T04:07:10Z"
+            "metrics_retrieved_at": "2026-12-08T13:34:06Z"
           }
         },
         "ranking_score": 77,
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-08T12:14:43Z",
+      "generated_at": "2026-12-08T13:34:06Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1697,
@@ -15445,8 +15445,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 60,
-        "waiting": 92,
+        "not_triggered": 61,
+        "waiting": 91,
         "unverified": 0,
         "skipped": 1545,
         "benchmark_beaten": 0
@@ -17856,6 +17856,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-23|ROP|WAIT FOR ENTRY",
+          "symbol": "ROP",
+          "name": "Roper Technologies, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-23T13:30:06Z",
+          "quote_at": "2026-11-20T21:00:00Z",
+          "reference_price": 459.83,
+          "buy_ceiling": 365.95,
+          "sell_review": 469.16,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 30.7% (TTM); Return on equity 13.5% (TTM); Trailing P/E 17.6×; TTM revenue growth 9.2% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-07",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-23|CRH|WAIT FOR ENTRY",
           "symbol": "CRH",
           "name": "CRH PLC",
@@ -19144,28 +19166,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 17.2×; TTM revenue growth 9.0% YoY",
           "score": 72,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|GRAB|WAIT FOR ENTRY",
-          "symbol": "GRAB",
-          "name": "Grab Holdings Limited",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T07:48:44Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 2.93,
-          "buy_ceiling": 2.52,
-          "sell_review": 3.23,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 14.8% (TTM); Return on equity 8.8% (TTM); Trailing P/E 20.3×; TTM revenue growth 22.9% YoY",
-          "score": 61,
           "result": {
             "status": "NO_ENTRY",
             "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
