@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T10:43:20.307297Z",
+  "generated_at": "2026-12-08T10:29:41.928591Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 1684,
-      "opened": 24,
+      "recorded": 1697,
+      "opened": 35,
       "closed": 0,
       "with_verified_return": 0,
       "losing": 0,
-      "no_entry": 28,
+      "no_entry": 60,
       "unverified": 0,
-      "pending": 10,
+      "pending": 11,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {},
-      "recent_records_audited": 148
+      "recent_records_audited": 180
     },
     "nzx": {
       "market": "NZX",
@@ -56,210 +56,30 @@
       "kind": "MISSED_ENTRY",
       "severity": "neutral",
       "market": "US",
-      "symbol": "CMI",
-      "title": "US: CMI was never bought on paper",
+      "symbol": "CRH",
+      "title": "US: CRH was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-22T09:55:50Z",
+      "original_decision_at": "2026-11-22T23:51:45Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
       "severity": "neutral",
       "market": "US",
-      "symbol": "NOC",
-      "title": "US: NOC was never bought on paper",
+      "symbol": "FIX",
+      "title": "US: FIX was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-22T04:00:48Z",
+      "original_decision_at": "2026-11-22T22:52:47Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
       "severity": "neutral",
       "market": "US",
-      "symbol": "TPR",
-      "title": "US: TPR was never bought on paper",
+      "symbol": "APP",
+      "title": "US: APP was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T16:55:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "TEL",
-      "title": "US: TEL was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T16:55:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "TER",
-      "title": "US: TER was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T16:55:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "RCL",
-      "title": "US: RCL was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T14:58:01Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "STX",
-      "title": "US: STX was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T14:58:01Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "PPG",
-      "title": "US: PPG was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T14:07:02Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NUE",
-      "title": "US: NUE was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T11:53:30Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NXPI",
-      "title": "US: NXPI was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T11:53:30Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "MLM",
-      "title": "US: MLM was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T09:55:53Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "PODD",
-      "title": "US: PODD was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T07:19:33Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "GEN",
-      "title": "US: GEN was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T05:03:10Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "FOX",
-      "title": "US: FOX was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-21T03:59:33Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "BKNG",
-      "title": "US: BKNG was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T21:05:16Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "HCA",
-      "title": "US: HCA was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T17:06:24Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "INTU",
-      "title": "US: INTU was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T16:04:55Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "ACN",
-      "title": "US: ACN was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T15:04:23Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "ONON",
-      "title": "US: ONON was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T13:23:07Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "YUM",
-      "title": "US: YUM was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T11:15:24Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "BMY",
-      "title": "US: BMY was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T08:06:57Z",
+      "original_decision_at": "2026-11-22T18:57:56Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
@@ -269,7 +89,187 @@
       "symbol": "META",
       "title": "US: META was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-20T07:48:44Z",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "CRM",
+      "title": "US: CRM was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "NFLX",
+      "title": "US: NFLX was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "CAT",
+      "title": "US: CAT was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "GEV",
+      "title": "US: GEV was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "FOXA",
+      "title": "US: FOXA was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "GRAB",
+      "title": "US: GRAB was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "BMY",
+      "title": "US: BMY was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "NOC",
+      "title": "US: NOC was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "YUM",
+      "title": "US: YUM was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "CMI",
+      "title": "US: CMI was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "ONON",
+      "title": "US: ONON was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "BSX",
+      "title": "US: BSX was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "ACN",
+      "title": "US: ACN was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "INTU",
+      "title": "US: INTU was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "HCA",
+      "title": "US: HCA was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "BKNG",
+      "title": "US: BKNG was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "FOX",
+      "title": "US: FOX was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "GEN",
+      "title": "US: GEN was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-11-22T11:51:41Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
     }
   ],
