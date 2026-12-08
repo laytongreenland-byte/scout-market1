@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:09:25Z",
+  "generated_at": "2026-12-08T12:14:43Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-08T11:09:25Z",
+      "checked_at": "2026-12-08T12:14:43Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-08T11:09:25Z",
+      "checked_at": "2026-12-08T12:14:43Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-08T11:09:25Z",
+      "checked_at": "2026-12-08T12:14:43Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-08T11:09:25Z",
+      "checked_at": "2026-12-08T12:14:43Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-08T11:09:25Z",
+      "checked_at": "2026-12-08T12:14:43Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-08T11:09:25Z",
+    "generated_at": "2026-12-08T12:14:43Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9669,7 +9669,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.5×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.4×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9683,7 +9683,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T01:23:48Z",
+            "timestamp": "2026-12-08T12:14:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9694,7 +9694,7 @@
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-06T01:23:48Z",
+        "fundamentals_at": "2026-12-08T12:14:43Z",
         "price": 254.49,
         "currency": "USD",
         "change_pct": -1.448,
@@ -9721,12 +9721,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 261.6,
-          "entry_floor": 235.44,
-          "exit_review_low": 335.39,
-          "exit_review_high": 401.58,
-          "bear_case": 183.21,
-          "scenario_upside_pct": 31.8,
+          "entry_ceiling": 263.43,
+          "entry_floor": 237.09,
+          "exit_review_low": 337.73,
+          "exit_review_high": 404.39,
+          "bear_case": 184.49,
+          "scenario_upside_pct": 32.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9739,12 +9739,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.53,
+            "trailing_pe": 14.43,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T01:23:48Z"
+            "metrics_retrieved_at": "2026-12-08T12:14:43Z"
           }
         },
         "ranking_score": 82,
@@ -12832,7 +12832,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.1×; TTM revenue growth 29.1% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.0×; TTM revenue growth 29.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12846,7 +12846,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T01:23:48Z",
+            "timestamp": "2026-12-08T12:14:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -12857,7 +12857,7 @@
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-06T01:23:48Z",
+        "fundamentals_at": "2026-12-08T12:14:43Z",
         "price": 83.54,
         "currency": "USD",
         "change_pct": -1.37,
@@ -14005,7 +14005,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.5×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 14.4×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14019,7 +14019,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T01:23:48Z",
+            "timestamp": "2026-12-08T12:14:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -14030,7 +14030,7 @@
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-06T01:23:48Z",
+        "fundamentals_at": "2026-12-08T12:14:43Z",
         "price": 254.49,
         "currency": "USD",
         "change_pct": -1.448,
@@ -14057,12 +14057,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 261.6,
-          "entry_floor": 235.44,
-          "exit_review_low": 335.39,
-          "exit_review_high": 401.58,
-          "bear_case": 183.21,
-          "scenario_upside_pct": 31.8,
+          "entry_ceiling": 263.43,
+          "entry_floor": 237.09,
+          "exit_review_low": 337.73,
+          "exit_review_high": 404.39,
+          "bear_case": 184.49,
+          "scenario_upside_pct": 32.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14075,12 +14075,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.53,
+            "trailing_pe": 14.43,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T01:23:48Z"
+            "metrics_retrieved_at": "2026-12-08T12:14:43Z"
           }
         },
         "ranking_score": 82,
@@ -14790,7 +14790,7 @@
         "status": "WATCH",
         "score": 73,
         "industry": "Technology",
-        "why": "Net profit margin 32.9% (TTM); Return on equity 145.7% (TTM); Trailing P/E 16.7×; TTM revenue growth 27.3% YoY",
+        "why": "Net profit margin 32.9% (TTM); Return on equity 145.7% (TTM); Trailing P/E 16.4×; TTM revenue growth 27.3% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -14804,35 +14804,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T02:59:49Z",
+            "timestamp": "2026-12-08T12:14:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Fair Isaac (FICO) Down 6.3% Since Last Earnings Report: Can It Rebound?",
-            "timestamp": "2026-12-04T15:30:33Z",
-            "url": "https://finnhub.io/api/news?id=edbfd000241062f4dbfce8046ee2bdd8b031f9232c5a1ec3dfdc832ac45c9df4"
+            "value": "Fair Isaac: 3 Key Takeaways for Long-Term Investors",
+            "timestamp": "2026-12-08T11:30:54Z",
+            "url": "https://finnhub.io/api/news?id=27aabb7bd167080e30df7d5833ed3c269173cbf94b7d59d53cd3bffbb5094b76"
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-06T02:59:49Z",
+        "fundamentals_at": "2026-12-08T12:14:43Z",
         "price": 653.25,
         "currency": "USD",
         "change_pct": -0.032,
         "news": [
           {
-            "headline": "Fair Isaac (FICO) Down 6.3% Since Last Earnings Report: Can It Rebound?",
-            "url": "https://finnhub.io/api/news?id=edbfd000241062f4dbfce8046ee2bdd8b031f9232c5a1ec3dfdc832ac45c9df4",
+            "headline": "Fair Isaac: 3 Key Takeaways for Long-Term Investors",
+            "url": "https://finnhub.io/api/news?id=27aabb7bd167080e30df7d5833ed3c269173cbf94b7d59d53cd3bffbb5094b76",
             "source": "Yahoo",
-            "published_at": "2026-12-04T15:30:33Z",
+            "published_at": "2026-12-08T11:30:54Z",
             "primary": false,
             "symbol": "FICO"
           },
           {
-            "headline": "Is FICO Stock Worth The Wait?",
-            "url": "https://finnhub.io/api/news?id=327250936e2da908ba8e60253a2e072d8165bf6d4e682d3ac18d7b506c324d41",
+            "headline": "Why Is Fair Isaac (FICO) Doubling Down On AI Fraud Tools Now?",
+            "url": "https://finnhub.io/api/news?id=b1008804e607cba104aff95d4803ce204e6a5bcd1f559e1d502792b42654b296",
             "source": "Yahoo",
-            "published_at": "2026-12-03T12:44:36Z",
+            "published_at": "2026-12-08T01:09:24Z",
             "primary": false,
             "symbol": "FICO"
           }
@@ -14842,12 +14842,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 715.6,
-          "entry_floor": 644.04,
-          "exit_review_low": 917.44,
-          "exit_review_high": 1120.39,
-          "bear_case": 486.5,
-          "scenario_upside_pct": 40.4,
+          "entry_ceiling": 728.37,
+          "entry_floor": 655.53,
+          "exit_review_low": 933.8,
+          "exit_review_high": 1140.38,
+          "bear_case": 495.17,
+          "scenario_upside_pct": 42.9,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14860,12 +14860,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.73,
+            "trailing_pe": 16.44,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.56,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T02:59:49Z"
+            "metrics_retrieved_at": "2026-12-08T12:14:43Z"
           }
         },
         "ranking_score": 73,
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-08T11:09:25Z",
+      "generated_at": "2026-12-08T12:14:43Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1697,
