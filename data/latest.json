@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:21:11Z",
+  "generated_at": "2026-12-08T11:09:25Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-08T09:21:11Z",
+      "checked_at": "2026-12-08T11:09:25Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-08T09:21:11Z",
+      "checked_at": "2026-12-08T11:09:25Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-08T09:21:11Z",
+      "checked_at": "2026-12-08T11:09:25Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-08T09:21:11Z",
+      "checked_at": "2026-12-08T11:09:25Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-08T09:21:11Z",
+      "checked_at": "2026-12-08T11:09:25Z",
       "error": ""
     }
   ],
@@ -7316,7 +7316,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-08T09:21:11Z",
+    "generated_at": "2026-12-08T11:09:25Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12753,7 +12753,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Retail",
-        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 22.7×; TTM revenue growth 15.7% YoY",
+        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 22.8×; TTM revenue growth 15.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12767,35 +12767,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-05T23:52:33Z",
+            "timestamp": "2026-12-08T11:09:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone",
-            "timestamp": "2026-12-05T19:22:40Z",
-            "url": "https://finnhub.io/api/news?id=a7c672d18bd3915a9eb258fa6a2ffea38a55485be75d356314759bc4339c91c8"
+            "value": "GME Stock Edges Up Overnight: ‘Game Informer Vault’ Returns To eBay Ahead Of GameStop Earnings",
+            "timestamp": "2026-12-08T08:23:35Z",
+            "url": "https://finnhub.io/api/news?id=19597ec553826f4eddbb1af1b5360925a4292d7318d9238567144b4fca230e1f"
           }
         ],
         "as_of": "2026-12-07T21:00:00Z",
-        "fundamentals_at": "2026-12-05T23:52:33Z",
+        "fundamentals_at": "2026-12-08T11:09:25Z",
         "price": 109.52,
         "currency": "USD",
         "change_pct": 1.398,
         "news": [
           {
-            "headline": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone",
-            "url": "https://finnhub.io/api/news?id=a7c672d18bd3915a9eb258fa6a2ffea38a55485be75d356314759bc4339c91c8",
+            "headline": "GME Stock Edges Up Overnight: ‘Game Informer Vault’ Returns To eBay Ahead Of GameStop Earnings",
+            "url": "https://finnhub.io/api/news?id=19597ec553826f4eddbb1af1b5360925a4292d7318d9238567144b4fca230e1f",
             "source": "Yahoo",
-            "published_at": "2026-12-05T19:22:40Z",
+            "published_at": "2026-12-08T08:23:35Z",
             "primary": false,
             "symbol": "EBAY"
           },
           {
-            "headline": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
-            "url": "https://finnhub.io/api/news?id=b541b45d266c621aff027e8c1fe129e975955b6097c5e2668b5e1bf1163370a9",
+            "headline": "Ryan Cohen Throws eBay's Own Words Back at It After It Caps GameStop's Vault Auction at $100M",
+            "url": "https://finnhub.io/api/news?id=3e4512eb5ea403b45355e7f6342dfc764e9eff3462b45f2defcf7b4403a83cc4",
             "source": "Yahoo",
-            "published_at": "2026-12-04T04:10:50Z",
+            "published_at": "2026-12-07T11:45:08Z",
             "primary": false,
             "symbol": "EBAY"
           }
@@ -15435,7 +15435,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-08T09:21:11Z",
+      "generated_at": "2026-12-08T11:09:25Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1697,
