@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:46:55Z",
+  "generated_at": "2026-12-09T07:58:48Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -7,7 +7,7 @@
     "etf_symbols": 64,
     "quotes_fresh_this_scan": 587,
     "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 519,
+    "financially_screened": 520,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-09T05:46:55Z",
+      "checked_at": "2026-12-09T07:58:48Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-09T05:46:55Z",
+      "checked_at": "2026-12-09T07:58:48Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-09T05:46:55Z",
+      "checked_at": "2026-12-09T07:58:48Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-09T05:46:55Z",
+      "checked_at": "2026-12-09T07:58:48Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-09T05:46:55Z",
+      "checked_at": "2026-12-09T07:58:48Z",
       "error": ""
     }
   ],
@@ -5994,6 +5994,314 @@
   ],
   "events": [
     {
+      "id": "a363d0fbccfc253f6a71",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CO2] Carbon Fund acquisition of CO2 units",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "c2a8812f279744c01085",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[FCT] share buyback",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "8729d327350494f638c2",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TEM] Net Asset Value(s)",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1d837e085d8806deb8aa",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BIT] Transaction in Own Shares",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "34df3281a6c530ac340e",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HFL] Net Asset Value(s)",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "bf2c78140745161730a9",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BPG] Capital Change Notice",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/black-pearl",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "15564251eec15be174dd",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MPG] SPH Notice - Amari Metals Australia Pty Limited",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "26d15dbf7738ce4983d3",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[WBC] 259C Exemption Notice - WBC",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/westpac-banking",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "9903ec42d1dbe88dfd92",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[PHL] Promisia exercises Golden View Village early buyout option",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/promisia-healthcare",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "444ecfdb1556ffe548d8",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SMI] New High-Grade Lens Keeps Growing",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "dcd9a156e9b69bc0d7e0",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HLG] The Chairman and CEO's Address at the AGM",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/hallenstein-glasson",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "27830dee1d8f86851738",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[FBU] Half Year Results Announcement Date",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/fletcher-building",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "5bfe172c7789db89758b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[NZM] Ongoing Disclosure Notice",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/nzme",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "3b37c955f223e4847c20",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TCM] Final Fast Track Approval",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/taiko-critical-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "3fd0b261baf68569b623",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TEM] Transaction in Own Shares",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1e7ee506773daba205ab",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[DOW] Ceasing to be a substantial shareholder",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/downer-edi",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "a4ef18325d4f10ec7d6b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MEX] Targeted Gold trenching program underway at Oturehua",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/minerals-exploration",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "dd6c7e9fc2744d9cf929",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[NTL] NTL Rights Offer Allotment & Capital Change Notice",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/new-talisman-gold-mines",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "f4a90ea82431b6f4364d",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HLG] Summary of the results of the AGM held on 9 December 2026",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/hallenstein-glasson",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "c7d59bd10b615c82e1dc",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[KMD] SPH Notice - FirstCape Group Limited & Harbour Asset Mngmt",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/kmd-brands",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "ed546639dd396f20c3a7",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[PCT] SPH Notice - FirstCape Group Limited",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/precinct-properties",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1d96dacf27bb46fc939b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MPG] Offer Declared Unconditional - Rule 49C(3) Takeovers Code",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "5ff602c6ef61b831adac",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[STU] Steel & Tube - Ongoing Disclosure Notices",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/steel-and-tube",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "914669b94c3948096bb9",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[WHS] WHS Ongoing Disclosure Notice - John Journee",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-warehouse",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "8c2399deb4083f94d096",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CO2] CO2's NTA as at 8 December 2026: 1.5418",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "5f036fdefcd32fe62517",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[FCT] Net Asset Value as at 7 December 2026",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "ba88af3210cc24e67e37",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MKR] Manuka Resources Ltd (“MKR”) – Trading Halt of Securities",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/manuka-resources",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "negative"
+    },
+    {
+      "id": "1a659410b5d02b8e22ce",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[WIN] Winton - Executive Resignation",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/winton-land",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
       "id": "a86fba634bcc0bfc6b27",
       "type": "SEC",
       "ticker": "META",
@@ -6004,17 +6312,6 @@
       "published_at": "2026-12-08T21:38:52Z",
       "sentiment": "neutral",
       "form": "8-K"
-    },
-    {
-      "id": "a363d0fbccfc253f6a71",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] Carbon Fund acquisition of CO2 units",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
     },
     {
       "id": "0437454fd13938a3b54c",
@@ -6034,17 +6331,6 @@
       "title": "[PCT] Capital Change Notice - Stapled Shares Buyback",
       "published_at": "2026-12-08T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/precinct-properties",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "c2a8812f279744c01085",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] share buyback",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6281,23 +6567,34 @@
       "sentiment": "neutral"
     },
     {
-      "id": "8729d327350494f638c2",
+      "id": "62fff1d52f7cda920096",
       "type": "NZX",
       "ticker": null,
-      "title": "[TEM] Net Asset Value(s)",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
+      "title": "[BIT] Net Asset Value(s)",
+      "published_at": "2026-12-08T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
     },
     {
-      "id": "1d837e085d8806deb8aa",
+      "id": "1e6d29294f526cfeb66d",
       "type": "NZX",
       "ticker": null,
-      "title": "[BIT] Transaction in Own Shares",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
+      "title": "[GNZ] Capital Change Notice - Stapled Shares buyback",
+      "published_at": "2026-12-08T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/goodman-property-trust",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "cb53b4148aa8dfb26e5a",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[AFI] Notification of buy-back",
+      "published_at": "2026-12-08T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6479,50 +6776,6 @@
       "sentiment": "neutral"
     },
     {
-      "id": "34df3281a6c530ac340e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HFL] Net Asset Value(s)",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "62fff1d52f7cda920096",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Net Asset Value(s)",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1e6d29294f526cfeb66d",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GNZ] Capital Change Notice - Stapled Shares buyback",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/goodman-property-trust",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cb53b4148aa8dfb26e5a",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[AFI] Notification of buy-back",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
       "id": "afd6e05138576b9dbb4e",
       "type": "SEC",
       "ticker": "AMZN",
@@ -6563,17 +6816,6 @@
       "title": "[SUM] Ongoing Disclosure Notice",
       "published_at": "2026-12-04T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/summerset",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bf2c78140745161730a9",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BPG] Capital Change Notice",
-      "published_at": "2026-12-04T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/black-pearl",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -7072,256 +7314,14 @@
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
-    },
-    {
-      "id": "5f171c95664dd4a1236e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[WBC] Update - Dividend / Distribution - WBC",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/westpac-banking",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "856e6961d0596ea413cc",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BPG] SPH Notice - Timothy Crown",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/black-pearl",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1f821f500d3c88baab00",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NTL] Updated 3D Void Model Enhances Drill and Mine Planning",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/new-talisman-gold-mines",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "71903b21149cde10dd44",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NTL] Reminder of Rights Offer Close 4 Dec 2026",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/new-talisman-gold-mines",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bd5c96c55072794841e1",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MEL] Meridian to proceed with Mt Munro Wind Farm",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/meridian-energy",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "e0a4650eb87e2b7f37f1",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PLP] PLP - Debt Facility Update",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/private-land-and-property-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "0179b3bb75fda1e77ca8",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[IPL] D&O Ongoing Disclosure",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/investore-property",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f980d53dda8b91a58610",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Total Voting Rights",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a047bfcf09f1533cd4be",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIF] Booster Innovation Fund (“BIF”) – Announcement Retraction",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/booster-innovation-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "4a914a7bc8bd32e3b875",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Total Voting Rights",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "13e7f4b53319bc4720f1",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BRM] BRM – Notice of acquisition of securities - 01 December 26",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/barramundi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bacad38e0e6918d2540f",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Total Voting Rights",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "76d6873c8eaa37107e3e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] CO2's NTA as at 1 December 2026: 1.5679",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "0e2e3f50e689450080d7",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[EBO] Performance Rights Update",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/ebos",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "75e7f716840679b0094a",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Net Asset Value as at 30 November 2026",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8e6f52f913e7f6327804",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HFL] Total Voting Rights",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "ac3ee91af17d469ccb47",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KFL] KFL – Notice of acquisition of securities - 01 December 26",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kingfish",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "9d5954f602bc987d124b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MLN] MLN – Notice of acquisition of securities - 01 December 26",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/marlin-global",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "73b0f66e465629e61db3",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MLN] MLN undiluted NAV as at 30/11/26 - $0.8168",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/marlin-global",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "30f0ba07cbe300de5f12",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PGW] PGW Audit Committee Changes",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/pgg-wrightson",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "977833fa98df8efe7d75",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SKC] Sale of The Grand Hotel Unconditional",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/skycity-entertainment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "543e0b6969140ae2d132",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Result of General Meeting",
-      "published_at": "2026-12-02T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-09T05:46:55Z",
+    "generated_at": "2026-12-09T07:58:48Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 519,
+    "screened_with_financials": 520,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -9923,7 +9923,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 12.0×; TTM revenue growth 181.2% YoY",
+        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 11.8×; TTM revenue growth 181.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9937,35 +9937,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T07:58:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Morgan Stanley Maintains Overweight on State Street, Raises Price Target to $203",
-            "timestamp": "2026-12-04T10:11:22Z",
-            "url": "https://finnhub.io/api/news?id=6abb0bdf999681d6a2ae45e5bf8e0e5690b8efe3da5167af9da632e5246467bf"
+            "value": "State Street explores retail tax-alpha custody amid competitor pullback -Bloomberg",
+            "timestamp": "2026-12-08T16:04:48Z",
+            "url": "https://finnhub.io/api/news?id=581d6ac05f607518455d0eaa933f2c79f4800613bc81535a3515f3175b75599d"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T07:58:48Z",
         "price": 162.95,
         "currency": "USD",
         "change_pct": 1.375,
         "news": [
           {
-            "headline": "Morgan Stanley Maintains Overweight on State Street, Raises Price Target to $203",
-            "url": "https://finnhub.io/api/news?id=6abb0bdf999681d6a2ae45e5bf8e0e5690b8efe3da5167af9da632e5246467bf",
-            "source": "Benzinga",
-            "published_at": "2026-12-04T10:11:22Z",
+            "headline": "State Street explores retail tax-alpha custody amid competitor pullback -Bloomberg",
+            "url": "https://finnhub.io/api/news?id=581d6ac05f607518455d0eaa933f2c79f4800613bc81535a3515f3175b75599d",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T16:04:48Z",
             "primary": false,
             "symbol": "STT"
           },
           {
-            "headline": "State Street Completes First Transactions Through FICC’s Collateral-in-Lieu Service",
-            "url": "https://finnhub.io/api/news?id=06fe47ce03a94ee252c83932747f7971f4b8e4e6a5ad5c8ab9a88c2ae650975a",
-            "source": "Yahoo",
-            "published_at": "2026-12-01T14:00:00Z",
+            "headline": "State Street Corporation (STT) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+            "url": "https://finnhub.io/api/news?id=6cac1be3b05722e278b472a54c005f8a8fa062b2d9bce1163153074aed2c7cc0",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-08T13:55:10Z",
             "primary": false,
             "symbol": "STT"
           }
@@ -10002,7 +10002,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.9×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.3×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10016,35 +10016,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T07:58:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
-            "timestamp": "2026-12-04T13:13:39Z",
-            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334"
+            "value": "Steel Dynamics (STLD) Stock Dips While Market Gains: Key Facts",
+            "timestamp": "2026-12-08T22:15:03Z",
+            "url": "https://finnhub.io/api/news?id=0b0f6feda8545d1143cbde2b10653375561927f8dc89f77aa14da9aa36a33f65"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T07:58:48Z",
         "price": 222.23,
         "currency": "USD",
         "change_pct": -1.126,
         "news": [
           {
-            "headline": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
-            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334",
+            "headline": "Steel Dynamics (STLD) Stock Dips While Market Gains: Key Facts",
+            "url": "https://finnhub.io/api/news?id=0b0f6feda8545d1143cbde2b10653375561927f8dc89f77aa14da9aa36a33f65",
             "source": "Yahoo",
-            "published_at": "2026-12-04T13:13:39Z",
+            "published_at": "2026-12-08T22:15:03Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "Is Data Center Construction Altering The Investment Case For Steel Dynamics (STLD)?",
-            "url": "https://finnhub.io/api/news?id=c1f708c65340480ff6e169cc6e78edbec6cf0ad34248fa7d288b146f0f390e40",
+            "headline": "Nucor Has Raised Its Dividend for 53 Straight Years. These 3 Steel Stocks Stand Out for 2027",
+            "url": "https://finnhub.io/api/news?id=874fc4312a3a8c2fe0b185124c41c613d888533d53b10f5149cd4a597d202ada",
             "source": "Yahoo",
-            "published_at": "2026-12-04T12:12:46Z",
+            "published_at": "2026-12-08T16:17:52Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -10056,10 +10056,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 304.37,
-          "exit_review_high": 371.7,
-          "bear_case": 161.4,
-          "scenario_upside_pct": 37.0,
+          "exit_review_low": 315.4,
+          "exit_review_high": 385.18,
+          "bear_case": 167.25,
+          "scenario_upside_pct": 41.9,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10072,12 +10072,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.9,
+            "trailing_pe": 16.31,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T15:56:34Z"
+            "metrics_retrieved_at": "2026-12-09T07:58:48Z"
           }
         },
         "ranking_score": 82,
@@ -14219,7 +14219,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.9×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 16.3×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14233,35 +14233,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T07:58:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
-            "timestamp": "2026-12-04T13:13:39Z",
-            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334"
+            "value": "Steel Dynamics (STLD) Stock Dips While Market Gains: Key Facts",
+            "timestamp": "2026-12-08T22:15:03Z",
+            "url": "https://finnhub.io/api/news?id=0b0f6feda8545d1143cbde2b10653375561927f8dc89f77aa14da9aa36a33f65"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T07:58:48Z",
         "price": 222.23,
         "currency": "USD",
         "change_pct": -1.126,
         "news": [
           {
-            "headline": "Steel Dynamics (STLD) Posted Strong Q3 Results, Is The Pullback An Opportunity?",
-            "url": "https://finnhub.io/api/news?id=890571a3975422349c79613b5ed7fb1414896ccad41c94d44eb17351e9dac334",
+            "headline": "Steel Dynamics (STLD) Stock Dips While Market Gains: Key Facts",
+            "url": "https://finnhub.io/api/news?id=0b0f6feda8545d1143cbde2b10653375561927f8dc89f77aa14da9aa36a33f65",
             "source": "Yahoo",
-            "published_at": "2026-12-04T13:13:39Z",
+            "published_at": "2026-12-08T22:15:03Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "Is Data Center Construction Altering The Investment Case For Steel Dynamics (STLD)?",
-            "url": "https://finnhub.io/api/news?id=c1f708c65340480ff6e169cc6e78edbec6cf0ad34248fa7d288b146f0f390e40",
+            "headline": "Nucor Has Raised Its Dividend for 53 Straight Years. These 3 Steel Stocks Stand Out for 2027",
+            "url": "https://finnhub.io/api/news?id=874fc4312a3a8c2fe0b185124c41c613d888533d53b10f5149cd4a597d202ada",
             "source": "Yahoo",
-            "published_at": "2026-12-04T12:12:46Z",
+            "published_at": "2026-12-08T16:17:52Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -14273,10 +14273,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 304.37,
-          "exit_review_high": 371.7,
-          "bear_case": 161.4,
-          "scenario_upside_pct": 37.0,
+          "exit_review_low": 315.4,
+          "exit_review_high": 385.18,
+          "bear_case": 167.25,
+          "scenario_upside_pct": 41.9,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14289,12 +14289,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.9,
+            "trailing_pe": 16.31,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T15:56:34Z"
+            "metrics_retrieved_at": "2026-12-09T07:58:48Z"
           }
         },
         "ranking_score": 82,
@@ -15542,7 +15542,7 @@
       "last_review_week": "2026-12-07",
       "status": "COLLECTING",
       "model_active": false,
-      "recorded_signals": 2079,
+      "recorded_signals": 2080,
       "matured_outcomes": 0,
       "observed_weeks": 4,
       "matured_weeks": 0,
@@ -15563,10 +15563,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-09T05:46:55Z",
+      "generated_at": "2026-12-09T07:58:48Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1705,
+        "recorded": 1706,
         "purchase_scenarios": 153,
         "opened": 42,
         "closed": 0,
@@ -15576,10 +15576,30 @@
         "not_triggered": 64,
         "waiting": 89,
         "unverified": 0,
-        "skipped": 1552,
+        "skipped": 1553,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|SN|ABOVE BASE CASE",
+          "symbol": "SN",
+          "name": "SharkNinja, Inc.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-09T07:58:48Z",
+          "quote_at": "2026-12-08T21:00:00Z",
+          "reference_price": 254.95,
+          "buy_ceiling": 96.2,
+          "sell_review": 123.33,
+          "risk": "High trailing earnings valuation",
+          "why": "Net profit margin 11.6% (TTM); Return on equity 29.5% (TTM); Trailing P/E 44.1×; TTM revenue growth 19.2% YoY",
+          "score": 60,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|RKT|NO RELIABLE PRICE RANGE",
           "symbol": "RKT",
@@ -17966,26 +17986,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 15.8% (TTM); Return on equity 11.1% (TTM); Trailing P/E 24.9×; TTM revenue growth 19.8% YoY",
           "score": 69,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|MRNA|NO RELIABLE PRICE RANGE",
-          "symbol": "MRNA",
-          "name": "Moderna, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 253.34,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Unprofitable on trailing net margin",
-          "why": "Net profit margin -110.5% (TTM); Return on equity -37.6% (TTM); TTM revenue growth 13.1% YoY; 9.8% below reported 52-week high",
-          "score": 34,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

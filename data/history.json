@@ -125719,6 +125719,39 @@
         0.0
       ],
       "quote_source": "Finnhub"
+    },
+    {
+      "week": "2026-12-07",
+      "symbol": "SN",
+      "observed_at": "2026-12-09T07:58:48Z",
+      "quote_at": "2026-12-08T21:00:00Z",
+      "reference_price": 254.95,
+      "benchmark_symbol": "SPY",
+      "benchmark_price": 724.36,
+      "benchmark_quote_at": "2026-12-08T21:00:00Z",
+      "score_at_signal": 60,
+      "feature_schema": 2,
+      "features": [
+        0.6,
+        0.440705,
+        0.17104,
+        0.2328,
+        0.2953,
+        0.1925,
+        0.311467,
+        0.053392,
+        -0.234133,
+        0.037267,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quote_source": "Finnhub"
     }
   ],
   "decisions": [
@@ -161907,6 +161940,27 @@
       "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 33.0×; TTM revenue growth 94.0% YoY",
       "risk": "Company-specific, sector and market drawdowns remain possible",
       "financials_retrieved_at": "2026-12-09T05:46:55Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-07|SN|ABOVE BASE CASE",
+      "week": "2026-12-07",
+      "symbol": "SN",
+      "name": "SharkNinja, Inc.",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-09T07:58:48Z",
+      "quote_at": "2026-12-08T21:00:00Z",
+      "reference_price": 254.95,
+      "score": 60,
+      "quality_status": "WATCH",
+      "buy_ceiling": 96.2,
+      "sell_review": 123.33,
+      "bear_case": 65.6,
+      "why": "Net profit margin 11.6% (TTM); Return on equity 29.5% (TTM); Trailing P/E 44.1×; TTM revenue growth 19.2% YoY",
+      "risk": "High trailing earnings valuation",
+      "financials_retrieved_at": "2026-12-09T07:58:48Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
