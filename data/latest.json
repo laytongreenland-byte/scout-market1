@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:27:38Z",
+  "generated_at": "2026-12-09T05:46:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -7,7 +7,7 @@
     "etf_symbols": 64,
     "quotes_fresh_this_scan": 587,
     "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 518,
+    "financially_screened": 519,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-09T03:27:38Z",
+      "checked_at": "2026-12-09T05:46:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-09T03:27:38Z",
+      "checked_at": "2026-12-09T05:46:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-09T03:27:38Z",
+      "checked_at": "2026-12-09T05:46:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-09T03:27:38Z",
+      "checked_at": "2026-12-09T05:46:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-09T03:27:38Z",
+      "checked_at": "2026-12-09T05:46:55Z",
       "error": ""
     }
   ],
@@ -7317,11 +7317,11 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-09T03:27:38Z",
+    "generated_at": "2026-12-09T05:46:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 518,
+    "screened_with_financials": 519,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -8223,7 +8223,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.4×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8237,35 +8237,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T14:13:05Z",
+            "timestamp": "2026-12-09T05:46:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
-            "timestamp": "2026-12-04T19:17:00Z",
-            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9"
+            "value": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
+            "timestamp": "2026-12-08T10:10:44Z",
+            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T14:13:05Z",
+        "fundamentals_at": "2026-12-09T05:46:55Z",
         "price": 394.23,
         "currency": "USD",
         "change_pct": 0.873,
         "news": [
           {
-            "headline": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
-            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T19:17:00Z",
+            "headline": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
+            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304",
+            "source": "ChartMill",
+            "published_at": "2026-12-08T10:10:44Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
-            "url": "https://finnhub.io/api/news?id=0f13c6d58bf9dcf561aed2206e95379548bccbb28a11e5ca3c428d7816133c7e",
+            "headline": "AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=3b3b0af90699527935b33b2c6b55efeb912dc5986e87f042c4a6dfd68b39bb43",
             "source": "Yahoo",
-            "published_at": "2026-12-04T11:13:43Z",
+            "published_at": "2026-12-07T15:04:00Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -8275,12 +8275,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 416.24,
-          "entry_floor": 374.61,
-          "exit_review_low": 533.63,
-          "exit_review_high": 651.68,
-          "bear_case": 282.97,
-          "scenario_upside_pct": 35.4,
+          "entry_ceiling": 422.44,
+          "entry_floor": 380.2,
+          "exit_review_low": 547.32,
+          "exit_review_high": 668.4,
+          "bear_case": 290.23,
+          "scenario_upside_pct": 38.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8293,12 +8293,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.88,
+            "trailing_pe": 17.43,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
+            "metrics_retrieved_at": "2026-12-09T05:46:55Z"
           }
         },
         "ranking_score": 86,
@@ -11069,7 +11069,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 9.8×; TTM revenue growth 45.4% YoY",
+        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 9.7×; TTM revenue growth 45.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11083,16 +11083,31 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T14:13:05Z",
+            "timestamp": "2026-12-09T05:46:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "A $600,000 Portfolio in Kimberly-Clark, ONEOK and Regions Financial Pays $27,809 a Year in Dividends. Here’s What Happens if One Cuts",
+            "timestamp": "2026-12-08T23:20:26Z",
+            "url": "https://finnhub.io/api/news?id=bbe5745f79949fdb0b5d24ba1b47b8818f37cfad801dbb4b4581c1194b7ed29c"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T14:13:05Z",
+        "fundamentals_at": "2026-12-09T05:46:55Z",
         "price": 26.07,
         "currency": "USD",
         "change_pct": -0.496,
-        "news": [],
+        "news": [
+          {
+            "headline": "A $600,000 Portfolio in Kimberly-Clark, ONEOK and Regions Financial Pays $27,809 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=bbe5745f79949fdb0b5d24ba1b47b8818f37cfad801dbb4b4581c1194b7ed29c",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T23:20:26Z",
+            "primary": false,
+            "symbol": "RF"
+          }
+        ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -13943,7 +13958,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.4×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13957,35 +13972,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T14:13:05Z",
+            "timestamp": "2026-12-09T05:46:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
-            "timestamp": "2026-12-04T19:17:00Z",
-            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9"
+            "value": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
+            "timestamp": "2026-12-08T10:10:44Z",
+            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T14:13:05Z",
+        "fundamentals_at": "2026-12-09T05:46:55Z",
         "price": 394.23,
         "currency": "USD",
         "change_pct": 0.873,
         "news": [
           {
-            "headline": "Rockwell Automation (ROK) Stock Looks Fully Priced On Cash Flow",
-            "url": "https://finnhub.io/api/news?id=a63e31fc48f85f26c99be9d4a7126edfa04d72183bccd16b965ee208e239dee9",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T19:17:00Z",
+            "headline": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
+            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304",
+            "source": "ChartMill",
+            "published_at": "2026-12-08T10:10:44Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
-            "url": "https://finnhub.io/api/news?id=0f13c6d58bf9dcf561aed2206e95379548bccbb28a11e5ca3c428d7816133c7e",
+            "headline": "AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=3b3b0af90699527935b33b2c6b55efeb912dc5986e87f042c4a6dfd68b39bb43",
             "source": "Yahoo",
-            "published_at": "2026-12-04T11:13:43Z",
+            "published_at": "2026-12-07T15:04:00Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -13995,12 +14010,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 416.24,
-          "entry_floor": 374.61,
-          "exit_review_low": 533.63,
-          "exit_review_high": 651.68,
-          "bear_case": 282.97,
-          "scenario_upside_pct": 35.4,
+          "entry_ceiling": 422.44,
+          "entry_floor": 380.2,
+          "exit_review_low": 547.32,
+          "exit_review_high": 668.4,
+          "bear_case": 290.23,
+          "scenario_upside_pct": 38.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14013,12 +14028,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.88,
+            "trailing_pe": 17.43,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
+            "metrics_retrieved_at": "2026-12-09T05:46:55Z"
           }
         },
         "ranking_score": 86,
@@ -15527,7 +15542,7 @@
       "last_review_week": "2026-12-07",
       "status": "COLLECTING",
       "model_active": false,
-      "recorded_signals": 2078,
+      "recorded_signals": 2079,
       "matured_outcomes": 0,
       "observed_weeks": 4,
       "matured_weeks": 0,
@@ -15548,10 +15563,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-09T03:27:38Z",
+      "generated_at": "2026-12-09T05:46:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1704,
+        "recorded": 1705,
         "purchase_scenarios": 153,
         "opened": 42,
         "closed": 0,
@@ -15561,10 +15576,30 @@
         "not_triggered": 64,
         "waiting": 89,
         "unverified": 0,
-        "skipped": 1551,
+        "skipped": 1552,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|RKT|NO RELIABLE PRICE RANGE",
+          "symbol": "RKT",
+          "name": "Rocket Companies Inc",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-09T05:46:55Z",
+          "quote_at": "2026-12-08T21:00:00Z",
+          "reference_price": 15.26,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 33.0×; TTM revenue growth 94.0% YoY",
+          "score": 64,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|RDDT|QUALITY GATE NOT MET",
           "symbol": "RDDT",
@@ -17951,26 +17986,6 @@
           "risk": "Unprofitable on trailing net margin",
           "why": "Net profit margin -110.5% (TTM); Return on equity -37.6% (TTM); TTM revenue growth 13.1% YoY; 9.8% below reported 52-week high",
           "score": 34,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|PH|ABOVE BASE CASE",
-          "symbol": "PH",
-          "name": "Parker-Hannifin Corporation",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 951.1,
-          "buy_ceiling": 415.43,
-          "sell_review": 532.6,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.6% (TTM); Return on equity 24.7% (TTM); Trailing P/E 32.3×; TTM revenue growth 11.9% YoY",
-          "score": 67,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

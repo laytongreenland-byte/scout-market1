@@ -125686,6 +125686,39 @@
         0.0
       ],
       "quote_source": "Finnhub"
+    },
+    {
+      "week": "2026-12-07",
+      "symbol": "RKT",
+      "observed_at": "2026-12-09T05:46:55Z",
+      "quote_at": "2026-12-08T21:00:00Z",
+      "reference_price": 15.26,
+      "benchmark_symbol": "SPY",
+      "benchmark_price": 724.36,
+      "benchmark_quote_at": "2026-12-08T21:00:00Z",
+      "score_at_signal": 64,
+      "feature_schema": 2,
+      "features": [
+        0.64,
+        0.329922,
+        0.121213,
+        0.2204,
+        0.0555,
+        0.9398,
+        1.0,
+        0.373563,
+        0.057267,
+        0.208283,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quote_source": "Finnhub"
     }
   ],
   "decisions": [
@@ -161853,6 +161886,27 @@
       "why": "Net profit margin 32.1% (TTM); Return on equity 30.6% (TTM); Trailing P/E 18.8×; TTM revenue growth 62.2% YoY",
       "risk": "Large drawdown: recovery is not assured",
       "financials_retrieved_at": "2026-12-09T03:27:38Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-07|RKT|NO RELIABLE PRICE RANGE",
+      "week": "2026-12-07",
+      "symbol": "RKT",
+      "name": "Rocket Companies Inc",
+      "signal": "NO RELIABLE PRICE RANGE",
+      "decision_at": "2026-12-09T05:46:55Z",
+      "quote_at": "2026-12-08T21:00:00Z",
+      "reference_price": 15.26,
+      "score": 64,
+      "quality_status": "WATCH",
+      "buy_ceiling": null,
+      "sell_review": null,
+      "bear_case": null,
+      "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 33.0×; TTM revenue growth 94.0% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-09T05:46:55Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
