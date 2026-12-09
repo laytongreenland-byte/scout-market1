@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:30:35Z",
+  "generated_at": "2026-12-09T03:27:38Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-09T01:30:35Z",
+      "checked_at": "2026-12-09T03:27:38Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-09T01:30:35Z",
+      "checked_at": "2026-12-09T03:27:38Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-09T01:30:35Z",
+      "checked_at": "2026-12-09T03:27:38Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-09T01:30:35Z",
+      "checked_at": "2026-12-09T03:27:38Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-09T01:30:35Z",
+      "checked_at": "2026-12-09T03:27:38Z",
       "error": ""
     }
   ],
@@ -7317,7 +7317,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-09T01:30:35Z",
+    "generated_at": "2026-12-09T03:27:38Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13022,7 +13022,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 22.1×; TTM revenue growth 12.8% YoY",
+        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 21.2×; TTM revenue growth 12.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13036,12 +13036,12 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T14:13:05Z",
+            "timestamp": "2026-12-09T03:27:38Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T14:13:05Z",
+        "fundamentals_at": "2026-12-09T03:27:38Z",
         "price": 392.07,
         "currency": "USD",
         "change_pct": 1.104,
@@ -13051,12 +13051,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 264.93,
-          "entry_floor": 238.43,
-          "exit_review_low": 339.65,
-          "exit_review_high": 406.53,
-          "bear_case": 185.64,
-          "scenario_upside_pct": -13.4,
+          "entry_ceiling": 275.33,
+          "entry_floor": 247.8,
+          "exit_review_low": 352.99,
+          "exit_review_high": 422.49,
+          "bear_case": 192.93,
+          "scenario_upside_pct": -10.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13069,12 +13069,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.06,
+            "trailing_pe": 21.22,
             "earnings_growth_assumed_pct": 5.75,
             "scenario_exit_pe": 18.07,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T14:13:05Z"
+            "metrics_retrieved_at": "2026-12-09T03:27:38Z"
           }
         },
         "ranking_score": 78,
@@ -13086,7 +13086,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 13.5% (TTM); Return on equity 18.6% (TTM); Trailing P/E 13.0×; TTM revenue growth 10.2% YoY",
+        "why": "Net profit margin 13.5% (TTM); Return on equity 18.6% (TTM); Trailing P/E 12.9×; TTM revenue growth 10.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13100,35 +13100,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T14:13:05Z",
+            "timestamp": "2026-12-09T03:27:38Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
-            "timestamp": "2026-12-04T19:32:42Z",
-            "url": "https://finnhub.io/api/news?id=bf05a316e4a765881f283de71e273ddc7031b7191f3aa715509f154dc9d9303e"
+            "value": "Raymond James Financial, Inc. Declares Quarterly Dividend and Announces Share Repurchase Authorization",
+            "timestamp": "2026-12-07T22:09:03Z",
+            "url": "https://finnhub.io/api/news?id=b61b0adbac84413e7e3c23e0fd6dcdf5ea5efe77a7bd2cfba818656ca799a198"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T14:13:05Z",
+        "fundamentals_at": "2026-12-09T03:27:38Z",
         "price": 160.03,
         "currency": "USD",
         "change_pct": 0.345,
         "news": [
           {
-            "headline": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
-            "url": "https://finnhub.io/api/news?id=bf05a316e4a765881f283de71e273ddc7031b7191f3aa715509f154dc9d9303e",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T19:32:42Z",
+            "headline": "Raymond James Financial, Inc. Declares Quarterly Dividend and Announces Share Repurchase Authorization",
+            "url": "https://finnhub.io/api/news?id=b61b0adbac84413e7e3c23e0fd6dcdf5ea5efe77a7bd2cfba818656ca799a198",
+            "source": "Fintel",
+            "published_at": "2026-12-07T22:09:03Z",
             "primary": false,
             "symbol": "RJF"
           },
           {
-            "headline": "RJF Ups Dividend, Renews Buyback: Can It Sustain Shareholder Returns?",
-            "url": "https://finnhub.io/api/news?id=f2473b0c441c10545d6214a69508837bde6aa0e95c4f861ee893fbcee6a9a0f5",
+            "headline": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
+            "url": "https://finnhub.io/api/news?id=bf05a316e4a765881f283de71e273ddc7031b7191f3aa715509f154dc9d9303e",
             "source": "Yahoo",
-            "published_at": "2026-12-03T13:52:00Z",
+            "published_at": "2026-12-04T19:32:42Z",
             "primary": false,
             "symbol": "RJF"
           }
@@ -15548,10 +15548,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-09T01:30:35Z",
+      "generated_at": "2026-12-09T03:27:38Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1703,
+        "recorded": 1704,
         "purchase_scenarios": 153,
         "opened": 42,
         "closed": 0,
@@ -15561,10 +15561,30 @@
         "not_triggered": 64,
         "waiting": 89,
         "unverified": 0,
-        "skipped": 1550,
+        "skipped": 1551,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|RDDT|QUALITY GATE NOT MET",
+          "symbol": "RDDT",
+          "name": "Reddit, Inc.",
+          "signal": "QUALITY GATE NOT MET",
+          "decision_at": "2026-12-09T03:27:38Z",
+          "quote_at": "2026-12-08T21:00:00Z",
+          "reference_price": 96.7,
+          "buy_ceiling": 97.07,
+          "sell_review": 124.44,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 32.1% (TTM); Return on equity 30.6% (TTM); Trailing P/E 18.8×; TTM revenue growth 62.2% YoY",
+          "score": 73,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|CMG|NO RELIABLE PRICE RANGE",
           "symbol": "CMG",
@@ -17951,26 +17971,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 16.6% (TTM); Return on equity 24.7% (TTM); Trailing P/E 32.3×; TTM revenue growth 11.9% YoY",
           "score": 67,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|DVN|NO RELIABLE PRICE RANGE",
-          "symbol": "DVN",
-          "name": "Devon Energy Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 43.59,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.2% (TTM); Return on equity 12.6% (TTM); Trailing P/E 13.7×; TTM revenue growth 27.1% YoY",
-          "score": 74,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
