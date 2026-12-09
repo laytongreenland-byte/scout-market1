@@ -2123,6 +2123,13 @@
       "price": 3.04,
       "currency": "NZD",
       "first_seen_at": "2026-12-08T10:29:41Z"
+    },
+    {
+      "symbol": "SCT",
+      "date": "2026-12-08",
+      "price": 2.47,
+      "currency": "NZD",
+      "first_seen_at": "2026-12-09T11:10:05Z"
     }
   ],
   "calls": [
@@ -3482,7 +3489,9 @@
       "original_date": "2026-11-25",
       "reference_price": 2.46,
       "reason": "Verified NZD exchange close for 2026-11-25; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.41% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": 0.41,
+      "change_7d_pct_observed_on": "2026-12-08"
     },
     {
       "id": "2026-11-23|NZX|SDL|WATCH",
@@ -5334,7 +5343,9 @@
       "original_date": "2026-11-27",
       "reference_price": 2.53,
       "reason": "Verified NZD exchange close for 2026-11-27; issuer accounting metrics are not yet independently verified. Previous-session price movement -3.44% (not adjusted for corporate actions).",
-      "price_targets": null
+      "price_targets": null,
+      "change_7d_pct": -2.37,
+      "change_7d_pct_observed_on": "2026-12-08"
     },
     {
       "id": "2026-11-30|NZX|SDL|WATCH",
@@ -6394,6 +6405,20 @@
       "original_date": "2026-12-07",
       "reference_price": 3.04,
       "reason": "Verified NZD exchange close for 2026-12-07; issuer accounting metrics are not yet independently verified. Previous-session price movement -0.65% (not adjusted for corporate actions).",
+      "price_targets": null
+    },
+    {
+      "id": "2026-12-07|NZX|SCT|WATCH",
+      "week": "2026-12-07",
+      "symbol": "SCT",
+      "name": "Scott Technology Limited",
+      "market": "NZX",
+      "currency": "NZD",
+      "signal": "PRICE WATCH ONLY",
+      "decision_at": "2026-12-09T11:10:05Z",
+      "original_date": "2026-12-08",
+      "reference_price": 2.47,
+      "reason": "Verified NZD exchange close for 2026-12-08; issuer accounting metrics are not yet independently verified. Previous-session price movement +0.82% (not adjusted for corporate actions).",
       "price_targets": null
     }
   ],
