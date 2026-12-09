@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:58:48Z",
+  "generated_at": "2026-12-09T10:02:22Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-09T07:58:48Z",
+      "checked_at": "2026-12-09T10:02:22Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-09T07:58:48Z",
+      "checked_at": "2026-12-09T10:02:22Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-09T07:58:48Z",
+      "checked_at": "2026-12-09T10:02:22Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-09T07:58:48Z",
+      "checked_at": "2026-12-09T10:02:22Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-09T07:58:48Z",
+      "checked_at": "2026-12-09T10:02:22Z",
       "error": ""
     }
   ],
@@ -7317,7 +7317,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-09T07:58:48Z",
+    "generated_at": "2026-12-09T10:02:22Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8310,7 +8310,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.6×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.8×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8324,35 +8324,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T10:02:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
-            "timestamp": "2026-12-06T08:00:00Z",
-            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0"
+            "value": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
+            "timestamp": "2026-12-07T12:07:00Z",
+            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T10:02:22Z",
         "price": 123.1,
         "currency": "USD",
         "change_pct": -1.654,
         "news": [
           {
-            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
-            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
+            "headline": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
+            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c",
             "source": "Yahoo",
-            "published_at": "2026-12-06T08:00:00Z",
+            "published_at": "2026-12-07T12:07:00Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "$1000 Invested In Tapestry 5 Years Ago Would Be Worth This Much Today",
-            "url": "https://finnhub.io/api/news?id=1bf44c14de7428906e62ffd3172a9cb3703058f72b69eeeb7b7d17473866dddf",
-            "source": "Benzinga",
-            "published_at": "2026-12-03T10:30:32Z",
+            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
+            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T08:00:00Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -8361,14 +8361,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 119.21,
-          "entry_floor": 107.29,
-          "exit_review_low": 152.83,
-          "exit_review_high": 183.4,
-          "bear_case": 83.21,
-          "scenario_upside_pct": 24.2,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 125.51,
+          "entry_floor": 112.96,
+          "exit_review_low": 160.91,
+          "exit_review_high": 193.1,
+          "bear_case": 87.61,
+          "scenario_upside_pct": 30.7,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -8380,12 +8380,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.63,
+            "trailing_pe": 14.85,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T15:56:34Z"
+            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
           }
         },
         "ranking_score": 86,
@@ -8397,7 +8397,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 19.1×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.7×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8411,35 +8411,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T16:57:47Z",
+            "timestamp": "2026-12-09T10:02:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Asia-Pacific Single Pair Ethernet Market Forecast to Grow from $1,418.5 Million (2024) to $3,819.3 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden & Other Key Players",
-            "timestamp": "2026-12-03T16:35:00Z",
-            "url": "https://finnhub.io/api/news?id=af2e24982259109beac6540cbe47a18919f5f0866fbfeb0e2a964b5567dd1959"
+            "value": "Fiber Optic Connectors Market Forecast to Grow from $6.1 Billion (2025) to $9 Billion by 2032, Profiling TE Connectivity, Amphenol, 3M, Furukawa Electric & Other Key Players",
+            "timestamp": "2026-12-08T20:59:00Z",
+            "url": "https://finnhub.io/api/news?id=26c0f059c6e673ae1acdbcb4e8e70a3326938d2ef45d303c0e87414af3e3a993"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T16:57:47Z",
+        "fundamentals_at": "2026-12-09T10:02:22Z",
         "price": 210.82,
         "currency": "USD",
         "change_pct": -0.434,
         "news": [
           {
-            "headline": "Asia-Pacific Single Pair Ethernet Market Forecast to Grow from $1,418.5 Million (2024) to $3,819.3 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=af2e24982259109beac6540cbe47a18919f5f0866fbfeb0e2a964b5567dd1959",
+            "headline": "Fiber Optic Connectors Market Forecast to Grow from $6.1 Billion (2025) to $9 Billion by 2032, Profiling TE Connectivity, Amphenol, 3M, Furukawa Electric & Other Key Players",
+            "url": "https://finnhub.io/api/news?id=26c0f059c6e673ae1acdbcb4e8e70a3326938d2ef45d303c0e87414af3e3a993",
             "source": "Yahoo",
-            "published_at": "2026-12-03T16:35:00Z",
+            "published_at": "2026-12-08T20:59:00Z",
             "primary": false,
             "symbol": "TEL"
           },
           {
-            "headline": "North America Single Pair Ethernet Market Forecast to Grow from $518.1 Million (2024) to $1,268.5 Million by 2031, Profiling TE Connectivity, Phoenix Contact, HARTING, Belden, Analog Devices & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=5655f8acfcf9cca940e8a27b12d1c0bd0520e951a1e3f7dd9af65ca040a2f6d9",
+            "headline": "TE Connectivity Stock: Is TICKER Underperforming the Technology Sector?",
+            "url": "https://finnhub.io/api/news?id=1f6d837f5361dabd15c1f82802f476ab7282226c80b2ba54ab270ec3dc1c73f7",
             "source": "Yahoo",
-            "published_at": "2026-12-03T16:34:00Z",
+            "published_at": "2026-12-08T13:31:25Z",
             "primary": false,
             "symbol": "TEL"
           }
@@ -8449,12 +8449,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 171.63,
-          "entry_floor": 154.47,
-          "exit_review_low": 220.04,
-          "exit_review_high": 265.2,
-          "bear_case": 119.04,
-          "scenario_upside_pct": 4.4,
+          "entry_ceiling": 175.58,
+          "entry_floor": 158.02,
+          "exit_review_low": 225.1,
+          "exit_review_high": 271.3,
+          "bear_case": 121.78,
+          "scenario_upside_pct": 6.8,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8467,12 +8467,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.09,
+            "trailing_pe": 18.66,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-06T16:57:47Z"
+            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
           }
         },
         "ranking_score": 86,
@@ -11154,35 +11154,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T10:02:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Synchrony Celebrates Giving Tuesday by Announcing $250,000 in Grants to Advance Financial Education",
-            "timestamp": "2026-12-01T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=307a3a66431706c66bddb8d4b787dc3bdb66b2d0d96fa1caaef7dd6103e6a313"
+            "value": "Synchrony Financial Furnishes Monthly Charge-Off and Delinquency Statistics",
+            "timestamp": "2026-12-08T12:20:47Z",
+            "url": "https://finnhub.io/api/news?id=6982b7fde5ec973ec8f01309c187752427ad9b83efe8dcf49c5a173da0518aea"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T10:02:22Z",
         "price": 65.85,
         "currency": "USD",
         "change_pct": -0.933,
         "news": [
           {
-            "headline": "Synchrony Celebrates Giving Tuesday by Announcing $250,000 in Grants to Advance Financial Education",
-            "url": "https://finnhub.io/api/news?id=307a3a66431706c66bddb8d4b787dc3bdb66b2d0d96fa1caaef7dd6103e6a313",
-            "source": "Yahoo",
-            "published_at": "2026-12-01T14:00:00Z",
+            "headline": "Synchrony Financial Furnishes Monthly Charge-Off and Delinquency Statistics",
+            "url": "https://finnhub.io/api/news?id=6982b7fde5ec973ec8f01309c187752427ad9b83efe8dcf49c5a173da0518aea",
+            "source": "Fintel",
+            "published_at": "2026-12-08T12:20:47Z",
             "primary": false,
             "symbol": "SYF"
           },
           {
-            "headline": "Synchrony to Participate in the 2026 Goldman Sachs Financial Services Conference",
-            "url": "https://finnhub.io/api/news?id=2939a2aaa24ab457de7cb7a42ae54f85d5bb3e1ab4e37fb6d8b1c2b2cee90026",
-            "source": "Yahoo",
-            "published_at": "2026-12-01T13:00:00Z",
+            "headline": "Synchrony Financial Enters Agreements to Acquire Wayfair Credit Card Portfolio",
+            "url": "https://finnhub.io/api/news?id=c84828777accfa12d2b9d8370e7c6f2b32f9ec0cbdcdc63a53a005f216f0e5c6",
+            "source": "Fintel",
+            "published_at": "2026-12-08T12:20:45Z",
             "primary": false,
             "symbol": "SYF"
           }
@@ -11219,7 +11219,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 10.2×; TTM revenue growth 6.9% YoY",
+        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 9.9×; TTM revenue growth 6.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11233,35 +11233,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-06T15:56:34Z",
+            "timestamp": "2026-12-09T10:02:22Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts",
-            "timestamp": "2026-12-06T12:05:29Z",
-            "url": "https://finnhub.io/api/news?id=cfa8f606f7bdae740e29f9c9442e15f089c577f52ff26c2dddb9fd3514beec4f"
+            "value": "T. ROWE PRICE CAPITAL APPRECIATION FUND REOPENS TO NEW INVESTORS",
+            "timestamp": "2026-12-07T15:30:00Z",
+            "url": "https://finnhub.io/api/news?id=e6376dc7bd84bbe2eb66aa10d49d267b6f5093a510b9127723ba1bcca31132e0"
           }
         ],
         "as_of": "2026-12-08T21:00:00Z",
-        "fundamentals_at": "2026-12-06T15:56:34Z",
+        "fundamentals_at": "2026-12-09T10:02:22Z",
         "price": 101.325,
         "currency": "USD",
         "change_pct": -1.396,
         "news": [
           {
-            "headline": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://finnhub.io/api/news?id=cfa8f606f7bdae740e29f9c9442e15f089c577f52ff26c2dddb9fd3514beec4f",
+            "headline": "T. ROWE PRICE CAPITAL APPRECIATION FUND REOPENS TO NEW INVESTORS",
+            "url": "https://finnhub.io/api/news?id=e6376dc7bd84bbe2eb66aa10d49d267b6f5093a510b9127723ba1bcca31132e0",
             "source": "Yahoo",
-            "published_at": "2026-12-06T12:05:29Z",
+            "published_at": "2026-12-07T15:30:00Z",
             "primary": false,
             "symbol": "TROW"
           },
           {
-            "headline": "What T. Rowe Price Shares Fund Close Means For Shareholders",
-            "url": "https://finnhub.io/api/news?id=caf7068c734114caedd9c554c73da2c440fea02c4d180e1ed3ab12c948644ef8",
+            "headline": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=cfa8f606f7bdae740e29f9c9442e15f089c577f52ff26c2dddb9fd3514beec4f",
             "source": "Yahoo",
-            "published_at": "2026-12-04T10:16:21Z",
+            "published_at": "2026-12-06T12:05:29Z",
             "primary": false,
             "symbol": "TROW"
           }
@@ -14040,6 +14040,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "TPR",
+        "name": "Tapestry, Inc.",
+        "status": "INVESTIGATE",
+        "score": 86,
+        "industry": "Textiles, Apparel & Luxury Goods",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.8×; TTM revenue growth 13.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$123.10",
+            "timestamp": "2026-12-08T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-09T10:02:22Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
+            "timestamp": "2026-12-07T12:07:00Z",
+            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c"
+          }
+        ],
+        "as_of": "2026-12-08T21:00:00Z",
+        "fundamentals_at": "2026-12-09T10:02:22Z",
+        "price": 123.1,
+        "currency": "USD",
+        "change_pct": -1.654,
+        "news": [
+          {
+            "headline": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
+            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c",
+            "source": "Yahoo",
+            "published_at": "2026-12-07T12:07:00Z",
+            "primary": false,
+            "symbol": "TPR"
+          },
+          {
+            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
+            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
+            "source": "Yahoo",
+            "published_at": "2026-12-06T08:00:00Z",
+            "primary": false,
+            "symbol": "TPR"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 125.51,
+          "entry_floor": 112.96,
+          "exit_review_low": 160.91,
+          "exit_review_high": 193.1,
+          "bear_case": 87.61,
+          "scenario_upside_pct": 30.7,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-08T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.85,
+            "earnings_growth_assumed_pct": 6.16,
+            "scenario_exit_pe": 18.28,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
+          }
+        },
+        "ranking_score": 86,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "EXPE",
         "name": "Expedia Group, Inc.",
         "status": "INVESTIGATE",
@@ -15563,23 +15650,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-09T07:58:48Z",
+      "generated_at": "2026-12-09T10:02:22Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1706,
-        "purchase_scenarios": 153,
+        "recorded": 1707,
+        "purchase_scenarios": 154,
         "opened": 42,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 64,
-        "waiting": 89,
+        "waiting": 90,
         "unverified": 0,
         "skipped": 1553,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|TPR|ENTRY CANDIDATE",
+          "symbol": "TPR",
+          "name": "Tapestry, Inc.",
+          "signal": "ENTRY CANDIDATE",
+          "decision_at": "2026-12-09T10:02:22Z",
+          "quote_at": "2026-12-08T21:00:00Z",
+          "reference_price": 123.1,
+          "buy_ceiling": 125.51,
+          "sell_review": 160.91,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.8×; TTM revenue growth 13.7% YoY",
+          "score": 86,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|SN|ABOVE BASE CASE",
           "symbol": "SN",
@@ -17966,26 +18073,6 @@
           "risk": "Earnings per share declining",
           "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 24.7×; TTM revenue growth 21.1% YoY",
           "score": 60,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|KKR|NO RELIABLE PRICE RANGE",
-          "symbol": "KKR",
-          "name": "KKR & Co Inc",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 94.77,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 15.8% (TTM); Return on equity 11.1% (TTM); Trailing P/E 24.9×; TTM revenue growth 19.8% YoY",
-          "score": 69,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
