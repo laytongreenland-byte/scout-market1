@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:29:53Z",
+  "generated_at": "2026-12-10T23:34:57Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-10T21:29:53Z",
+      "checked_at": "2026-12-10T23:34:57Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-10T21:29:53Z",
+      "checked_at": "2026-12-10T23:34:57Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-10T21:29:53Z",
+      "checked_at": "2026-12-10T23:34:57Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-10T21:29:53Z",
+      "checked_at": "2026-12-10T23:34:57Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-10T21:29:53Z",
+      "checked_at": "2026-12-10T23:34:57Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-10T21:29:53Z",
+    "generated_at": "2026-12-10T23:34:57Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11311,7 +11311,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.5×; TTM revenue growth 5.8% YoY",
+        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.6×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11325,7 +11325,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T18:12:25Z",
+            "timestamp": "2026-12-10T23:34:57Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11336,7 +11336,7 @@
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-07T18:12:25Z",
+        "fundamentals_at": "2026-12-10T23:34:57Z",
         "price": 477.13,
         "currency": "USD",
         "change_pct": 0.227,
@@ -11348,14 +11348,6 @@
             "published_at": "2026-12-03T07:15:09Z",
             "primary": false,
             "symbol": "HCA"
-          },
-          {
-            "headline": "Reported November 30, 'CMS warns Medicare Advantage plans on star ratings suits' - Modern Healthcare",
-            "url": "https://finnhub.io/api/news?id=820bc7ede9122088039935a2192893d7af9242971e23580f9125fd86431a3d8f",
-            "source": "Benzinga",
-            "published_at": "2026-12-01T11:25:03Z",
-            "primary": false,
-            "symbol": "HCA"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
@@ -11363,12 +11355,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 431.7,
-          "entry_floor": 388.53,
-          "exit_review_low": 553.46,
-          "exit_review_high": 648.66,
-          "bear_case": 311.73,
-          "scenario_upside_pct": 16.0,
+          "entry_ceiling": 429.14,
+          "entry_floor": 386.23,
+          "exit_review_low": 550.18,
+          "exit_review_high": 644.83,
+          "bear_case": 309.89,
+          "scenario_upside_pct": 15.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11381,12 +11373,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.51,
+            "trailing_pe": 14.6,
             "earnings_growth_assumed_pct": 2.62,
             "scenario_exit_pe": 16.4,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-07T18:12:25Z"
+            "metrics_retrieved_at": "2026-12-10T23:34:57Z"
           }
         },
         "ranking_score": 78,
@@ -15202,7 +15194,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-10T21:29:53Z",
+      "generated_at": "2026-12-10T23:34:57Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1714,
