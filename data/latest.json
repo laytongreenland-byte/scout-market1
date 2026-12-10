@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:57:49Z",
+  "generated_at": "2026-12-10T09:22:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-10T06:57:49Z",
+      "checked_at": "2026-12-10T09:22:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-10T06:57:49Z",
+      "checked_at": "2026-12-10T09:22:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-10T06:57:49Z",
+      "checked_at": "2026-12-10T09:22:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-10T06:57:49Z",
+      "checked_at": "2026-12-10T09:22:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-10T06:57:49Z",
+      "checked_at": "2026-12-10T09:22:41Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-10T06:57:49Z",
+    "generated_at": "2026-12-10T09:22:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8503,7 +8503,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Financial Services",
-        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 14.6×; TTM revenue growth 12.3% YoY",
+        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.2×; TTM revenue growth 12.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8517,35 +8517,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T06:28:50Z",
+            "timestamp": "2026-12-10T09:22:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Boomers Tell Charles Schwab It Takes $943,000 Just to Feel Comfortable and $2.8 Million to Feel Wealthy. The Fed’s New Data Shows What Retirees Actually Have",
-            "timestamp": "2026-12-04T09:13:01Z",
-            "url": "https://finnhub.io/api/news?id=040b20b173f81dc7e1ad45479c00e5ffe90b2195c56764edede2eb56fe7a0e73"
+            "value": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
+            "timestamp": "2026-12-10T06:16:00Z",
+            "url": "https://finnhub.io/api/news?id=af841f939453509d41ed976e23a14d52d5d711c3fbad4ea8e272bbe4bcb6fe5c"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T06:28:50Z",
+        "fundamentals_at": "2026-12-10T09:22:41Z",
         "price": 93.41,
         "currency": "USD",
         "change_pct": -0.807,
         "news": [
           {
-            "headline": "Boomers Tell Charles Schwab It Takes $943,000 Just to Feel Comfortable and $2.8 Million to Feel Wealthy. The Fed’s New Data Shows What Retirees Actually Have",
-            "url": "https://finnhub.io/api/news?id=040b20b173f81dc7e1ad45479c00e5ffe90b2195c56764edede2eb56fe7a0e73",
+            "headline": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
+            "url": "https://finnhub.io/api/news?id=af841f939453509d41ed976e23a14d52d5d711c3fbad4ea8e272bbe4bcb6fe5c",
             "source": "Yahoo",
-            "published_at": "2026-12-04T09:13:01Z",
+            "published_at": "2026-12-10T06:16:00Z",
             "primary": false,
             "symbol": "SCHW"
           },
           {
-            "headline": "10 Big Funds Bought Charles Schwab Last Quarter, While 11 Sold. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=271f1feda73538c3dda8a8095d9db6bcab6c5a4f639195bd9bd87d185b4d3b95",
+            "headline": "Charles Schwab Stock And Other Rate Sensitive Financials To Watch After The Fed",
+            "url": "https://finnhub.io/api/news?id=df115a65d5168af601518b6d6e17e15c4d680868e88e24c8d60e9f5c51eb7b30",
             "source": "Yahoo",
-            "published_at": "2026-12-02T14:27:19Z",
+            "published_at": "2026-12-09T18:12:33Z",
             "primary": false,
             "symbol": "SCHW"
           }
@@ -9220,6 +9220,93 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 82,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ROST",
+        "name": "Ross Stores Inc",
+        "status": "INVESTIGATE",
+        "score": 82,
+        "industry": "Retail",
+        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 23.2×; TTM revenue growth 14.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$194.99",
+            "timestamp": "2026-12-09T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-10T09:22:41Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+            "timestamp": "2026-12-08T17:56:00Z",
+            "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a"
+          }
+        ],
+        "as_of": "2026-12-09T21:00:00Z",
+        "fundamentals_at": "2026-12-10T09:22:41Z",
+        "price": 194.99,
+        "currency": "USD",
+        "change_pct": 0.164,
+        "news": [
+          {
+            "headline": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+            "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T17:56:00Z",
+            "primary": false,
+            "symbol": "ROST"
+          },
+          {
+            "headline": "Is Ross Stores Stock Outperforming the S&P 500?",
+            "url": "https://finnhub.io/api/news?id=220e10ce3e869d75a23bf4353384c385ff3359a87ceb9884d329b0537fbd47f8",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T15:30:56Z",
+            "primary": false,
+            "symbol": "ROST"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 127.94,
+          "entry_floor": 115.14,
+          "exit_review_low": 164.02,
+          "exit_review_high": 197.02,
+          "bear_case": 89.18,
+          "scenario_upside_pct": -15.9,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-09T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.2,
+            "earnings_growth_assumed_pct": 6.31,
+            "scenario_exit_pe": 18.36,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-10T09:22:41Z"
+          }
         },
         "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
@@ -13761,93 +13848,6 @@
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GRMN",
-        "name": "Garmin Ltd.",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Consumer products",
-        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 27.9×; TTM revenue growth 13.6% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$286.68",
-            "timestamp": "2026-12-09T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T13:34:06Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
-            "timestamp": "2026-12-08T11:59:00Z",
-            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6"
-          }
-        ],
-        "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-08T13:34:06Z",
-        "price": 286.68,
-        "currency": "USD",
-        "change_pct": -0.129,
-        "news": [
-          {
-            "headline": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
-            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T11:59:00Z",
-            "primary": false,
-            "symbol": "GRMN"
-          },
-          {
-            "headline": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-            "url": "https://finnhub.io/api/news?id=807294cff63f1bd381db4fb3652e8847e1ea484af86b8fd9165aedf4515a35a1",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T14:38:00Z",
-            "primary": false,
-            "symbol": "GRMN"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 155.04,
-          "entry_floor": 139.53,
-          "exit_review_low": 198.77,
-          "exit_review_high": 238.47,
-          "bear_case": 108.26,
-          "scenario_upside_pct": -30.7,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-09T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 27.95,
-            "earnings_growth_assumed_pct": 6.12,
-            "scenario_exit_pe": 18.26,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T13:34:06Z"
-          }
-        },
-        "ranking_score": 77,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -14468,7 +14468,7 @@
         "status": "WATCH",
         "score": 66,
         "industry": "Industrial Conglomerates",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.5×; TTM revenue growth 4.2% YoY",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.4×; TTM revenue growth 4.2% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -14482,35 +14482,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T06:28:50Z",
+            "timestamp": "2026-12-10T09:22:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Honeywell As Cheap As It Looks Against Peers?",
-            "timestamp": "2026-12-05T02:09:57Z",
-            "url": "https://finnhub.io/api/news?id=ad388fe396440f96e926f1d2dd5a47d940ecb8bdbb6d7c2ee4ab03e2419b603e"
+            "value": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
+            "timestamp": "2026-12-09T19:54:20Z",
+            "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T06:28:50Z",
+        "fundamentals_at": "2026-12-10T09:22:41Z",
         "price": 235.83,
         "currency": "USD",
         "change_pct": 1.782,
         "news": [
           {
-            "headline": "Is Honeywell As Cheap As It Looks Against Peers?",
-            "url": "https://finnhub.io/api/news?id=ad388fe396440f96e926f1d2dd5a47d940ecb8bdbb6d7c2ee4ab03e2419b603e",
+            "headline": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
+            "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c",
             "source": "Yahoo",
-            "published_at": "2026-12-05T02:09:57Z",
+            "published_at": "2026-12-09T19:54:20Z",
             "primary": false,
             "symbol": "HON"
           },
           {
-            "headline": "Here is Why Honeywell International (HON) Has Been Subject to Short Sellers’ Interest",
-            "url": "https://finnhub.io/api/news?id=1fe14e5a1ffc83d1b6bee4f3e035a846fbd8d8ee5f0748e73a50a4adf1086a6a",
+            "headline": "In-Plant Logistics Market Forecast to Grow from $16.23 Billion (2026) to $28.94 Billion by 2032, Profiling Siemens, Honeywell, Konecranes, Linde Material Handling, STILL & 27 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=db8ddb32ead79e28385786ea69ebb62f902cb0ab017d4ca114fead6006c8a8de",
             "source": "Yahoo",
-            "published_at": "2026-12-05T01:50:34Z",
+            "published_at": "2026-12-09T18:51:00Z",
             "primary": false,
             "symbol": "HON"
           }
@@ -14520,12 +14520,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 286.28,
-          "entry_floor": 257.65,
-          "exit_review_low": 367.03,
-          "exit_review_high": 427.92,
-          "bear_case": 208.23,
-          "scenario_upside_pct": 55.6,
+          "entry_ceiling": 287.57,
+          "entry_floor": 258.81,
+          "exit_review_low": 368.68,
+          "exit_review_high": 429.84,
+          "bear_case": 209.16,
+          "scenario_upside_pct": 56.3,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14538,12 +14538,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 10.47,
+            "trailing_pe": 10.43,
             "earnings_growth_assumed_pct": 1.88,
             "scenario_exit_pe": 16.0,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-07T06:28:50Z"
+            "metrics_retrieved_at": "2026-12-10T09:22:41Z"
           }
         },
         "ranking_score": 66,
@@ -15374,7 +15374,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-10T06:57:49Z",
+      "generated_at": "2026-12-10T09:22:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1710,
