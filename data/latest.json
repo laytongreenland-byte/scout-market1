@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:55:02Z",
+  "generated_at": "2026-12-10T13:59:07Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-10T11:55:02Z",
+      "checked_at": "2026-12-10T13:59:07Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-10T11:55:02Z",
+      "checked_at": "2026-12-10T13:59:07Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-10T11:55:02Z",
+      "checked_at": "2026-12-10T13:59:07Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-10T11:55:02Z",
+      "checked_at": "2026-12-10T13:59:07Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-10T11:55:02Z",
+      "checked_at": "2026-12-10T13:59:07Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-10T11:55:02Z",
+    "generated_at": "2026-12-10T13:59:07Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9317,7 +9317,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 11.8×; TTM revenue growth 18.2% YoY",
+        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 12.0×; TTM revenue growth 18.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9331,12 +9331,12 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T12:12:03Z",
+            "timestamp": "2026-12-10T13:59:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T12:12:03Z",
+        "fundamentals_at": "2026-12-10T13:59:07Z",
         "price": 51.11,
         "currency": "USD",
         "change_pct": 1.288,
@@ -12139,7 +12139,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 16.9×; TTM revenue growth 9.0% YoY",
+        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12153,35 +12153,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T10:30:05Z",
+            "timestamp": "2026-12-10T13:59:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "10 Big Funds Bought American Express Last Quarter, While 6 Sold. Who’s Right?",
-            "timestamp": "2026-12-06T13:34:56Z",
-            "url": "https://finnhub.io/api/news?id=be670a8d7f01ade463d692380403fc1a169518ad25fc63bcc21491e2459cc8a5"
+            "value": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
+            "timestamp": "2026-12-09T18:56:01Z",
+            "url": "https://finnhub.io/api/news?id=7344738dd5cb969aa9f1b9919fd0b382f92aac26070a585782925c66aa776d84"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T10:30:05Z",
+        "fundamentals_at": "2026-12-10T13:59:07Z",
         "price": 311.72,
         "currency": "USD",
         "change_pct": 0.594,
         "news": [
           {
-            "headline": "10 Big Funds Bought American Express Last Quarter, While 6 Sold. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=be670a8d7f01ade463d692380403fc1a169518ad25fc63bcc21491e2459cc8a5",
+            "headline": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
+            "url": "https://finnhub.io/api/news?id=7344738dd5cb969aa9f1b9919fd0b382f92aac26070a585782925c66aa776d84",
             "source": "Yahoo",
-            "published_at": "2026-12-06T13:34:56Z",
+            "published_at": "2026-12-09T18:56:01Z",
             "primary": false,
             "symbol": "AXP"
           },
           {
-            "headline": "Mastercard Lifted Its Quarterly Dividend 15%. Visa and American Express Have Raised Theirs at Double-Digit Rates Too",
-            "url": "https://finnhub.io/api/news?id=3caf2bce7f376b87e0bbb4652a9ec51ceee3d81b8e7752cde2f8c3a75ef97a5b",
+            "headline": "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
+            "url": "https://finnhub.io/api/news?id=887ea65942e63085f8173608a5b57da8577562ab1a177b3099403ffbfe1fbaca",
             "source": "Yahoo",
-            "published_at": "2026-12-04T22:39:46Z",
+            "published_at": "2026-12-09T14:00:00Z",
             "primary": false,
             "symbol": "AXP"
           }
@@ -15374,7 +15374,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-10T11:55:02Z",
+      "generated_at": "2026-12-10T13:59:07Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1710,
