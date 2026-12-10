@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:02:21Z",
+  "generated_at": "2026-12-10T04:58:04Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-10T03:02:21Z",
+      "checked_at": "2026-12-10T04:58:04Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-10T03:02:21Z",
+      "checked_at": "2026-12-10T04:58:04Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-10T03:02:21Z",
+      "checked_at": "2026-12-10T04:58:04Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-10T03:02:21Z",
+      "checked_at": "2026-12-10T04:58:04Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-10T03:02:21Z",
+      "checked_at": "2026-12-10T04:58:04Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-10T03:02:21Z",
+    "generated_at": "2026-12-10T04:58:04Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8827,7 +8827,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 20.0×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 18.9×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8841,35 +8841,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T03:10:10Z",
+            "timestamp": "2026-12-10T04:58:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590",
-            "timestamp": "2026-12-05T12:56:06Z",
-            "url": "https://finnhub.io/api/news?id=bedf920cedf4d4f306c7531a1ee5a7d6ece00b6fa912857ef13c55f25fde0e24"
+            "value": "Should You Buy GE Vernova Stock After Its Fall?",
+            "timestamp": "2026-12-09T19:11:38Z",
+            "url": "https://finnhub.io/api/news?id=db6a8d62caa01b21777a41e2bff8d3fd7489160ce946c5c3a8e43adadd14e134"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T03:10:10Z",
+        "fundamentals_at": "2026-12-10T04:58:04Z",
         "price": 741.49,
         "currency": "USD",
         "change_pct": 0.262,
         "news": [
           {
-            "headline": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590",
-            "url": "https://finnhub.io/api/news?id=bedf920cedf4d4f306c7531a1ee5a7d6ece00b6fa912857ef13c55f25fde0e24",
+            "headline": "Should You Buy GE Vernova Stock After Its Fall?",
+            "url": "https://finnhub.io/api/news?id=db6a8d62caa01b21777a41e2bff8d3fd7489160ce946c5c3a8e43adadd14e134",
             "source": "Yahoo",
-            "published_at": "2026-12-05T12:56:06Z",
+            "published_at": "2026-12-09T19:11:38Z",
             "primary": false,
             "symbol": "GEV"
           },
           {
-            "headline": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027",
-            "url": "https://finnhub.io/api/news?id=d8eaac4bb41d0ab502f2e31a2194233bfef996147fb44619fa07cc5b782ef6bf",
+            "headline": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
+            "url": "https://finnhub.io/api/news?id=2abb996466fcce9d0052ab48f61ec2b657237b351e8046dd7acc177bdf95ed58",
             "source": "Yahoo",
-            "published_at": "2026-12-05T07:12:10Z",
+            "published_at": "2026-12-09T13:28:01Z",
             "primary": false,
             "symbol": "GEV"
           }
@@ -8879,12 +8879,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 591.76,
-          "entry_floor": 532.59,
-          "exit_review_low": 758.67,
-          "exit_review_high": 918.75,
-          "bear_case": 407.5,
-          "scenario_upside_pct": 2.3,
+          "entry_ceiling": 628.27,
+          "entry_floor": 565.44,
+          "exit_review_low": 805.47,
+          "exit_review_high": 975.42,
+          "bear_case": 432.64,
+          "scenario_upside_pct": 8.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8897,12 +8897,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.05,
+            "trailing_pe": 18.88,
             "earnings_growth_assumed_pct": 7.61,
             "scenario_exit_pe": 19.06,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-07T03:10:10Z"
+            "metrics_retrieved_at": "2026-12-10T04:58:04Z"
           }
         },
         "ranking_score": 82,
@@ -8914,7 +8914,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 7.0×; TTM revenue growth 30.6% YoY",
+        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.7×; TTM revenue growth 30.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8928,35 +8928,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T03:10:10Z",
+            "timestamp": "2026-12-10T04:58:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
-            "timestamp": "2026-12-04T15:46:26Z",
-            "url": "https://finnhub.io/api/news?id=a847d9a864faaf3778e3b7816481a0b339086c1da48d5fe8071f9b1f7cddc17e"
+            "value": "Marathon Petroleum (MPC) Outpaces Stock Market Gains: What You Should Know",
+            "timestamp": "2026-12-09T21:45:05Z",
+            "url": "https://finnhub.io/api/news?id=f45cdfb9c572394a9f516e091c097d800e709e3391fb4ee0661ef9adba5ea4e9"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T03:10:10Z",
+        "fundamentals_at": "2026-12-10T04:58:04Z",
         "price": 365.9,
         "currency": "USD",
         "change_pct": 1.055,
         "news": [
           {
-            "headline": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
-            "url": "https://finnhub.io/api/news?id=a847d9a864faaf3778e3b7816481a0b339086c1da48d5fe8071f9b1f7cddc17e",
+            "headline": "Marathon Petroleum (MPC) Outpaces Stock Market Gains: What You Should Know",
+            "url": "https://finnhub.io/api/news?id=f45cdfb9c572394a9f516e091c097d800e709e3391fb4ee0661ef9adba5ea4e9",
             "source": "Yahoo",
-            "published_at": "2026-12-04T15:46:26Z",
+            "published_at": "2026-12-09T21:45:05Z",
             "primary": false,
             "symbol": "MPC"
           },
           {
-            "headline": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
-            "url": "https://finnhub.io/api/news?id=006d30992ab72506b4025eb5574000f55e6f7ac4ba7ea8f23db33604cc3b5ccc",
+            "headline": "TD Cowen’s Top Refining Pick: Marathon Petroleum",
+            "url": "https://finnhub.io/api/news?id=b86683215a923a6989d87288ebdf4de3bb82f6feb12a16ac49d3f42dcfc53477",
             "source": "Yahoo",
-            "published_at": "2026-12-03T21:14:34Z",
+            "published_at": "2026-12-09T14:15:10Z",
             "primary": false,
             "symbol": "MPC"
           }
@@ -8993,7 +8993,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.7×; TTM revenue growth 72.7% YoY",
+        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 72.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9007,35 +9007,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T04:27:09Z",
+            "timestamp": "2026-12-10T04:58:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Morgan Stanley Cools on Big Banks but Raises Its Wells Fargo Target to $105. Is It Still Too Low?",
-            "timestamp": "2026-12-06T15:58:42Z",
-            "url": "https://finnhub.io/api/news?id=3426d72430e5cd3b6c15f62bf9c0e21a83639687fcbacac4cff28350118ac4e2"
+            "value": "Wells Fargo Bank Increases Prime Rate to 7.25 Percent",
+            "timestamp": "2026-12-09T21:52:00Z",
+            "url": "https://finnhub.io/api/news?id=272c7267c75e05f68baadd57d2a92c1226f8644780ac2c9ec9ecfc1a50436f5c"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T04:27:09Z",
+        "fundamentals_at": "2026-12-10T04:58:04Z",
         "price": 79.37,
         "currency": "USD",
         "change_pct": -0.038,
         "news": [
           {
-            "headline": "Morgan Stanley Cools on Big Banks but Raises Its Wells Fargo Target to $105. Is It Still Too Low?",
-            "url": "https://finnhub.io/api/news?id=3426d72430e5cd3b6c15f62bf9c0e21a83639687fcbacac4cff28350118ac4e2",
+            "headline": "Wells Fargo Bank Increases Prime Rate to 7.25 Percent",
+            "url": "https://finnhub.io/api/news?id=272c7267c75e05f68baadd57d2a92c1226f8644780ac2c9ec9ecfc1a50436f5c",
             "source": "Yahoo",
-            "published_at": "2026-12-06T15:58:42Z",
+            "published_at": "2026-12-09T21:52:00Z",
             "primary": false,
             "symbol": "WFC"
           },
           {
-            "headline": "Wells Fargo or BlackRock: Only One Gets My Dividend Dollars for the Next 10 Years",
-            "url": "https://finnhub.io/api/news?id=d885016efb5ece1c7ff9311d5b497af21be19a507210278803df90c6a6bd4ad5",
+            "headline": "Thermo Fisher Stocks Move Lower 1.33% Even as Wells Fargo Starts at Overweight With $850 Target",
+            "url": "https://finnhub.io/api/news?id=3a66d01cfc33206144fc880747d733408137989e6d45500de18b2853a29f4e76",
             "source": "Yahoo",
-            "published_at": "2026-12-06T13:35:12Z",
+            "published_at": "2026-12-09T18:59:04Z",
             "primary": false,
             "symbol": "WFC"
           }
@@ -9072,7 +9072,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 7.5×; TTM revenue growth 24.6% YoY",
+        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 7.2×; TTM revenue growth 24.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9086,35 +9086,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T04:27:09Z",
+            "timestamp": "2026-12-10T04:58:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "6 Big Funds Bought Valero Energy Last Quarter, While 10 Sold. Who’s Right?",
-            "timestamp": "2026-12-06T13:35:21Z",
-            "url": "https://finnhub.io/api/news?id=0647b5a77a2abadc29f46bf59547c4e69126c748a555b11bee52465b3b090bf9"
+            "value": "Valero Energy (VLO) Positioned for Margin Expansion Amid Surge in Refined Product Prices",
+            "timestamp": "2026-12-09T14:25:02Z",
+            "url": "https://finnhub.io/api/news?id=0f3d60ce19064a08708dcff534f88e0be25113a98da3ee69b63a9188ef6edd0d"
           }
         ],
         "as_of": "2026-12-09T21:00:00Z",
-        "fundamentals_at": "2026-12-07T04:27:09Z",
+        "fundamentals_at": "2026-12-10T04:58:04Z",
         "price": 347.56,
         "currency": "USD",
         "change_pct": 0.396,
         "news": [
           {
-            "headline": "6 Big Funds Bought Valero Energy Last Quarter, While 10 Sold. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=0647b5a77a2abadc29f46bf59547c4e69126c748a555b11bee52465b3b090bf9",
+            "headline": "Valero Energy (VLO) Positioned for Margin Expansion Amid Surge in Refined Product Prices",
+            "url": "https://finnhub.io/api/news?id=0f3d60ce19064a08708dcff534f88e0be25113a98da3ee69b63a9188ef6edd0d",
             "source": "Yahoo",
-            "published_at": "2026-12-06T13:35:21Z",
+            "published_at": "2026-12-09T14:25:02Z",
             "primary": false,
             "symbol": "VLO"
           },
           {
-            "headline": "Valero Energy Corp (NYSE:VLO): Dividend Quality and Income Investor Appeal",
-            "url": "https://finnhub.io/api/news?id=37be0edcb06bdbd145c4eb7a867620e818acea4d3b6fc37b27189483a05c892e",
-            "source": "ChartMill",
-            "published_at": "2026-12-05T10:50:56Z",
+            "headline": "Valero Completes Houston Refinery Deal: What Does It Mean for Growth?",
+            "url": "https://finnhub.io/api/news?id=dc5c98d521924f76bcf03e6f571439cd136e824e91ea1f4e12c1b0fcb1105ce4",
+            "source": "Yahoo",
+            "published_at": "2026-12-09T12:47:00Z",
             "primary": false,
             "symbol": "VLO"
           }
@@ -15374,7 +15374,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-10T03:02:21Z",
+      "generated_at": "2026-12-10T04:58:04Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1710,
