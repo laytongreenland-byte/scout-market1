@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:51:50Z",
+  "generated_at": "2026-12-11T07:58:57Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-11T05:51:50Z",
+      "checked_at": "2026-12-11T07:58:57Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-11T05:51:50Z",
+      "checked_at": "2026-12-11T07:58:57Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-11T05:51:50Z",
+      "checked_at": "2026-12-11T07:58:57Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-11T05:51:50Z",
+      "checked_at": "2026-12-11T07:58:57Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-11T05:51:50Z",
+      "checked_at": "2026-12-11T07:58:57Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-11T05:51:50Z",
+    "generated_at": "2026-12-11T07:58:57Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9768,7 +9768,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 10.3×; TTM revenue growth 8.8% YoY",
+        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 9.9×; TTM revenue growth 8.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9782,27 +9782,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T01:28:43Z",
+            "timestamp": "2026-12-11T07:58:57Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "If You Invested $100 In Ameriprise Financial Stock 20 Years Ago, You Would Have This Much Today",
-            "timestamp": "2026-12-03T19:15:25Z",
-            "url": "https://finnhub.io/api/news?id=720797879b9afbc0eef85fb9677c7a0583a38624a21af0f1a6b07b9887989e1b"
+            "value": "Financial Advisor with $180 Million in Assets Joins Ameriprise Financial for Financial Planning Capabilities and Collaborative Culture",
+            "timestamp": "2026-12-09T19:54:00Z",
+            "url": "https://finnhub.io/api/news?id=471489ce5848e70aeacff70b0ec38a2ebb2d77f4bb96eac2558875a06ee0a33a"
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-08T01:28:43Z",
+        "fundamentals_at": "2026-12-11T07:58:57Z",
         "price": 475.03,
         "currency": "USD",
         "change_pct": -3.075,
         "news": [
           {
-            "headline": "If You Invested $100 In Ameriprise Financial Stock 20 Years Ago, You Would Have This Much Today",
-            "url": "https://finnhub.io/api/news?id=720797879b9afbc0eef85fb9677c7a0583a38624a21af0f1a6b07b9887989e1b",
-            "source": "Benzinga",
-            "published_at": "2026-12-03T19:15:25Z",
+            "headline": "Financial Advisor with $180 Million in Assets Joins Ameriprise Financial for Financial Planning Capabilities and Collaborative Culture",
+            "url": "https://finnhub.io/api/news?id=471489ce5848e70aeacff70b0ec38a2ebb2d77f4bb96eac2558875a06ee0a33a",
+            "source": "Yahoo",
+            "published_at": "2026-12-09T19:54:00Z",
+            "primary": false,
+            "symbol": "AMP"
+          },
+          {
+            "headline": "How Is Ameriprise Financial's Stock Performance Compared to Other Financial Service Stocks?",
+            "url": "https://finnhub.io/api/news?id=22aa8704aa56d212e3e43c116e5a48cfe1a87ebe37fe41250999bffead779bf5",
+            "source": "Yahoo",
+            "published_at": "2026-12-09T14:23:50Z",
             "primary": false,
             "symbol": "AMP"
           }
@@ -12306,7 +12314,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.1×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12320,35 +12328,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T01:28:43Z",
+            "timestamp": "2026-12-11T07:58:57Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-            "timestamp": "2026-12-07T22:43:07Z",
-            "url": "https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8"
+            "value": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+            "timestamp": "2026-12-10T21:45:05Z",
+            "url": "https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e"
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-08T01:28:43Z",
+        "fundamentals_at": "2026-12-11T07:58:57Z",
         "price": 268.34,
         "currency": "USD",
         "change_pct": -3.679,
         "news": [
           {
-            "headline": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-            "url": "https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8",
+            "headline": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+            "url": "https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e",
             "source": "Yahoo",
-            "published_at": "2026-12-07T22:43:07Z",
+            "published_at": "2026-12-10T21:45:05Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Alphabet Stocks Rise 1.39% as YouTube Cuts Royalties on Fully AI-Made Music",
-            "url": "https://finnhub.io/api/news?id=8018bf61765155756d2fb3dc0c4c079e79fc9335c6475a5e3329f3f1297b2787",
+            "headline": "Is Alphabet (GOOGL) Fully Valued After Its MIT Quantum Deal And Gemini Push?",
+            "url": "https://finnhub.io/api/news?id=91b52cd68258af267406a251c86947f5000bf3f0a4a0c85f24be750c19ff1283",
             "source": "Yahoo",
-            "published_at": "2026-12-07T18:57:50Z",
+            "published_at": "2026-12-10T19:10:08Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -12358,12 +12366,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 307.35,
-          "entry_floor": 276.62,
-          "exit_review_low": 394.04,
-          "exit_review_high": 481.21,
-          "bear_case": 208.95,
-          "scenario_upside_pct": 46.8,
+          "entry_ceiling": 325.21,
+          "entry_floor": 292.69,
+          "exit_review_low": 416.94,
+          "exit_review_high": 509.18,
+          "bear_case": 221.09,
+          "scenario_upside_pct": 55.4,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12376,12 +12384,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.09,
+            "trailing_pe": 14.26,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T01:28:43Z"
+            "metrics_retrieved_at": "2026-12-11T07:58:57Z"
           }
         },
         "ranking_score": 76,
@@ -13776,7 +13784,7 @@
         "status": "WATCH",
         "score": 75,
         "industry": "Utilities",
-        "why": "Net profit margin 21.3% (TTM); Return on equity 12.4% (TTM); Trailing P/E 20.4×; TTM revenue growth 6.2% YoY",
+        "why": "Net profit margin 21.3% (TTM); Return on equity 12.4% (TTM); Trailing P/E 20.0×; TTM revenue growth 6.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13790,27 +13798,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-07T23:18:12Z",
+            "timestamp": "2026-12-11T07:58:57Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Alliant Energy (NASDAQ:LNT) Eyes Breakout as Strong Technical and Setup Scores Align",
-            "timestamp": "2026-12-03T13:51:00Z",
-            "url": "https://finnhub.io/api/news?id=b6a5874b6acd060c9a41530fff3fbafaf39b2f97c1a3c427ef0ed5a62bb59ee9"
+            "value": "Can LNT Protect Profitability Amid Increasing Operating Expenses?",
+            "timestamp": "2026-12-10T17:05:00Z",
+            "url": "https://finnhub.io/api/news?id=ba3ccf6da5c42fbbc451bbabdcfa5ccdfd4d2cb46a730e051fec2a06b727d90c"
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-07T23:18:12Z",
+        "fundamentals_at": "2026-12-11T07:58:57Z",
         "price": 71.66,
         "currency": "USD",
         "change_pct": -1.145,
         "news": [
           {
-            "headline": "Alliant Energy (NASDAQ:LNT) Eyes Breakout as Strong Technical and Setup Scores Align",
-            "url": "https://finnhub.io/api/news?id=b6a5874b6acd060c9a41530fff3fbafaf39b2f97c1a3c427ef0ed5a62bb59ee9",
-            "source": "ChartMill",
-            "published_at": "2026-12-03T13:51:00Z",
+            "headline": "Can LNT Protect Profitability Amid Increasing Operating Expenses?",
+            "url": "https://finnhub.io/api/news?id=ba3ccf6da5c42fbbc451bbabdcfa5ccdfd4d2cb46a730e051fec2a06b727d90c",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T17:05:00Z",
+            "primary": false,
+            "symbol": "LNT"
+          },
+          {
+            "headline": "Alliant Energy Expects Power Demand to Jump 60% by 2031. These 3 Midwest Utilities Stand Out",
+            "url": "https://finnhub.io/api/news?id=41debc384ab1cc4be6736ac2ac990c46713e68f0a833fcb99a298526e53473ff",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T19:47:46Z",
             "primary": false,
             "symbol": "LNT"
           }
@@ -14369,6 +14385,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 76,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.3×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$268.34",
+            "timestamp": "2026-12-10T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-11T07:58:57Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+            "timestamp": "2026-12-10T21:45:05Z",
+            "url": "https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e"
+          }
+        ],
+        "as_of": "2026-12-10T21:00:00Z",
+        "fundamentals_at": "2026-12-11T07:58:57Z",
+        "price": 268.34,
+        "currency": "USD",
+        "change_pct": -3.679,
+        "news": [
+          {
+            "headline": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+            "url": "https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T21:45:05Z",
+            "primary": false,
+            "symbol": "GOOG"
+          },
+          {
+            "headline": "Is Alphabet (GOOGL) Fully Valued After Its MIT Quantum Deal And Gemini Push?",
+            "url": "https://finnhub.io/api/news?id=91b52cd68258af267406a251c86947f5000bf3f0a4a0c85f24be750c19ff1283",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T19:10:08Z",
+            "primary": false,
+            "symbol": "GOOG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 325.21,
+          "entry_floor": 292.69,
+          "exit_review_low": 416.94,
+          "exit_review_high": 509.18,
+          "bear_case": 221.09,
+          "scenario_upside_pct": 55.4,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-10T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.26,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-11T07:58:57Z"
+          }
+        },
+        "ranking_score": 76,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "MKC",
         "name": "McCormick & Company, Incorporated",
         "status": "INVESTIGATE",
@@ -14537,93 +14640,6 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-09T17:42:00Z"
-          }
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.1×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$268.34",
-            "timestamp": "2026-12-10T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T01:28:43Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-            "timestamp": "2026-12-07T22:43:07Z",
-            "url": "https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8"
-          }
-        ],
-        "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-08T01:28:43Z",
-        "price": 268.34,
-        "currency": "USD",
-        "change_pct": -3.679,
-        "news": [
-          {
-            "headline": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-            "url": "https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8",
-            "source": "Yahoo",
-            "published_at": "2026-12-07T22:43:07Z",
-            "primary": false,
-            "symbol": "GOOG"
-          },
-          {
-            "headline": "Alphabet Stocks Rise 1.39% as YouTube Cuts Royalties on Fully AI-Made Music",
-            "url": "https://finnhub.io/api/news?id=8018bf61765155756d2fb3dc0c4c079e79fc9335c6475a5e3329f3f1297b2787",
-            "source": "Yahoo",
-            "published_at": "2026-12-07T18:57:50Z",
-            "primary": false,
-            "symbol": "GOOG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 307.35,
-          "entry_floor": 276.62,
-          "exit_review_low": 394.04,
-          "exit_review_high": 481.21,
-          "bear_case": 208.95,
-          "scenario_upside_pct": 46.8,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-10T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 15.09,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T01:28:43Z"
           }
         },
         "ranking_score": 76,
@@ -15193,7 +15209,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-11T05:51:50Z",
+      "generated_at": "2026-12-11T07:58:57Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1714,
