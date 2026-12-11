@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:20:58Z",
+  "generated_at": "2026-12-11T23:20:00Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-11T21:20:58Z",
+      "checked_at": "2026-12-11T23:20:00Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-11T21:20:58Z",
+      "checked_at": "2026-12-11T23:20:00Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-11T21:20:58Z",
+      "checked_at": "2026-12-11T23:20:00Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-11T21:20:58Z",
+      "checked_at": "2026-12-11T23:20:00Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-11T21:20:58Z",
+      "checked_at": "2026-12-11T23:20:00Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-11T21:20:58Z",
+    "generated_at": "2026-12-11T23:20:00Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12923,7 +12923,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Trading Companies & Distributors",
-        "why": "Net profit margin 6.5% (TTM); Return on equity 40.1% (TTM); Trailing P/E 19.9×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 6.5% (TTM); Return on equity 40.1% (TTM); Trailing P/E 19.7×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12937,35 +12937,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T13:34:06Z",
+            "timestamp": "2026-12-11T23:20:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "6 Big Funds Bought Ferguson Enterprises Last Quarter, While 9 Sold. Who’s Right?",
-            "timestamp": "2026-12-06T13:35:04Z",
-            "url": "https://finnhub.io/api/news?id=569949e2e7096ee20811acd6b0155e74a8e2656cab40c8d6ba5b59508790404a"
+            "value": "How Is Ferguson’s Stock Performance Compared to Other Industrial Stocks",
+            "timestamp": "2026-12-11T11:14:27Z",
+            "url": "https://finnhub.io/api/news?id=4683a66660222ba5f72473c7c1c1a5f4bf706f45ea52f2a83c79040f296b88b4"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T13:34:06Z",
+        "fundamentals_at": "2026-12-11T23:20:00Z",
         "price": 248.33,
         "currency": "USD",
         "change_pct": 1.629,
         "news": [
           {
-            "headline": "6 Big Funds Bought Ferguson Enterprises Last Quarter, While 9 Sold. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=569949e2e7096ee20811acd6b0155e74a8e2656cab40c8d6ba5b59508790404a",
+            "headline": "How Is Ferguson’s Stock Performance Compared to Other Industrial Stocks",
+            "url": "https://finnhub.io/api/news?id=4683a66660222ba5f72473c7c1c1a5f4bf706f45ea52f2a83c79040f296b88b4",
             "source": "Yahoo",
-            "published_at": "2026-12-06T13:35:04Z",
+            "published_at": "2026-12-11T11:14:27Z",
             "primary": false,
             "symbol": "FERG"
           },
           {
-            "headline": "Why Ferguson Enterprises Can Grow Despite Weak Building Markets",
-            "url": "https://finnhub.io/api/news?id=31fefcdd3408db8e07b7ee200fbd28cf4d3fc7b51df1786391fe9c08418aaea1",
+            "headline": "Ferguson Enterprises (FERG) Stock Still Looks Cheap Despite A 73% Run",
+            "url": "https://finnhub.io/api/news?id=9051c546f41e4482f3cf31486a91bab00f7c216b3bf4176c936bba9dcc35587b",
             "source": "Yahoo",
-            "published_at": "2026-12-03T22:15:54Z",
+            "published_at": "2026-12-09T07:09:28Z",
             "primary": false,
             "symbol": "FERG"
           }
@@ -15544,7 +15544,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-11T21:20:58Z",
+      "generated_at": "2026-12-11T23:20:00Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1722,
