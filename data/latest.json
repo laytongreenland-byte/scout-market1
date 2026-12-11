@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:44:09Z",
+  "generated_at": "2026-12-11T13:51:59Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-11T11:44:09Z",
+      "checked_at": "2026-12-11T13:51:59Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-11T11:44:09Z",
+      "checked_at": "2026-12-11T13:51:59Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-11T11:44:09Z",
+      "checked_at": "2026-12-11T13:51:59Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-11T11:44:09Z",
+      "checked_at": "2026-12-11T13:51:59Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-11T11:44:09Z",
+      "checked_at": "2026-12-11T13:51:59Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-11T11:44:09Z",
+    "generated_at": "2026-12-11T13:51:59Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9847,7 +9847,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Insurance",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 20.7×; TTM revenue growth 26.1% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 20.1×; TTM revenue growth 26.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9861,7 +9861,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T04:18:47Z",
+            "timestamp": "2026-12-11T13:51:59Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9872,7 +9872,7 @@
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-08T04:18:47Z",
+        "fundamentals_at": "2026-12-11T13:51:59Z",
         "price": 73.75,
         "currency": "USD",
         "change_pct": -1.404,
@@ -11397,7 +11397,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Professional Services",
-        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 19.4×; TTM revenue growth 7.1% YoY",
+        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 21.1×; TTM revenue growth 7.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11411,35 +11411,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T04:18:47Z",
+            "timestamp": "2026-12-11T13:51:59Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "BofA starts Broadridge at 'buy', sees AI boosting investor positions and tokenization fears as overblown",
-            "timestamp": "2026-12-07T18:30:00Z",
-            "url": "https://finnhub.io/api/news?id=e725e62b55a148ac8badec0bbd3c4b2cc9f153d60279fe508ec8be071ce82bc7"
+            "value": "Does Raised Growth Outlook Change The Bull Case For Broadridge Financial Solutions (BR)?",
+            "timestamp": "2026-12-10T16:09:51Z",
+            "url": "https://finnhub.io/api/news?id=82b06e8b80bec5c87937f44db34ae44d2ba54afbaff4312ff4695a4a23ae4e4c"
           }
         ],
         "as_of": "2026-12-10T21:00:00Z",
-        "fundamentals_at": "2026-12-08T04:18:47Z",
+        "fundamentals_at": "2026-12-11T13:51:59Z",
         "price": 194.54,
         "currency": "USD",
         "change_pct": -0.821,
         "news": [
           {
-            "headline": "BofA starts Broadridge at 'buy', sees AI boosting investor positions and tokenization fears as overblown",
-            "url": "https://finnhub.io/api/news?id=e725e62b55a148ac8badec0bbd3c4b2cc9f153d60279fe508ec8be071ce82bc7",
+            "headline": "Does Raised Growth Outlook Change The Bull Case For Broadridge Financial Solutions (BR)?",
+            "url": "https://finnhub.io/api/news?id=82b06e8b80bec5c87937f44db34ae44d2ba54afbaff4312ff4695a4a23ae4e4c",
             "source": "Yahoo",
-            "published_at": "2026-12-07T18:30:00Z",
+            "published_at": "2026-12-10T16:09:51Z",
             "primary": false,
             "symbol": "BR"
           },
           {
-            "headline": "DTCC And Broadridge Collaborate To Enable On-Chain Asset Servicing And Proxy Voting For Tokenized Securities",
-            "url": "https://finnhub.io/api/news?id=f65ba481ab29dc173b88e8c8bd982c96911000a36966951930189bfd0a80a6bd",
-            "source": "Benzinga",
-            "published_at": "2026-12-07T08:30:40Z",
+            "headline": "Broadridge (BR) Stock May Be 50% Undervalued After Onchain Push",
+            "url": "https://finnhub.io/api/news?id=8409846f2a9b3660a8482d420aed0e528950b039b08513cee7a8c2f2643eb3e8",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T15:14:38Z",
             "primary": false,
             "symbol": "BR"
           }
@@ -11449,12 +11449,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 134.86,
-          "entry_floor": 121.37,
-          "exit_review_low": 172.9,
-          "exit_review_high": 203.44,
-          "bear_case": 96.85,
-          "scenario_upside_pct": -11.1,
+          "entry_ceiling": 124.18,
+          "entry_floor": 111.76,
+          "exit_review_low": 159.21,
+          "exit_review_high": 187.33,
+          "bear_case": 89.18,
+          "scenario_upside_pct": -18.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11467,12 +11467,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.39,
+            "trailing_pe": 21.06,
             "earnings_growth_assumed_pct": 3.19,
             "scenario_exit_pe": 16.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T04:18:47Z"
+            "metrics_retrieved_at": "2026-12-11T13:51:59Z"
           }
         },
         "ranking_score": 78,
@@ -15209,7 +15209,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-11T11:44:09Z",
+      "generated_at": "2026-12-11T13:51:59Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1714,
