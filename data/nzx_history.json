@@ -6502,8 +6502,8 @@
       "financials_at": "2026-11-24T10:27:05.800229Z",
       "financial_period": "ANNUAL 2026",
       "result": {
-        "status": "WAITING_TO_BUY",
-        "reason": "No subsequent observed close has met frozen entry ceiling"
+        "status": "NO_ENTRY",
+        "reason": "Entry ceiling not seen in 14-day observation window"
       }
     },
     {
