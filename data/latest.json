@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T11:17:01Z",
-  "status": "partial",
+  "generated_at": "2026-12-12T12:23:13Z",
+  "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
     "etf_symbols": 64,
-    "quotes_fresh_this_scan": 587,
-    "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 520,
+    "quotes_fresh_this_scan": 578,
+    "quotes_unavailable_or_unverified": 9,
+    "financially_screened": 512,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T11:17:01Z",
+      "checked_at": "2026-12-12T12:23:13Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": false,
-      "count": 0,
-      "checked_at": "2026-12-12T11:17:01Z",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "ok": true,
+      "count": 20,
+      "checked_at": "2026-12-12T12:23:13Z",
+      "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T11:17:01Z",
+      "checked_at": "2026-12-12T12:23:13Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
-      "count": 587,
-      "checked_at": "2026-12-12T11:17:01Z",
-      "error": ""
+      "count": 578,
+      "checked_at": "2026-12-12T12:23:13Z",
+      "error": "HLT: HTTPError, HONA: HTTPError, HRL: HTTPError, HST: HTTPError, HWM: HTTPError, HPQ: HTTPError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T11:17:01Z",
+      "checked_at": "2026-12-12T12:23:13Z",
       "error": ""
     }
   ],
@@ -4447,7 +4447,8 @@
       "change_pct": -0.126,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HONA",
@@ -4456,7 +4457,8 @@
       "change_pct": -0.984,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HRL",
@@ -4465,7 +4467,8 @@
       "change_pct": -2.308,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HST",
@@ -4474,7 +4477,8 @@
       "change_pct": -0.87,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HWM",
@@ -4483,7 +4487,8 @@
       "change_pct": 5.522,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HPQ",
@@ -4492,7 +4497,8 @@
       "change_pct": -3.271,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HUBB",
@@ -4501,7 +4507,8 @@
       "change_pct": 2.619,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HBAN",
@@ -4510,7 +4517,8 @@
       "change_pct": -6.647,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "HII",
@@ -4519,7 +4527,8 @@
       "change_pct": -0.229,
       "price_at": "2026-12-11T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "IEX",
@@ -7320,11 +7329,11 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T11:17:01Z",
+    "generated_at": "2026-12-12T12:23:13Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 520,
+    "screened_with_financials": 512,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -7586,7 +7595,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 12.4×; TTM revenue growth 32.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 11.6×; TTM revenue growth 32.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7600,27 +7609,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T00:11:03Z",
+            "timestamp": "2026-12-12T12:23:13Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Alyson Wise Joins Northern Trust Wealth Management as Director of Rising Gen",
-            "timestamp": "2026-12-02T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=81629e24ded34f5b7a654ab5ad36ccc7d56ec811ec7f327415aed33d096c2d5a"
+            "value": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
+            "timestamp": "2026-12-11T15:40:03Z",
+            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T00:11:03Z",
+        "fundamentals_at": "2026-12-12T12:23:13Z",
         "price": 154.38,
         "currency": "USD",
         "change_pct": -0.975,
         "news": [
           {
-            "headline": "Alyson Wise Joins Northern Trust Wealth Management as Director of Rising Gen",
-            "url": "https://finnhub.io/api/news?id=81629e24ded34f5b7a654ab5ad36ccc7d56ec811ec7f327415aed33d096c2d5a",
+            "headline": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
+            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f",
             "source": "Yahoo",
-            "published_at": "2026-12-02T14:00:00Z",
+            "published_at": "2026-12-11T15:40:03Z",
+            "primary": false,
+            "symbol": "NTRS"
+          },
+          {
+            "headline": "What Explains The Move In Northern Trust Stock?",
+            "url": "https://finnhub.io/api/news?id=8517ec88c091cf954748c6bda00e667538c3d23be3afe3ed4480b5790c40cdc8",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T15:51:54Z",
             "primary": false,
             "symbol": "NTRS"
           }
@@ -11325,7 +11342,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 21.5×; TTM revenue growth 20.3% YoY",
+        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 21.6×; TTM revenue growth 20.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11339,35 +11356,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T23:10:15Z",
+            "timestamp": "2026-12-12T12:23:13Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NetApp, Inc. (NTAP) Presents at 55th Annual Nasdaq Investor Conference Transcript",
-            "timestamp": "2026-12-08T07:15:40Z",
-            "url": "https://finnhub.io/api/news?id=480cf13c731a67e7004c519fb69236edd020c2746d73c4f19be698a17c274335"
+            "value": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
+            "timestamp": "2026-12-12T02:07:59Z",
+            "url": "https://finnhub.io/api/news?id=be1be3ecdc7ea1d0ab6ce6407a6925c1f91c64e5e07169941fdf104ad8d6067e"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T23:10:15Z",
+        "fundamentals_at": "2026-12-12T12:23:13Z",
         "price": 164.13,
         "currency": "USD",
         "change_pct": -4.99,
         "news": [
           {
-            "headline": "NetApp, Inc. (NTAP) Presents at 55th Annual Nasdaq Investor Conference Transcript",
-            "url": "https://finnhub.io/api/news?id=480cf13c731a67e7004c519fb69236edd020c2746d73c4f19be698a17c274335",
+            "headline": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
+            "url": "https://finnhub.io/api/news?id=be1be3ecdc7ea1d0ab6ce6407a6925c1f91c64e5e07169941fdf104ad8d6067e",
             "source": "SeekingAlpha",
-            "published_at": "2026-12-08T07:15:40Z",
+            "published_at": "2026-12-12T02:07:59Z",
             "primary": false,
             "symbol": "NTAP"
           },
           {
-            "headline": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
-            "url": "https://finnhub.io/api/news?id=b05d66ee250600ceb9b8e9f4c8b6defb020591c5cc6cee5df8b410da3f92ca5e",
+            "headline": "What NetApp Stock Still Has Left To Prove",
+            "url": "https://finnhub.io/api/news?id=e2790ab5b3bb5f6fe4ba00503cdb14f8671ddf17670280dfb2ff09798807ba17",
             "source": "Yahoo",
-            "published_at": "2026-12-07T22:50:00Z",
+            "published_at": "2026-12-10T13:13:08Z",
             "primary": false,
             "symbol": "NTAP"
           }
@@ -11377,12 +11394,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 128.91,
-          "entry_floor": 116.02,
-          "exit_review_low": 165.27,
-          "exit_review_high": 201.84,
-          "bear_case": 87.64,
-          "scenario_upside_pct": 0.7,
+          "entry_ceiling": 128.67,
+          "entry_floor": 115.8,
+          "exit_review_low": 164.96,
+          "exit_review_high": 201.45,
+          "bear_case": 87.47,
+          "scenario_upside_pct": 0.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11395,12 +11412,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.52,
+            "trailing_pe": 21.56,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 19.88,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T23:10:15Z"
+            "metrics_retrieved_at": "2026-12-12T12:23:13Z"
           }
         },
         "ranking_score": 79,
@@ -15046,12 +15063,6 @@
         "price_at": "2026-12-11T21:00:00Z"
       },
       {
-        "symbol": "HBAN",
-        "change_pct": -6.647,
-        "price": 12.64,
-        "price_at": "2026-12-11T21:00:00Z"
-      },
-      {
         "symbol": "MU",
         "change_pct": 6.619,
         "price": 756.75,
@@ -15085,6 +15096,12 @@
         "symbol": "MPWR",
         "change_pct": 5.564,
         "price": 1361.21,
+        "price_at": "2026-12-11T21:00:00Z"
+      },
+      {
+        "symbol": "CVX",
+        "change_pct": -5.526,
+        "price": 198.47,
         "price_at": "2026-12-11T21:00:00Z"
       }
     ],
@@ -15528,7 +15545,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T11:17:01Z",
+      "generated_at": "2026-12-12T12:23:13Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1724,
