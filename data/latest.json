@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:17:26Z",
+  "generated_at": "2026-12-12T23:08:50Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T21:17:26Z",
+      "checked_at": "2026-12-12T23:08:50Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-12T21:17:26Z",
+      "checked_at": "2026-12-12T23:08:50Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T21:17:26Z",
+      "checked_at": "2026-12-12T23:08:50Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T21:17:26Z",
+      "checked_at": "2026-12-12T23:08:50Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T21:17:26Z",
+      "checked_at": "2026-12-12T23:08:50Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T21:17:26Z",
+    "generated_at": "2026-12-12T23:08:50Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7839,7 +7839,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.8×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.0×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7853,35 +7853,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T10:02:22Z",
+            "timestamp": "2026-12-12T23:08:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
-            "timestamp": "2026-12-07T12:07:00Z",
-            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c"
+            "value": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "timestamp": "2026-12-11T20:16:59Z",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T10:02:22Z",
+        "fundamentals_at": "2026-12-12T23:08:50Z",
         "price": 120.92,
         "currency": "USD",
         "change_pct": 0.792,
         "news": [
           {
-            "headline": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
-            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c",
+            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
             "source": "Yahoo",
-            "published_at": "2026-12-07T12:07:00Z",
+            "published_at": "2026-12-11T20:16:59Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
-            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
+            "headline": "Wolverine vs. Tapestry: Which Fashion Stock Looks More Attractive?",
+            "url": "https://finnhub.io/api/news?id=924ecf76baa12c8363910cc21a8822d7d84b643a68e442d470c497bef6809f79",
             "source": "Yahoo",
-            "published_at": "2026-12-06T08:00:00Z",
+            "published_at": "2026-12-11T17:29:00Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -7891,12 +7891,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 123.29,
-          "entry_floor": 110.96,
-          "exit_review_low": 158.06,
-          "exit_review_high": 189.68,
-          "bear_case": 86.06,
-          "scenario_upside_pct": 30.7,
+          "entry_ceiling": 122.36,
+          "entry_floor": 110.13,
+          "exit_review_low": 156.87,
+          "exit_review_high": 188.26,
+          "bear_case": 85.41,
+          "scenario_upside_pct": 29.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7909,12 +7909,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.85,
+            "trailing_pe": 14.96,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
+            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
           }
         },
         "ranking_score": 86,
@@ -8092,7 +8092,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.7×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 17.5×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8106,35 +8106,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T10:02:22Z",
+            "timestamp": "2026-12-12T23:08:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Fiber Optic Connectors Market Forecast to Grow from $6.1 Billion (2025) to $9 Billion by 2032, Profiling TE Connectivity, Amphenol, 3M, Furukawa Electric & Other Key Players",
-            "timestamp": "2026-12-08T20:59:00Z",
-            "url": "https://finnhub.io/api/news?id=26c0f059c6e673ae1acdbcb4e8e70a3326938d2ef45d303c0e87414af3e3a993"
+            "value": "Asia-Pacific Wire-to-Board EV Connectors Market Forecast to Grow from $440.1 Million (2024) to $2.46 Billion by 2031, Profiling Yazaki, Sumitomo Electric, TE Connectivity, Molex, Aptiv & 5 Other Key Players",
+            "timestamp": "2026-12-11T16:50:00Z",
+            "url": "https://finnhub.io/api/news?id=54896538890c2ae9d881964c241805d50a735f77bc089bd005a60c9d4f0a2aa8"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T10:02:22Z",
+        "fundamentals_at": "2026-12-12T23:08:50Z",
         "price": 206.2,
         "currency": "USD",
         "change_pct": 3.634,
         "news": [
           {
-            "headline": "Fiber Optic Connectors Market Forecast to Grow from $6.1 Billion (2025) to $9 Billion by 2032, Profiling TE Connectivity, Amphenol, 3M, Furukawa Electric & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=26c0f059c6e673ae1acdbcb4e8e70a3326938d2ef45d303c0e87414af3e3a993",
+            "headline": "Asia-Pacific Wire-to-Board EV Connectors Market Forecast to Grow from $440.1 Million (2024) to $2.46 Billion by 2031, Profiling Yazaki, Sumitomo Electric, TE Connectivity, Molex, Aptiv & 5 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=54896538890c2ae9d881964c241805d50a735f77bc089bd005a60c9d4f0a2aa8",
             "source": "Yahoo",
-            "published_at": "2026-12-08T20:59:00Z",
+            "published_at": "2026-12-11T16:50:00Z",
             "primary": false,
             "symbol": "TEL"
           },
           {
-            "headline": "TE Connectivity Stock: Is TICKER Underperforming the Technology Sector?",
-            "url": "https://finnhub.io/api/news?id=1f6d837f5361dabd15c1f82802f476ab7282226c80b2ba54ab270ec3dc1c73f7",
+            "headline": "TE Connectivity (TEL): Unpacking the Fund’s Latest Buy",
+            "url": "https://finnhub.io/api/news?id=731a9e8d07eea60ddbc2041ed1c5669f66cd48f3a4ab3e076b8ba0054bacf3df",
             "source": "Yahoo",
-            "published_at": "2026-12-08T13:31:25Z",
+            "published_at": "2026-12-11T15:14:20Z",
             "primary": false,
             "symbol": "TEL"
           }
@@ -8144,12 +8144,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 171.73,
-          "entry_floor": 154.56,
-          "exit_review_low": 220.17,
-          "exit_review_high": 265.36,
-          "bear_case": 119.11,
-          "scenario_upside_pct": 6.8,
+          "entry_ceiling": 182.76,
+          "entry_floor": 164.48,
+          "exit_review_low": 234.3,
+          "exit_review_high": 282.39,
+          "bear_case": 126.76,
+          "scenario_upside_pct": 13.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8162,12 +8162,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.66,
+            "trailing_pe": 17.54,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
+            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
           }
         },
         "ranking_score": 83,
@@ -14127,7 +14127,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.8×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.0×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14141,35 +14141,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T10:02:22Z",
+            "timestamp": "2026-12-12T23:08:50Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
-            "timestamp": "2026-12-07T12:07:00Z",
-            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c"
+            "value": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "timestamp": "2026-12-11T20:16:59Z",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T10:02:22Z",
+        "fundamentals_at": "2026-12-12T23:08:50Z",
         "price": 120.92,
         "currency": "USD",
         "change_pct": 0.792,
         "news": [
           {
-            "headline": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
-            "url": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c",
+            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
             "source": "Yahoo",
-            "published_at": "2026-12-07T12:07:00Z",
+            "published_at": "2026-12-11T20:16:59Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
-            "url": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
+            "headline": "Wolverine vs. Tapestry: Which Fashion Stock Looks More Attractive?",
+            "url": "https://finnhub.io/api/news?id=924ecf76baa12c8363910cc21a8822d7d84b643a68e442d470c497bef6809f79",
             "source": "Yahoo",
-            "published_at": "2026-12-06T08:00:00Z",
+            "published_at": "2026-12-11T17:29:00Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -14179,12 +14179,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 123.29,
-          "entry_floor": 110.96,
-          "exit_review_low": 158.06,
-          "exit_review_high": 189.68,
-          "bear_case": 86.06,
-          "scenario_upside_pct": 30.7,
+          "entry_ceiling": 122.36,
+          "entry_floor": 110.13,
+          "exit_review_low": 156.87,
+          "exit_review_high": 188.26,
+          "bear_case": 85.41,
+          "scenario_upside_pct": 29.7,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14197,12 +14197,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.85,
+            "trailing_pe": 14.96,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T10:02:22Z"
+            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
           }
         },
         "ranking_score": 86,
@@ -15559,7 +15559,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T21:17:26Z",
+      "generated_at": "2026-12-12T23:08:50Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1726,
