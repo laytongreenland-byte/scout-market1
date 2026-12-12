@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:45:33Z",
-  "status": "partial",
+  "generated_at": "2026-12-12T09:34:05Z",
+  "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T07:45:33Z",
+      "checked_at": "2026-12-12T09:34:05Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": false,
-      "count": 0,
-      "checked_at": "2026-12-12T07:45:33Z",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "ok": true,
+      "count": 20,
+      "checked_at": "2026-12-12T09:34:05Z",
+      "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T07:45:33Z",
+      "checked_at": "2026-12-12T09:34:05Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T07:45:33Z",
+      "checked_at": "2026-12-12T09:34:05Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T07:45:33Z",
+      "checked_at": "2026-12-12T09:34:05Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T07:45:33Z",
+    "generated_at": "2026-12-12T09:34:05Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13168,7 +13168,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 21.1% (TTM); Return on equity 23.2% (TTM); Trailing P/E 32.8×; TTM revenue growth 33.1% YoY",
+        "why": "Net profit margin 21.1% (TTM); Return on equity 23.2% (TTM); Trailing P/E 32.3×; TTM revenue growth 33.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13182,35 +13182,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T20:17:37Z",
+            "timestamp": "2026-12-12T09:34:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "This Keysight Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Tuesday",
-            "timestamp": "2026-12-08T09:28:24Z",
-            "url": "https://finnhub.io/api/news?id=269d10a9004c8ba3e8a5041a95ab37d380e393ebf43026bd1c5fba99dd92ae95"
+            "value": "All You Need to Know About Keysight (KEYS) Rating Upgrade to Strong Buy",
+            "timestamp": "2026-12-11T16:00:04Z",
+            "url": "https://finnhub.io/api/news?id=b5ce2089167d5a582f778cede226bf7f5e2d4d21533d6a280e38e965091479e2"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T20:17:37Z",
+        "fundamentals_at": "2026-12-12T09:34:05Z",
         "price": 295.84,
         "currency": "USD",
         "change_pct": 2.801,
         "news": [
           {
-            "headline": "This Keysight Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Tuesday",
-            "url": "https://finnhub.io/api/news?id=269d10a9004c8ba3e8a5041a95ab37d380e393ebf43026bd1c5fba99dd92ae95",
-            "source": "Benzinga",
-            "published_at": "2026-12-08T09:28:24Z",
+            "headline": "All You Need to Know About Keysight (KEYS) Rating Upgrade to Strong Buy",
+            "url": "https://finnhub.io/api/news?id=b5ce2089167d5a582f778cede226bf7f5e2d4d21533d6a280e38e965091479e2",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T16:00:04Z",
             "primary": false,
             "symbol": "KEYS"
           },
           {
-            "headline": "Truist Securities Upgrades Keysight Techs to Buy, Maintains Price Target to $350",
-            "url": "https://finnhub.io/api/news?id=d101e6bda511a6ecd1708b613bc321f207e697a6bff778870e6ff184bc82fd42",
-            "source": "Benzinga",
-            "published_at": "2026-12-08T08:35:12Z",
+            "headline": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
+            "url": "https://finnhub.io/api/news?id=680037b3ffa6f9e5b5584a2dfe359b8b716a94abc51c4e9b06964f92225fbb66",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T05:40:00Z",
             "primary": false,
             "symbol": "KEYS"
           }
@@ -13220,12 +13220,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 170.44,
-          "entry_floor": 153.4,
-          "exit_review_low": 218.52,
-          "exit_review_high": 266.86,
-          "bear_case": 115.87,
-          "scenario_upside_pct": -26.1,
+          "entry_ceiling": 172.79,
+          "entry_floor": 155.51,
+          "exit_review_low": 221.52,
+          "exit_review_high": 270.53,
+          "bear_case": 117.47,
+          "scenario_upside_pct": -25.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13238,12 +13238,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 32.76,
+            "trailing_pe": 32.32,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T20:17:37Z"
+            "metrics_retrieved_at": "2026-12-12T09:34:05Z"
           }
         },
         "ranking_score": 77,
@@ -15536,23 +15536,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T07:45:33Z",
+      "generated_at": "2026-12-12T09:34:05Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1723,
-        "purchase_scenarios": 158,
+        "recorded": 1724,
+        "purchase_scenarios": 159,
         "opened": 48,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 65,
-        "waiting": 93,
+        "waiting": 94,
         "unverified": 0,
         "skipped": 1565,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|LVS|WAIT FOR ENTRY",
+          "symbol": "LVS",
+          "name": "Las Vegas Sands Corp.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-12T09:34:05Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 37.85,
+          "buy_ceiling": 37.46,
+          "sell_review": 48.02,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.8% (TTM); Return on equity 139.8% (TTM); Trailing P/E 14.4×; TTM revenue growth 10.9% YoY",
+          "score": 71,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|HWM|NO RELIABLE PRICE RANGE",
           "symbol": "HWM",
@@ -17950,26 +17970,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 3.1% (TTM); Return on equity 16.0% (TTM); Trailing P/E 28.4×; TTM revenue growth 14.2% YoY",
           "score": 71,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|SAP|ABOVE BASE CASE",
-          "symbol": "SAP",
-          "name": "SAP SE",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 204.46,
-          "buy_ceiling": 103.32,
-          "sell_review": 132.47,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 20.4% (TTM); Return on equity 17.8% (TTM); Trailing P/E 27.0×; TTM revenue growth 7.9% YoY",
-          "score": 69,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
