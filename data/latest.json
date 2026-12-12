@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:37:57Z",
+  "generated_at": "2026-12-12T05:41:08Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T03:37:57Z",
+      "checked_at": "2026-12-12T05:41:08Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-12T03:37:57Z",
+      "checked_at": "2026-12-12T05:41:08Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T03:37:57Z",
+      "checked_at": "2026-12-12T05:41:08Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T03:37:57Z",
+      "checked_at": "2026-12-12T05:41:08Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T03:37:57Z",
+      "checked_at": "2026-12-12T05:41:08Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T03:37:57Z",
+    "generated_at": "2026-12-12T05:41:08Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12332,6 +12332,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "IR",
+        "name": "Ingersoll Rand Inc.",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Machinery",
+        "why": "Net profit margin 17.2% (TTM); Return on equity 13.5% (TTM); Trailing P/E 23.6×; TTM revenue growth 8.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$85.06",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-12T05:41:08Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Ingersoll Rand Trades Near Buy Point As Analysts Offer Bullish Views",
+            "timestamp": "2026-12-08T19:59:01Z",
+            "url": "https://finnhub.io/api/news?id=914295f744a4e0233662d67928d2723acb88ab737e442ff2793334a55bb7f637"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-12T05:41:08Z",
+        "price": 85.06,
+        "currency": "USD",
+        "change_pct": 2.346,
+        "news": [
+          {
+            "headline": "Ingersoll Rand Trades Near Buy Point As Analysts Offer Bullish Views",
+            "url": "https://finnhub.io/api/news?id=914295f744a4e0233662d67928d2723acb88ab737e442ff2793334a55bb7f637",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T19:59:01Z",
+            "primary": false,
+            "symbol": "IR"
+          },
+          {
+            "headline": "Ingersoll Rand: 3 Key Takeaways for Long-Term Investors",
+            "url": "https://finnhub.io/api/news?id=6e80099024710b6e22382c76fd23e8b783fb3967733742254b64d925bf6ee615",
+            "source": "Yahoo",
+            "published_at": "2026-12-08T19:07:11Z",
+            "primary": false,
+            "symbol": "IR"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 49.27,
+          "entry_floor": 44.34,
+          "exit_review_low": 63.17,
+          "exit_review_high": 74.52,
+          "bear_case": 35.25,
+          "scenario_upside_pct": -25.7,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.59,
+            "earnings_growth_assumed_pct": 3.58,
+            "scenario_exit_pe": 16.91,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-12T05:41:08Z"
+          }
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "PPG",
         "name": "PPG Industries, Inc.",
         "status": "INVESTIGATE",
@@ -13831,93 +13918,6 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "IBM",
-        "name": "International Business Machines Corporation",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Technology",
-        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 24.3×; TTM revenue growth 6.8% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$275.30",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T17:47:48Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Is IBM Stock Priced Right Against Its Peers?",
-            "timestamp": "2026-12-10T15:33:08Z",
-            "url": "https://finnhub.io/api/news?id=cafa162b3f8eac9cd9394a5733e3acc49facc75789d84602041868914524fced"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T17:47:48Z",
-        "price": 275.3,
-        "currency": "USD",
-        "change_pct": -1.106,
-        "news": [
-          {
-            "headline": "Is IBM Stock Priced Right Against Its Peers?",
-            "url": "https://finnhub.io/api/news?id=cafa162b3f8eac9cd9394a5733e3acc49facc75789d84602041868914524fced",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T15:33:08Z",
-            "primary": false,
-            "symbol": "IBM"
-          },
-          {
-            "headline": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
-            "url": "https://finnhub.io/api/news?id=d3baeeda07852a93069e05f9fb11183939c2c623ec78c138a9d8d15425ecef62",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T15:30:00Z",
-            "primary": false,
-            "symbol": "IBM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 151.81,
-          "entry_floor": 136.63,
-          "exit_review_low": 194.63,
-          "exit_review_high": 228.82,
-          "bear_case": 109.14,
-          "scenario_upside_pct": -29.3,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 24.26,
-            "earnings_growth_assumed_pct": 3.07,
-            "scenario_exit_pe": 16.64,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T17:47:48Z"
-          }
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
@@ -15536,10 +15536,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T03:37:57Z",
+      "generated_at": "2026-12-12T05:41:08Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1722,
+        "recorded": 1723,
         "purchase_scenarios": 158,
         "opened": 48,
         "closed": 0,
@@ -15549,10 +15549,30 @@
         "not_triggered": 65,
         "waiting": 93,
         "unverified": 0,
-        "skipped": 1564,
+        "skipped": 1565,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|HWM|NO RELIABLE PRICE RANGE",
+          "symbol": "HWM",
+          "name": "Howmet Aerospace Inc.",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-12T05:41:08Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 234.27,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "High trailing earnings valuation",
+          "why": "Net profit margin 21.1% (TTM); Return on equity 36.7% (TTM); Trailing P/E 45.4×; TTM revenue growth 22.0% YoY",
+          "score": 64,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|ECL|ABOVE BASE CASE",
           "symbol": "ECL",
@@ -17958,26 +17978,6 @@
           "currency": "USD"
         },
         {
-          "id": "2026-12-07|ROST|ABOVE BASE CASE",
-          "symbol": "ROST",
-          "name": "Ross Stores Inc",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 205.03,
-          "buy_ceiling": 125.95,
-          "sell_review": 161.48,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 24.8×; TTM revenue growth 14.0% YoY",
-          "score": 76,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
           "id": "2026-11-23|CTSH|WAIT FOR ENTRY",
           "symbol": "CTSH",
           "name": "Cognizant Technology Solutions Corporation",
@@ -19299,7 +19299,7 @@
         }
       ],
       "published_records": 180,
-      "legacy_research_flags": 427,
+      "legacy_research_flags": 428,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -19309,14 +19309,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-12-07",
-        "symbol": "GEN",
-        "flagged_at": "2026-12-06T11:00:22Z",
-        "reference_price": 32.27,
-        "score": 79,
-        "price_at": "2026-12-04T21:00:00Z"
-      },
       {
         "week": "2026-12-07",
         "symbol": "GL",
@@ -19708,6 +19700,14 @@
         "reference_price": 249.49,
         "score": 77,
         "price_at": "2026-12-11T15:52:51Z"
+      },
+      {
+        "week": "2026-12-07",
+        "symbol": "IR",
+        "flagged_at": "2026-12-12T05:41:08Z",
+        "reference_price": 85.06,
+        "score": 78,
+        "price_at": "2026-12-11T21:00:00Z"
       }
     ],
     "limitations": [
