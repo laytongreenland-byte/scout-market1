@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:34:05Z",
-  "status": "ok",
+  "generated_at": "2026-12-12T11:17:01Z",
+  "status": "partial",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T09:34:05Z",
+      "checked_at": "2026-12-12T11:17:01Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": true,
-      "count": 20,
-      "checked_at": "2026-12-12T09:34:05Z",
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "checked_at": "2026-12-12T11:17:01Z",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T09:34:05Z",
+      "checked_at": "2026-12-12T11:17:01Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T09:34:05Z",
+      "checked_at": "2026-12-12T11:17:01Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T09:34:05Z",
+      "checked_at": "2026-12-12T11:17:01Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T09:34:05Z",
+    "generated_at": "2026-12-12T11:17:01Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9159,7 +9159,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Food Products",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.9×; TTM revenue growth 13.2% YoY",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.7×; TTM revenue growth 13.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9173,35 +9173,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T23:10:15Z",
+            "timestamp": "2026-12-12T11:17:01Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Is Everyone Ignoring McCormick Stock's 7% Cash Yield?",
-            "timestamp": "2026-12-08T15:48:44Z",
-            "url": "https://finnhub.io/api/news?id=3312aa45a1a24547e43ce7222fa8f06a247699e9fb5a18c13c652acaabcbe017"
+            "value": "McCormick or Snap-on: The One Dividend Stock I’d Hold for the Next 10 Years",
+            "timestamp": "2026-12-11T20:06:21Z",
+            "url": "https://finnhub.io/api/news?id=0516ad63ec8278e123cfcd389e904dd67229b75b0f5c33c2d5f8ba75707e408f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T23:10:15Z",
+        "fundamentals_at": "2026-12-12T11:17:01Z",
         "price": 48.46,
         "currency": "USD",
         "change_pct": 0.707,
         "news": [
           {
-            "headline": "Why Is Everyone Ignoring McCormick Stock's 7% Cash Yield?",
-            "url": "https://finnhub.io/api/news?id=3312aa45a1a24547e43ce7222fa8f06a247699e9fb5a18c13c652acaabcbe017",
+            "headline": "McCormick or Snap-on: The One Dividend Stock I’d Hold for the Next 10 Years",
+            "url": "https://finnhub.io/api/news?id=0516ad63ec8278e123cfcd389e904dd67229b75b0f5c33c2d5f8ba75707e408f",
             "source": "Yahoo",
-            "published_at": "2026-12-08T15:48:44Z",
+            "published_at": "2026-12-11T20:06:21Z",
             "primary": false,
             "symbol": "MKC"
           },
           {
-            "headline": "McCormick Stock And Other US Consumer Staples Built For Dividend Stability",
-            "url": "https://finnhub.io/api/news?id=278088174f926ca6c48c83de8b7c53ec382692f9eaa689063bebce2c4b958d64",
+            "headline": "Major 401(K) Outage Forces American Express, McCormick to Issue Warnings as Principal Financial Systems Remain Down for 10th Day",
+            "url": "https://finnhub.io/api/news?id=5f8c41d9f93e6228aac63e06979423310ab1dcd4a7cb7b2bfa211c044220ac36",
             "source": "Yahoo",
-            "published_at": "2026-12-05T10:12:04Z",
+            "published_at": "2026-12-11T19:37:03Z",
             "primary": false,
             "symbol": "MKC"
           }
@@ -9210,14 +9210,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 57.83,
-          "entry_floor": 57.38,
-          "exit_review_low": 105.18,
-          "exit_review_high": 126.05,
-          "bear_case": 57.38,
-          "scenario_upside_pct": 117.0,
-          "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Scenario mathematics produced inconsistent or unusable levels.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -9227,15 +9227,7 @@
             "Finnhub US share quote",
             "Finnhub P/E, growth and 52-week range"
           ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 8.87,
-            "earnings_growth_assumed_pct": 5.95,
-            "scenario_exit_pe": 18.18,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T23:10:15Z"
-          }
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
@@ -11254,7 +11246,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 86.2% YoY",
+        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.3×; TTM revenue growth 86.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11268,35 +11260,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T22:05:51Z",
+            "timestamp": "2026-12-12T11:17:01Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks",
-            "timestamp": "2026-12-07T20:17:32Z",
-            "url": "https://finnhub.io/api/news?id=6a71b94f886cb2e5e3c1ca4ef078dc57837d19f846defd21d73e627bc327d1bd"
+            "value": "M&T Bank Targets 17% Return in 2027 While Boosting Technology Investment",
+            "timestamp": "2026-12-12T05:12:09Z",
+            "url": "https://finnhub.io/api/news?id=1beab71403a1fdfe390247f00ea110476db27302795eb80843430edd37ba7a9f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T22:05:51Z",
+        "fundamentals_at": "2026-12-12T11:17:01Z",
         "price": 190.81,
         "currency": "USD",
         "change_pct": -2.154,
         "news": [
           {
-            "headline": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks",
-            "url": "https://finnhub.io/api/news?id=6a71b94f886cb2e5e3c1ca4ef078dc57837d19f846defd21d73e627bc327d1bd",
+            "headline": "M&T Bank Targets 17% Return in 2027 While Boosting Technology Investment",
+            "url": "https://finnhub.io/api/news?id=1beab71403a1fdfe390247f00ea110476db27302795eb80843430edd37ba7a9f",
             "source": "Yahoo",
-            "published_at": "2026-12-07T20:17:32Z",
+            "published_at": "2026-12-12T05:12:09Z",
             "primary": false,
             "symbol": "MTB"
           },
           {
-            "headline": "3 Regional Bank Stocks Facing The Fed’s Higher For Longer Rate Test",
-            "url": "https://finnhub.io/api/news?id=5139f259cf8cff2ebc0d7ea12b872d2f5322977d16f6cd9c3b46885664ef8218",
+            "headline": "M&T Bank Increases Prime Rate",
+            "url": "https://finnhub.io/api/news?id=93c47579f5c4a7afa26412056da8098161539c2737c9695a0a91ea72dcc85200",
             "source": "Yahoo",
-            "published_at": "2026-12-04T13:12:15Z",
+            "published_at": "2026-12-09T21:53:00Z",
             "primary": false,
             "symbol": "MTB"
           }
@@ -14798,93 +14790,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "MKC",
-        "name": "McCormick & Company, Incorporated",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Food Products",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.9×; TTM revenue growth 13.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$48.46",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T23:10:15Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Why Is Everyone Ignoring McCormick Stock's 7% Cash Yield?",
-            "timestamp": "2026-12-08T15:48:44Z",
-            "url": "https://finnhub.io/api/news?id=3312aa45a1a24547e43ce7222fa8f06a247699e9fb5a18c13c652acaabcbe017"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T23:10:15Z",
-        "price": 48.46,
-        "currency": "USD",
-        "change_pct": 0.707,
-        "news": [
-          {
-            "headline": "Why Is Everyone Ignoring McCormick Stock's 7% Cash Yield?",
-            "url": "https://finnhub.io/api/news?id=3312aa45a1a24547e43ce7222fa8f06a247699e9fb5a18c13c652acaabcbe017",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T15:48:44Z",
-            "primary": false,
-            "symbol": "MKC"
-          },
-          {
-            "headline": "McCormick Stock And Other US Consumer Staples Built For Dividend Stability",
-            "url": "https://finnhub.io/api/news?id=278088174f926ca6c48c83de8b7c53ec382692f9eaa689063bebce2c4b958d64",
-            "source": "Yahoo",
-            "published_at": "2026-12-05T10:12:04Z",
-            "primary": false,
-            "symbol": "MKC"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 57.83,
-          "entry_floor": 57.38,
-          "exit_review_low": 105.18,
-          "exit_review_high": 126.05,
-          "bear_case": 57.38,
-          "scenario_upside_pct": 117.0,
-          "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 8.87,
-            "earnings_growth_assumed_pct": 5.95,
-            "scenario_exit_pe": 18.18,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T23:10:15Z"
-          }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "DELL",
         "name": "Dell Technologies Inc",
         "status": "WATCH",
@@ -14970,6 +14875,93 @@
           }
         },
         "ranking_score": 65,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.0×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$268.85",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-09T17:42:00Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Musk Says He Started OpenAI Because “Google Had Almost All of the AI Research Talent.” Here’s Where Alphabet Stands Now",
+            "timestamp": "2026-12-09T15:21:35Z",
+            "url": "https://finnhub.io/api/news?id=f7269c7166494773c1a2397a02ee2f7a073f79161cb0dd4c3069e8caa4ff77ee"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "price": 268.85,
+        "currency": "USD",
+        "change_pct": -1.151,
+        "news": [
+          {
+            "headline": "Musk Says He Started OpenAI Because “Google Had Almost All of the AI Research Talent.” Here’s Where Alphabet Stands Now",
+            "url": "https://finnhub.io/api/news?id=f7269c7166494773c1a2397a02ee2f7a073f79161cb0dd4c3069e8caa4ff77ee",
+            "source": "Yahoo",
+            "published_at": "2026-12-09T15:21:35Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          },
+          {
+            "headline": "Google “Doubled the Price of Its Top Model,” Matching Anthropic. That’s Pricing Power for Alphabet",
+            "url": "https://finnhub.io/api/news?id=3d900835cf2e53f417ba41673a0b0239c4c2943512fad5846445295db2fe5372",
+            "source": "Yahoo",
+            "published_at": "2026-12-09T15:06:21Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 310.47,
+          "entry_floor": 279.42,
+          "exit_review_low": 398.04,
+          "exit_review_high": 486.09,
+          "bear_case": 211.07,
+          "scenario_upside_pct": 48.1,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.97,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+          }
+        },
+        "ranking_score": 79,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15536,7 +15528,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T09:34:05Z",
+      "generated_at": "2026-12-12T11:17:01Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1724,
