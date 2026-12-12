@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:35:05Z",
+  "generated_at": "2026-12-12T16:19:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T14:35:05Z",
+      "checked_at": "2026-12-12T16:19:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-12T14:35:05Z",
+      "checked_at": "2026-12-12T16:19:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T14:35:05Z",
+      "checked_at": "2026-12-12T16:19:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T14:35:05Z",
+      "checked_at": "2026-12-12T16:19:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T14:35:05Z",
+      "checked_at": "2026-12-12T16:19:55Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T14:35:05Z",
+    "generated_at": "2026-12-12T16:19:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9657,7 +9657,7 @@
         "status": "INVESTIGATE",
         "score": 80,
         "industry": "Professional Services",
-        "why": "Net profit margin 27.4% (TTM); Return on equity 47.1% (TTM); Trailing P/E 22.8×; TTM revenue growth 14.0% YoY",
+        "why": "Net profit margin 27.4% (TTM); Return on equity 47.1% (TTM); Trailing P/E 22.2×; TTM revenue growth 14.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9671,35 +9671,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T01:30:35Z",
+            "timestamp": "2026-12-12T16:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Paychex Q2 Results Likely to Beat Analyst Estimates, RBC Says",
-            "timestamp": "2026-12-08T16:09:07Z",
-            "url": "https://finnhub.io/api/news?id=bf143f298b2e64aad2e0f52c20c25e2524896095fac1131fe80471d578d55867"
+            "value": "Is Paychex Stock Underperforming the Nasdaq?",
+            "timestamp": "2026-12-09T16:42:19Z",
+            "url": "https://finnhub.io/api/news?id=49fa8d29901ffa4baafd2465877ce528e9802c913b11f009ed60ee86c6fcb428"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T01:30:35Z",
+        "fundamentals_at": "2026-12-12T16:19:55Z",
         "price": 110.62,
         "currency": "USD",
         "change_pct": -1.828,
         "news": [
           {
-            "headline": "Paychex Q2 Results Likely to Beat Analyst Estimates, RBC Says",
-            "url": "https://finnhub.io/api/news?id=bf143f298b2e64aad2e0f52c20c25e2524896095fac1131fe80471d578d55867",
+            "headline": "Is Paychex Stock Underperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=49fa8d29901ffa4baafd2465877ce528e9802c913b11f009ed60ee86c6fcb428",
             "source": "Yahoo",
-            "published_at": "2026-12-08T16:09:07Z",
+            "published_at": "2026-12-09T16:42:19Z",
             "primary": false,
             "symbol": "PAYX"
           },
           {
-            "headline": "Paychex Schedules Second Quarter Fiscal 2027 Earnings Conference Call on December 22, 2026",
-            "url": "https://finnhub.io/api/news?id=6f7c8873626b3dc61be724ba44552e2a7fa06090f303abbcd2192eaef868b3e9",
+            "headline": "Paychex Q2 Results Likely to Beat Analyst Estimates, RBC Says",
+            "url": "https://finnhub.io/api/news?id=bf143f298b2e64aad2e0f52c20c25e2524896095fac1131fe80471d578d55867",
             "source": "Yahoo",
-            "published_at": "2026-12-08T14:15:00Z",
+            "published_at": "2026-12-08T16:09:07Z",
             "primary": false,
             "symbol": "PAYX"
           }
@@ -9709,12 +9709,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 72.43,
-          "entry_floor": 65.19,
-          "exit_review_low": 92.86,
-          "exit_review_high": 110.26,
-          "bear_case": 51.35,
-          "scenario_upside_pct": -16.1,
+          "entry_ceiling": 74.52,
+          "entry_floor": 67.06,
+          "exit_review_low": 95.53,
+          "exit_review_high": 113.43,
+          "bear_case": 52.83,
+          "scenario_upside_pct": -13.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9727,12 +9727,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.85,
+            "trailing_pe": 22.21,
             "earnings_growth_assumed_pct": 4.53,
             "scenario_exit_pe": 18.35,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T01:30:35Z"
+            "metrics_retrieved_at": "2026-12-12T16:19:55Z"
           }
         },
         "ranking_score": 80,
@@ -12424,7 +12424,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Chemicals",
-        "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 17.4×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12438,35 +12438,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T01:30:35Z",
+            "timestamp": "2026-12-12T16:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "PPG Industries: The Upside Is Drying Up (Rating Downgrade)",
-            "timestamp": "2026-12-08T03:20:03Z",
-            "url": "https://finnhub.io/api/news?id=001fa3d9be5ede88c48613869280cb5505e71d7c9236a6a27f824c18db4b2e21"
+            "value": "PPG Industries, Inc. Appoints Molly S. Beerman to Board, Catherine R. Smith to Retire Effective December 31, 2026",
+            "timestamp": "2026-12-11T00:19:26Z",
+            "url": "https://finnhub.io/api/news?id=ac3a68c7fc8b0f034977a79f61befa188275916d0da37bf1b3ef3a3173fa366d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T01:30:35Z",
+        "fundamentals_at": "2026-12-12T16:19:55Z",
         "price": 120.52,
         "currency": "USD",
         "change_pct": 2.015,
         "news": [
           {
-            "headline": "PPG Industries: The Upside Is Drying Up (Rating Downgrade)",
-            "url": "https://finnhub.io/api/news?id=001fa3d9be5ede88c48613869280cb5505e71d7c9236a6a27f824c18db4b2e21",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-08T03:20:03Z",
+            "headline": "PPG Industries, Inc. Appoints Molly S. Beerman to Board, Catherine R. Smith to Retire Effective December 31, 2026",
+            "url": "https://finnhub.io/api/news?id=ac3a68c7fc8b0f034977a79f61befa188275916d0da37bf1b3ef3a3173fa366d",
+            "source": "Fintel",
+            "published_at": "2026-12-11T00:19:26Z",
             "primary": false,
             "symbol": "PPG"
           },
           {
-            "headline": "PPG Foundation celebrates 75 years of community impact and $265 million of total giving",
-            "url": "https://finnhub.io/api/news?id=825bd9f32295e23904709c5d7319e0092a31acfcfb5208e730c8688751cf1fb2",
+            "headline": "Beerman joins PPG Board of Directors; Smith to retire from the PPG Board",
+            "url": "https://finnhub.io/api/news?id=c971f13b8275ceb423819e3d869da5623d78d51ec35b0fd27ccd18a33c864cfe",
             "source": "Yahoo",
-            "published_at": "2026-12-02T14:00:00Z",
+            "published_at": "2026-12-10T21:30:00Z",
             "primary": false,
             "symbol": "PPG"
           }
@@ -12475,14 +12475,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 91.8,
-          "entry_floor": 82.62,
-          "exit_review_low": 117.69,
-          "exit_review_high": 138.19,
-          "bear_case": 66.12,
-          "scenario_upside_pct": -2.3,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 96.18,
+          "entry_floor": 86.56,
+          "exit_review_low": 123.3,
+          "exit_review_high": 144.77,
+          "bear_case": 69.27,
+          "scenario_upside_pct": 2.3,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -12494,12 +12494,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.41,
+            "trailing_pe": 16.62,
             "earnings_growth_assumed_pct": 2.88,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T01:30:35Z"
+            "metrics_retrieved_at": "2026-12-12T16:19:55Z"
           }
         },
         "ranking_score": 78,
@@ -15536,23 +15536,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T14:35:05Z",
+      "generated_at": "2026-12-12T16:19:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1725,
-        "purchase_scenarios": 160,
+        "recorded": 1726,
+        "purchase_scenarios": 161,
         "opened": 48,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 65,
-        "waiting": 95,
+        "waiting": 96,
         "unverified": 0,
         "skipped": 1565,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|PPG|WAIT FOR ENTRY",
+          "symbol": "PPG",
+          "name": "PPG Industries, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-12T16:19:55Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 120.52,
+          "buy_ceiling": 96.18,
+          "sell_review": 123.3,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 6.4% YoY",
+          "score": 78,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|NXPI|WAIT FOR ENTRY",
           "symbol": "NXPI",
@@ -17950,26 +17970,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 8.1% (TTM); Return on equity 127.1% (TTM); Trailing P/E 18.0×; TTM revenue growth 17.5% YoY",
           "score": 67,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|KMI|NO RELIABLE PRICE RANGE",
-          "symbol": "KMI",
-          "name": "Kinder Morgan, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 33.23,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 19.6% (TTM); Return on equity 11.5% (TTM); Trailing P/E 20.4×; TTM revenue growth 11.7% YoY",
-          "score": 74,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
