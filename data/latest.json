@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:41:08Z",
-  "status": "ok",
+  "generated_at": "2026-12-12T07:45:33Z",
+  "status": "partial",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T05:41:08Z",
+      "checked_at": "2026-12-12T07:45:33Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": true,
-      "count": 20,
-      "checked_at": "2026-12-12T05:41:08Z",
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "checked_at": "2026-12-12T07:45:33Z",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T05:41:08Z",
+      "checked_at": "2026-12-12T07:45:33Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T05:41:08Z",
+      "checked_at": "2026-12-12T07:45:33Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T05:41:08Z",
+      "checked_at": "2026-12-12T07:45:33Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T05:41:08Z",
+    "generated_at": "2026-12-12T07:45:33Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11175,7 +11175,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 9.6×; TTM revenue growth 57.1% YoY",
+        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 9.1×; TTM revenue growth 57.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11189,35 +11189,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T20:17:37Z",
+            "timestamp": "2026-12-12T07:45:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "KeyCorp (KEY) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-            "timestamp": "2026-12-08T12:35:16Z",
-            "url": "https://finnhub.io/api/news?id=a0452b8c4a77ebaf5ad1a0f076eee1f7ca6f62862e56caa58b3ec0a030619bba"
+            "value": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
+            "timestamp": "2026-12-11T15:40:03Z",
+            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T20:17:37Z",
+        "fundamentals_at": "2026-12-12T07:45:33Z",
         "price": 17.91,
         "currency": "USD",
         "change_pct": -2.024,
         "news": [
           {
-            "headline": "KeyCorp (KEY) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-            "url": "https://finnhub.io/api/news?id=a0452b8c4a77ebaf5ad1a0f076eee1f7ca6f62862e56caa58b3ec0a030619bba",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-08T12:35:16Z",
+            "headline": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
+            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T15:40:03Z",
             "primary": false,
             "symbol": "KEY"
           },
           {
-            "headline": "KeyCorp Stock And Other US Regional Banks Facing A Higher For Longer Rate Test",
-            "url": "https://finnhub.io/api/news?id=de8d695228d0f9374428b71bf4ea464f83725e1cd9785d2cebfbd2a2c2ddbaea",
+            "headline": "KeyCorp Raises 2027 ROTCE Target: Can It Deliver Stronger Returns?",
+            "url": "https://finnhub.io/api/news?id=61a0060284fa9aeaa5a2277e8bcbaba3d04474ffdabf8999ed896936148dd6ac",
             "source": "Yahoo",
-            "published_at": "2026-12-08T11:12:58Z",
+            "published_at": "2026-12-11T15:05:00Z",
             "primary": false,
             "symbol": "KEY"
           }
@@ -15536,7 +15536,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T05:41:08Z",
+      "generated_at": "2026-12-12T07:45:33Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1723,
