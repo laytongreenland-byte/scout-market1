@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:11:05Z",
+  "generated_at": "2026-12-12T19:23:52Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-12T18:11:05Z",
+      "checked_at": "2026-12-12T19:23:52Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-12T18:11:05Z",
+      "checked_at": "2026-12-12T19:23:52Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-12T18:11:05Z",
+      "checked_at": "2026-12-12T19:23:52Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-12T18:11:05Z",
+      "checked_at": "2026-12-12T19:23:52Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-12T18:11:05Z",
+      "checked_at": "2026-12-12T19:23:52Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-12T18:11:05Z",
+    "generated_at": "2026-12-12T19:23:52Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7752,7 +7752,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.4×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.1×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7766,35 +7766,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T05:46:55Z",
+            "timestamp": "2026-12-12T19:23:52Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
-            "timestamp": "2026-12-08T10:10:44Z",
-            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304"
+            "value": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+            "timestamp": "2026-12-11T15:12:00Z",
+            "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T05:46:55Z",
+        "fundamentals_at": "2026-12-12T19:23:52Z",
         "price": 386.16,
         "currency": "USD",
         "change_pct": 0.466,
         "news": [
           {
-            "headline": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
-            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304",
-            "source": "ChartMill",
-            "published_at": "2026-12-08T10:10:44Z",
+            "headline": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+            "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T15:12:00Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=3b3b0af90699527935b33b2c6b55efeb912dc5986e87f042c4a6dfd68b39bb43",
+            "headline": "AI in Food & Beverages Market: Size, Share, Trends, and Forecast 2026-2034 Featuring TOMRA Sorting Solutions, Rockwell Automation, ABB, Honeywell International, and Key Technology",
+            "url": "https://finnhub.io/api/news?id=03e7329c30b9fa781ae74bf40b64473d3c147ebbcd145f0c6488307038d876ac",
             "source": "Yahoo",
-            "published_at": "2026-12-07T15:04:00Z",
+            "published_at": "2026-12-10T17:01:00Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -7804,12 +7804,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 418.17,
-          "entry_floor": 376.36,
-          "exit_review_low": 536.12,
-          "exit_review_high": 654.72,
-          "bear_case": 284.29,
-          "scenario_upside_pct": 38.8,
+          "entry_ceiling": 422.44,
+          "entry_floor": 380.2,
+          "exit_review_low": 547.73,
+          "exit_review_high": 668.89,
+          "bear_case": 290.45,
+          "scenario_upside_pct": 41.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7822,12 +7822,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.43,
+            "trailing_pe": 17.06,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T05:46:55Z"
+            "metrics_retrieved_at": "2026-12-12T19:23:52Z"
           }
         },
         "ranking_score": 86,
@@ -14040,7 +14040,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.4×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.1×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14054,35 +14054,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T05:46:55Z",
+            "timestamp": "2026-12-12T19:23:52Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
-            "timestamp": "2026-12-08T10:10:44Z",
-            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304"
+            "value": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+            "timestamp": "2026-12-11T15:12:00Z",
+            "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T05:46:55Z",
+        "fundamentals_at": "2026-12-12T19:23:52Z",
         "price": 386.16,
         "currency": "USD",
         "change_pct": 0.466,
         "news": [
           {
-            "headline": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
-            "url": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304",
-            "source": "ChartMill",
-            "published_at": "2026-12-08T10:10:44Z",
+            "headline": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+            "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T15:12:00Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=3b3b0af90699527935b33b2c6b55efeb912dc5986e87f042c4a6dfd68b39bb43",
+            "headline": "AI in Food & Beverages Market: Size, Share, Trends, and Forecast 2026-2034 Featuring TOMRA Sorting Solutions, Rockwell Automation, ABB, Honeywell International, and Key Technology",
+            "url": "https://finnhub.io/api/news?id=03e7329c30b9fa781ae74bf40b64473d3c147ebbcd145f0c6488307038d876ac",
             "source": "Yahoo",
-            "published_at": "2026-12-07T15:04:00Z",
+            "published_at": "2026-12-10T17:01:00Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -14092,12 +14092,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 418.17,
-          "entry_floor": 376.36,
-          "exit_review_low": 536.12,
-          "exit_review_high": 654.72,
-          "bear_case": 284.29,
-          "scenario_upside_pct": 38.8,
+          "entry_ceiling": 422.44,
+          "entry_floor": 380.2,
+          "exit_review_low": 547.73,
+          "exit_review_high": 668.89,
+          "bear_case": 290.45,
+          "scenario_upside_pct": 41.8,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14110,12 +14110,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.43,
+            "trailing_pe": 17.06,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T05:46:55Z"
+            "metrics_retrieved_at": "2026-12-12T19:23:52Z"
           }
         },
         "ranking_score": 86,
@@ -15559,7 +15559,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-12T18:11:05Z",
+      "generated_at": "2026-12-12T19:23:52Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1726,
