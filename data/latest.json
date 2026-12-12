@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:20:00Z",
+  "generated_at": "2026-12-12T01:48:30Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-11T23:20:00Z",
+      "checked_at": "2026-12-12T01:48:30Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-11T23:20:00Z",
+      "checked_at": "2026-12-12T01:48:30Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-11T23:20:00Z",
+      "checked_at": "2026-12-12T01:48:30Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-11T23:20:00Z",
+      "checked_at": "2026-12-12T01:48:30Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-11T23:20:00Z",
+      "checked_at": "2026-12-12T01:48:30Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-11T23:20:00Z",
+    "generated_at": "2026-12-12T01:48:30Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9086,35 +9086,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T15:17:31Z",
+            "timestamp": "2026-12-12T01:48:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Cipher Digital Inc. (CIFR) Down 15.4% Since Last Earnings Report: Can It Rebound?",
-            "timestamp": "2026-12-02T15:30:08Z",
-            "url": "https://finnhub.io/api/news?id=d83b5607cb6a922b8a232c4fbf9dd2cca4a4eb6922d8b701b17a82fc776ab738"
+            "value": "Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
+            "timestamp": "2026-12-09T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=4ee97787ccf8e173457925b18caa7f62a935262d8496f8610e426e4690d2d623"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T15:17:31Z",
+        "fundamentals_at": "2026-12-12T01:48:30Z",
         "price": 31.32,
         "currency": "USD",
         "change_pct": -1.602,
         "news": [
           {
-            "headline": "Cipher Digital Inc. (CIFR) Down 15.4% Since Last Earnings Report: Can It Rebound?",
-            "url": "https://finnhub.io/api/news?id=d83b5607cb6a922b8a232c4fbf9dd2cca4a4eb6922d8b701b17a82fc776ab738",
+            "headline": "Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
+            "url": "https://finnhub.io/api/news?id=4ee97787ccf8e173457925b18caa7f62a935262d8496f8610e426e4690d2d623",
             "source": "Yahoo",
-            "published_at": "2026-12-02T15:30:08Z",
+            "published_at": "2026-12-09T14:00:00Z",
             "primary": false,
             "symbol": "GEN"
           },
           {
-            "headline": "Are You Overpaying For Gen Digital Stock Versus Its Rivals?",
-            "url": "https://finnhub.io/api/news?id=13ef47c3bf51f317ee4525de1c905fe975aca3654b2c1b0c87b2f831e2160c15",
+            "headline": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings",
+            "url": "https://finnhub.io/api/news?id=39d12a1ee9c3c65d5754f55b3946ed14b6f74744e2373c80a1a5a4664d494123",
             "source": "Yahoo",
-            "published_at": "2026-12-01T16:13:04Z",
+            "published_at": "2026-12-08T16:09:29Z",
             "primary": false,
             "symbol": "GEN"
           }
@@ -9124,11 +9124,11 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 25.12,
-          "entry_floor": 22.61,
-          "exit_review_low": 41.19,
-          "exit_review_high": 49.87,
-          "bear_case": 22.12,
+          "entry_ceiling": 25.43,
+          "entry_floor": 22.88,
+          "exit_review_low": 41.2,
+          "exit_review_high": 49.89,
+          "bear_case": 22.13,
           "scenario_upside_pct": 31.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
@@ -9142,12 +9142,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.59,
+            "trailing_pe": 15.58,
             "earnings_growth_assumed_pct": 7.6,
             "scenario_exit_pe": 19.05,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T15:17:31Z"
+            "metrics_retrieved_at": "2026-12-12T01:48:30Z"
           }
         },
         "ranking_score": 82,
@@ -13002,7 +13002,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Consumer products",
-        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 27.9×; TTM revenue growth 13.6% YoY",
+        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 26.6×; TTM revenue growth 13.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13016,35 +13016,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-08T13:34:06Z",
+            "timestamp": "2026-12-12T01:48:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
-            "timestamp": "2026-12-08T11:59:00Z",
-            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6"
+            "value": "DKILY or GRMN: Which Is the Better Value Stock Right Now?",
+            "timestamp": "2026-12-09T15:40:03Z",
+            "url": "https://finnhub.io/api/news?id=07a5f1e8966144c774ef54270cea0ca1e3b9cbdea16df79c9100bd63a4b089d5"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-08T13:34:06Z",
+        "fundamentals_at": "2026-12-12T01:48:30Z",
         "price": 275.48,
         "currency": "USD",
         "change_pct": -0.878,
         "news": [
           {
-            "headline": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
-            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6",
+            "headline": "DKILY or GRMN: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=07a5f1e8966144c774ef54270cea0ca1e3b9cbdea16df79c9100bd63a4b089d5",
             "source": "Yahoo",
-            "published_at": "2026-12-08T11:59:00Z",
+            "published_at": "2026-12-09T15:40:03Z",
             "primary": false,
             "symbol": "GRMN"
           },
           {
-            "headline": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-            "url": "https://finnhub.io/api/news?id=807294cff63f1bd381db4fb3652e8847e1ea484af86b8fd9165aedf4515a35a1",
+            "headline": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
+            "url": "https://finnhub.io/api/news?id=512795bd063623b2a9a18b74d475897db2b4752c6bd432f7faa2acfdaa970ab6",
             "source": "Yahoo",
-            "published_at": "2026-12-04T14:38:00Z",
+            "published_at": "2026-12-08T11:59:00Z",
             "primary": false,
             "symbol": "GRMN"
           }
@@ -13054,12 +13054,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 148.98,
-          "entry_floor": 134.08,
-          "exit_review_low": 191.0,
-          "exit_review_high": 229.15,
-          "bear_case": 104.03,
-          "scenario_upside_pct": -30.7,
+          "entry_ceiling": 156.66,
+          "entry_floor": 141.0,
+          "exit_review_low": 200.85,
+          "exit_review_high": 240.97,
+          "bear_case": 109.4,
+          "scenario_upside_pct": -27.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13072,12 +13072,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 27.95,
+            "trailing_pe": 26.58,
             "earnings_growth_assumed_pct": 6.12,
             "scenario_exit_pe": 18.26,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-08T13:34:06Z"
+            "metrics_retrieved_at": "2026-12-12T01:48:30Z"
           }
         },
         "ranking_score": 77,
@@ -15544,7 +15544,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-11T23:20:00Z",
+      "generated_at": "2026-12-12T01:48:30Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1722,
