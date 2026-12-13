@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:13:46Z",
+  "generated_at": "2026-12-13T08:12:39Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T06:13:46Z",
+      "checked_at": "2026-12-13T08:12:39Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T06:13:46Z",
+      "checked_at": "2026-12-13T08:12:39Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T06:13:46Z",
+      "checked_at": "2026-12-13T08:12:39Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T06:13:46Z",
+      "checked_at": "2026-12-13T08:12:39Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T06:13:46Z",
+      "checked_at": "2026-12-13T08:12:39Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T06:13:46Z",
+    "generated_at": "2026-12-13T08:12:39Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7420,7 +7420,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Banking",
-        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.3×; TTM revenue growth 109.0% YoY",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.2×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7434,35 +7434,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T20:35:18Z",
+            "timestamp": "2026-12-13T08:12:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
-            "timestamp": "2026-12-09T19:22:37Z",
-            "url": "https://finnhub.io/api/news?id=b510e5098cc8f5c851e31558149cca09fd66a56b42dc2b18f3f4e8748ad18a95"
+            "value": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
+            "timestamp": "2026-12-12T00:35:30Z",
+            "url": "https://finnhub.io/api/news?id=370e72536c7d72beb61e2b40b33407e67215fc5af89634e265390e33a7fabec3"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T20:35:18Z",
+        "fundamentals_at": "2026-12-13T08:12:39Z",
         "price": 302.9,
         "currency": "USD",
         "change_pct": -0.092,
         "news": [
           {
-            "headline": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
-            "url": "https://finnhub.io/api/news?id=b510e5098cc8f5c851e31558149cca09fd66a56b42dc2b18f3f4e8748ad18a95",
+            "headline": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
+            "url": "https://finnhub.io/api/news?id=370e72536c7d72beb61e2b40b33407e67215fc5af89634e265390e33a7fabec3",
             "source": "Yahoo",
-            "published_at": "2026-12-09T19:22:37Z",
+            "published_at": "2026-12-12T00:35:30Z",
             "primary": false,
             "symbol": "JPM"
           },
           {
-            "headline": "JPMorgan's Michele Sees 'Sweet Spot' in AI Investing",
-            "url": "https://finnhub.io/api/news?id=c34ca0a26f2ca2e041785a41abf84d40f1c9881c03045dda50517260b3a3f5b4",
+            "headline": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+            "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
             "source": "Yahoo",
-            "published_at": "2026-12-09T18:57:40Z",
+            "published_at": "2026-12-11T20:53:26Z",
             "primary": false,
             "symbol": "JPM"
           }
@@ -10087,93 +10087,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "NFLX",
-        "name": "Netflix, Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.5×; TTM revenue growth 14.7% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$61.89",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T19:14:59Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Netflix’s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
-            "timestamp": "2026-12-09T15:45:26Z",
-            "url": "https://finnhub.io/api/news?id=f73bd07d0b3781bc96693c38f0686c84d5ddd7c3fd98fc666d47525ad74dbbe6"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T19:14:59Z",
-        "price": 61.89,
-        "currency": "USD",
-        "change_pct": 3.167,
-        "news": [
-          {
-            "headline": "Netflix’s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
-            "url": "https://finnhub.io/api/news?id=f73bd07d0b3781bc96693c38f0686c84d5ddd7c3fd98fc666d47525ad74dbbe6",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T15:45:26Z",
-            "primary": false,
-            "symbol": "NFLX"
-          },
-          {
-            "headline": "67% Upside for Netflix? UBS Thinks So, and Here’s How",
-            "url": "https://finnhub.io/api/news?id=a23f5e6c6f7538c89b4f730e16ca767c4cf04879bad5c807f415374d9bfced2f",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T15:44:14Z",
-            "primary": false,
-            "symbol": "NFLX"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 57.66,
-          "entry_floor": 51.9,
-          "exit_review_low": 73.93,
-          "exit_review_high": 88.96,
-          "bear_case": 40.09,
-          "scenario_upside_pct": 19.4,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 16.53,
-            "earnings_growth_assumed_pct": 6.59,
-            "scenario_exit_pe": 18.52,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T19:14:59Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "COP",
         "name": "ConocoPhillips",
         "status": "INVESTIGATE",
@@ -11665,7 +11578,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.4×; TTM revenue growth 10.5% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.3×; TTM revenue growth 10.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11679,35 +11592,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T20:35:18Z",
+            "timestamp": "2026-12-13T08:12:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Goldman Sachs Group (GS) A Bargain As It Lifts Its Alternatives Target To $150 Billion?",
-            "timestamp": "2026-12-09T17:10:46Z",
-            "url": "https://finnhub.io/api/news?id=9db473a40cb79c306c100a0004d265b3b03b1ad4f24e7bd37b45c5025254c181"
+            "value": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
+            "timestamp": "2026-12-12T16:48:45Z",
+            "url": "https://finnhub.io/api/news?id=58dd59021176033c33df9209a90f9ad324b5e7d8b846f2055c9331a827c808c3"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T20:35:18Z",
+        "fundamentals_at": "2026-12-13T08:12:39Z",
         "price": 792.53,
         "currency": "USD",
         "change_pct": 0.239,
         "news": [
           {
-            "headline": "Is Goldman Sachs Group (GS) A Bargain As It Lifts Its Alternatives Target To $150 Billion?",
-            "url": "https://finnhub.io/api/news?id=9db473a40cb79c306c100a0004d265b3b03b1ad4f24e7bd37b45c5025254c181",
+            "headline": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
+            "url": "https://finnhub.io/api/news?id=58dd59021176033c33df9209a90f9ad324b5e7d8b846f2055c9331a827c808c3",
             "source": "Yahoo",
-            "published_at": "2026-12-09T17:10:46Z",
+            "published_at": "2026-12-12T16:48:45Z",
             "primary": false,
             "symbol": "GS"
           },
           {
-            "headline": "Goldman Sachs Keeps Sliding: Why Wells Fargo Still Sees 23% Upside",
-            "url": "https://finnhub.io/api/news?id=ba9957d3d63f03d5db3f63d35ad5db07edd21c7803f597091e4a4473065e6fc5",
+            "headline": "Stephanie Link Says Don’t Sell Target After Goldman’s Downgrade",
+            "url": "https://finnhub.io/api/news?id=730acdee159345f820cfd3bf8be75e2d37e0e88dc3d8cf710ee1e1fb03301e0b",
             "source": "Yahoo",
-            "published_at": "2026-12-09T16:21:45Z",
+            "published_at": "2026-12-12T12:17:32Z",
             "primary": false,
             "symbol": "GS"
           }
@@ -13534,6 +13447,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "NFLX",
+        "name": "Netflix, Inc.",
+        "status": "INVESTIGATE",
+        "score": 76,
+        "industry": "Media",
+        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 17.2×; TTM revenue growth 14.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$61.89",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-13T08:12:39Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Is Netflix Stock a Buy After Reportedly Landing the Next 2 Men's World Cups?",
+            "timestamp": "2026-12-12T18:47:01Z",
+            "url": "https://finnhub.io/api/news?id=4a40ff9949e52dc058b36bbad4ce0cf96216edd93eba76b718f6aebe7f01759d"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-13T08:12:39Z",
+        "price": 61.89,
+        "currency": "USD",
+        "change_pct": 3.167,
+        "news": [
+          {
+            "headline": "Is Netflix Stock a Buy After Reportedly Landing the Next 2 Men's World Cups?",
+            "url": "https://finnhub.io/api/news?id=4a40ff9949e52dc058b36bbad4ce0cf96216edd93eba76b718f6aebe7f01759d",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T18:47:01Z",
+            "primary": false,
+            "symbol": "NFLX"
+          },
+          {
+            "headline": "Josh Brown Says Netflix Has Been ‘Overly Punished’ With $15.75 Billion in Free Cash Flow Projected",
+            "url": "https://finnhub.io/api/news?id=c40f1ebccf92e5c1b7f1af866f97bafe674c7ba80e83768be52eb190c756398d",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T18:07:18Z",
+            "primary": false,
+            "symbol": "NFLX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 55.37,
+          "entry_floor": 49.83,
+          "exit_review_low": 70.99,
+          "exit_review_high": 85.42,
+          "bear_case": 38.49,
+          "scenario_upside_pct": 14.7,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 17.21,
+            "earnings_growth_assumed_pct": 6.59,
+            "scenario_exit_pe": 18.52,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-13T08:12:39Z"
+          }
+        },
+        "ranking_score": 76,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "MCD",
         "name": "McDonald's Corp",
         "status": "INVESTIGATE",
@@ -13553,35 +13553,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T19:14:59Z",
+            "timestamp": "2026-12-13T08:12:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "McDonald's: The Recovery Could Take Longer Than Expected (Rating Downgrade)",
-            "timestamp": "2026-12-09T07:20:00Z",
-            "url": "https://finnhub.io/api/news?id=b80c512c912885ff13590b2394f13cc4215eb9feb11e5f61aede64ccf9121cc9"
+            "value": "Why McDonald’s dropped a popular menu item after almost 50 years",
+            "timestamp": "2026-12-12T16:33:00Z",
+            "url": "https://finnhub.io/api/news?id=74b0e54f75da176f25e8bb61f89918283019cc64e0049c0a6f4ee05ecf1c9b3d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T19:14:59Z",
+        "fundamentals_at": "2026-12-13T08:12:39Z",
         "price": 283.78,
         "currency": "USD",
         "change_pct": 0.162,
         "news": [
           {
-            "headline": "McDonald's: The Recovery Could Take Longer Than Expected (Rating Downgrade)",
-            "url": "https://finnhub.io/api/news?id=b80c512c912885ff13590b2394f13cc4215eb9feb11e5f61aede64ccf9121cc9",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-09T07:20:00Z",
+            "headline": "Why McDonald’s dropped a popular menu item after almost 50 years",
+            "url": "https://finnhub.io/api/news?id=74b0e54f75da176f25e8bb61f89918283019cc64e0049c0a6f4ee05ecf1c9b3d",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T16:33:00Z",
             "primary": false,
             "symbol": "MCD"
           },
           {
-            "headline": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
-            "url": "https://finnhub.io/api/news?id=e774b1c1eb27f728798451425f48824d75b3c54c72981908cb595a1b083b938d",
+            "headline": "McDonald’s Became a Dividend King This Year. This Consumer Stock Could Join It in 2027.",
+            "url": "https://finnhub.io/api/news?id=cbb22c5c05e9a74537403e8ca342a0c6695087f82caa923d12387513a961061f",
             "source": "Yahoo",
-            "published_at": "2026-12-09T06:13:46Z",
+            "published_at": "2026-12-12T12:15:02Z",
             "primary": false,
             "symbol": "MCD"
           }
@@ -13591,12 +13591,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 166.98,
-          "entry_floor": 150.28,
-          "exit_review_low": 214.07,
-          "exit_review_high": 250.86,
-          "bear_case": 120.6,
-          "scenario_upside_pct": -24.6,
+          "entry_ceiling": 167.15,
+          "entry_floor": 150.43,
+          "exit_review_low": 214.29,
+          "exit_review_high": 251.12,
+          "bear_case": 120.72,
+          "scenario_upside_pct": -24.5,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13609,12 +13609,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.29,
+            "trailing_pe": 22.27,
             "earnings_growth_assumed_pct": 2.6,
             "scenario_exit_pe": 16.39,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T19:14:59Z"
+            "metrics_retrieved_at": "2026-12-13T08:12:39Z"
           }
         },
         "ranking_score": 76,
@@ -15567,7 +15567,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T06:13:46Z",
+      "generated_at": "2026-12-13T08:12:39Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1727,
