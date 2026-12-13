@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:12:39Z",
+  "generated_at": "2026-12-13T09:54:05Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T08:12:39Z",
+      "checked_at": "2026-12-13T09:54:05Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T08:12:39Z",
+      "checked_at": "2026-12-13T09:54:05Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T08:12:39Z",
+      "checked_at": "2026-12-13T09:54:05Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T08:12:39Z",
+      "checked_at": "2026-12-13T09:54:05Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T08:12:39Z",
+      "checked_at": "2026-12-13T09:54:05Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T08:12:39Z",
+    "generated_at": "2026-12-13T09:54:05Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11657,7 +11657,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Aerospace & Defense",
-        "why": "Net profit margin 8.2% (TTM); Return on equity 78.8% (TTM); Trailing P/E 21.9×; TTM revenue growth 7.9% YoY",
+        "why": "Net profit margin 8.2% (TTM); Return on equity 78.8% (TTM); Trailing P/E 21.6×; TTM revenue growth 7.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11671,35 +11671,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T22:23:11Z",
+            "timestamp": "2026-12-13T09:54:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Update: Market Chatter: Lockheed Martin, Airbus Await Decision as UK Defense Ministry Satellite Contract Award Further Delayed",
-            "timestamp": "2026-12-09T16:54:06Z",
-            "url": "https://finnhub.io/api/news?id=16dbaa4c8602fa427212fbc089dcaae2f10d1d8f73c39aaee57846e036961b78"
+            "value": "What Is Lockheed Martin (LMT) Testing In Missile Defense And Space Welding?",
+            "timestamp": "2026-12-13T07:06:38Z",
+            "url": "https://finnhub.io/api/news?id=2f974fd95a25cf1beb28dc9c1f525f1025c2b228678a86ed5a9e25c098799e42"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T22:23:11Z",
+        "fundamentals_at": "2026-12-13T09:54:05Z",
         "price": 610.34,
         "currency": "USD",
         "change_pct": -1.295,
         "news": [
           {
-            "headline": "Update: Market Chatter: Lockheed Martin, Airbus Await Decision as UK Defense Ministry Satellite Contract Award Further Delayed",
-            "url": "https://finnhub.io/api/news?id=16dbaa4c8602fa427212fbc089dcaae2f10d1d8f73c39aaee57846e036961b78",
+            "headline": "What Is Lockheed Martin (LMT) Testing In Missile Defense And Space Welding?",
+            "url": "https://finnhub.io/api/news?id=2f974fd95a25cf1beb28dc9c1f525f1025c2b228678a86ed5a9e25c098799e42",
             "source": "Yahoo",
-            "published_at": "2026-12-09T16:54:06Z",
+            "published_at": "2026-12-13T07:06:38Z",
             "primary": false,
             "symbol": "LMT"
           },
           {
-            "headline": "Intelligence, Surveillance and Reconnaissance Market Forecast to Grow from $43.1 Billion (2025) to $64.8 Billion by 2032, Profiling Lockheed Martin, L3Harris, BAE Systems, Northrop Grumman & 8 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=2918b2fc9696b3e9648bcc96a1e3bff08325b3481a5ccb9f602f8cd84d2a460a",
+            "headline": "The Bet Lockheed Martin Holders Made",
+            "url": "https://finnhub.io/api/news?id=22f66ed9418809aa40868098eb4b0c8b760a3054acb47a0a9925cb9cdf42ca80",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:56:00Z",
+            "published_at": "2026-12-12T21:12:35Z",
             "primary": false,
             "symbol": "LMT"
           }
@@ -11709,12 +11709,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 379.57,
-          "entry_floor": 341.61,
-          "exit_review_low": 486.62,
-          "exit_review_high": 573.97,
-          "bear_case": 271.65,
-          "scenario_upside_pct": -20.3,
+          "entry_ceiling": 384.59,
+          "entry_floor": 346.13,
+          "exit_review_low": 493.06,
+          "exit_review_high": 581.56,
+          "bear_case": 275.24,
+          "scenario_upside_pct": -19.2,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11727,12 +11727,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.93,
+            "trailing_pe": 21.65,
             "earnings_growth_assumed_pct": 3.54,
             "scenario_exit_pe": 16.89,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T22:23:11Z"
+            "metrics_retrieved_at": "2026-12-13T09:54:05Z"
           }
         },
         "ranking_score": 78,
@@ -13626,7 +13626,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Machinery",
-        "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 21.6×; TTM revenue growth 20.3% YoY",
+        "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 20.5×; TTM revenue growth 20.3% YoY",
         "risks": [
           "Large drawdown: recovery is not assured",
           "Price near reported 52-week low"
@@ -13641,35 +13641,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T20:35:18Z",
+            "timestamp": "2026-12-13T09:54:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Investors Heavily Search Caterpillar Inc. (CAT): Here is What You Need to Know",
-            "timestamp": "2026-12-09T13:00:07Z",
-            "url": "https://finnhub.io/api/news?id=c5517d4ea3f16023c19b8f142d88b05bf385b13e86c7db986ee55ecc65cd59a2"
+            "value": "JPMorgan Just Slashed Its Price Target on Caterpillar Stock as AI Spending Fears Swirl. Why Investors Should Ignore the Noise.",
+            "timestamp": "2026-12-11T21:06:26Z",
+            "url": "https://finnhub.io/api/news?id=65fdeff4a65d8db74da2be491c66bb41edfecc39eb4cf7dd2a80f655e77f9183"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T20:35:18Z",
+        "fundamentals_at": "2026-12-13T09:54:05Z",
         "price": 530.0,
         "currency": "USD",
         "change_pct": -0.038,
         "news": [
           {
-            "headline": "Investors Heavily Search Caterpillar Inc. (CAT): Here is What You Need to Know",
-            "url": "https://finnhub.io/api/news?id=c5517d4ea3f16023c19b8f142d88b05bf385b13e86c7db986ee55ecc65cd59a2",
+            "headline": "JPMorgan Just Slashed Its Price Target on Caterpillar Stock as AI Spending Fears Swirl. Why Investors Should Ignore the Noise.",
+            "url": "https://finnhub.io/api/news?id=65fdeff4a65d8db74da2be491c66bb41edfecc39eb4cf7dd2a80f655e77f9183",
             "source": "Yahoo",
-            "published_at": "2026-12-09T13:00:07Z",
+            "published_at": "2026-12-11T21:06:26Z",
             "primary": false,
             "symbol": "CAT"
           },
           {
-            "headline": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
-            "url": "https://finnhub.io/api/news?id=526322ded2b7925a08fbf104a1d427123cf3e38f78fd5a863db7ab1f5c80223e",
+            "headline": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+            "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
             "source": "Yahoo",
-            "published_at": "2026-12-08T17:11:48Z",
+            "published_at": "2026-12-11T20:53:26Z",
             "primary": false,
             "symbol": "CAT"
           }
@@ -13679,12 +13679,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 413.93,
-          "entry_floor": 372.54,
-          "exit_review_low": 530.68,
-          "exit_review_high": 648.08,
-          "bear_case": 281.41,
-          "scenario_upside_pct": 0.1,
+          "entry_ceiling": 436.56,
+          "entry_floor": 392.9,
+          "exit_review_low": 559.69,
+          "exit_review_high": 683.5,
+          "bear_case": 296.79,
+          "scenario_upside_pct": 5.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13697,12 +13697,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.62,
+            "trailing_pe": 20.5,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 19.86,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T20:35:18Z"
+            "metrics_retrieved_at": "2026-12-13T09:54:05Z"
           }
         },
         "ranking_score": 76,
@@ -13714,7 +13714,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Utilities",
-        "why": "Net profit margin 40.4% (TTM); Return on equity 20.4% (TTM); Trailing P/E 15.5×; TTM revenue growth 9.6% YoY",
+        "why": "Net profit margin 40.4% (TTM); Return on equity 20.4% (TTM); Trailing P/E 14.4×; TTM revenue growth 9.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13728,35 +13728,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T22:23:11Z",
+            "timestamp": "2026-12-13T09:54:05Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-            "timestamp": "2026-12-09T14:57:14Z",
-            "url": "https://finnhub.io/api/news?id=8ed832e2f0876aa930bdadc1509393c33f9991922e727e447927fc91cc14c50f"
+            "value": "A Memo To NextEra's FPL Team About Signing Data Centers",
+            "timestamp": "2026-12-11T12:17:49Z",
+            "url": "https://finnhub.io/api/news?id=46cb9997bb69e522a78d92ebac50f60e64cde25a81e70b136a9defd6fd2a1cc9"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T22:23:11Z",
+        "fundamentals_at": "2026-12-13T09:54:05Z",
         "price": 80.04,
         "currency": "USD",
         "change_pct": -2.899,
         "news": [
           {
-            "headline": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-            "url": "https://finnhub.io/api/news?id=8ed832e2f0876aa930bdadc1509393c33f9991922e727e447927fc91cc14c50f",
+            "headline": "A Memo To NextEra's FPL Team About Signing Data Centers",
+            "url": "https://finnhub.io/api/news?id=46cb9997bb69e522a78d92ebac50f60e64cde25a81e70b136a9defd6fd2a1cc9",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:57:14Z",
+            "published_at": "2026-12-11T12:17:49Z",
             "primary": false,
             "symbol": "NEE"
           },
           {
-            "headline": "NextEra, Dominion Strike $499 Million South Carolina Merger Settlement",
-            "url": "https://finnhub.io/api/news?id=42e994becb747f1e74a8d5aabac83e9442af8e00932d4acb4a7aacf7cfec114d",
+            "headline": "NextEra Energy (NEE) Expects Dominion Energy Transaction to Accelerate Its Long-Term Growth Trajectory",
+            "url": "https://finnhub.io/api/news?id=897856a55b7ff897943cb6c42b3ec537ff9ef09ffcac276677a90f94b298a03e",
             "source": "Yahoo",
-            "published_at": "2026-12-09T04:10:00Z",
+            "published_at": "2026-12-10T16:07:02Z",
             "primary": false,
             "symbol": "NEE"
           }
@@ -15567,10 +15567,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T08:12:39Z",
+      "generated_at": "2026-12-13T09:54:05Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1727,
+        "recorded": 1728,
         "purchase_scenarios": 161,
         "opened": 48,
         "closed": 0,
@@ -15580,10 +15580,30 @@
         "not_triggered": 65,
         "waiting": 96,
         "unverified": 0,
-        "skipped": 1566,
+        "skipped": 1567,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|DE|NO RELIABLE PRICE RANGE",
+          "symbol": "DE",
+          "name": "Deere & Co",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-13T09:54:05Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 629.22,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 10.2% (TTM); Return on equity 17.7% (TTM); Trailing P/E 34.9×; TTM revenue growth 4.4% YoY",
+          "score": 58,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|CRM|QUALITY GATE NOT MET",
           "symbol": "CRM",
@@ -17981,26 +18001,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.1×; TTM revenue growth 12.0% YoY",
           "score": 83,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|GILD|NO RELIABLE PRICE RANGE",
-          "symbol": "GILD",
-          "name": "Gilead Sciences, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 174.92,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Unprofitable on trailing net margin",
-          "why": "Net profit margin -12.5% (TTM); Return on equity -21.8% (TTM); TTM revenue growth 6.5% YoY; 2.6% below reported 52-week high",
-          "score": 29,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
