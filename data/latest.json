@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:16:11Z",
+  "generated_at": "2026-12-13T01:59:43Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T00:16:11Z",
+      "checked_at": "2026-12-13T01:59:43Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T00:16:11Z",
+      "checked_at": "2026-12-13T01:59:43Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T00:16:11Z",
+      "checked_at": "2026-12-13T01:59:43Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T00:16:11Z",
+      "checked_at": "2026-12-13T01:59:43Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T00:16:11Z",
+      "checked_at": "2026-12-13T01:59:43Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T00:16:11Z",
+    "generated_at": "2026-12-13T01:59:43Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14317,35 +14317,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T15:51:33Z",
+            "timestamp": "2026-12-13T01:59:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Western Digital Sees No Demand Slowdown as Customers Seek Deals Through 2031",
-            "timestamp": "2026-12-09T11:12:14Z",
-            "url": "https://finnhub.io/api/news?id=2be3b5d13cd8bca04eb7ce6c8dc7980aaea3ac872534a2f4b1e0942bdfb06784"
+            "value": "“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up",
+            "timestamp": "2026-12-12T15:28:48Z",
+            "url": "https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T15:51:33Z",
+        "fundamentals_at": "2026-12-13T01:59:43Z",
         "price": 303.89,
         "currency": "USD",
         "change_pct": 2.41,
         "news": [
           {
-            "headline": "Western Digital Sees No Demand Slowdown as Customers Seek Deals Through 2031",
-            "url": "https://finnhub.io/api/news?id=2be3b5d13cd8bca04eb7ce6c8dc7980aaea3ac872534a2f4b1e0942bdfb06784",
+            "headline": "“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up",
+            "url": "https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d",
             "source": "Yahoo",
-            "published_at": "2026-12-09T11:12:14Z",
+            "published_at": "2026-12-12T15:28:48Z",
             "primary": false,
             "symbol": "WDC"
           },
           {
-            "headline": "Western Digital (NASDAQ:WDC): Affordable Growth at a Discounted Forward Valuation",
-            "url": "https://finnhub.io/api/news?id=b7952e2774c0739ca95af1a9e5717ab6ecd815b2a8d7abace1b289cd57e5ab0a",
-            "source": "ChartMill",
-            "published_at": "2026-12-09T11:10:47Z",
+            "headline": "Harsh: Western Digital’s CFO Says Memory Makers Exploited the Shortage. So Where Does That Leave Micron and Sandisk?",
+            "url": "https://finnhub.io/api/news?id=f230bb377cf7e35c659a8769a504ee53a94b6c29ab7a7ad9db6619828fe397c3",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T18:50:37Z",
             "primary": false,
             "symbol": "WDC"
           }
@@ -14355,12 +14355,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 480.94,
-          "entry_floor": 432.84,
-          "exit_review_low": 745.19,
-          "exit_review_high": 910.04,
-          "bear_case": 395.16,
-          "scenario_upside_pct": 145.2,
+          "entry_ceiling": 482.67,
+          "entry_floor": 434.4,
+          "exit_review_low": 745.97,
+          "exit_review_high": 910.99,
+          "bear_case": 395.57,
+          "scenario_upside_pct": 145.5,
           "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14373,12 +14373,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 9.87,
+            "trailing_pe": 9.86,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T15:51:33Z"
+            "metrics_retrieved_at": "2026-12-13T01:59:43Z"
           }
         },
         "ranking_score": 73,
@@ -15559,7 +15559,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T00:16:11Z",
+      "generated_at": "2026-12-13T01:59:43Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 1726,
