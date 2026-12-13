@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:22:33Z",
+  "generated_at": "2026-12-13T21:10:34Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T19:22:33Z",
+      "checked_at": "2026-12-13T21:10:34Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T19:22:33Z",
+      "checked_at": "2026-12-13T21:10:34Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T19:22:33Z",
+      "checked_at": "2026-12-13T21:10:34Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T19:22:33Z",
+      "checked_at": "2026-12-13T21:10:34Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T19:22:33Z",
+      "checked_at": "2026-12-13T21:10:34Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T19:22:33Z",
+    "generated_at": "2026-12-13T21:10:34Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14655,6 +14655,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "HON",
+        "name": "Honeywell International Inc.",
+        "status": "WATCH",
+        "score": 66,
+        "industry": "Industrial Conglomerates",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.2×; TTM revenue growth 4.2% YoY",
+        "risks": [
+          "Large drawdown: recovery is not assured"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$227.76",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-13T21:10:34Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Honeywell International Inc. (HON) Exceeds Market Returns: Some Facts to Consider",
+            "timestamp": "2026-12-11T22:15:02Z",
+            "url": "https://finnhub.io/api/news?id=27edaacf87a023a5a646e269bdbc9dce0b933915c75869c9869a145a9c435fc5"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-13T21:10:34Z",
+        "price": 227.76,
+        "currency": "USD",
+        "change_pct": 0.264,
+        "news": [
+          {
+            "headline": "Honeywell International Inc. (HON) Exceeds Market Returns: Some Facts to Consider",
+            "url": "https://finnhub.io/api/news?id=27edaacf87a023a5a646e269bdbc9dce0b933915c75869c9869a145a9c435fc5",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T22:15:02Z",
+            "primary": false,
+            "symbol": "HON"
+          },
+          {
+            "headline": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+            "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T15:12:00Z",
+            "primary": false,
+            "symbol": "HON"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 282.53,
+          "entry_floor": 254.28,
+          "exit_review_low": 362.22,
+          "exit_review_high": 422.32,
+          "bear_case": 205.5,
+          "scenario_upside_pct": 59.0,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 10.25,
+            "earnings_growth_assumed_pct": 1.88,
+            "scenario_exit_pe": 16.0,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-13T21:10:34Z"
+          }
+        },
+        "ranking_score": 66,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14739,93 +14826,6 @@
           }
         },
         "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "HON",
-        "name": "Honeywell International Inc.",
-        "status": "WATCH",
-        "score": 66,
-        "industry": "Industrial Conglomerates",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.4×; TTM revenue growth 4.2% YoY",
-        "risks": [
-          "Large drawdown: recovery is not assured"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$227.76",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T09:22:41Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
-            "timestamp": "2026-12-09T19:54:20Z",
-            "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T09:22:41Z",
-        "price": 227.76,
-        "currency": "USD",
-        "change_pct": 0.264,
-        "news": [
-          {
-            "headline": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
-            "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T19:54:20Z",
-            "primary": false,
-            "symbol": "HON"
-          },
-          {
-            "headline": "In-Plant Logistics Market Forecast to Grow from $16.23 Billion (2026) to $28.94 Billion by 2032, Profiling Siemens, Honeywell, Konecranes, Linde Material Handling, STILL & 27 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=db8ddb32ead79e28385786ea69ebb62f902cb0ab017d4ca114fead6006c8a8de",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T18:51:00Z",
-            "primary": false,
-            "symbol": "HON"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 277.73,
-          "entry_floor": 249.95,
-          "exit_review_low": 356.06,
-          "exit_review_high": 415.14,
-          "bear_case": 202.0,
-          "scenario_upside_pct": 56.3,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 10.43,
-            "earnings_growth_assumed_pct": 1.88,
-            "scenario_exit_pe": 16.0,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T09:22:41Z"
-          }
-        },
-        "ranking_score": 66,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -15591,7 +15591,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T19:22:33Z",
+      "generated_at": "2026-12-13T21:10:34Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2130,
