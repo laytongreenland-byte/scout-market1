@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:32:07Z",
+  "generated_at": "2026-12-13T13:35:51Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T11:32:07Z",
+      "checked_at": "2026-12-13T13:35:51Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T11:32:07Z",
+      "checked_at": "2026-12-13T13:35:51Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T11:32:07Z",
+      "checked_at": "2026-12-13T13:35:51Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T11:32:07Z",
+      "checked_at": "2026-12-13T13:35:51Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T11:32:07Z",
+      "checked_at": "2026-12-13T13:35:51Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T11:32:07Z",
+    "generated_at": "2026-12-13T13:35:51Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10171,7 +10171,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.4×; TTM revenue growth 30.0% YoY",
+        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 8.9×; TTM revenue growth 30.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10185,35 +10185,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T00:19:19Z",
+            "timestamp": "2026-12-13T13:35:51Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "EOG's Solid Balance Sheet Shields It From Oil Market Uncertainty",
-            "timestamp": "2026-12-09T14:51:00Z",
-            "url": "https://finnhub.io/api/news?id=df3d72d3e8c96672e5589af7bcdbcb08522e6cf9fad6fe1f03ea6dc3e73044e1"
+            "value": "Granite Ridge Resources shares are trading lower after the company reported worse-than-expected Q4 financial results.",
+            "timestamp": "2026-12-11T10:26:24Z",
+            "url": "https://finnhub.io/api/news?id=303497bcf11be990c28b12f050a4241382fa47073aeafcacca9527374a7ec8d4"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T00:19:19Z",
+        "fundamentals_at": "2026-12-13T13:35:51Z",
         "price": 140.0,
         "currency": "USD",
         "change_pct": -5.361,
         "news": [
           {
-            "headline": "EOG's Solid Balance Sheet Shields It From Oil Market Uncertainty",
-            "url": "https://finnhub.io/api/news?id=df3d72d3e8c96672e5589af7bcdbcb08522e6cf9fad6fe1f03ea6dc3e73044e1",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T14:51:00Z",
+            "headline": "Granite Ridge Resources shares are trading lower after the company reported worse-than-expected Q4 financial results.",
+            "url": "https://finnhub.io/api/news?id=303497bcf11be990c28b12f050a4241382fa47073aeafcacca9527374a7ec8d4",
+            "source": "Benzinga",
+            "published_at": "2026-12-11T10:26:24Z",
             "primary": false,
             "symbol": "EOG"
           },
           {
-            "headline": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
-            "url": "https://finnhub.io/api/news?id=e80604a2848118b9f4e725550cf5349b833976747aca3827208de4f8069d9372",
-            "source": "Yahoo",
-            "published_at": "2026-12-04T20:22:53Z",
+            "headline": "TD Cowen Initiates Coverage On EOG Resources with Hold Rating, Announces Price Target of $147",
+            "url": "https://finnhub.io/api/news?id=12b5e451899b68f5875797eaf8317a79551939cac75ea5b8dab010cb73fc62ea",
+            "source": "Benzinga",
+            "published_at": "2026-12-10T11:17:11Z",
             "primary": false,
             "symbol": "EOG"
           }
@@ -14481,93 +14481,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "DECK",
-        "name": "Deckers Outdoor Corporation",
-        "status": "WATCH",
-        "score": 75,
-        "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.0% (TTM); Return on equity 43.6% (TTM); Trailing P/E 9.5×; TTM revenue growth 6.3% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$75.66",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T03:02:21Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy?",
-            "timestamp": "2026-12-09T14:25:00Z",
-            "url": "https://finnhub.io/api/news?id=4ac19e1d5e9f83265d555e0ac1adfe8e364bb8123c6e7318f6d886925588d2ae"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T03:02:21Z",
-        "price": 75.66,
-        "currency": "USD",
-        "change_pct": 1.38,
-        "news": [
-          {
-            "headline": "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy?",
-            "url": "https://finnhub.io/api/news?id=4ac19e1d5e9f83265d555e0ac1adfe8e364bb8123c6e7318f6d886925588d2ae",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T14:25:00Z",
-            "primary": false,
-            "symbol": "DECK"
-          },
-          {
-            "headline": "Deckers Outdoor Corp (NYSE:DECK): A GARP Test Case for Growth at a Reasonable Price",
-            "url": "https://finnhub.io/api/news?id=54532192df23dc7d6f73e17d0732f37e3e8cbb5114b7280a94f9c0d099b86fee",
-            "source": "ChartMill",
-            "published_at": "2026-12-03T09:50:48Z",
-            "primary": false,
-            "symbol": "DECK"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 98.96,
-          "entry_floor": 89.06,
-          "exit_review_low": 134.75,
-          "exit_review_high": 158.18,
-          "bear_case": 75.72,
-          "scenario_upside_pct": 78.1,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 9.54,
-            "earnings_growth_assumed_pct": 2.85,
-            "scenario_exit_pe": 16.52,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T03:02:21Z"
-          }
-        },
-        "ranking_score": 75,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "ADBE",
         "name": "Adobe Inc",
         "status": "INVESTIGATE",
@@ -14652,6 +14565,93 @@
           }
         },
         "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "DECK",
+        "name": "Deckers Outdoor Corporation",
+        "status": "WATCH",
+        "score": 75,
+        "industry": "Textiles, Apparel & Luxury Goods",
+        "why": "Net profit margin 19.0% (TTM); Return on equity 43.6% (TTM); Trailing P/E 9.5×; TTM revenue growth 6.3% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$75.66",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-13T13:35:51Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story?",
+            "timestamp": "2026-12-11T16:30:00Z",
+            "url": "https://finnhub.io/api/news?id=47fe42f3d73e6ab9cecc9d1ce024135649d9c176b6ed45ea8a5f8706671aeaff"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-13T13:35:51Z",
+        "price": 75.66,
+        "currency": "USD",
+        "change_pct": 1.38,
+        "news": [
+          {
+            "headline": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story?",
+            "url": "https://finnhub.io/api/news?id=47fe42f3d73e6ab9cecc9d1ce024135649d9c176b6ed45ea8a5f8706671aeaff",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T16:30:00Z",
+            "primary": false,
+            "symbol": "DECK"
+          },
+          {
+            "headline": "Investors Heavily Search Deckers Outdoor Corporation (DECK): Here is What You Need to Know",
+            "url": "https://finnhub.io/api/news?id=ba4f9ada467a9be6661649a234b2efb4f66677a4bdb87a4b6f629b21d19d0e7a",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T13:00:04Z",
+            "primary": false,
+            "symbol": "DECK"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 98.21,
+          "entry_floor": 88.39,
+          "exit_review_low": 134.91,
+          "exit_review_high": 158.37,
+          "bear_case": 75.82,
+          "scenario_upside_pct": 78.3,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 9.53,
+            "earnings_growth_assumed_pct": 2.85,
+            "scenario_exit_pe": 16.52,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-13T13:35:51Z"
+          }
+        },
+        "ranking_score": 75,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -15591,7 +15591,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T11:32:07Z",
+      "generated_at": "2026-12-13T13:35:51Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2130,
