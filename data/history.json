@@ -70507,6 +70507,14 @@
       "reference_price": 135.14,
       "score": 78,
       "price_at": "2026-12-11T21:00:00Z"
+    },
+    {
+      "week": "2026-12-14",
+      "symbol": "KKR",
+      "flagged_at": "2026-12-13T22:20:37Z",
+      "reference_price": 90.1,
+      "score": 78,
+      "price_at": "2026-12-11T21:00:00Z"
     }
   ],
   "episodes": [
@@ -201172,6 +201180,27 @@
       "why": "Net profit margin 26.1% (TTM); Return on equity 76.4% (TTM); Trailing P/E 13.8×; TTM revenue growth 1.2% YoY",
       "risk": "Company-specific, sector and market drawdowns remain possible",
       "financials_retrieved_at": "2026-12-13T03:55:19Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|FANG|NO RELIABLE PRICE RANGE",
+      "week": "2026-12-14",
+      "symbol": "FANG",
+      "name": "Diamondback Energy, Inc.",
+      "signal": "NO RELIABLE PRICE RANGE",
+      "decision_at": "2026-12-13T22:20:37Z",
+      "quote_at": "2026-12-11T21:00:00Z",
+      "reference_price": 170.04,
+      "score": 59,
+      "quality_status": "WATCH",
+      "buy_ceiling": null,
+      "sell_review": null,
+      "bear_case": null,
+      "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 23.1×; TTM revenue growth 21.1% YoY",
+      "risk": "Earnings per share declining",
+      "financials_retrieved_at": "2026-12-13T22:20:37Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"

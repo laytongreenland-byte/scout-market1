@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:10:34Z",
+  "generated_at": "2026-12-13T22:20:37Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T21:10:34Z",
+      "checked_at": "2026-12-13T22:20:37Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T21:10:34Z",
+      "checked_at": "2026-12-13T22:20:37Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T21:10:34Z",
+      "checked_at": "2026-12-13T22:20:37Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T21:10:34Z",
+      "checked_at": "2026-12-13T22:20:37Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T21:10:34Z",
+      "checked_at": "2026-12-13T22:20:37Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T21:10:34Z",
+    "generated_at": "2026-12-13T22:20:37Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11913,6 +11913,85 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "KKR",
+        "name": "KKR & Co Inc",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Financial Services",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 11.1% (TTM); Trailing P/E 23.6×; TTM revenue growth 19.8% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$90.10",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-13T22:20:37Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "KKR & Co. Tops Fundraising Goal With $330 Billion, Sees Record Investor Returns",
+            "timestamp": "2026-12-12T16:12:09Z",
+            "url": "https://finnhub.io/api/news?id=1cc9d32cd71f5ba1af3b3c63cbb4ec87d922b6ba97bc6af45ee03038ddf9fe59"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-13T22:20:37Z",
+        "price": 90.1,
+        "currency": "USD",
+        "change_pct": 2.41,
+        "news": [
+          {
+            "headline": "KKR & Co. Tops Fundraising Goal With $330 Billion, Sees Record Investor Returns",
+            "url": "https://finnhub.io/api/news?id=1cc9d32cd71f5ba1af3b3c63cbb4ec87d922b6ba97bc6af45ee03038ddf9fe59",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T16:12:09Z",
+            "primary": false,
+            "symbol": "KKR"
+          },
+          {
+            "headline": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
+            "url": "https://finnhub.io/api/news?id=bcc452e01c83e21abe36d391058bac382400e72eb628a4a4a9306a00b3199eca",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T15:11:48Z",
+            "primary": false,
+            "symbol": "KKR"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Financial Services; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "AXP",
         "name": "American Express Company",
         "status": "INVESTIGATE",
@@ -13873,85 +13952,6 @@
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "SPG",
-        "name": "Simon Property Group Inc",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Real Estate",
-        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 16.3×; TTM revenue growth 16.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$227.78",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T15:19:55Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
-            "timestamp": "2026-12-10T13:13:06Z",
-            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-13T15:19:55Z",
-        "price": 227.78,
-        "currency": "USD",
-        "change_pct": 0.716,
-        "news": [
-          {
-            "headline": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
-            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T13:13:06Z",
-            "primary": false,
-            "symbol": "SPG"
-          },
-          {
-            "headline": "Simon Property Group (SPG) Stock Is Trending After Hours: Here's Why",
-            "url": "https://finnhub.io/api/news?id=acabda7b33392331981abbc88a49b5fb1ba721954ab29efb9d74ab678d3c72f1",
-            "source": "Benzinga",
-            "published_at": "2026-12-09T23:23:46Z",
-            "primary": false,
-            "symbol": "SPG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Real Estate; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15591,10 +15591,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T21:10:34Z",
+      "generated_at": "2026-12-13T22:20:37Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2130,
+        "recorded": 2131,
         "purchase_scenarios": 191,
         "opened": 48,
         "closed": 0,
@@ -15604,10 +15604,30 @@
         "not_triggered": 65,
         "waiting": 126,
         "unverified": 0,
-        "skipped": 1939,
+        "skipped": 1940,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|FANG|NO RELIABLE PRICE RANGE",
+          "symbol": "FANG",
+          "name": "Diamondback Energy, Inc.",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-13T22:20:37Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 170.04,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Earnings per share declining",
+          "why": "Net profit margin 11.0% (TTM); Return on equity 5.5% (TTM); Trailing P/E 23.1×; TTM revenue growth 21.1% YoY",
+          "score": 59,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|AAPL|ABOVE BASE CASE",
           "symbol": "AAPL",
@@ -17989,26 +18009,6 @@
           "currency": "USD"
         },
         {
-          "id": "2026-12-14|SYK|ABOVE BASE CASE",
-          "symbol": "SYK",
-          "name": "Stryker Corporation",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 300.61,
-          "buy_ceiling": 127.56,
-          "sell_review": 163.54,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 13.8% (TTM); Return on equity 15.6% (TTM); Trailing P/E 32.1×; TTM revenue growth 7.9% YoY",
-          "score": 72,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
           "id": "2026-11-23|CTSH|WAIT FOR ENTRY",
           "symbol": "CTSH",
           "name": "Cognizant Technology Solutions Corporation",
@@ -19330,7 +19330,7 @@
         }
       ],
       "published_records": 180,
-      "legacy_research_flags": 520,
+      "legacy_research_flags": 521,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -19340,14 +19340,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-12-14",
-        "symbol": "HCA",
-        "flagged_at": "2026-12-13T11:32:07Z",
-        "reference_price": 481.3,
-        "score": 78,
-        "price_at": "2026-12-11T21:00:00Z"
-      },
       {
         "week": "2026-12-14",
         "symbol": "KMB",
@@ -19737,6 +19729,14 @@
         "symbol": "TJX",
         "flagged_at": "2026-12-13T19:22:33Z",
         "reference_price": 135.14,
+        "score": 78,
+        "price_at": "2026-12-11T21:00:00Z"
+      },
+      {
+        "week": "2026-12-14",
+        "symbol": "KKR",
+        "flagged_at": "2026-12-13T22:20:37Z",
+        "reference_price": 90.1,
         "score": 78,
         "price_at": "2026-12-11T21:00:00Z"
       }
