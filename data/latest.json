@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:35:51Z",
+  "generated_at": "2026-12-13T15:19:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T13:35:51Z",
+      "checked_at": "2026-12-13T15:19:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T13:35:51Z",
+      "checked_at": "2026-12-13T15:19:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T13:35:51Z",
+      "checked_at": "2026-12-13T15:19:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T13:35:51Z",
+      "checked_at": "2026-12-13T15:19:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T13:35:51Z",
+      "checked_at": "2026-12-13T15:19:55Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T13:35:51Z",
+    "generated_at": "2026-12-13T15:19:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8013,7 +8013,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Energy",
-        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.6×; TTM revenue growth 16.6% YoY",
+        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.1×; TTM revenue growth 16.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8027,35 +8027,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T03:02:21Z",
+            "timestamp": "2026-12-13T15:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Occidental (OXY) Down 4.4% Since Last Earnings Report: Can It Rebound?",
-            "timestamp": "2026-12-09T15:30:12Z",
-            "url": "https://finnhub.io/api/news?id=1f35b34cd427f3f7d69975c791e395273fca8c9c50b039167ab1730c2e439020"
+            "value": "UBS Maintains Neutral on Occidental Petroleum, Lowers Price Target to $65",
+            "timestamp": "2026-12-11T15:36:47Z",
+            "url": "https://finnhub.io/api/news?id=3a5465d561521f92900ead7ac9ee78fc6d57bfb6fd38233e08d861fcd36a17dc"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T03:02:21Z",
+        "fundamentals_at": "2026-12-13T15:19:55Z",
         "price": 50.11,
         "currency": "USD",
         "change_pct": -4.698,
         "news": [
           {
-            "headline": "Occidental (OXY) Down 4.4% Since Last Earnings Report: Can It Rebound?",
-            "url": "https://finnhub.io/api/news?id=1f35b34cd427f3f7d69975c791e395273fca8c9c50b039167ab1730c2e439020",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T15:30:12Z",
+            "headline": "UBS Maintains Neutral on Occidental Petroleum, Lowers Price Target to $65",
+            "url": "https://finnhub.io/api/news?id=3a5465d561521f92900ead7ac9ee78fc6d57bfb6fd38233e08d861fcd36a17dc",
+            "source": "Benzinga",
+            "published_at": "2026-12-11T15:36:47Z",
             "primary": false,
             "symbol": "OXY"
           },
           {
-            "headline": "Is Trending Stock Occidental Petroleum Corporation (OXY) a Buy Now?",
-            "url": "https://finnhub.io/api/news?id=4c99a3170ec89903f90367d8ec32b28f155aa6b0b1eaa1b791940372b56d1a3d",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T13:00:01Z",
+            "headline": "Occidental Petroleum Stock Falls as Oil Retreats on Iran Funding Fight, IEA Outlook",
+            "url": "https://finnhub.io/api/news?id=fb46160b8bee5f2efcfd77e5f05d43b1125255911c13697bec7081a187216c00",
+            "source": "Benzinga",
+            "published_at": "2026-12-11T11:25:11Z",
             "primary": false,
             "symbol": "OXY"
           }
@@ -8179,7 +8179,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 18.9×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 17.5×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8193,35 +8193,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T04:58:04Z",
+            "timestamp": "2026-12-13T15:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Should You Buy GE Vernova Stock After Its Fall?",
-            "timestamp": "2026-12-09T19:11:38Z",
-            "url": "https://finnhub.io/api/news?id=db6a8d62caa01b21777a41e2bff8d3fd7489160ce946c5c3a8e43adadd14e134"
+            "value": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
+            "timestamp": "2026-12-12T15:36:11Z",
+            "url": "https://finnhub.io/api/news?id=6a527dce86cb328cb1ea4c4b7825d25af781b59c0b4477fc3ef5b15dbdf4a3cf"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T04:58:04Z",
+        "fundamentals_at": "2026-12-13T15:19:55Z",
         "price": 684.93,
         "currency": "USD",
         "change_pct": -0.987,
         "news": [
           {
-            "headline": "Should You Buy GE Vernova Stock After Its Fall?",
-            "url": "https://finnhub.io/api/news?id=db6a8d62caa01b21777a41e2bff8d3fd7489160ce946c5c3a8e43adadd14e134",
+            "headline": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
+            "url": "https://finnhub.io/api/news?id=6a527dce86cb328cb1ea4c4b7825d25af781b59c0b4477fc3ef5b15dbdf4a3cf",
             "source": "Yahoo",
-            "published_at": "2026-12-09T19:11:38Z",
+            "published_at": "2026-12-12T15:36:11Z",
             "primary": false,
             "symbol": "GEV"
           },
           {
-            "headline": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
-            "url": "https://finnhub.io/api/news?id=2abb996466fcce9d0052ab48f61ec2b657237b351e8046dd7acc177bdf95ed58",
+            "headline": "Jim Cramer Buys GE Vernova Stock Below $700, 42% Off Its High",
+            "url": "https://finnhub.io/api/news?id=76248c4c4512fe6dccd68157b766ec86fead69b8df37e48a0682881616543882",
             "source": "Yahoo",
-            "published_at": "2026-12-09T13:28:01Z",
+            "published_at": "2026-12-11T16:42:39Z",
             "primary": false,
             "symbol": "GEV"
           }
@@ -8231,12 +8231,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 580.34,
-          "entry_floor": 522.31,
-          "exit_review_low": 744.03,
-          "exit_review_high": 901.01,
-          "bear_case": 399.64,
-          "scenario_upside_pct": 8.6,
+          "entry_ceiling": 626.62,
+          "entry_floor": 563.96,
+          "exit_review_low": 803.36,
+          "exit_review_high": 972.87,
+          "bear_case": 431.51,
+          "scenario_upside_pct": 17.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8249,12 +8249,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.88,
+            "trailing_pe": 17.49,
             "earnings_growth_assumed_pct": 7.61,
             "scenario_exit_pe": 19.06,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T04:58:04Z"
+            "metrics_retrieved_at": "2026-12-13T15:19:55Z"
           }
         },
         "ranking_score": 82,
@@ -10250,7 +10250,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.7×; TTM revenue growth 30.6% YoY",
+        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.5×; TTM revenue growth 30.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10264,35 +10264,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T04:58:04Z",
+            "timestamp": "2026-12-13T15:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Marathon Petroleum (MPC) Outpaces Stock Market Gains: What You Should Know",
-            "timestamp": "2026-12-09T21:45:05Z",
-            "url": "https://finnhub.io/api/news?id=f45cdfb9c572394a9f516e091c097d800e709e3391fb4ee0661ef9adba5ea4e9"
+            "value": "Marathon Petroleum (MPC) Dropped, So What Is Driving Attention Now?",
+            "timestamp": "2026-12-13T09:07:13Z",
+            "url": "https://finnhub.io/api/news?id=61354861944dd3069644704aed50d8eddef7076c79644b20aa3703f592f8276d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T04:58:04Z",
+        "fundamentals_at": "2026-12-13T15:19:55Z",
         "price": 347.71,
         "currency": "USD",
         "change_pct": -2.937,
         "news": [
           {
-            "headline": "Marathon Petroleum (MPC) Outpaces Stock Market Gains: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=f45cdfb9c572394a9f516e091c097d800e709e3391fb4ee0661ef9adba5ea4e9",
+            "headline": "Marathon Petroleum (MPC) Dropped, So What Is Driving Attention Now?",
+            "url": "https://finnhub.io/api/news?id=61354861944dd3069644704aed50d8eddef7076c79644b20aa3703f592f8276d",
             "source": "Yahoo",
-            "published_at": "2026-12-09T21:45:05Z",
+            "published_at": "2026-12-13T09:07:13Z",
             "primary": false,
             "symbol": "MPC"
           },
           {
-            "headline": "TD Cowen’s Top Refining Pick: Marathon Petroleum",
-            "url": "https://finnhub.io/api/news?id=b86683215a923a6989d87288ebdf4de3bb82f6feb12a16ac49d3f42dcfc53477",
+            "headline": "Marathon Petroleum (MPC) Stock May Be Undervalued Given Its Earnings Power",
+            "url": "https://finnhub.io/api/news?id=d84567855d41b7b2cc68a5a5fc0b3193cf212f6faebdf313529fa373c433cbb7",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:15:10Z",
+            "published_at": "2026-12-13T07:08:25Z",
             "primary": false,
             "symbol": "MPC"
           }
@@ -13793,7 +13793,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Real Estate",
-        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 16.5×; TTM revenue growth 16.2% YoY",
+        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 16.3×; TTM revenue growth 16.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13807,35 +13807,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T03:02:21Z",
+            "timestamp": "2026-12-13T15:19:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Simon Property Group, Inc. (SPG) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-            "timestamp": "2026-12-09T01:55:16Z",
-            "url": "https://finnhub.io/api/news?id=ba70b8ff093d464d8ec8b16e1215734fb52f8603cbd42eefb1e948b691f8b14a"
+            "value": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
+            "timestamp": "2026-12-10T13:13:06Z",
+            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T03:02:21Z",
+        "fundamentals_at": "2026-12-13T15:19:55Z",
         "price": 227.78,
         "currency": "USD",
         "change_pct": 0.716,
         "news": [
           {
-            "headline": "Simon Property Group, Inc. (SPG) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-            "url": "https://finnhub.io/api/news?id=ba70b8ff093d464d8ec8b16e1215734fb52f8603cbd42eefb1e948b691f8b14a",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-09T01:55:16Z",
+            "headline": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
+            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T13:13:06Z",
             "primary": false,
             "symbol": "SPG"
           },
           {
-            "headline": "Texas Supreme Court Rules for Simon in Mall Shooting Case",
-            "url": "https://finnhub.io/api/news?id=b708603bf1f4ff6e91dabae74acac2d7bd6d04f78811ef9648e6e2a3300fc8a5",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T17:08:26Z",
+            "headline": "Simon Property Group (SPG) Stock Is Trending After Hours: Here's Why",
+            "url": "https://finnhub.io/api/news?id=acabda7b33392331981abbc88a49b5fb1ba721954ab29efb9d74ab678d3c72f1",
+            "source": "Benzinga",
+            "published_at": "2026-12-09T23:23:46Z",
             "primary": false,
             "symbol": "SPG"
           }
@@ -15591,7 +15591,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T13:35:51Z",
+      "generated_at": "2026-12-13T15:19:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2130,
