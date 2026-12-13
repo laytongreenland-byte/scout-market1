@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:19:12Z",
+  "generated_at": "2026-12-13T19:22:33Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T17:19:12Z",
+      "checked_at": "2026-12-13T19:22:33Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T17:19:12Z",
+      "checked_at": "2026-12-13T19:22:33Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T17:19:12Z",
+      "checked_at": "2026-12-13T19:22:33Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T17:19:12Z",
+      "checked_at": "2026-12-13T19:22:33Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T17:19:12Z",
+      "checked_at": "2026-12-13T19:22:33Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T17:19:12Z",
+    "generated_at": "2026-12-13T19:22:33Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8424,7 +8424,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.0×; TTM revenue growth 12.0% YoY",
+        "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.4×; TTM revenue growth 12.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8438,35 +8438,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T06:57:49Z",
+            "timestamp": "2026-12-13T19:22:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
-            "timestamp": "2026-12-10T03:13:00Z",
-            "url": "https://finnhub.io/api/news?id=96b51904c853e5f1d104bf02fc303d4774906e0391411171f9e12989d7d03cf7"
+            "value": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits",
+            "timestamp": "2026-12-13T09:50:47Z",
+            "url": "https://finnhub.io/api/news?id=07c341f3deaae9dbefb0c41ad4e1d5d7ab26027b942487ae12562bd269c91725"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T06:57:49Z",
+        "fundamentals_at": "2026-12-13T19:22:33Z",
         "price": 162.16,
         "currency": "USD",
         "change_pct": -0.129,
         "news": [
           {
-            "headline": "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
-            "url": "https://finnhub.io/api/news?id=96b51904c853e5f1d104bf02fc303d4774906e0391411171f9e12989d7d03cf7",
+            "headline": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits",
+            "url": "https://finnhub.io/api/news?id=07c341f3deaae9dbefb0c41ad4e1d5d7ab26027b942487ae12562bd269c91725",
             "source": "Yahoo",
-            "published_at": "2026-12-10T03:13:00Z",
+            "published_at": "2026-12-13T09:50:47Z",
             "primary": false,
             "symbol": "MS"
           },
           {
-            "headline": "Why Morgan Stanley Thinks You Should Buy DigitalOcean Stock Here",
-            "url": "https://finnhub.io/api/news?id=403abba7cd49127366cf794dab6d51e19d4160e76d1c2287cf860e2a15dedbcc",
+            "headline": "ExxonMobil Is Up 28% in a Year. Morgan Stanley Sees Another 19%",
+            "url": "https://finnhub.io/api/news?id=7809c8699376b4216669b4f3609e0f43c4c6f60f60031804d439df79aafcecf4",
             "source": "Yahoo",
-            "published_at": "2026-12-09T22:36:51Z",
+            "published_at": "2026-12-12T21:35:36Z",
             "primary": false,
             "symbol": "MS"
           }
@@ -8503,7 +8503,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Retail",
-        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 23.2×; TTM revenue growth 14.0% YoY",
+        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 22.8×; TTM revenue growth 14.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8517,7 +8517,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T09:22:41Z",
+            "timestamp": "2026-12-13T19:22:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -8528,7 +8528,7 @@
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T09:22:41Z",
+        "fundamentals_at": "2026-12-13T19:22:33Z",
         "price": 190.33,
         "currency": "USD",
         "change_pct": 0.195,
@@ -8555,12 +8555,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 124.88,
-          "entry_floor": 112.39,
-          "exit_review_low": 160.1,
-          "exit_review_high": 192.31,
-          "bear_case": 87.05,
-          "scenario_upside_pct": -15.9,
+          "entry_ceiling": 127.29,
+          "entry_floor": 114.56,
+          "exit_review_low": 163.19,
+          "exit_review_high": 196.02,
+          "bear_case": 88.72,
+          "scenario_upside_pct": -14.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8573,12 +8573,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 23.2,
+            "trailing_pe": 22.76,
             "earnings_growth_assumed_pct": 6.31,
             "scenario_exit_pe": 18.36,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T09:22:41Z"
+            "metrics_retrieved_at": "2026-12-13T19:22:33Z"
           }
         },
         "ranking_score": 82,
@@ -9586,7 +9586,7 @@
         "status": "INVESTIGATE",
         "score": 80,
         "industry": "Financial Services",
-        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.2×; TTM revenue growth 12.3% YoY",
+        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 14.7×; TTM revenue growth 12.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9600,35 +9600,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T09:22:41Z",
+            "timestamp": "2026-12-13T19:22:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
-            "timestamp": "2026-12-10T06:16:00Z",
-            "url": "https://finnhub.io/api/news?id=af841f939453509d41ed976e23a14d52d5d711c3fbad4ea8e272bbe4bcb6fe5c"
+            "value": "Charles Schwab: Why Higher Rates Now Fuel This 12x Earnings Compounder",
+            "timestamp": "2026-12-11T09:22:16Z",
+            "url": "https://finnhub.io/api/news?id=aab05f29e085fd7566292f9be89bba0880eb1cc0c61cee01a59374520605891f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T09:22:41Z",
+        "fundamentals_at": "2026-12-13T19:22:33Z",
         "price": 90.36,
         "currency": "USD",
         "change_pct": -2.271,
         "news": [
           {
-            "headline": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
-            "url": "https://finnhub.io/api/news?id=af841f939453509d41ed976e23a14d52d5d711c3fbad4ea8e272bbe4bcb6fe5c",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T06:16:00Z",
+            "headline": "Charles Schwab: Why Higher Rates Now Fuel This 12x Earnings Compounder",
+            "url": "https://finnhub.io/api/news?id=aab05f29e085fd7566292f9be89bba0880eb1cc0c61cee01a59374520605891f",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-11T09:22:16Z",
             "primary": false,
             "symbol": "SCHW"
           },
           {
-            "headline": "Charles Schwab Stock And Other Rate Sensitive Financials To Watch After The Fed",
-            "url": "https://finnhub.io/api/news?id=df115a65d5168af601518b6d6e17e15c4d680868e88e24c8d60e9f5c51eb7b30",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T18:12:33Z",
+            "headline": "The Charles Schwab Corporation Appoints Stephen Klar to Board of Directors",
+            "url": "https://finnhub.io/api/news?id=50e81137046110e38411ad3ea29a1a00bd0a15aadc410a7c16bb7fd432c99ae2",
+            "source": "Fintel",
+            "published_at": "2026-12-11T00:29:56Z",
             "primary": false,
             "symbol": "SCHW"
           }
@@ -11826,6 +11826,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "TJX",
+        "name": "The TJX Companies, Inc.",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Retail",
+        "why": "Net profit margin 9.8% (TTM); Return on equity 58.8% (TTM); Trailing P/E 24.0×; TTM revenue growth 7.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$135.14",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-13T19:22:33Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Does Earnings Beat Change The Bull Case For TJX Stock?",
+            "timestamp": "2026-12-11T20:25:31Z",
+            "url": "https://finnhub.io/api/news?id=bc201be482ec70c951adefa8b48a4129abf3848025ec7982261f8ed96213e11d"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-13T19:22:33Z",
+        "price": 135.14,
+        "currency": "USD",
+        "change_pct": 1.601,
+        "news": [
+          {
+            "headline": "Does Earnings Beat Change The Bull Case For TJX Stock?",
+            "url": "https://finnhub.io/api/news?id=bc201be482ec70c951adefa8b48a4129abf3848025ec7982261f8ed96213e11d",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T20:25:31Z",
+            "primary": false,
+            "symbol": "TJX"
+          },
+          {
+            "headline": "The TJX Companies Trades at a Discount to the Industry: Buy or Hold?",
+            "url": "https://finnhub.io/api/news?id=c3a48093c2943c1a1b170796ea45e1f5ef449160b553558295efecdacacdb461",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T14:11:00Z",
+            "primary": false,
+            "symbol": "TJX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 75.89,
+          "entry_floor": 68.3,
+          "exit_review_low": 97.29,
+          "exit_review_high": 114.5,
+          "bear_case": 54.48,
+          "scenario_upside_pct": -28.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.97,
+            "earnings_growth_assumed_pct": 3.22,
+            "scenario_exit_pe": 16.72,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-13T19:22:33Z"
+          }
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "AXP",
         "name": "American Express Company",
         "status": "INVESTIGATE",
@@ -13865,93 +13952,6 @@
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "BMY",
-        "name": "Bristol-Myers Squibb Company",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Pharmaceuticals",
-        "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 13.2×; TTM revenue growth 4.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$59.90",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T17:19:12Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Bristol Myers Squibb Announced ZENBEXUS Combination With Daratumumab And Dexamethasone More Than Doubled Progression-Free Survival To 42.1 Months Vs 19.7 Months In Phase 3 EXCALIBER-RRMM Trial",
-            "timestamp": "2026-12-12T09:39:00Z",
-            "url": "https://finnhub.io/api/news?id=6ed7a9c4b0c424d27ff4abe9829b5930daad1894c7a7a8a4e5a9b668dbb313cf"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-13T17:19:12Z",
-        "price": 59.9,
-        "currency": "USD",
-        "change_pct": -1.803,
-        "news": [
-          {
-            "headline": "Bristol Myers Squibb Announced ZENBEXUS Combination With Daratumumab And Dexamethasone More Than Doubled Progression-Free Survival To 42.1 Months Vs 19.7 Months In Phase 3 EXCALIBER-RRMM Trial",
-            "url": "https://finnhub.io/api/news?id=6ed7a9c4b0c424d27ff4abe9829b5930daad1894c7a7a8a4e5a9b668dbb313cf",
-            "source": "Benzinga",
-            "published_at": "2026-12-12T09:39:00Z",
-            "primary": false,
-            "symbol": "BMY"
-          },
-          {
-            "headline": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition",
-            "url": "https://finnhub.io/api/news?id=ec4125b35935a903b6e23911dbd61d1fa6eb1acee174f5d0c570cc4e270e7d22",
-            "source": "Yahoo",
-            "published_at": "2026-12-12T02:15:39Z",
-            "primary": false,
-            "symbol": "BMY"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 57.49,
-          "entry_floor": 51.74,
-          "exit_review_low": 73.71,
-          "exit_review_high": 85.93,
-          "bear_case": 41.82,
-          "scenario_upside_pct": 23.1,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 13.25,
-            "earnings_growth_assumed_pct": 1.87,
-            "scenario_exit_pe": 16.0,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T17:19:12Z"
-          }
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15591,7 +15591,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T17:19:12Z",
+      "generated_at": "2026-12-13T19:22:33Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2130,
@@ -19330,7 +19330,7 @@
         }
       ],
       "published_records": 180,
-      "legacy_research_flags": 519,
+      "legacy_research_flags": 520,
       "rules": {
         "entry": "First observed next-session daily CLOSE at or below frozen buy ceiling, within 14 calendar days",
         "exit": "First later daily CLOSE at or above frozen sell-review price, otherwise first observed close >=30 days after entry",
@@ -19340,14 +19340,6 @@
       }
     },
     "research_log": [
-      {
-        "week": "2026-12-14",
-        "symbol": "ADSK",
-        "flagged_at": "2026-12-13T11:32:07Z",
-        "reference_price": 229.44,
-        "score": 77,
-        "price_at": "2026-12-11T21:00:00Z"
-      },
       {
         "week": "2026-12-14",
         "symbol": "HCA",
@@ -19738,6 +19730,14 @@
         "flagged_at": "2026-12-13T11:32:07Z",
         "reference_price": 307.62,
         "score": 82,
+        "price_at": "2026-12-11T21:00:00Z"
+      },
+      {
+        "week": "2026-12-14",
+        "symbol": "TJX",
+        "flagged_at": "2026-12-13T19:22:33Z",
+        "reference_price": 135.14,
+        "score": 78,
         "price_at": "2026-12-11T21:00:00Z"
       }
     ],
