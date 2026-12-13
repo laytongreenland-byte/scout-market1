@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:19:55Z",
+  "generated_at": "2026-12-13T17:19:12Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T15:19:55Z",
+      "checked_at": "2026-12-13T17:19:12Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T15:19:55Z",
+      "checked_at": "2026-12-13T17:19:12Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T15:19:55Z",
+      "checked_at": "2026-12-13T17:19:12Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T15:19:55Z",
+      "checked_at": "2026-12-13T17:19:12Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T15:19:55Z",
+      "checked_at": "2026-12-13T17:19:12Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T15:19:55Z",
+    "generated_at": "2026-12-13T17:19:12Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8266,7 +8266,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 72.7% YoY",
+        "why": "Net profit margin 22.2% (TTM); Return on equity 12.8% (TTM); Trailing P/E 10.4×; TTM revenue growth 72.7% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -8280,35 +8280,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T04:58:04Z",
+            "timestamp": "2026-12-13T17:19:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Wells Fargo Bank Increases Prime Rate to 7.25 Percent",
-            "timestamp": "2026-12-09T21:52:00Z",
-            "url": "https://finnhub.io/api/news?id=272c7267c75e05f68baadd57d2a92c1226f8644780ac2c9ec9ecfc1a50436f5c"
+            "value": "Wells Fargo And 2 Other Cash Flow Stocks To Own",
+            "timestamp": "2026-12-12T17:16:27Z",
+            "url": "https://finnhub.io/api/news?id=5e6b7cdad021d4da165548fe54367fb1f933492997036576f205b42930e63d4f"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T04:58:04Z",
+        "fundamentals_at": "2026-12-13T17:19:12Z",
         "price": 75.61,
         "currency": "USD",
         "change_pct": -1.562,
         "news": [
           {
-            "headline": "Wells Fargo Bank Increases Prime Rate to 7.25 Percent",
-            "url": "https://finnhub.io/api/news?id=272c7267c75e05f68baadd57d2a92c1226f8644780ac2c9ec9ecfc1a50436f5c",
+            "headline": "Wells Fargo And 2 Other Cash Flow Stocks To Own",
+            "url": "https://finnhub.io/api/news?id=5e6b7cdad021d4da165548fe54367fb1f933492997036576f205b42930e63d4f",
             "source": "Yahoo",
-            "published_at": "2026-12-09T21:52:00Z",
+            "published_at": "2026-12-12T17:16:27Z",
             "primary": false,
             "symbol": "WFC"
           },
           {
-            "headline": "Thermo Fisher Stocks Move Lower 1.33% Even as Wells Fargo Starts at Overweight With $850 Target",
-            "url": "https://finnhub.io/api/news?id=3a66d01cfc33206144fc880747d733408137989e6d45500de18b2853a29f4e76",
+            "headline": "81% Upside for Datadog? Wells Fargo Thinks So, and Here’s How",
+            "url": "https://finnhub.io/api/news?id=c5b6b8cd840d30c966e98ede7d697c89eff2f7c592e4b6635923ee0fd059ac8f",
             "source": "Yahoo",
-            "published_at": "2026-12-09T18:59:04Z",
+            "published_at": "2026-12-11T23:44:24Z",
             "primary": false,
             "symbol": "WFC"
           }
@@ -8345,7 +8345,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 17.4% (TTM); Return on equity 9.2% (TTM); Trailing P/E 9.6×; TTM revenue growth 99.2% YoY",
+        "why": "Net profit margin 17.4% (TTM); Return on equity 9.2% (TTM); Trailing P/E 9.2×; TTM revenue growth 99.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8359,35 +8359,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T06:57:49Z",
+            "timestamp": "2026-12-13T17:19:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Citigroup Flags Weak Q4 IB Revenues: Will Fee Income Take a Hit?",
-            "timestamp": "2026-12-09T15:54:00Z",
-            "url": "https://finnhub.io/api/news?id=487ae9a23daae82f7823669a752b50df24a2bf32412b7f896e4b6b06c066f395"
+            "value": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
+            "timestamp": "2026-12-13T15:07:58Z",
+            "url": "https://finnhub.io/api/news?id=b5b0eca92e6dfe03d6bf8806d02bb55241e226f8be8e0bb8f7791147ee0c901c"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T06:57:49Z",
+        "fundamentals_at": "2026-12-13T17:19:12Z",
         "price": 107.68,
         "currency": "USD",
         "change_pct": -1.202,
         "news": [
           {
-            "headline": "Citigroup Flags Weak Q4 IB Revenues: Will Fee Income Take a Hit?",
-            "url": "https://finnhub.io/api/news?id=487ae9a23daae82f7823669a752b50df24a2bf32412b7f896e4b6b06c066f395",
+            "headline": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
+            "url": "https://finnhub.io/api/news?id=b5b0eca92e6dfe03d6bf8806d02bb55241e226f8be8e0bb8f7791147ee0c901c",
             "source": "Yahoo",
-            "published_at": "2026-12-09T15:54:00Z",
+            "published_at": "2026-12-13T15:07:58Z",
             "primary": false,
             "symbol": "C"
           },
           {
-            "headline": "Could Citigroup Actually Climb 36%? Or Is Wells Fargo’s Mike Mayo Totally Wrong?",
-            "url": "https://finnhub.io/api/news?id=ad6ffe75cd4b585a7fd89c4763f363b7b39f8496dc05d30c8d1dee17f38dfa48",
+            "headline": "What Does Citigroup (C) Need To Prove After Its Riyadh HQ Was Hit?",
+            "url": "https://finnhub.io/api/news?id=93f5d29e6300902e9ce1d22bbd36862ddca17c4800dcd88fb0f1c88beaca1add",
             "source": "Yahoo",
-            "published_at": "2026-12-09T04:52:27Z",
+            "published_at": "2026-12-11T19:16:40Z",
             "primary": false,
             "symbol": "C"
           }
@@ -10329,7 +10329,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 7.2×; TTM revenue growth 24.6% YoY",
+        "why": "Net profit margin 8.4% (TTM); Return on equity 51.5% (TTM); Trailing P/E 6.8×; TTM revenue growth 24.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10343,35 +10343,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T04:58:04Z",
+            "timestamp": "2026-12-13T17:19:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Valero Energy (VLO) Positioned for Margin Expansion Amid Surge in Refined Product Prices",
-            "timestamp": "2026-12-09T14:25:02Z",
-            "url": "https://finnhub.io/api/news?id=0f3d60ce19064a08708dcff534f88e0be25113a98da3ee69b63a9188ef6edd0d"
+            "value": "Valero Energy (VLO) Stock Fair Value Edges Lower After Split Analyst Revisions",
+            "timestamp": "2026-12-12T09:09:02Z",
+            "url": "https://finnhub.io/api/news?id=31fcb99b2270913508e9ed8fcf254fddcff8ba610d4f077b3e56473bb76d6ba5"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T04:58:04Z",
+        "fundamentals_at": "2026-12-13T17:19:12Z",
         "price": 332.46,
         "currency": "USD",
         "change_pct": -3.649,
         "news": [
           {
-            "headline": "Valero Energy (VLO) Positioned for Margin Expansion Amid Surge in Refined Product Prices",
-            "url": "https://finnhub.io/api/news?id=0f3d60ce19064a08708dcff534f88e0be25113a98da3ee69b63a9188ef6edd0d",
+            "headline": "Valero Energy (VLO) Stock Fair Value Edges Lower After Split Analyst Revisions",
+            "url": "https://finnhub.io/api/news?id=31fcb99b2270913508e9ed8fcf254fddcff8ba610d4f077b3e56473bb76d6ba5",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:25:02Z",
+            "published_at": "2026-12-12T09:09:02Z",
             "primary": false,
             "symbol": "VLO"
           },
           {
-            "headline": "Valero Completes Houston Refinery Deal: What Does It Mean for Growth?",
-            "url": "https://finnhub.io/api/news?id=dc5c98d521924f76bcf03e6f571439cd136e824e91ea1f4e12c1b0fcb1105ce4",
+            "headline": "Phillips 66 Raised Its Dividend Twice in 2026. Here’s How Valero Compares",
+            "url": "https://finnhub.io/api/news?id=51fc98df0ab81751fe75107567852e104999a7b74aa13f2b41c13511da554254",
             "source": "Yahoo",
-            "published_at": "2026-12-09T12:47:00Z",
+            "published_at": "2026-12-10T17:47:24Z",
             "primary": false,
             "symbol": "VLO"
           }
@@ -13872,7 +13872,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Pharmaceuticals",
-        "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 13.7×; TTM revenue growth 4.2% YoY",
+        "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 13.2×; TTM revenue growth 4.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13886,35 +13886,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T04:58:04Z",
+            "timestamp": "2026-12-13T17:19:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery",
-            "timestamp": "2026-12-09T01:34:34Z",
-            "url": "https://finnhub.io/api/news?id=96a25fcc9f24fb23de89d678c220ffc8d3ae77ac58683c6ebaecfa3b0b066720"
+            "value": "Bristol Myers Squibb Announced ZENBEXUS Combination With Daratumumab And Dexamethasone More Than Doubled Progression-Free Survival To 42.1 Months Vs 19.7 Months In Phase 3 EXCALIBER-RRMM Trial",
+            "timestamp": "2026-12-12T09:39:00Z",
+            "url": "https://finnhub.io/api/news?id=6ed7a9c4b0c424d27ff4abe9829b5930daad1894c7a7a8a4e5a9b668dbb313cf"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T04:58:04Z",
+        "fundamentals_at": "2026-12-13T17:19:12Z",
         "price": 59.9,
         "currency": "USD",
         "change_pct": -1.803,
         "news": [
           {
-            "headline": "Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery",
-            "url": "https://finnhub.io/api/news?id=96a25fcc9f24fb23de89d678c220ffc8d3ae77ac58683c6ebaecfa3b0b066720",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T01:34:34Z",
+            "headline": "Bristol Myers Squibb Announced ZENBEXUS Combination With Daratumumab And Dexamethasone More Than Doubled Progression-Free Survival To 42.1 Months Vs 19.7 Months In Phase 3 EXCALIBER-RRMM Trial",
+            "url": "https://finnhub.io/api/news?id=6ed7a9c4b0c424d27ff4abe9829b5930daad1894c7a7a8a4e5a9b668dbb313cf",
+            "source": "Benzinga",
+            "published_at": "2026-12-12T09:39:00Z",
             "primary": false,
             "symbol": "BMY"
           },
           {
-            "headline": "Bristol Myers Squibb (BMY) Stock Is Trending After Hours: What's Going On?",
-            "url": "https://finnhub.io/api/news?id=e942600972c4e326b02a03520ca60573907e03c3a59315878b0a90dbfe4b4353",
-            "source": "Benzinga",
-            "published_at": "2026-12-09T01:07:57Z",
+            "headline": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition",
+            "url": "https://finnhub.io/api/news?id=ec4125b35935a903b6e23911dbd61d1fa6eb1acee174f5d0c570cc4e270e7d22",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T02:15:39Z",
             "primary": false,
             "symbol": "BMY"
           }
@@ -13924,12 +13924,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 55.39,
-          "entry_floor": 49.86,
-          "exit_review_low": 71.02,
-          "exit_review_high": 82.8,
-          "bear_case": 40.3,
-          "scenario_upside_pct": 18.6,
+          "entry_ceiling": 57.49,
+          "entry_floor": 51.74,
+          "exit_review_low": 73.71,
+          "exit_review_high": 85.93,
+          "bear_case": 41.82,
+          "scenario_upside_pct": 23.1,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13942,12 +13942,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.75,
+            "trailing_pe": 13.25,
             "earnings_growth_assumed_pct": 1.87,
             "scenario_exit_pe": 16.0,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T04:58:04Z"
+            "metrics_retrieved_at": "2026-12-13T17:19:12Z"
           }
         },
         "ranking_score": 76,
@@ -15591,7 +15591,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T15:19:55Z",
+      "generated_at": "2026-12-13T17:19:12Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2130,
