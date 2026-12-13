@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:55:19Z",
+  "generated_at": "2026-12-13T06:13:46Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T03:55:19Z",
+      "checked_at": "2026-12-13T06:13:46Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T03:55:19Z",
+      "checked_at": "2026-12-13T06:13:46Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T03:55:19Z",
+      "checked_at": "2026-12-13T06:13:46Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T03:55:19Z",
+      "checked_at": "2026-12-13T06:13:46Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T03:55:19Z",
+      "checked_at": "2026-12-13T06:13:46Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T03:55:19Z",
+    "generated_at": "2026-12-13T06:13:46Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9918,7 +9918,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 14.9×; TTM revenue growth 12.4% YoY",
+        "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.6×; TTM revenue growth 12.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9932,35 +9932,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T17:42:00Z",
+            "timestamp": "2026-12-13T06:13:46Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
-            "timestamp": "2026-12-09T15:37:00Z",
-            "url": "https://finnhub.io/api/news?id=56d8114c0c495d7f464b6a5c1819f1b5085cf01d52366a27afd62ac2c19bc523"
+            "value": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+            "timestamp": "2026-12-13T02:47:00Z",
+            "url": "https://finnhub.io/api/news?id=22b07ccc038d49539f009f3f54f7471a7494a0f1956a168ea1ab3d5918a73618"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "fundamentals_at": "2026-12-13T06:13:46Z",
         "price": 164.55,
         "currency": "USD",
         "change_pct": -2.875,
         "news": [
           {
-            "headline": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
-            "url": "https://finnhub.io/api/news?id=56d8114c0c495d7f464b6a5c1819f1b5085cf01d52366a27afd62ac2c19bc523",
+            "headline": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+            "url": "https://finnhub.io/api/news?id=22b07ccc038d49539f009f3f54f7471a7494a0f1956a168ea1ab3d5918a73618",
             "source": "Yahoo",
-            "published_at": "2026-12-09T15:37:00Z",
+            "published_at": "2026-12-13T02:47:00Z",
             "primary": false,
             "symbol": "CRM"
           },
           {
-            "headline": "Emma and Windfall Partner to Connect Donor Insights to Email and SMS Outreach Through the CRM",
-            "url": "https://finnhub.io/api/news?id=1d2be4e53a96ed31f325ccb9a2610568167ba4d81babc5a049906c4d0969f04a",
+            "headline": "“Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t",
+            "url": "https://finnhub.io/api/news?id=1369b2088eb1e88cc53437b37398ba49a053eb96271a103afe572dbd6f69e8bf",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:44:00Z",
+            "published_at": "2026-12-12T11:00:15Z",
             "primary": false,
             "symbol": "CRM"
           }
@@ -9969,14 +9969,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 163.12,
-          "entry_floor": 146.81,
-          "exit_review_low": 209.13,
-          "exit_review_high": 250.02,
-          "bear_case": 114.5,
-          "scenario_upside_pct": 27.1,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 178.65,
+          "entry_floor": 160.78,
+          "exit_review_low": 229.03,
+          "exit_review_high": 273.81,
+          "bear_case": 125.4,
+          "scenario_upside_pct": 39.2,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -9988,12 +9988,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.93,
+            "trailing_pe": 13.63,
             "earnings_growth_assumed_pct": 5.57,
             "scenario_exit_pe": 17.97,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
           }
         },
         "ranking_score": 79,
@@ -10005,7 +10005,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 28.1% (TTM); Return on equity 62.9% (TTM); Trailing P/E 11.5×; TTM revenue growth 12.0% YoY",
+        "why": "Net profit margin 27.4% (TTM); Return on equity 62.2% (TTM); Trailing P/E 11.1×; TTM revenue growth 12.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10019,35 +10019,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T17:42:00Z",
+            "timestamp": "2026-12-13T06:13:46Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Broadcom, Adobe and Chewy face a major Wall Street test",
-            "timestamp": "2026-12-09T12:37:21Z",
-            "url": "https://finnhub.io/api/news?id=d6d489e73ecaeef7508a486010885721cf59b1809cf68c734bf91c2ef9031601"
+            "value": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+            "timestamp": "2026-12-12T21:43:02Z",
+            "url": "https://finnhub.io/api/news?id=c36f6f92601cad6f02a96e58f4e53acffe672c5496ca856a12ee7fd67a8350ee"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "fundamentals_at": "2026-12-13T06:13:46Z",
         "price": 207.89,
         "currency": "USD",
         "change_pct": 1.899,
         "news": [
           {
-            "headline": "Broadcom, Adobe and Chewy face a major Wall Street test",
-            "url": "https://finnhub.io/api/news?id=d6d489e73ecaeef7508a486010885721cf59b1809cf68c734bf91c2ef9031601",
+            "headline": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+            "url": "https://finnhub.io/api/news?id=c36f6f92601cad6f02a96e58f4e53acffe672c5496ca856a12ee7fd67a8350ee",
             "source": "Yahoo",
-            "published_at": "2026-12-09T12:37:21Z",
+            "published_at": "2026-12-12T21:43:02Z",
             "primary": false,
             "symbol": "ADBE"
           },
           {
-            "headline": "Adobe's Profit Is Up 60%, Its Stock Down 68%",
-            "url": "https://finnhub.io/api/news?id=d7fb775992b7e9ec02b66668f79687546dff110d0e2d55f79b790a2e29e15eb8",
+            "headline": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
+            "url": "https://finnhub.io/api/news?id=987571cd4c765906b328ba11b53aa30072227706c1ed4344fd9961c0471436c7",
             "source": "Yahoo",
-            "published_at": "2026-12-09T11:19:59Z",
+            "published_at": "2026-12-12T21:13:44Z",
             "primary": false,
             "symbol": "ADBE"
           }
@@ -10057,12 +10057,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 262.96,
-          "entry_floor": 236.66,
-          "exit_review_low": 337.13,
-          "exit_review_high": 399.12,
-          "bear_case": 187.2,
-          "scenario_upside_pct": 62.2,
+          "entry_ceiling": 270.36,
+          "entry_floor": 243.33,
+          "exit_review_low": 346.62,
+          "exit_review_high": 408.28,
+          "bear_case": 193.87,
+          "scenario_upside_pct": 66.7,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10075,12 +10075,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 11.48,
-            "earnings_growth_assumed_pct": 4.09,
-            "scenario_exit_pe": 17.89,
+            "trailing_pe": 11.09,
+            "earnings_growth_assumed_pct": 3.34,
+            "scenario_exit_pe": 17.9,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
           }
         },
         "ranking_score": 79,
@@ -13365,7 +13365,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Media",
-        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 22.1×; TTM revenue growth 27.5% YoY",
+        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 23.3×; TTM revenue growth 27.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13379,35 +13379,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T17:42:00Z",
+            "timestamp": "2026-12-13T06:13:46Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "AI Smart Glasses Market Forecast to Grow from $2.34 Billion (2026) to $3.64 Billion by 2030, Profiling Meta Platforms, Google, Apple, Samsung & 19 Other Key Players",
-            "timestamp": "2026-12-09T14:18:00Z",
-            "url": "https://finnhub.io/api/news?id=9464faec9cf0eb96585d30755c549aa8c5cd68eafb7adc64e04f9ae65460a238"
+            "value": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+            "timestamp": "2026-12-12T13:33:33Z",
+            "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "fundamentals_at": "2026-12-13T06:13:46Z",
         "price": 687.34,
         "currency": "USD",
         "change_pct": 5.852,
         "news": [
           {
-            "headline": "AI Smart Glasses Market Forecast to Grow from $2.34 Billion (2026) to $3.64 Billion by 2030, Profiling Meta Platforms, Google, Apple, Samsung & 19 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=9464faec9cf0eb96585d30755c549aa8c5cd68eafb7adc64e04f9ae65460a238",
+            "headline": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+            "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:18:00Z",
+            "published_at": "2026-12-12T13:33:33Z",
             "primary": false,
             "symbol": "META"
           },
           {
-            "headline": "Meta Platforms (META) Adds Nordic Shopping Data, Is The Stock Trading At A Premium?",
-            "url": "https://finnhub.io/api/news?id=daa596a706a7f8a1bf8eae3909498f6c0588f3c485740ddc1eb320892e409e87",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T14:13:04Z",
+            "headline": "Meta: A JPMorgan Top Pick Into 2027, FCF Risks Overblown",
+            "url": "https://finnhub.io/api/news?id=3c57204be1caca00076a615307ad63970e1b379751c2a5c22eaa57d6b8806786",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-12T10:34:27Z",
             "primary": false,
             "symbol": "META"
           }
@@ -13417,12 +13417,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 571.39,
-          "entry_floor": 514.25,
-          "exit_review_low": 732.55,
-          "exit_review_high": 894.6,
-          "bear_case": 388.45,
-          "scenario_upside_pct": 6.6,
+          "entry_ceiling": 540.85,
+          "entry_floor": 486.76,
+          "exit_review_low": 693.4,
+          "exit_review_high": 846.79,
+          "bear_case": 367.69,
+          "scenario_upside_pct": 0.9,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13435,12 +13435,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.1,
+            "trailing_pe": 23.35,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.61,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
           }
         },
         "ranking_score": 76,
@@ -13452,7 +13452,7 @@
         "status": "INVESTIGATE",
         "score": 76,
         "industry": "Technology",
-        "why": "Net profit margin 26.4% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.6×; TTM revenue growth 21.6% YoY",
+        "why": "Net profit margin 26.4% (TTM); Return on equity 42.6% (TTM); Trailing P/E 16.0×; TTM revenue growth 21.6% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -13466,35 +13466,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T17:42:00Z",
+            "timestamp": "2026-12-13T06:13:46Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "AI in Construction Market Forecast to Grow from $12.94 Billion (2026) to $27.92 Billion by 2031, Profiling Autodesk, Trimble, Oracle, Procore Technologies & 16 Other Key Players",
-            "timestamp": "2026-12-09T15:39:00Z",
-            "url": "https://finnhub.io/api/news?id=373532c0f2651196c01917d0d8c5bf72525682a707feb56fec65da1f24534e2e"
+            "value": "Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next",
+            "timestamp": "2026-12-13T00:35:30Z",
+            "url": "https://finnhub.io/api/news?id=b2236ddcf23eec26afecdacc8e692535b6023112dc0bc1b278bffdea1d8a99da"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "fundamentals_at": "2026-12-13T06:13:46Z",
         "price": 97.18,
         "currency": "USD",
         "change_pct": 0.434,
         "news": [
           {
-            "headline": "AI in Construction Market Forecast to Grow from $12.94 Billion (2026) to $27.92 Billion by 2031, Profiling Autodesk, Trimble, Oracle, Procore Technologies & 16 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=373532c0f2651196c01917d0d8c5bf72525682a707feb56fec65da1f24534e2e",
+            "headline": "Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next",
+            "url": "https://finnhub.io/api/news?id=b2236ddcf23eec26afecdacc8e692535b6023112dc0bc1b278bffdea1d8a99da",
             "source": "Yahoo",
-            "published_at": "2026-12-09T15:39:00Z",
+            "published_at": "2026-12-13T00:35:30Z",
             "primary": false,
             "symbol": "ORCL"
           },
           {
-            "headline": "Oracle, Palantir, and Dell Could Ride the Next Wave of AI Growth",
-            "url": "https://finnhub.io/api/news?id=a3b516e102be6556c95918206c3ef907e150c33a337cae5c7daea94b32fc451a",
+            "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+            "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
             "source": "Yahoo",
-            "published_at": "2026-12-09T15:37:14Z",
+            "published_at": "2026-12-13T00:20:34Z",
             "primary": false,
             "symbol": "ORCL"
           }
@@ -13504,12 +13504,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 107.05,
-          "entry_floor": 96.35,
-          "exit_review_low": 137.25,
-          "exit_review_high": 167.61,
-          "bear_case": 72.78,
-          "scenario_upside_pct": 41.2,
+          "entry_ceiling": 104.43,
+          "entry_floor": 93.99,
+          "exit_review_low": 133.89,
+          "exit_review_high": 163.5,
+          "bear_case": 71.0,
+          "scenario_upside_pct": 37.8,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13522,12 +13522,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.58,
+            "trailing_pe": 15.97,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.19,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
           }
         },
         "ranking_score": 76,
@@ -14573,7 +14573,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 28.1% (TTM); Return on equity 62.9% (TTM); Trailing P/E 11.5×; TTM revenue growth 12.0% YoY",
+        "why": "Net profit margin 27.4% (TTM); Return on equity 62.2% (TTM); Trailing P/E 11.1×; TTM revenue growth 12.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14587,35 +14587,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-09T17:42:00Z",
+            "timestamp": "2026-12-13T06:13:46Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Broadcom, Adobe and Chewy face a major Wall Street test",
-            "timestamp": "2026-12-09T12:37:21Z",
-            "url": "https://finnhub.io/api/news?id=d6d489e73ecaeef7508a486010885721cf59b1809cf68c734bf91c2ef9031601"
+            "value": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+            "timestamp": "2026-12-12T21:43:02Z",
+            "url": "https://finnhub.io/api/news?id=c36f6f92601cad6f02a96e58f4e53acffe672c5496ca856a12ee7fd67a8350ee"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-09T17:42:00Z",
+        "fundamentals_at": "2026-12-13T06:13:46Z",
         "price": 207.89,
         "currency": "USD",
         "change_pct": 1.899,
         "news": [
           {
-            "headline": "Broadcom, Adobe and Chewy face a major Wall Street test",
-            "url": "https://finnhub.io/api/news?id=d6d489e73ecaeef7508a486010885721cf59b1809cf68c734bf91c2ef9031601",
+            "headline": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+            "url": "https://finnhub.io/api/news?id=c36f6f92601cad6f02a96e58f4e53acffe672c5496ca856a12ee7fd67a8350ee",
             "source": "Yahoo",
-            "published_at": "2026-12-09T12:37:21Z",
+            "published_at": "2026-12-12T21:43:02Z",
             "primary": false,
             "symbol": "ADBE"
           },
           {
-            "headline": "Adobe's Profit Is Up 60%, Its Stock Down 68%",
-            "url": "https://finnhub.io/api/news?id=d7fb775992b7e9ec02b66668f79687546dff110d0e2d55f79b790a2e29e15eb8",
+            "headline": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
+            "url": "https://finnhub.io/api/news?id=987571cd4c765906b328ba11b53aa30072227706c1ed4344fd9961c0471436c7",
             "source": "Yahoo",
-            "published_at": "2026-12-09T11:19:59Z",
+            "published_at": "2026-12-12T21:13:44Z",
             "primary": false,
             "symbol": "ADBE"
           }
@@ -14625,12 +14625,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 262.96,
-          "entry_floor": 236.66,
-          "exit_review_low": 337.13,
-          "exit_review_high": 399.12,
-          "bear_case": 187.2,
-          "scenario_upside_pct": 62.2,
+          "entry_ceiling": 270.36,
+          "entry_floor": 243.33,
+          "exit_review_low": 346.62,
+          "exit_review_high": 408.28,
+          "bear_case": 193.87,
+          "scenario_upside_pct": 66.7,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14643,12 +14643,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 11.48,
-            "earnings_growth_assumed_pct": 4.09,
-            "scenario_exit_pe": 17.89,
+            "trailing_pe": 11.09,
+            "earnings_growth_assumed_pct": 3.34,
+            "scenario_exit_pe": 17.9,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-09T17:42:00Z"
+            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
           }
         },
         "ranking_score": 79,
@@ -15567,10 +15567,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T03:55:19Z",
+      "generated_at": "2026-12-13T06:13:46Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 1726,
+        "recorded": 1727,
         "purchase_scenarios": 161,
         "opened": 48,
         "closed": 0,
@@ -15580,10 +15580,30 @@
         "not_triggered": 65,
         "waiting": 96,
         "unverified": 0,
-        "skipped": 1565,
+        "skipped": 1566,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-07|CRM|QUALITY GATE NOT MET",
+          "symbol": "CRM",
+          "name": "Salesforce, Inc.",
+          "signal": "QUALITY GATE NOT MET",
+          "decision_at": "2026-12-13T06:13:46Z",
+          "quote_at": "2026-12-11T21:00:00Z",
+          "reference_price": 164.55,
+          "buy_ceiling": 178.65,
+          "sell_review": 229.03,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.6×; TTM revenue growth 12.4% YoY",
+          "score": 79,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-07|PPG|WAIT FOR ENTRY",
           "symbol": "PPG",
@@ -17981,26 +18001,6 @@
           "risk": "Unprofitable on trailing net margin",
           "why": "Net profit margin -12.5% (TTM); Return on equity -21.8% (TTM); TTM revenue growth 6.5% YoY; 2.6% below reported 52-week high",
           "score": 29,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-07|BA|NO RELIABLE PRICE RANGE",
-          "symbol": "BA",
-          "name": "Boeing Co",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-06T11:00:22Z",
-          "quote_at": "2026-12-04T21:00:00Z",
-          "reference_price": 169.49,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 8.1% (TTM); Return on equity 127.1% (TTM); Trailing P/E 18.0×; TTM revenue growth 17.5% YoY",
-          "score": 67,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

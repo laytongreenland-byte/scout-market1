@@ -174795,6 +174795,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-07|CRM|QUALITY GATE NOT MET",
+      "week": "2026-12-07",
+      "symbol": "CRM",
+      "name": "Salesforce, Inc.",
+      "signal": "QUALITY GATE NOT MET",
+      "decision_at": "2026-12-13T06:13:46Z",
+      "quote_at": "2026-12-11T21:00:00Z",
+      "reference_price": 164.55,
+      "score": 79,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 178.65,
+      "sell_review": 229.03,
+      "bear_case": 125.4,
+      "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.6×; TTM revenue growth 12.4% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-13T06:13:46Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
