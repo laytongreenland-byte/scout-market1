@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:52:36Z",
+  "generated_at": "2026-12-14T03:48:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-14T01:52:36Z",
+      "checked_at": "2026-12-14T03:48:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-14T01:52:36Z",
+      "checked_at": "2026-12-14T03:48:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-14T01:52:36Z",
+      "checked_at": "2026-12-14T03:48:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-14T01:52:36Z",
+      "checked_at": "2026-12-14T03:48:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-14T01:52:36Z",
+      "checked_at": "2026-12-14T03:48:41Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-14T01:52:36Z",
+    "generated_at": "2026-12-14T03:48:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8585,12 +8585,99 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "IBM",
+        "name": "International Business Machines Corporation",
+        "status": "INVESTIGATE",
+        "score": 82,
+        "industry": "Technology",
+        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 23.3×; TTM revenue growth 6.8% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$275.30",
+            "timestamp": "2026-12-11T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-14T03:48:41Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
+            "timestamp": "2026-12-13T19:05:45Z",
+            "url": "https://finnhub.io/api/news?id=65125492c9837ed08423bf3d1caa7da60b0e2a274e9df6b99e98a0577ccf4fee"
+          }
+        ],
+        "as_of": "2026-12-11T21:00:00Z",
+        "fundamentals_at": "2026-12-14T03:48:41Z",
+        "price": 275.3,
+        "currency": "USD",
+        "change_pct": -1.106,
+        "news": [
+          {
+            "headline": "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
+            "url": "https://finnhub.io/api/news?id=65125492c9837ed08423bf3d1caa7da60b0e2a274e9df6b99e98a0577ccf4fee",
+            "source": "Yahoo",
+            "published_at": "2026-12-13T19:05:45Z",
+            "primary": false,
+            "symbol": "IBM"
+          },
+          {
+            "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+            "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
+            "source": "Yahoo",
+            "published_at": "2026-12-13T00:20:34Z",
+            "primary": false,
+            "symbol": "IBM"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 158.08,
+          "entry_floor": 142.27,
+          "exit_review_low": 202.66,
+          "exit_review_high": 238.27,
+          "bear_case": 113.65,
+          "scenario_upside_pct": -26.4,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-11T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 23.3,
+            "earnings_growth_assumed_pct": 3.07,
+            "scenario_exit_pe": 16.64,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-14T03:48:41Z"
+          }
+        },
+        "ranking_score": 82,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "URI",
         "name": "United Rentals, Inc.",
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Trading Companies & Distributors",
-        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 22.4×; TTM revenue growth 9.4% YoY",
+        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 21.9×; TTM revenue growth 9.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8604,35 +8691,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T17:47:48Z",
+            "timestamp": "2026-12-14T03:48:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "United Rentals Stock: Is URI Outperforming the Industrial Sector?",
-            "timestamp": "2026-12-09T12:43:10Z",
-            "url": "https://finnhub.io/api/news?id=43a0960e9dd468e992393bcac93060899aef5b71e5c4d9c0f9a892115c2fd4cb"
+            "value": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
+            "timestamp": "2026-12-11T14:18:00Z",
+            "url": "https://finnhub.io/api/news?id=f4757bb817bd93dffd7a00421fb8a6ab21970822ab35c093abb211006f9c75e0"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T17:47:48Z",
+        "fundamentals_at": "2026-12-14T03:48:41Z",
         "price": 1056.86,
         "currency": "USD",
         "change_pct": 0.767,
         "news": [
           {
-            "headline": "United Rentals Stock: Is URI Outperforming the Industrial Sector?",
-            "url": "https://finnhub.io/api/news?id=43a0960e9dd468e992393bcac93060899aef5b71e5c4d9c0f9a892115c2fd4cb",
+            "headline": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
+            "url": "https://finnhub.io/api/news?id=f4757bb817bd93dffd7a00421fb8a6ab21970822ab35c093abb211006f9c75e0",
             "source": "Yahoo",
-            "published_at": "2026-12-09T12:43:10Z",
+            "published_at": "2026-12-11T14:18:00Z",
             "primary": false,
             "symbol": "URI"
           },
           {
-            "headline": "United Rentals Recognized in Wall Street Journal Leadership Institute Best Boards Ranking",
-            "url": "https://finnhub.io/api/news?id=df3f3e66f5591dd29d68a8549249b3d6ad0684be9bd0434bd9ab07f0b02f6a57",
+            "headline": "Why Did United Rentals Stock Fall?",
+            "url": "https://finnhub.io/api/news?id=3911bf2a85d10049081fe04de8bae868c08d99987e9589d7e103627290266429",
             "source": "Yahoo",
-            "published_at": "2026-12-08T14:20:00Z",
+            "published_at": "2026-12-11T13:00:17Z",
             "primary": false,
             "symbol": "URI"
           }
@@ -8642,12 +8729,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 661.58,
-          "entry_floor": 595.42,
-          "exit_review_low": 848.18,
-          "exit_review_high": 1005.23,
-          "bear_case": 470.26,
-          "scenario_upside_pct": -19.7,
+          "entry_ceiling": 676.23,
+          "entry_floor": 608.6,
+          "exit_review_low": 866.96,
+          "exit_review_high": 1027.48,
+          "bear_case": 480.67,
+          "scenario_upside_pct": -18.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8660,12 +8747,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.43,
+            "trailing_pe": 21.95,
             "earnings_growth_assumed_pct": 4.25,
             "scenario_exit_pe": 17.27,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T17:47:48Z"
+            "metrics_retrieved_at": "2026-12-14T03:48:41Z"
           }
         },
         "ranking_score": 82,
@@ -12186,7 +12273,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.2% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 16.8×; TTM revenue growth 9.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12200,35 +12287,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T17:47:48Z",
+            "timestamp": "2026-12-14T03:48:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Global Bioactive Bone Substitutes Market Report 2026 | Capitalize on 9% CAGR to $3.16B by 2030 with Medtronic, Stryker, Zimmer Biomet and Biocomposites",
-            "timestamp": "2026-12-10T14:56:00Z",
-            "url": "https://finnhub.io/api/news?id=ac9e41f62173208bd84b391b2c8f12dbbd699beef2e16dc268e3d227db4308d0"
+            "value": "Medtronic (MDT) Is Rethinking Its China Business",
+            "timestamp": "2026-12-13T06:08:54Z",
+            "url": "https://finnhub.io/api/news?id=7a24d9e55059f70f30c5202e90fe7b3ec180b396de082d3e4a5791fc9fd4595d"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T17:47:48Z",
+        "fundamentals_at": "2026-12-14T03:48:41Z",
         "price": 91.3,
         "currency": "USD",
         "change_pct": 1.602,
         "news": [
           {
-            "headline": "Global Bioactive Bone Substitutes Market Report 2026 | Capitalize on 9% CAGR to $3.16B by 2030 with Medtronic, Stryker, Zimmer Biomet and Biocomposites",
-            "url": "https://finnhub.io/api/news?id=ac9e41f62173208bd84b391b2c8f12dbbd699beef2e16dc268e3d227db4308d0",
+            "headline": "Medtronic (MDT) Is Rethinking Its China Business",
+            "url": "https://finnhub.io/api/news?id=7a24d9e55059f70f30c5202e90fe7b3ec180b396de082d3e4a5791fc9fd4595d",
             "source": "Yahoo",
-            "published_at": "2026-12-10T14:56:00Z",
+            "published_at": "2026-12-13T06:08:54Z",
             "primary": false,
             "symbol": "MDT"
           },
           {
-            "headline": "AI in Operating Room Market Forecast to Grow from $1.9 Billion (2025) to $8.89 Billion by 2031, Profiling Intuitive Surgical, Medtronic, Stryker & 22 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=f8a081430561ee622cc38d2f4c3c61cff2938e26b79c92ef8d7c83cc32a26cdb",
+            "headline": "Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next",
+            "url": "https://finnhub.io/api/news?id=4eb6e0ae60b50395d44371810a013fe999b6ca3931af7160325c2ccedf5871a1",
             "source": "Yahoo",
-            "published_at": "2026-12-09T16:04:00Z",
+            "published_at": "2026-12-13T04:05:02Z",
             "primary": false,
             "symbol": "MDT"
           }
@@ -12238,12 +12325,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 73.92,
-          "entry_floor": 66.53,
-          "exit_review_low": 94.77,
-          "exit_review_high": 112.23,
-          "bear_case": 52.61,
-          "scenario_upside_pct": 3.8,
+          "entry_ceiling": 75.87,
+          "entry_floor": 68.28,
+          "exit_review_low": 97.26,
+          "exit_review_high": 115.18,
+          "bear_case": 53.99,
+          "scenario_upside_pct": 6.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12256,12 +12343,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.25,
+            "trailing_pe": 16.81,
             "earnings_growth_assumed_pct": 4.13,
             "scenario_exit_pe": 17.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T17:47:48Z"
+            "metrics_retrieved_at": "2026-12-14T03:48:41Z"
           }
         },
         "ranking_score": 78,
@@ -12866,7 +12953,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Communications",
-        "why": "Net profit margin 22.3% (TTM); Return on equity 30.1% (TTM); Trailing P/E 31.8×; TTM revenue growth 16.1% YoY",
+        "why": "Net profit margin 22.3% (TTM); Return on equity 30.1% (TTM); Trailing P/E 31.0×; TTM revenue growth 16.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12880,35 +12967,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T19:39:11Z",
+            "timestamp": "2026-12-14T03:48:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
-            "timestamp": "2026-12-10T14:15:38Z",
-            "url": "https://finnhub.io/api/news?id=07f3078b9c3b963a2f868e205f86384b7778618936650678012a9688bad42312"
+            "value": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
+            "timestamp": "2026-12-13T01:17:00Z",
+            "url": "https://finnhub.io/api/news?id=acdcf84539070f8d08607b249c8e0e8df03c0b898a615fd54dcd97eecc4e1e43"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T19:39:11Z",
+        "fundamentals_at": "2026-12-14T03:48:41Z",
         "price": 117.58,
         "currency": "USD",
         "change_pct": 1.292,
         "news": [
           {
-            "headline": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
-            "url": "https://finnhub.io/api/news?id=07f3078b9c3b963a2f868e205f86384b7778618936650678012a9688bad42312",
+            "headline": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
+            "url": "https://finnhub.io/api/news?id=acdcf84539070f8d08607b249c8e0e8df03c0b898a615fd54dcd97eecc4e1e43",
             "source": "Yahoo",
-            "published_at": "2026-12-10T14:15:38Z",
+            "published_at": "2026-12-13T01:17:00Z",
             "primary": false,
             "symbol": "CSCO"
           },
           {
-            "headline": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: “Time to Accelerate, Not Pause,” Cisco Says",
-            "url": "https://finnhub.io/api/news?id=3eeb70d4e6a0e7e6f0f49985251f25d89da47e517a63a846915f4825e98a8b19",
+            "headline": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
+            "url": "https://finnhub.io/api/news?id=3b101c8038b41fb3fd09501ddd9d8ee54a1abc4422e17a5a3eab9537ca92edc3",
             "source": "Yahoo",
-            "published_at": "2026-12-10T12:58:55Z",
+            "published_at": "2026-12-12T13:09:07Z",
             "primary": false,
             "symbol": "CSCO"
           }
@@ -12918,12 +13005,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 58.33,
-          "entry_floor": 52.5,
-          "exit_review_low": 74.79,
-          "exit_review_high": 90.35,
-          "bear_case": 40.32,
-          "scenario_upside_pct": -36.4,
+          "entry_ceiling": 59.82,
+          "entry_floor": 53.83,
+          "exit_review_low": 76.69,
+          "exit_review_high": 92.64,
+          "bear_case": 41.34,
+          "scenario_upside_pct": -34.8,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12936,12 +13023,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 31.78,
+            "trailing_pe": 30.99,
             "earnings_growth_assumed_pct": 7.22,
             "scenario_exit_pe": 18.85,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-10T19:39:11Z"
+            "metrics_retrieved_at": "2026-12-14T03:48:41Z"
           }
         },
         "ranking_score": 77,
@@ -13893,85 +13980,6 @@
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-13T09:54:05Z"
           }
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "NEE",
-        "name": "NextEra Energy, Inc.",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Utilities",
-        "why": "Net profit margin 40.4% (TTM); Return on equity 20.4% (TTM); Trailing P/E 14.4×; TTM revenue growth 9.6% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$80.04",
-            "timestamp": "2026-12-11T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T09:54:05Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "A Memo To NextEra's FPL Team About Signing Data Centers",
-            "timestamp": "2026-12-11T12:17:49Z",
-            "url": "https://finnhub.io/api/news?id=46cb9997bb69e522a78d92ebac50f60e64cde25a81e70b136a9defd6fd2a1cc9"
-          }
-        ],
-        "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-13T09:54:05Z",
-        "price": 80.04,
-        "currency": "USD",
-        "change_pct": -2.899,
-        "news": [
-          {
-            "headline": "A Memo To NextEra's FPL Team About Signing Data Centers",
-            "url": "https://finnhub.io/api/news?id=46cb9997bb69e522a78d92ebac50f60e64cde25a81e70b136a9defd6fd2a1cc9",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T12:17:49Z",
-            "primary": false,
-            "symbol": "NEE"
-          },
-          {
-            "headline": "NextEra Energy (NEE) Expects Dominion Energy Transaction to Accelerate Its Long-Term Growth Trajectory",
-            "url": "https://finnhub.io/api/news?id=897856a55b7ff897943cb6c42b3ec537ff9ef09ffcac276677a90f94b298a03e",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T16:07:02Z",
-            "primary": false,
-            "symbol": "NEE"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Utilities; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-11T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 76,
         "rank_method": "FINANCIAL RULES"
@@ -15614,7 +15622,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-14T01:52:36Z",
+      "generated_at": "2026-12-14T03:48:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2131,
