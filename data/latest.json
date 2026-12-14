@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:02:40Z",
+  "generated_at": "2026-12-14T12:53:54Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-14T11:02:40Z",
+      "checked_at": "2026-12-14T12:53:54Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-14T11:02:40Z",
+      "checked_at": "2026-12-14T12:53:54Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-14T11:02:40Z",
+      "checked_at": "2026-12-14T12:53:54Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-14T11:02:40Z",
+      "checked_at": "2026-12-14T12:53:54Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-14T11:02:40Z",
+      "checked_at": "2026-12-14T12:53:54Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-14T11:02:40Z",
+    "generated_at": "2026-12-14T12:53:54Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8764,7 +8764,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.4×; TTM revenue growth 84.1% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.2×; TTM revenue growth 84.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -8778,35 +8778,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-11T03:50:10Z",
+            "timestamp": "2026-12-14T12:53:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "U.S. Bancorp vs. Associated Banc-Corp: Which Dividend Stock Pays You More in 10 Years?",
-            "timestamp": "2026-12-10T20:07:21Z",
-            "url": "https://finnhub.io/api/news?id=0082a637cc5598df3b8cf8063a91b3bc20e8c69c01646970862f707810132a53"
+            "value": "A 72-Year-Old With $350,000 in U.S. Bancorp, PNC and Iron Mountain Collects $1,154 a Month in Dividends. How Safe Is Each Check?",
+            "timestamp": "2026-12-11T18:24:30Z",
+            "url": "https://finnhub.io/api/news?id=de37e4ea449cd23b2b408a05e24044d7b785666ddd1ab2eab9d74bcdc6b5f1c8"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-11T03:50:10Z",
+        "fundamentals_at": "2026-12-14T12:53:54Z",
         "price": 52.49,
         "currency": "USD",
         "change_pct": -1.741,
         "news": [
           {
-            "headline": "U.S. Bancorp vs. Associated Banc-Corp: Which Dividend Stock Pays You More in 10 Years?",
-            "url": "https://finnhub.io/api/news?id=0082a637cc5598df3b8cf8063a91b3bc20e8c69c01646970862f707810132a53",
+            "headline": "A 72-Year-Old With $350,000 in U.S. Bancorp, PNC and Iron Mountain Collects $1,154 a Month in Dividends. How Safe Is Each Check?",
+            "url": "https://finnhub.io/api/news?id=de37e4ea449cd23b2b408a05e24044d7b785666ddd1ab2eab9d74bcdc6b5f1c8",
             "source": "Yahoo",
-            "published_at": "2026-12-10T20:07:21Z",
+            "published_at": "2026-12-11T18:24:30Z",
             "primary": false,
             "symbol": "USB"
           },
           {
-            "headline": "U.S. Bancorp (USB) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-            "url": "https://finnhub.io/api/news?id=67deae07c3b7a5fdd249c6c43882821f9756941dbc360b11f8b4933f080ddbef",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-09T12:35:25Z",
+            "headline": "U.S. Bancorp Sees Strong Fourth Quarter, Pledges Positive Operating Leverage in 2027",
+            "url": "https://finnhub.io/api/news?id=e85bd00823d3ff38d14435ce616331968ee205f89e66ee092182777330d471a7",
+            "source": "Yahoo",
+            "published_at": "2026-12-11T17:12:33Z",
             "primary": false,
             "symbol": "USB"
           }
@@ -15622,7 +15622,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-14T11:02:40Z",
+      "generated_at": "2026-12-14T12:53:54Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2131,
@@ -15632,8 +15632,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 65,
-        "waiting": 126,
+        "not_triggered": 85,
+        "waiting": 106,
         "unverified": 0,
         "skipped": 1940,
         "benchmark_beaten": 0
@@ -18040,6 +18040,446 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-30|AMZN|WAIT FOR ENTRY",
+          "symbol": "AMZN",
+          "name": "Amazon.com Inc",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 254.12,
+          "buy_ceiling": 201.86,
+          "sell_review": 258.79,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 19.6×; TTM revenue growth 15.3% YoY",
+          "score": 83,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|META|WAIT FOR ENTRY",
+          "symbol": "META",
+          "name": "Meta Platforms, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 628.96,
+          "buy_ceiling": 557.76,
+          "sell_review": 715.08,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 20.7×; TTM revenue growth 27.5% YoY",
+          "score": 80,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|NFLX|WAIT FOR ENTRY",
+          "symbol": "NFLX",
+          "name": "Netflix, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 60.93,
+          "buy_ceiling": 55.5,
+          "sell_review": 71.15,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.9×; TTM revenue growth 14.7% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|CAT|WAIT FOR ENTRY",
+          "symbol": "CAT",
+          "name": "Caterpillar Inc",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 561.74,
+          "buy_ceiling": 438.37,
+          "sell_review": 562.01,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 21.6×; TTM revenue growth 20.3% YoY",
+          "score": 73,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|GEV|WAIT FOR ENTRY",
+          "symbol": "GEV",
+          "name": "GE Vernova Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 735.31,
+          "buy_ceiling": 626.62,
+          "sell_review": 803.36,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 18.8×; TTM revenue growth 16.9% YoY",
+          "score": 82,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|GRAB|WAIT FOR ENTRY",
+          "symbol": "GRAB",
+          "name": "Grab Holdings Limited",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 2.87,
+          "buy_ceiling": 2.52,
+          "sell_review": 3.23,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 14.8% (TTM); Return on equity 8.8% (TTM); Trailing P/E 19.9×; TTM revenue growth 22.9% YoY",
+          "score": 68,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|BMY|WAIT FOR ENTRY",
+          "symbol": "BMY",
+          "name": "Bristol-Myers Squibb Company",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 61.12,
+          "buy_ceiling": 57.45,
+          "sell_review": 73.65,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 13.5×; TTM revenue growth 4.2% YoY",
+          "score": 76,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|YUM|WAIT FOR ENTRY",
+          "symbol": "YUM",
+          "name": "Yum! Brands, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 166.97,
+          "buy_ceiling": 152.2,
+          "sell_review": 232.56,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 39.1% (TTM); Return on equity 117.6% (TTM); Trailing P/E 12.8×; TTM revenue growth 9.1% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|ONON|WAIT FOR ENTRY",
+          "symbol": "ONON",
+          "name": "On Holding AG",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 31.79,
+          "buy_ceiling": 25.09,
+          "sell_review": 32.16,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 20.2×; TTM revenue growth 16.7% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|HCA|WAIT FOR ENTRY",
+          "symbol": "HCA",
+          "name": "HCA Healthcare, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 500.97,
+          "buy_ceiling": 425.82,
+          "sell_review": 545.92,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 15.4×; TTM revenue growth 5.8% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|BKNG|WAIT FOR ENTRY",
+          "symbol": "BKNG",
+          "name": "Booking Holdings Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 150.39,
+          "buy_ceiling": 141.36,
+          "sell_review": 181.23,
+          "risk": "Price near reported 52-week low",
+          "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.5×; TTM revenue growth 11.5% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|CCL|WAIT FOR ENTRY",
+          "symbol": "CCL",
+          "name": "Carnival Corporation Ltd",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 28.15,
+          "buy_ceiling": 27.74,
+          "sell_review": 39.01,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.4% (TTM); Return on equity 23.9% (TTM); Trailing P/E 12.0×; TTM revenue growth 5.2% YoY",
+          "score": 78,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|FIX|WAIT FOR ENTRY",
+          "symbol": "FIX",
+          "name": "Comfort Systems USA, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 1128.64,
+          "buy_ceiling": 903.62,
+          "sell_review": 1158.49,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 23.6×; TTM revenue growth 50.7% YoY",
+          "score": 72,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|FOX|WAIT FOR ENTRY",
+          "symbol": "FOX",
+          "name": "Fox Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T19:51:20Z",
+          "reference_price": 58.87,
+          "buy_ceiling": 46.52,
+          "sell_review": 59.65,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.0% YoY",
+          "score": 75,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|GEN|WAIT FOR ENTRY",
+          "symbol": "GEN",
+          "name": "Gen Digital Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T18:40:39Z",
+          "reference_price": 30.47,
+          "buy_ceiling": 24.71,
+          "sell_review": 42.08,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 14.8×; TTM revenue growth 16.9% YoY",
+          "score": 82,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|PODD|WAIT FOR ENTRY",
+          "symbol": "PODD",
+          "name": "Insulet Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T18:00:30Z",
+          "reference_price": 138.9,
+          "buy_ceiling": 109.25,
+          "sell_review": 140.07,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 13.4% (TTM); Return on equity 17.4% (TTM); Trailing P/E 23.1×; TTM revenue growth 26.5% YoY",
+          "score": 69,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|MLM|WAIT FOR ENTRY",
+          "symbol": "MLM",
+          "name": "Martin Marietta Materials, Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 542.57,
+          "buy_ceiling": 451.79,
+          "sell_review": 579.21,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 31.9% (TTM); Return on equity 18.2% (TTM); Trailing P/E 16.6×; TTM revenue growth 8.6% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|NUE|WAIT FOR ENTRY",
+          "symbol": "NUE",
+          "name": "Nucor Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 256.75,
+          "buy_ceiling": 220.66,
+          "sell_review": 352.6,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 16.1×; TTM revenue growth 21.8% YoY",
+          "score": 79,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|NXPI|WAIT FOR ENTRY",
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors NV",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 253.19,
+          "buy_ceiling": 205.09,
+          "sell_review": 262.93,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.0×; TTM revenue growth 14.6% YoY",
+          "score": 83,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-11-30|TEL|WAIT FOR ENTRY",
+          "symbol": "TEL",
+          "name": "TE Connectivity PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-11-29T12:02:12Z",
+          "quote_at": "2026-11-27T21:00:00Z",
+          "reference_price": 217.82,
+          "buy_ceiling": 181.63,
+          "sell_review": 232.86,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.6×; TTM revenue growth 15.2% YoY",
+          "score": 86,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-13",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-23|CTSH|WAIT FOR ENTRY",
           "symbol": "CTSH",
           "name": "Cognizant Technology Solutions Corporation",
@@ -18915,446 +19355,6 @@
             "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
             "entry_window_ended": "2026-12-05",
             "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|TEL|WAIT FOR ENTRY",
-          "symbol": "TEL",
-          "name": "TE Connectivity PLC",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T16:55:12Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 199.97,
-          "buy_ceiling": 166.96,
-          "sell_review": 214.06,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.6×; TTM revenue growth 15.2% YoY",
-          "score": 79,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|TER|WAIT FOR ENTRY",
-          "symbol": "TER",
-          "name": "Teradyne, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T16:55:12Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 204.775,
-          "buy_ceiling": 163.13,
-          "sell_review": 209.15,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 27.5% (TTM); Return on equity 42.0% (TTM); Trailing P/E 23.7×; TTM revenue growth 74.9% YoY",
-          "score": 66,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|RCL|WAIT FOR ENTRY",
-          "symbol": "RCL",
-          "name": "Royal Caribbean Cruises Ltd.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T14:58:01Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 296.48,
-          "buy_ceiling": 240.21,
-          "sell_review": 307.96,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 17.4×; TTM revenue growth 9.7% YoY",
-          "score": 76,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|STX|WAIT FOR ENTRY",
-          "symbol": "STX",
-          "name": "Seagate Technology Holdings PLC",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T14:58:01Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 457.01,
-          "buy_ceiling": 361.44,
-          "sell_review": 463.38,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 31.9% (TTM); Return on equity 245.1% (TTM); Trailing P/E 23.9×; TTM revenue growth 44.4% YoY",
-          "score": 66,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|PPG|WAIT FOR ENTRY",
-          "symbol": "PPG",
-          "name": "PPG Industries, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T14:07:02Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 117.12,
-          "buy_ceiling": 92.83,
-          "sell_review": 119.01,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.7×; TTM revenue growth 6.4% YoY",
-          "score": 78,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|NUE|WAIT FOR ENTRY",
-          "symbol": "NUE",
-          "name": "Nucor Corporation",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T11:53:30Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 239.62,
-          "buy_ceiling": 216.85,
-          "sell_review": 350.09,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 15.1×; TTM revenue growth 21.8% YoY",
-          "score": 79,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|NXPI|WAIT FOR ENTRY",
-          "symbol": "NXPI",
-          "name": "NXP Semiconductors NV",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T11:53:30Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 235.15,
-          "buy_ceiling": 183.82,
-          "sell_review": 235.66,
-          "risk": "Large one-session price move (-6.6%)",
-          "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.7×; TTM revenue growth 14.6% YoY",
-          "score": 75,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|MLM|WAIT FOR ENTRY",
-          "symbol": "MLM",
-          "name": "Martin Marietta Materials, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T09:55:53Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 500.74,
-          "buy_ceiling": 441.46,
-          "sell_review": 565.98,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 31.9% (TTM); Return on equity 18.2% (TTM); Trailing P/E 15.7×; TTM revenue growth 8.6% YoY",
-          "score": 82,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|PODD|WAIT FOR ENTRY",
-          "symbol": "PODD",
-          "name": "Insulet Corporation",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T07:19:33Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 133.17,
-          "buy_ceiling": 108.91,
-          "sell_review": 139.62,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 13.4% (TTM); Return on equity 17.4% (TTM); Trailing P/E 22.2×; TTM revenue growth 26.5% YoY",
-          "score": 69,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|GEN|WAIT FOR ENTRY",
-          "symbol": "GEN",
-          "name": "Gen Digital Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T05:03:10Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 29.19,
-          "buy_ceiling": 24.71,
-          "sell_review": 41.32,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 14.5×; TTM revenue growth 16.9% YoY",
-          "score": 79,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|FOX|WAIT FOR ENTRY",
-          "symbol": "FOX",
-          "name": "Fox Corporation",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-21T03:59:33Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 56.14,
-          "buy_ceiling": 45.37,
-          "sell_review": 58.17,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 11.3% (TTM); Return on equity 17.6% (TTM); Trailing P/E 16.9×; TTM revenue growth 9.0% YoY",
-          "score": 75,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|BKNG|WAIT FOR ENTRY",
-          "symbol": "BKNG",
-          "name": "Booking Holdings Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T21:05:16Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 144.91,
-          "buy_ceiling": 136.8,
-          "sell_review": 175.38,
-          "risk": "Price near reported 52-week low",
-          "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.4×; TTM revenue growth 11.5% YoY",
-          "score": 78,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|HCA|WAIT FOR ENTRY",
-          "symbol": "HCA",
-          "name": "HCA Healthcare, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T17:06:24Z",
-          "quote_at": "2026-11-20T17:09:33Z",
-          "reference_price": 473.97,
-          "buy_ceiling": 437.14,
-          "sell_review": 560.44,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.2×; TTM revenue growth 5.8% YoY",
-          "score": 78,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|INTU|WAIT FOR ENTRY",
-          "symbol": "INTU",
-          "name": "Intuit Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T16:04:55Z",
-          "quote_at": "2026-11-20T16:07:47Z",
-          "reference_price": 280.66,
-          "buy_ceiling": 232.68,
-          "sell_review": 298.31,
-          "risk": "Large drawdown: recovery is not assured",
-          "why": "Net profit margin 21.3% (TTM); Return on equity 23.4% (TTM); Trailing P/E 18.3×; TTM revenue growth 13.9% YoY",
-          "score": 69,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|ACN|WAIT FOR ENTRY",
-          "symbol": "ACN",
-          "name": "Accenture PLC",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T15:04:23Z",
-          "quote_at": "2026-11-20T15:07:06Z",
-          "reference_price": 226.74,
-          "buy_ceiling": 187.44,
-          "sell_review": 240.31,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 16.1×; TTM revenue growth 6.5% YoY",
-          "score": 72,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|ONON|WAIT FOR ENTRY",
-          "symbol": "ONON",
-          "name": "On Holding AG",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T13:23:07Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 30.82,
-          "buy_ceiling": 24.91,
-          "sell_review": 31.94,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 19.7×; TTM revenue growth 16.7% YoY",
-          "score": 75,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|YUM|WAIT FOR ENTRY",
-          "symbol": "YUM",
-          "name": "Yum! Brands, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T11:15:24Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 159.33,
-          "buy_ceiling": 152.2,
-          "sell_review": 232.09,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 39.1% (TTM); Return on equity 117.6% (TTM); Trailing P/E 12.3×; TTM revenue growth 9.1% YoY",
-          "score": 78,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|BMY|WAIT FOR ENTRY",
-          "symbol": "BMY",
-          "name": "Bristol-Myers Squibb Company",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T08:06:57Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 58.34,
-          "buy_ceiling": 56.95,
-          "sell_review": 74.11,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 12.8×; TTM revenue growth 4.2% YoY",
-          "score": 73,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|META|WAIT FOR ENTRY",
-          "symbol": "META",
-          "name": "Meta Platforms, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T07:48:44Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 596.22,
-          "buy_ceiling": 523.16,
-          "sell_review": 670.72,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 20.9×; TTM revenue growth 27.5% YoY",
-          "score": 80,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|CRM|WAIT FOR ENTRY",
-          "symbol": "CRM",
-          "name": "Salesforce, Inc.",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-20T07:48:44Z",
-          "quote_at": "2026-11-19T21:00:00Z",
-          "reference_price": 183.31,
-          "buy_ceiling": 163.93,
-          "sell_review": 210.16,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 22.0% (TTM); Return on equity 20.2% (TTM); Trailing P/E 16.2×; TTM revenue growth 11.2% YoY",
-          "score": 75,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-04",
-            "session_count": 10
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
