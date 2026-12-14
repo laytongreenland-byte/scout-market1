@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:20:37Z",
+  "generated_at": "2026-12-14T00:09:18Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-13T22:20:37Z",
+      "checked_at": "2026-12-14T00:09:18Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-13T22:20:37Z",
+      "checked_at": "2026-12-14T00:09:18Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-13T22:20:37Z",
+      "checked_at": "2026-12-14T00:09:18Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-13T22:20:37Z",
+      "checked_at": "2026-12-14T00:09:18Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-13T22:20:37Z",
+      "checked_at": "2026-12-14T00:09:18Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-13T22:20:37Z",
+    "generated_at": "2026-12-14T00:09:18Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10408,7 +10408,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 12.0×; TTM revenue growth 18.2% YoY",
+        "why": "Net profit margin 28.5% (TTM); Return on equity 10.7% (TTM); Trailing P/E 11.6×; TTM revenue growth 18.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10422,16 +10422,39 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T13:59:07Z",
+            "timestamp": "2026-12-14T00:09:18Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "UBS Maintains Buy on EQT, Raises Price Target to $75",
+            "timestamp": "2026-12-11T14:46:46Z",
+            "url": "https://finnhub.io/api/news?id=6c16e9604d76834cfc6cde5f1439edcd70588e19fe6f6e6b5822a97d18343bb0"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T13:59:07Z",
+        "fundamentals_at": "2026-12-14T00:09:18Z",
         "price": 49.23,
         "currency": "USD",
         "change_pct": -3.338,
-        "news": [],
+        "news": [
+          {
+            "headline": "UBS Maintains Buy on EQT, Raises Price Target to $75",
+            "url": "https://finnhub.io/api/news?id=6c16e9604d76834cfc6cde5f1439edcd70588e19fe6f6e6b5822a97d18343bb0",
+            "source": "Benzinga",
+            "published_at": "2026-12-11T14:46:46Z",
+            "primary": false,
+            "symbol": "EQT"
+          },
+          {
+            "headline": "TD Cowen Initiates Coverage On EQT with Hold Rating, Announces Price Target of $53",
+            "url": "https://finnhub.io/api/news?id=457745d66fdcbc111f12832f5a5bcd8cb3c1a7f895d10bbc218e2502133d2c98",
+            "source": "Benzinga",
+            "published_at": "2026-12-10T11:26:27Z",
+            "primary": false,
+            "symbol": "EQT"
+          }
+        ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -11997,7 +12020,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.0% YoY",
+        "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 16.4×; TTM revenue growth 9.0% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -12011,35 +12034,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-10T13:59:07Z",
+            "timestamp": "2026-12-14T00:09:18Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
-            "timestamp": "2026-12-09T18:56:01Z",
-            "url": "https://finnhub.io/api/news?id=7344738dd5cb969aa9f1b9919fd0b382f92aac26070a585782925c66aa776d84"
+            "value": "Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
+            "timestamp": "2026-12-12T13:05:01Z",
+            "url": "https://finnhub.io/api/news?id=339877b81bfa0750b6525d8a1451f69f9b58d58b24dc60e09da9d21d81ff70c6"
           }
         ],
         "as_of": "2026-12-11T21:00:00Z",
-        "fundamentals_at": "2026-12-10T13:59:07Z",
+        "fundamentals_at": "2026-12-14T00:09:18Z",
         "price": 300.52,
         "currency": "USD",
         "change_pct": -0.549,
         "news": [
           {
-            "headline": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
-            "url": "https://finnhub.io/api/news?id=7344738dd5cb969aa9f1b9919fd0b382f92aac26070a585782925c66aa776d84",
+            "headline": "Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
+            "url": "https://finnhub.io/api/news?id=339877b81bfa0750b6525d8a1451f69f9b58d58b24dc60e09da9d21d81ff70c6",
             "source": "Yahoo",
-            "published_at": "2026-12-09T18:56:01Z",
+            "published_at": "2026-12-12T13:05:01Z",
             "primary": false,
             "symbol": "AXP"
           },
           {
-            "headline": "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
-            "url": "https://finnhub.io/api/news?id=887ea65942e63085f8173608a5b57da8577562ab1a177b3099403ffbfe1fbaca",
+            "headline": "American Express (AXP) Says 401(k) Cybersecurity Incident Disrupted Employee Account Access",
+            "url": "https://finnhub.io/api/news?id=69baa322a5b3d53b0ad0eeba70fd07fb4824d91e64e2f623ec0cd78ac6048b5f",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:00:00Z",
+            "published_at": "2026-12-12T03:14:17Z",
             "primary": false,
             "symbol": "AXP"
           }
@@ -15591,7 +15614,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-13T22:20:37Z",
+      "generated_at": "2026-12-14T00:09:18Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2131,
