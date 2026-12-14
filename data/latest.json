@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:48:41Z",
+  "generated_at": "2026-12-14T06:00:02Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-14T03:48:41Z",
+      "checked_at": "2026-12-14T06:00:02Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-14T03:48:41Z",
+      "checked_at": "2026-12-14T06:00:02Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-14T03:48:41Z",
+      "checked_at": "2026-12-14T06:00:02Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-14T03:48:41Z",
+      "checked_at": "2026-12-14T06:00:02Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-14T03:48:41Z",
+      "checked_at": "2026-12-14T06:00:02Z",
       "error": ""
     }
   ],
@@ -5994,6 +5994,314 @@
   ],
   "events": [
     {
+      "id": "8729d327350494f638c2",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TEM] Net Asset Value(s)",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "34df3281a6c530ac340e",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HFL] Net Asset Value(s)",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1d837e085d8806deb8aa",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BIT] Transaction in Own Shares",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "0437454fd13938a3b54c",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[DOW] Daily share buy-back notice - Appendix 3C",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/downer-edi",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "a88b24c293137fbc5ae4",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[DOW] Notice of initial substantial holder",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/downer-edi",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "cfa2b202d02e32b7fa5b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[HFL] Issue of Equity",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "a363d0fbccfc253f6a71",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CO2] Carbon Fund acquisition of CO2 units",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "ac782ff89a60e9199397",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[AFI] Key Dates",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "57b7ec99c509263b31ab",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[AFI] Weekly Estimated NTA as at 11 December 2026",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "31f88d25ceade09774af",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BRM] BRM – Notice of acquisition of securities - 11 December 26",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/barramundi",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "fcf3c08032e9b6e346c6",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CEN] November 2026 Operating Report",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/contact-energy",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "a495dc8c36c7607f279a",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CO2] CO2's NTA as at 10 December 2026: 1.548",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "8308d8b2c2ed4e7bc2a3",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[CO2] CO2's NTA as at 11 December 2026: 1.5522",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "3a8fb774690d82ece41e",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[FCT] Net Asset Value as at 10 December 2026",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "9824ccb9ff5dd467a531",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[GEN] Dividend Reinvestment Plan Strike Price",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/general-capital",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "e4b34470aeaca9ee8e26",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[IFT] Infratil Capital Bond Exchange Offer Closes",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/infratil",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "6c3bc3dc9a4d8d3ba8ac",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[KFL] KFL – Notice of acquisition of securities - 11 December 26",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/kingfish",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "247d9b1a5c536d169ab4",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MFB] Ongoing Disclosure Notice - Cecilia Robinson",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/my-food-bag",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "2606a60cf2e0bbe34e35",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MLN] MLN – Notice of acquisition of securities - 11 December 26",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/marlin-global",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "a6644f6cc4c12177bd89",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[NZX] Barrenjoey accredited as NZX Participant",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/nzx",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "223024c1983eda218549",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SKO] SPH Notice - Accident Compensation Corporation (ACC)",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/serko",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "d33793b90301be028093",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SMI] Notification regarding unquoted securities",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "28d586939dfc02ef6d57",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SMI] Application for quotation of securities",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "7c7ab4da4f682939bc30",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SMI] Change of Director’s Interest Notice x2",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "f18791683a347c6ca78b",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[SMI] Cleansing Notice",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "239359f7f9b6f3a1fd82",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[THL] thl enters exclusivity agreement with Indie Campers",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/tourism",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "2372a157d565b6b053f0",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[THL] thl receives revised proposal from Indie Campers",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/tourism",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "d861cbf30f9b0da4ba40",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[TRU] TRU Selected Australian Pavilion World Expo Dubai 2027",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/truscreen",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
       "id": "573da45dc261f723a4c3",
       "type": "MACRO",
       "ticker": null,
@@ -6005,43 +6313,10 @@
       "sentiment": "neutral"
     },
     {
-      "id": "8729d327350494f638c2",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Net Asset Value(s)",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "34df3281a6c530ac340e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HFL] Net Asset Value(s)",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
       "id": "62fff1d52f7cda920096",
       "type": "NZX",
       "ticker": null,
       "title": "[BIT] Net Asset Value(s)",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1d837e085d8806deb8aa",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Transaction in Own Shares",
       "published_at": "2026-12-11T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
       "source": "NZX announcements (NZXplorer RSS)",
@@ -6379,6 +6654,39 @@
       "sentiment": "neutral"
     },
     {
+      "id": "15564251eec15be174dd",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[MPG] SPH Notice - Amari Metals Australia Pty Limited",
+      "published_at": "2026-12-11T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1e6d29294f526cfeb66d",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[GNZ] Capital Change Notice - Stapled Shares buyback",
+      "published_at": "2026-12-11T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/goodman-property-trust",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "cb53b4148aa8dfb26e5a",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[AFI] Notification of buy-back",
+      "published_at": "2026-12-11T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
       "id": "5cc0f3b08555dfb88c90",
       "type": "SEC",
       "ticker": "COST",
@@ -6408,39 +6716,6 @@
       "title": "[PCT] SPH Notice - FirstCape Group Limited",
       "published_at": "2026-12-10T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/precinct-properties",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "0437454fd13938a3b54c",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[DOW] Daily share buy-back notice - Appendix 3C",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/downer-edi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a88b24c293137fbc5ae4",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[DOW] Notice of initial substantial holder",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/downer-edi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cfa2b202d02e32b7fa5b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HFL] Issue of Equity",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6639,50 +6914,6 @@
       "title": "[PGW] PGW Executive Leadership Update",
       "published_at": "2026-12-10T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/pgg-wrightson",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a363d0fbccfc253f6a71",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] Carbon Fund acquisition of CO2 units",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "15564251eec15be174dd",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MPG] SPH Notice - Amari Metals Australia Pty Limited",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1e6d29294f526cfeb66d",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GNZ] Capital Change Notice - Stapled Shares buyback",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/goodman-property-trust",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cb53b4148aa8dfb26e5a",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[AFI] Notification of buy-back",
-      "published_at": "2026-12-10T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -7086,241 +7317,10 @@
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
-    },
-    {
-      "id": "d4d943bb16e8b160108a",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MPG] Receipt of Takeover Offer",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a25ad507eca87399c9c7",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NZL] Market Update and Q3 Dividend",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/new-zealand-rural-land",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "754f59fd0acd5f0e08e6",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NZX] Appraisers & Appraisal Reports: Rule and Guidance Changes",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/nzx",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8b8ccb36b2de4e027787",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[VNT] Appendix 3H - notification of cessation of securities",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/ventia-services",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "19ec120c9968613feb90",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PEB] SPH Notice - FirstCape Group Ltd & Harbour Asset Mngmt Ltd",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/pacific-edge",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "be0487f64a5e164d3e73",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SKO] Capital Change Notice - Restricted Share Units",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/serko",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bd12c67cca629f316917",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SKO] ASX Appendix 3G",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/serko",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a0398aadb830d93b8fcb",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Half-year Financial Report",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a0c80f644029fe12269b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Dividend Declaration",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "508daf660aef00370dfb",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[AFI] NTA & Top 25 Investments as at 30 November 2026",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f0a1cf78cd7104759487",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[AFI] Weekly Estimated NTA as at 4 December 2026",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f99c5c33b4a1942297f7",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Compliance with Market Abuse Regulation",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "3eebbd28725d2ebe164c",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] CO2's NTA as at 4 December 2026: 1.5396",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "302a311fc3af288af5a8",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FBU] FBU update on Residential & Development strategic review",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fletcher-building",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "e3051910c11d9f9abd8e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Net Asset Value as at 3 December 2026",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "7eda96c97d14c9db3504",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GNE] Growth at Full Power - Genesis Announces Two New Exec's",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/genesis-energy",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "26298ce73d371a8d4c01",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GNE] Amended Release: Genesis Announces Two New Exec's",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/genesis-energy",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f57e46680960cc66a0c1",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MCY] FY27 Interim results announcement date and webcast details",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/mercury",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "ddfbcd85899ca828c42d",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GTK] Initial D&O Disclosure - John Scott",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/gentrack",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f5bc330a174fae039281",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NZX] SPH Notice - Portland Capital Partnership Pty Ltd",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/nzx",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f28f740eff6c4090c724",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PEB] Pacific Edge to Join the S&P/NZX 50 Index",
-      "published_at": "2026-12-07T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/pacific-edge",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-14T03:48:41Z",
+    "generated_at": "2026-12-14T06:00:02Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -15597,8 +15597,8 @@
     },
     "urgent_alerts": [],
     "learning": {
-      "checked_at": "2026-12-07T06:28:49Z",
-      "last_review_week": "2026-12-07",
+      "checked_at": "2026-12-14T06:00:02Z",
+      "last_review_week": "2026-12-14",
       "status": "COLLECTING",
       "model_active": false,
       "recorded_signals": 2600,
@@ -15622,7 +15622,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-14T03:48:41Z",
+      "generated_at": "2026-12-14T06:00:02Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2131,
