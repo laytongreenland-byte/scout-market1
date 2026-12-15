@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:47:14Z",
+  "generated_at": "2026-12-15T06:48:39Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-15T04:47:14Z",
+      "checked_at": "2026-12-15T06:48:39Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-15T04:47:14Z",
+      "checked_at": "2026-12-15T06:48:39Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-15T04:47:14Z",
+      "checked_at": "2026-12-15T06:48:39Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-15T04:47:14Z",
+      "checked_at": "2026-12-15T06:48:39Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-15T04:47:14Z",
+      "checked_at": "2026-12-15T06:48:39Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-15T04:47:14Z",
+    "generated_at": "2026-12-15T06:48:39Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12929,7 +12929,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Retail",
-        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 15.7% YoY",
+        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 21.6×; TTM revenue growth 15.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12943,35 +12943,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-11T19:35:35Z",
+            "timestamp": "2026-12-15T06:48:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "GameStop’s Cohen may raise another $15B for his audacious eBay takeover plan",
-            "timestamp": "2026-12-11T14:58:53Z",
-            "url": "https://finnhub.io/api/news?id=7cc95560a762a454d7e144b1a74ad6a3d714b9b39d477d1e0c12dedddcb056b6"
+            "value": "GameStop's 600 Million Share Sale Plan Puts The eBay Takeover Back In Play",
+            "timestamp": "2026-12-14T09:23:53Z",
+            "url": "https://finnhub.io/api/news?id=d1bcdc1809ba8b9b1b268e58744b338023d103184a7006dec4fef75f11055519"
           }
         ],
         "as_of": "2026-12-14T21:00:00Z",
-        "fundamentals_at": "2026-12-11T19:35:35Z",
+        "fundamentals_at": "2026-12-15T06:48:39Z",
         "price": 103.54,
         "currency": "USD",
         "change_pct": -1.969,
         "news": [
           {
-            "headline": "GameStop’s Cohen may raise another $15B for his audacious eBay takeover plan",
-            "url": "https://finnhub.io/api/news?id=7cc95560a762a454d7e144b1a74ad6a3d714b9b39d477d1e0c12dedddcb056b6",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T14:58:53Z",
+            "headline": "GameStop's 600 Million Share Sale Plan Puts The eBay Takeover Back In Play",
+            "url": "https://finnhub.io/api/news?id=d1bcdc1809ba8b9b1b268e58744b338023d103184a7006dec4fef75f11055519",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-14T09:23:53Z",
             "primary": false,
             "symbol": "EBAY"
           },
           {
-            "headline": "GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.",
-            "url": "https://finnhub.io/api/news?id=3b2d1c96adbe1da5bb9b503b45976cfa2f669e9067adc12abdf5daad7639e46a",
+            "headline": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
+            "url": "https://finnhub.io/api/news?id=34be9e7ef48a97255c3702601a50f83ebf737c3946a0ce1d70967ba2be0ad7eb",
             "source": "Yahoo",
-            "published_at": "2026-12-11T14:48:00Z",
+            "published_at": "2026-12-11T20:26:03Z",
             "primary": false,
             "symbol": "EBAY"
           }
@@ -15651,7 +15651,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-15T04:47:14Z",
+      "generated_at": "2026-12-15T06:48:39Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2142,
