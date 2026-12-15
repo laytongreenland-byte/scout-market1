@@ -205951,6 +205951,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|CRH|ABOVE BASE CASE",
+      "week": "2026-12-14",
+      "symbol": "CRH",
+      "name": "CRH PLC",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-15T04:47:14Z",
+      "quote_at": "2026-12-14T21:00:00Z",
+      "reference_price": 88.22,
+      "score": 64,
+      "quality_status": "WATCH",
+      "buy_ceiling": 68.27,
+      "sell_review": 87.53,
+      "bear_case": 49.58,
+      "why": "Net profit margin 9.2% (TTM); Return on equity 14.9% (TTM); Trailing P/E 16.8×; TTM revenue growth 5.6% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-15T04:47:14Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }

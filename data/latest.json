@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:54:05Z",
+  "generated_at": "2026-12-15T04:47:14Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-15T02:54:05Z",
+      "checked_at": "2026-12-15T04:47:14Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-15T02:54:05Z",
+      "checked_at": "2026-12-15T04:47:14Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-15T02:54:05Z",
+      "checked_at": "2026-12-15T04:47:14Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-15T02:54:05Z",
+      "checked_at": "2026-12-15T04:47:14Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-15T02:54:05Z",
+      "checked_at": "2026-12-15T04:47:14Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-15T02:54:05Z",
+    "generated_at": "2026-12-15T04:47:14Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8321,7 +8321,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 23.1×; TTM revenue growth 21.2% YoY",
+        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 22.5×; TTM revenue growth 21.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8335,7 +8335,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-11T17:44:30Z",
+            "timestamp": "2026-12-15T04:47:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -8346,7 +8346,7 @@
           }
         ],
         "as_of": "2026-12-14T21:00:00Z",
-        "fundamentals_at": "2026-12-11T17:44:30Z",
+        "fundamentals_at": "2026-12-15T04:47:14Z",
         "price": 434.78,
         "currency": "USD",
         "change_pct": -0.296,
@@ -14982,7 +14982,7 @@
         "status": "WATCH",
         "score": 72,
         "industry": "Technology",
-        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 13.5×; TTM revenue growth 72.1% YoY",
+        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 12.3×; TTM revenue growth 72.1% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -14996,35 +14996,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-11T19:35:35Z",
+            "timestamp": "2026-12-15T04:47:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown",
-            "timestamp": "2026-12-11T16:56:51Z",
-            "url": "https://finnhub.io/api/news?id=1262764bdef6f54e8defe9338ae6b0e3a93c4c3f3e35a86b0bd3075d34af26ce"
+            "value": "DELL is Undervalued at 8.85X P/E: Here's Why You Should Buy the Stock",
+            "timestamp": "2026-12-14T16:18:00Z",
+            "url": "https://finnhub.io/api/news?id=b0dd9f2975cbf66e174ccaf88c42a7f053ee22426c5837c4b6c82ee9dc37cb7d"
           }
         ],
         "as_of": "2026-12-14T21:00:00Z",
-        "fundamentals_at": "2026-12-11T19:35:35Z",
+        "fundamentals_at": "2026-12-15T04:47:14Z",
         "price": 298.61,
         "currency": "USD",
         "change_pct": -0.728,
         "news": [
           {
-            "headline": "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown",
-            "url": "https://finnhub.io/api/news?id=1262764bdef6f54e8defe9338ae6b0e3a93c4c3f3e35a86b0bd3075d34af26ce",
+            "headline": "DELL is Undervalued at 8.85X P/E: Here's Why You Should Buy the Stock",
+            "url": "https://finnhub.io/api/news?id=b0dd9f2975cbf66e174ccaf88c42a7f053ee22426c5837c4b6c82ee9dc37cb7d",
             "source": "Yahoo",
-            "published_at": "2026-12-11T16:56:51Z",
+            "published_at": "2026-12-14T16:18:00Z",
             "primary": false,
             "symbol": "DELL"
           },
           {
-            "headline": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
-            "url": "https://finnhub.io/api/news?id=c6f64d2b62767e0c59c235b49ad97ebbc0aa0c84756daddf6cb4cad8f403d147",
+            "headline": "Data Center Storage Market Forecast to Grow from $64.94 Billion (2026) to $132.64 Billion by 2032, Profiling Dell, NetApp, Pure Storage, HPE, IBM & 21 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=fe4e93158f45df049540e35740e7a33362d0974278c253dd3b6fe806686f930b",
             "source": "Yahoo",
-            "published_at": "2026-12-11T16:08:19Z",
+            "published_at": "2026-12-14T14:06:00Z",
             "primary": false,
             "symbol": "DELL"
           }
@@ -15036,10 +15036,10 @@
           "signal": "QUALITY GATE NOT MET",
           "entry_ceiling": 352.87,
           "entry_floor": 317.58,
-          "exit_review_low": 536.71,
-          "exit_review_high": 655.44,
-          "bear_case": 284.6,
-          "scenario_upside_pct": 79.7,
+          "exit_review_low": 586.89,
+          "exit_review_high": 716.72,
+          "bear_case": 311.21,
+          "scenario_upside_pct": 96.5,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -15052,12 +15052,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.46,
+            "trailing_pe": 12.31,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-11T19:35:35Z"
+            "metrics_retrieved_at": "2026-12-15T04:47:14Z"
           }
         },
         "ranking_score": 72,
@@ -15651,10 +15651,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-15T02:54:05Z",
+      "generated_at": "2026-12-15T04:47:14Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2141,
+        "recorded": 2142,
         "purchase_scenarios": 192,
         "opened": 55,
         "closed": 0,
@@ -15664,10 +15664,30 @@
         "not_triggered": 85,
         "waiting": 107,
         "unverified": 0,
-        "skipped": 1949,
+        "skipped": 1950,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|CRH|ABOVE BASE CASE",
+          "symbol": "CRH",
+          "name": "CRH PLC",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-15T04:47:14Z",
+          "quote_at": "2026-12-14T21:00:00Z",
+          "reference_price": 88.22,
+          "buy_ceiling": 68.27,
+          "sell_review": 87.53,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 9.2% (TTM); Return on equity 14.9% (TTM); Trailing P/E 16.8×; TTM revenue growth 5.6% YoY",
+          "score": 64,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|SHOP|NO RELIABLE PRICE RANGE",
           "symbol": "SHOP",
@@ -18044,26 +18064,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 34.8% (TTM); Return on equity 16.3% (TTM); Trailing P/E 26.1×; TTM revenue growth 12.3% YoY",
           "score": 73,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|DHR|ABOVE BASE CASE",
-          "symbol": "DHR",
-          "name": "Danaher Corporation",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 222.37,
-          "buy_ceiling": 76.87,
-          "sell_review": 98.55,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.9% (TTM); Return on equity 8.2% (TTM); Trailing P/E 37.7×; TTM revenue growth 5.5% YoY",
-          "score": 63,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
