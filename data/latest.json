@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T21:49:00Z",
+  "generated_at": "2026-12-16T22:43:45Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
     "etf_symbols": 64,
-    "quotes_fresh_this_scan": 587,
-    "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 520,
+    "quotes_fresh_this_scan": 571,
+    "quotes_unavailable_or_unverified": 16,
+    "financially_screened": 504,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 298,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T21:49:00Z",
+      "checked_at": "2026-12-16T22:43:45Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T21:49:00Z",
+      "checked_at": "2026-12-16T22:43:45Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T21:49:00Z",
+      "checked_at": "2026-12-16T22:43:45Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
-      "count": 587,
-      "checked_at": "2026-12-16T21:49:00Z",
-      "error": ""
+      "count": 571,
+      "checked_at": "2026-12-16T22:43:45Z",
+      "error": "JKHY: HTTPError, J: HTTPError, KEY: HTTPError, KEYS: HTTPError, KIM: HTTPError, KHC: HTTPError"
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T21:49:00Z",
+      "checked_at": "2026-12-16T22:43:45Z",
       "error": ""
     }
   ],
@@ -4654,7 +4654,8 @@
       "change_pct": 2.358,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "J",
@@ -4663,7 +4664,8 @@
       "change_pct": -0.252,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "KEY",
@@ -4672,7 +4674,8 @@
       "change_pct": 0.346,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "KEYS",
@@ -4681,7 +4684,8 @@
       "change_pct": 4.035,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "KIM",
@@ -4690,7 +4694,8 @@
       "change_pct": -0.531,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "KHC",
@@ -4699,7 +4704,8 @@
       "change_pct": -1.396,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "KR",
@@ -4708,7 +4714,8 @@
       "change_pct": 1.768,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LHX",
@@ -4717,7 +4724,8 @@
       "change_pct": -2.201,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LH",
@@ -4726,7 +4734,8 @@
       "change_pct": 1.513,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LVS",
@@ -4735,7 +4744,8 @@
       "change_pct": -6.089,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LDOS",
@@ -4744,7 +4754,8 @@
       "change_pct": -1.075,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LEN",
@@ -4753,7 +4764,8 @@
       "change_pct": -2.141,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LII",
@@ -4762,7 +4774,8 @@
       "change_pct": -2.508,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LIN",
@@ -4771,7 +4784,8 @@
       "change_pct": 0.006,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LYV",
@@ -4780,7 +4794,8 @@
       "change_pct": -0.388,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "L",
@@ -4789,7 +4804,8 @@
       "change_pct": 0.176,
       "price_at": "2026-12-16T21:00:00Z",
       "source": "Finnhub",
-      "currency": "USD"
+      "currency": "USD",
+      "stale": true
     },
     {
       "symbol": "LITE",
@@ -7321,11 +7337,11 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T21:49:00Z",
+    "generated_at": "2026-12-16T22:43:45Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
-    "screened_with_financials": 520,
+    "screened_with_financials": 504,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -9310,7 +9326,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Trading Companies & Distributors",
-        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 21.9×; TTM revenue growth 9.4% YoY",
+        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 21.8×; TTM revenue growth 9.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9324,35 +9340,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T03:48:41Z",
+            "timestamp": "2026-12-16T22:43:45Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
-            "timestamp": "2026-12-11T14:18:00Z",
-            "url": "https://finnhub.io/api/news?id=f4757bb817bd93dffd7a00421fb8a6ab21970822ab35c093abb211006f9c75e0"
+            "value": "Crane Rental Market Forecast to Grow from $55.82 Billion (2026) to $71.50 Billion by 2031, Profiling United Rentals, Sarens, Mammoet & Other Key Players",
+            "timestamp": "2026-12-16T16:07:00Z",
+            "url": "https://finnhub.io/api/news?id=f0f952d927c803a0ac4911424aa683c2536807cd6ea8232c5d824ab0f4b7ee43"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T03:48:41Z",
+        "fundamentals_at": "2026-12-16T22:43:45Z",
         "price": 1035.36,
         "currency": "USD",
         "change_pct": 0.9,
         "news": [
           {
-            "headline": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
-            "url": "https://finnhub.io/api/news?id=f4757bb817bd93dffd7a00421fb8a6ab21970822ab35c093abb211006f9c75e0",
+            "headline": "Crane Rental Market Forecast to Grow from $55.82 Billion (2026) to $71.50 Billion by 2031, Profiling United Rentals, Sarens, Mammoet & Other Key Players",
+            "url": "https://finnhub.io/api/news?id=f0f952d927c803a0ac4911424aa683c2536807cd6ea8232c5d824ab0f4b7ee43",
             "source": "Yahoo",
-            "published_at": "2026-12-11T14:18:00Z",
+            "published_at": "2026-12-16T16:07:00Z",
             "primary": false,
             "symbol": "URI"
           },
           {
-            "headline": "Why Did United Rentals Stock Fall?",
-            "url": "https://finnhub.io/api/news?id=3911bf2a85d10049081fe04de8bae868c08d99987e9589d7e103627290266429",
+            "headline": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
+            "url": "https://finnhub.io/api/news?id=2f58fde7140a2907c15674ea36eb9dbc98e633a00041d0f8eefe59643bef2b18",
             "source": "Yahoo",
-            "published_at": "2026-12-11T13:00:17Z",
+            "published_at": "2026-12-16T07:55:00Z",
             "primary": false,
             "symbol": "URI"
           }
@@ -9362,12 +9378,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 662.47,
-          "entry_floor": 596.22,
-          "exit_review_low": 849.32,
-          "exit_review_high": 1006.58,
-          "bear_case": 470.89,
-          "scenario_upside_pct": -18.0,
+          "entry_ceiling": 666.11,
+          "entry_floor": 599.5,
+          "exit_review_low": 853.99,
+          "exit_review_high": 1012.11,
+          "bear_case": 473.48,
+          "scenario_upside_pct": -17.5,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -9380,12 +9396,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.95,
+            "trailing_pe": 21.83,
             "earnings_growth_assumed_pct": 4.25,
             "scenario_exit_pe": 17.27,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T03:48:41Z"
+            "metrics_retrieved_at": "2026-12-16T22:43:45Z"
           }
         },
         "ranking_score": 82,
@@ -10088,85 +10104,6 @@
           "bear_case": null,
           "scenario_upside_pct": null,
           "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-16T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "KEY",
-        "name": "KeyCorp",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Banking",
-        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 8.9×; TTM revenue growth 57.1% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$17.41",
-            "timestamp": "2026-12-16T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T18:28:40Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Raymond James Reinstates Market Perform on KeyCorp",
-            "timestamp": "2026-12-15T05:26:07Z",
-            "url": "https://finnhub.io/api/news?id=cd9e68120dcc83395ebeb5a3899b4f67148af4424ec53bda0e5399fef526dfba"
-          }
-        ],
-        "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T18:28:40Z",
-        "price": 17.41,
-        "currency": "USD",
-        "change_pct": 0.346,
-        "news": [
-          {
-            "headline": "Raymond James Reinstates Market Perform on KeyCorp",
-            "url": "https://finnhub.io/api/news?id=cd9e68120dcc83395ebeb5a3899b4f67148af4424ec53bda0e5399fef526dfba",
-            "source": "Benzinga",
-            "published_at": "2026-12-15T05:26:07Z",
-            "primary": false,
-            "symbol": "KEY"
-          },
-          {
-            "headline": "KeyCorp Raises 2027 Return Target as Deposits Exceed Expectations",
-            "url": "https://finnhub.io/api/news?id=243c60fadc3f46ed1adef12f9629a3c320e0983b89c92afb14558e2e93119564",
-            "source": "Yahoo",
-            "published_at": "2026-12-13T09:12:06Z",
-            "primary": false,
-            "symbol": "KEY"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Banking; earnings multiple scenario withheld.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -11662,85 +11599,6 @@
           "bear_case": null,
           "scenario_upside_pct": null,
           "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-16T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "JKHY",
-        "name": "Jack Henry & Associates Inc",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Financial Services",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 24.5% (TTM); Trailing P/E 20.6×; TTM revenue growth 7.5% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$148.45",
-            "timestamp": "2026-12-16T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T18:28:40Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Barclays Downgrades Jack Henry & Associates to Equal-Weight, Lowers Price Target to $155",
-            "timestamp": "2026-12-15T08:52:16Z",
-            "url": "https://finnhub.io/api/news?id=ae0d0de06ea28976a5c9630d7f4f49b1e7e5999fba2154c80847fe59d1504cc5"
-          }
-        ],
-        "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T18:28:40Z",
-        "price": 148.45,
-        "currency": "USD",
-        "change_pct": 2.358,
-        "news": [
-          {
-            "headline": "Barclays Downgrades Jack Henry & Associates to Equal-Weight, Lowers Price Target to $155",
-            "url": "https://finnhub.io/api/news?id=ae0d0de06ea28976a5c9630d7f4f49b1e7e5999fba2154c80847fe59d1504cc5",
-            "source": "Benzinga",
-            "published_at": "2026-12-15T08:52:16Z",
-            "primary": false,
-            "symbol": "JKHY"
-          },
-          {
-            "headline": "Jack Henry & Associates, Inc. (JKHY) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-            "url": "https://finnhub.io/api/news?id=0ec50172682efa9fd2993295c166652327f6303a0b63ae15256d4d74a7094402",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-09T19:45:08Z",
-            "primary": false,
-            "symbol": "JKHY"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Financial Services; earnings multiple scenario withheld.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -13912,6 +13770,164 @@
         },
         "ranking_score": 78,
         "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "RJF",
+        "name": "Raymond James Financial, Inc.",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Financial Services",
+        "why": "Net profit margin 13.5% (TTM); Return on equity 18.6% (TTM); Trailing P/E 12.2×; TTM revenue growth 10.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$147.33",
+            "timestamp": "2026-12-16T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-16T02:51:33Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
+            "timestamp": "2026-12-15T12:32:22Z",
+            "url": "https://finnhub.io/api/news?id=0e9a6244f434dc98cb8b3e42911f1d4b9769d28f55868a587bc7863fafcfe786"
+          }
+        ],
+        "as_of": "2026-12-16T21:00:00Z",
+        "fundamentals_at": "2026-12-16T02:51:33Z",
+        "price": 147.33,
+        "currency": "USD",
+        "change_pct": 0.007,
+        "news": [
+          {
+            "headline": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=0e9a6244f434dc98cb8b3e42911f1d4b9769d28f55868a587bc7863fafcfe786",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T12:32:22Z",
+            "primary": false,
+            "symbol": "RJF"
+          },
+          {
+            "headline": "Raymond James Selects LTM to Accelerate Technology Transformation",
+            "url": "https://finnhub.io/api/news?id=1680969a7a759d2a1ea0d33d5782555117b32ceebff491d859aa4d1b06f1e082",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T12:30:00Z",
+            "primary": false,
+            "symbol": "RJF"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Financial Services; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-16T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "PSX",
+        "name": "Phillips 66",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Energy",
+        "why": "Net profit margin 7.5% (TTM); Return on equity 40.8% (TTM); Trailing P/E 7.3×; TTM revenue growth 27.5% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$234.98",
+            "timestamp": "2026-12-16T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-16T16:50:25Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Why Is Phillips 66 (PSX) Raising Spending On The Western Gateway Pipeline?",
+            "timestamp": "2026-12-16T11:09:04Z",
+            "url": "https://finnhub.io/api/news?id=409ee06f5230dd8abb3b636deedd5a5fb8058186156585f6d7e165a723890783"
+          }
+        ],
+        "as_of": "2026-12-16T21:00:00Z",
+        "fundamentals_at": "2026-12-16T16:50:25Z",
+        "price": 234.98,
+        "currency": "USD",
+        "change_pct": 2.187,
+        "news": [
+          {
+            "headline": "Why Is Phillips 66 (PSX) Raising Spending On The Western Gateway Pipeline?",
+            "url": "https://finnhub.io/api/news?id=409ee06f5230dd8abb3b636deedd5a5fb8058186156585f6d7e165a723890783",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T11:09:04Z",
+            "primary": false,
+            "symbol": "PSX"
+          },
+          {
+            "headline": "Phillips 66's Medium-Term Growth Expected From Midstream, Chemical Recovery, RBC Says",
+            "url": "https://finnhub.io/api/news?id=75ff94564cbf54fdec81c69a3b8f00ddeca7afbc64eedf353d5a9b85ee237ff6",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T16:13:42Z",
+            "primary": false,
+            "symbol": "PSX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Energy; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-16T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15552,23 +15568,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T21:49:00Z",
+      "generated_at": "2026-12-16T22:43:45Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2153,
-        "purchase_scenarios": 194,
+        "recorded": 2154,
+        "purchase_scenarios": 195,
         "opened": 60,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 85,
-        "waiting": 109,
+        "waiting": 110,
         "unverified": 0,
         "skipped": 1959,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|ACN|WAIT FOR ENTRY",
+          "symbol": "ACN",
+          "name": "Accenture PLC",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-16T22:43:45Z",
+          "quote_at": "2026-12-16T21:00:00Z",
+          "reference_price": 220.9,
+          "buy_ceiling": 177.92,
+          "sell_review": 228.1,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 16.5×; TTM revenue growth 6.5% YoY",
+          "score": 72,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|BMY|QUALITY GATE NOT MET",
           "symbol": "BMY",
@@ -17949,26 +17985,6 @@
           "sell_review": 522.03,
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 16.6% (TTM); Return on equity 24.7% (TTM); Trailing P/E 32.4×; TTM revenue growth 11.9% YoY",
-          "score": 67,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|DVN|NO RELIABLE PRICE RANGE",
-          "symbol": "DVN",
-          "name": "Devon Energy Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 40.91,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.2% (TTM); Return on equity 12.6% (TTM); Trailing P/E 13.7×; TTM revenue growth 27.1% YoY",
           "score": 67,
           "result": {
             "status": "OBSERVING_SKIP",
