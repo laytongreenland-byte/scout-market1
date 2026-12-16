@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:03:53Z",
+  "generated_at": "2026-12-16T14:03:59Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T13:03:53Z",
+      "checked_at": "2026-12-16T14:03:59Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T13:03:53Z",
+      "checked_at": "2026-12-16T14:03:59Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T13:03:53Z",
+      "checked_at": "2026-12-16T14:03:59Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T13:03:53Z",
+      "checked_at": "2026-12-16T14:03:59Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T13:03:53Z",
+      "checked_at": "2026-12-16T14:03:59Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T13:03:53Z",
+    "generated_at": "2026-12-16T14:03:59Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7499,7 +7499,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.1×; TTM revenue growth 13.3% YoY",
+        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.8×; TTM revenue growth 13.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7513,35 +7513,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T11:32:07Z",
+            "timestamp": "2026-12-16T14:03:59Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know",
-            "timestamp": "2026-12-11T22:00:02Z",
-            "url": "https://finnhub.io/api/news?id=618c4b0b513edc7a1072fd9b5c847e8b405366c454362fc15a70e6c364054f35"
+            "value": "ConocoPhillips: Buy The Dip",
+            "timestamp": "2026-12-15T08:27:29Z",
+            "url": "https://finnhub.io/api/news?id=22da5557ac22f862d481d9e66baf868b59264b52f2c34de48f0109388426d1bb"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T11:32:07Z",
+        "fundamentals_at": "2026-12-16T14:03:59Z",
         "price": 123.04,
         "currency": "USD",
         "change_pct": -1.78,
         "news": [
           {
-            "headline": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=618c4b0b513edc7a1072fd9b5c847e8b405366c454362fc15a70e6c364054f35",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T22:00:02Z",
+            "headline": "ConocoPhillips: Buy The Dip",
+            "url": "https://finnhub.io/api/news?id=22da5557ac22f862d481d9e66baf868b59264b52f2c34de48f0109388426d1bb",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-15T08:27:29Z",
             "primary": false,
             "symbol": "COP"
           },
           {
-            "headline": "ConocoPhillips, Exxon Mobil Among Energy Stocks Favored as Oil Momentum Cools, Morgan Stanley Says",
-            "url": "https://finnhub.io/api/news?id=a1644d272a0d019b667c660ad47be71f7f62e797ddbf1c9987cbc38bfe98f6c2",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T16:20:19Z",
+            "headline": "Scotiabank Initiates Coverage On ConocoPhillips with Sector Outperform Rating, Announces Price Target of $168",
+            "url": "https://finnhub.io/api/news?id=a5b73c0275ec443011ec0c9efcb8ed1aadf561822448d1d63a28bf82bae7129c",
+            "source": "Benzinga",
+            "published_at": "2026-12-14T16:51:19Z",
             "primary": false,
             "symbol": "COP"
           }
@@ -8179,7 +8179,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Energy",
-        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 8.9×; TTM revenue growth 30.0% YoY",
+        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 8.7×; TTM revenue growth 30.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8193,35 +8193,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T13:35:51Z",
+            "timestamp": "2026-12-16T14:03:59Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Granite Ridge Resources shares are trading lower after the company reported worse-than-expected Q4 financial results.",
-            "timestamp": "2026-12-11T10:26:24Z",
-            "url": "https://finnhub.io/api/news?id=303497bcf11be990c28b12f050a4241382fa47073aeafcacca9527374a7ec8d4"
+            "value": "Archer-Daniels-Midland or EOG Resources: Only One Gets My Dividend Dollars for the Next 10 Years",
+            "timestamp": "2026-12-15T11:07:43Z",
+            "url": "https://finnhub.io/api/news?id=7794f7c28be4848e7b831d25c632ea2db46449d0f7893dafc19efd4b3fa87278"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T13:35:51Z",
+        "fundamentals_at": "2026-12-16T14:03:59Z",
         "price": 135.63,
         "currency": "USD",
         "change_pct": -2.065,
         "news": [
           {
-            "headline": "Granite Ridge Resources shares are trading lower after the company reported worse-than-expected Q4 financial results.",
-            "url": "https://finnhub.io/api/news?id=303497bcf11be990c28b12f050a4241382fa47073aeafcacca9527374a7ec8d4",
-            "source": "Benzinga",
-            "published_at": "2026-12-11T10:26:24Z",
+            "headline": "Archer-Daniels-Midland or EOG Resources: Only One Gets My Dividend Dollars for the Next 10 Years",
+            "url": "https://finnhub.io/api/news?id=7794f7c28be4848e7b831d25c632ea2db46449d0f7893dafc19efd4b3fa87278",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T11:07:43Z",
             "primary": false,
             "symbol": "EOG"
           },
           {
-            "headline": "TD Cowen Initiates Coverage On EOG Resources with Hold Rating, Announces Price Target of $147",
-            "url": "https://finnhub.io/api/news?id=12b5e451899b68f5875797eaf8317a79551939cac75ea5b8dab010cb73fc62ea",
+            "headline": "Goldman Sachs Maintains Neutral on EOG Resources, Lowers Price Target to $137",
+            "url": "https://finnhub.io/api/news?id=240c4eb550cb1d7874bddf43eaf34c4bc90975efe56057ec40e1de8ceb70dcae",
             "source": "Benzinga",
-            "published_at": "2026-12-10T11:17:11Z",
+            "published_at": "2026-12-15T09:00:38Z",
             "primary": false,
             "symbol": "EOG"
           }
@@ -15584,7 +15584,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T13:03:53Z",
+      "generated_at": "2026-12-16T14:03:59Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2149,
