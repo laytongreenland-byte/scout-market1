@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:04:37Z",
+  "generated_at": "2026-12-16T09:04:58Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T08:04:37Z",
+      "checked_at": "2026-12-16T09:04:58Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T08:04:37Z",
+      "checked_at": "2026-12-16T09:04:58Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T08:04:37Z",
+      "checked_at": "2026-12-16T09:04:58Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T08:04:37Z",
+      "checked_at": "2026-12-16T09:04:58Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T08:04:37Z",
+      "checked_at": "2026-12-16T09:04:58Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T08:04:37Z",
+    "generated_at": "2026-12-16T09:04:58Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10621,7 +10621,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 9.8% (TTM); Return on equity 17.1% (TTM); Trailing P/E 22.8×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 9.8% (TTM); Return on equity 17.1% (TTM); Trailing P/E 23.0×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10635,35 +10635,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
+            "timestamp": "2026-12-16T09:04:58Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Asset Tracking Market Forecast to Grow from $30.57 Billion (2026) to $71.12 Billion by 2032, Profiling Zebra Technologies, Honeywell, Samsara, Trimble, Impinj & 24 Other Key Players",
-            "timestamp": "2026-12-09T18:50:00Z",
-            "url": "https://finnhub.io/api/news?id=e7d88582548c0503f7aa0ffbf47029cc9596c0b4905d38ec59edab18162e754e"
+            "value": "Pharmaceutical Traceability Market Forecast to Grow from $18.90 Billion (2026) to $62.71 Billion by 2032, Profiling TraceLink, Antares Vision, Zebra Technologies & 22 Other Key Players",
+            "timestamp": "2026-12-14T14:32:00Z",
+            "url": "https://finnhub.io/api/news?id=db603716530f264099bc0cbc7c4e629bf8b05e4a32d237dba5c1d665d9155cdd"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
+        "fundamentals_at": "2026-12-16T09:04:58Z",
         "price": 301.74,
         "currency": "USD",
         "change_pct": -0.789,
         "news": [
           {
-            "headline": "Asset Tracking Market Forecast to Grow from $30.57 Billion (2026) to $71.12 Billion by 2032, Profiling Zebra Technologies, Honeywell, Samsara, Trimble, Impinj & 24 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=e7d88582548c0503f7aa0ffbf47029cc9596c0b4905d38ec59edab18162e754e",
+            "headline": "Pharmaceutical Traceability Market Forecast to Grow from $18.90 Billion (2026) to $62.71 Billion by 2032, Profiling TraceLink, Antares Vision, Zebra Technologies & 22 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=db603716530f264099bc0cbc7c4e629bf8b05e4a32d237dba5c1d665d9155cdd",
             "source": "Yahoo",
-            "published_at": "2026-12-09T18:50:00Z",
+            "published_at": "2026-12-14T14:32:00Z",
             "primary": false,
             "symbol": "ZBRA"
           },
           {
-            "headline": "Retailers Can’t Run Warehouses Without Zebra—Why Is It Cheap?",
-            "url": "https://finnhub.io/api/news?id=556d420cf102728ba7a4d660d2f4c643f5dc72b2fd9fc27b85e07d516732b713",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T08:52:02Z",
+            "headline": "Truist Securities Maintains Hold on Zebra Technologies, Lowers Price Target to $369",
+            "url": "https://finnhub.io/api/news?id=8848e4a157bf3e2a94c70af98c95accee338f4a3fb3a22e68fd6a844e04e99fb",
+            "source": "Benzinga",
+            "published_at": "2026-12-14T13:56:15Z",
             "primary": false,
             "symbol": "ZBRA"
           }
@@ -10673,12 +10673,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 211.28,
-          "entry_floor": 190.15,
-          "exit_review_low": 270.87,
-          "exit_review_high": 327.98,
-          "bear_case": 145.52,
-          "scenario_upside_pct": -10.2,
+          "entry_ceiling": 209.42,
+          "entry_floor": 188.48,
+          "exit_review_low": 268.49,
+          "exit_review_high": 325.09,
+          "bear_case": 144.24,
+          "scenario_upside_pct": -11.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10691,12 +10691,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.83,
+            "trailing_pe": 23.03,
             "earnings_growth_assumed_pct": 7.59,
             "scenario_exit_pe": 19.05,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
+            "metrics_retrieved_at": "2026-12-16T09:04:58Z"
           }
         },
         "ranking_score": 82,
@@ -14295,7 +14295,7 @@
         "status": "WATCH",
         "score": 73,
         "industry": "Technology",
-        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 9.9×; TTM revenue growth 43.0% YoY",
+        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 43.0% YoY",
         "risks": [
           "Large drawdown: recovery is not assured"
         ],
@@ -14309,35 +14309,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T01:59:43Z",
+            "timestamp": "2026-12-16T09:04:58Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up",
-            "timestamp": "2026-12-12T15:28:48Z",
-            "url": "https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d"
+            "value": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
+            "timestamp": "2026-12-15T18:24:02Z",
+            "url": "https://finnhub.io/api/news?id=d77f910121a205d006ce956fda7a97fd907281ae3d41c3411f36c6ff9dd25a12"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T01:59:43Z",
+        "fundamentals_at": "2026-12-16T09:04:58Z",
         "price": 313.16,
         "currency": "USD",
         "change_pct": -0.694,
         "news": [
           {
-            "headline": "“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up",
-            "url": "https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d",
+            "headline": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=d77f910121a205d006ce956fda7a97fd907281ae3d41c3411f36c6ff9dd25a12",
             "source": "Yahoo",
-            "published_at": "2026-12-12T15:28:48Z",
+            "published_at": "2026-12-15T18:24:02Z",
             "primary": false,
             "symbol": "WDC"
           },
           {
-            "headline": "Harsh: Western Digital’s CFO Says Memory Makers Exploited the Shortage. So Where Does That Leave Micron and Sandisk?",
-            "url": "https://finnhub.io/api/news?id=f230bb377cf7e35c659a8769a504ee53a94b6c29ab7a7ad9db6619828fe397c3",
+            "headline": "A 65-Year-Old Who Bought 1,000 Western Digital Shares at $172 Just Watched the Stock Rise 4%. Here’s How Much His Gain Has Grown",
+            "url": "https://finnhub.io/api/news?id=6f0cd77921d03004bb96d81c337ac90087910274817cf8778da425685f5089fc",
             "source": "Yahoo",
-            "published_at": "2026-12-11T18:50:37Z",
+            "published_at": "2026-12-15T16:56:42Z",
             "primary": false,
             "symbol": "WDC"
           }
@@ -14349,10 +14349,10 @@
           "signal": "POSSIBLE VALUE TRAP",
           "entry_ceiling": 482.67,
           "entry_floor": 434.4,
-          "exit_review_low": 768.72,
-          "exit_review_high": 938.78,
-          "bear_case": 407.64,
-          "scenario_upside_pct": 145.5,
+          "exit_review_low": 723.78,
+          "exit_review_high": 883.89,
+          "bear_case": 383.8,
+          "scenario_upside_pct": 131.1,
           "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14365,12 +14365,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 9.86,
+            "trailing_pe": 10.47,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T01:59:43Z"
+            "metrics_retrieved_at": "2026-12-16T09:04:58Z"
           }
         },
         "ranking_score": 73,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T08:04:37Z",
+      "generated_at": "2026-12-16T09:04:58Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2148,
