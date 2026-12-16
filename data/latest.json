@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:22:11Z",
+  "generated_at": "2026-12-16T02:05:23Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T00:22:11Z",
+      "checked_at": "2026-12-16T02:05:23Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T00:22:11Z",
+      "checked_at": "2026-12-16T02:05:23Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T00:22:11Z",
+      "checked_at": "2026-12-16T02:05:23Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T00:22:11Z",
+      "checked_at": "2026-12-16T02:05:23Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T00:22:11Z",
+      "checked_at": "2026-12-16T02:05:23Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T00:22:11Z",
+    "generated_at": "2026-12-16T02:05:23Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13096,7 +13096,7 @@
         "status": "INVESTIGATE",
         "score": 77,
         "industry": "Professional Services",
-        "why": "Net profit margin 27.4% (TTM); Return on equity 47.1% (TTM); Trailing P/E 22.2×; TTM revenue growth 14.0% YoY",
+        "why": "Net profit margin 27.4% (TTM); Return on equity 47.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 14.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13110,35 +13110,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T16:19:55Z",
+            "timestamp": "2026-12-16T02:05:23Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Paychex Stock Underperforming the Nasdaq?",
-            "timestamp": "2026-12-09T16:42:19Z",
-            "url": "https://finnhub.io/api/news?id=49fa8d29901ffa4baafd2465877ce528e9802c913b11f009ed60ee86c6fcb428"
+            "value": "Paychex (PAYX) Reports Next Week: Wall Street Expects Earnings Growth",
+            "timestamp": "2026-12-15T14:00:02Z",
+            "url": "https://finnhub.io/api/news?id=1c9b5a31bec6f8edabce64e5d4f39fd05bf009ecdb7eb7ac150355400467eb64"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T16:19:55Z",
+        "fundamentals_at": "2026-12-16T02:05:23Z",
         "price": 106.38,
         "currency": "USD",
         "change_pct": -2.654,
         "news": [
           {
-            "headline": "Is Paychex Stock Underperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=49fa8d29901ffa4baafd2465877ce528e9802c913b11f009ed60ee86c6fcb428",
+            "headline": "Paychex (PAYX) Reports Next Week: Wall Street Expects Earnings Growth",
+            "url": "https://finnhub.io/api/news?id=1c9b5a31bec6f8edabce64e5d4f39fd05bf009ecdb7eb7ac150355400467eb64",
             "source": "Yahoo",
-            "published_at": "2026-12-09T16:42:19Z",
+            "published_at": "2026-12-15T14:00:02Z",
             "primary": false,
             "symbol": "PAYX"
           },
           {
-            "headline": "Paychex Q2 Results Likely to Beat Analyst Estimates, RBC Says",
-            "url": "https://finnhub.io/api/news?id=bf143f298b2e64aad2e0f52c20c25e2524896095fac1131fe80471d578d55867",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T16:09:07Z",
+            "headline": "Morgan Stanley Maintains Equal-Weight on Paychex, Lowers Price Target to $108",
+            "url": "https://finnhub.io/api/news?id=6f0289dc647f4080d3324d947ba6196b65bc8f08f151041f8b2317bbe9308a8d",
+            "source": "Benzinga",
+            "published_at": "2026-12-15T08:43:52Z",
             "primary": false,
             "symbol": "PAYX"
           }
@@ -13148,12 +13148,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 71.66,
-          "entry_floor": 64.49,
-          "exit_review_low": 91.87,
-          "exit_review_high": 109.09,
-          "bear_case": 50.8,
-          "scenario_upside_pct": -13.6,
+          "entry_ceiling": 73.89,
+          "entry_floor": 66.5,
+          "exit_review_low": 94.73,
+          "exit_review_high": 112.48,
+          "bear_case": 52.38,
+          "scenario_upside_pct": -11.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13166,12 +13166,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.21,
+            "trailing_pe": 21.54,
             "earnings_growth_assumed_pct": 4.53,
             "scenario_exit_pe": 18.35,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T16:19:55Z"
+            "metrics_retrieved_at": "2026-12-16T02:05:23Z"
           }
         },
         "ranking_score": 77,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T00:22:11Z",
+      "generated_at": "2026-12-16T02:05:23Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2147,
