@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:26:32Z",
+  "generated_at": "2026-12-16T00:22:11Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-15T22:26:32Z",
+      "checked_at": "2026-12-16T00:22:11Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-15T22:26:32Z",
+      "checked_at": "2026-12-16T00:22:11Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-15T22:26:32Z",
+      "checked_at": "2026-12-16T00:22:11Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-15T22:26:32Z",
+      "checked_at": "2026-12-16T00:22:11Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-15T22:26:32Z",
+      "checked_at": "2026-12-16T00:22:11Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-15T22:26:32Z",
+    "generated_at": "2026-12-16T00:22:11Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7665,7 +7665,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Technology",
-        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 21.6×; TTM revenue growth 20.3% YoY",
+        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 20.6×; TTM revenue growth 20.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7679,35 +7679,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T12:23:13Z",
+            "timestamp": "2026-12-16T00:22:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
-            "timestamp": "2026-12-12T02:07:59Z",
-            "url": "https://finnhub.io/api/news?id=be1be3ecdc7ea1d0ab6ce6407a6925c1f91c64e5e07169941fdf104ad8d6067e"
+            "value": "How Is NetApp’s Stock Performance Compared to Other Tech Software Stocks",
+            "timestamp": "2026-12-15T12:50:04Z",
+            "url": "https://finnhub.io/api/news?id=bbb4fa297637ad08b87d98ffab77408021f8d709f2d3f107d417a34aa50a6507"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T12:23:13Z",
+        "fundamentals_at": "2026-12-16T00:22:11Z",
         "price": 169.69,
         "currency": "USD",
         "change_pct": 2.899,
         "news": [
           {
-            "headline": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
-            "url": "https://finnhub.io/api/news?id=be1be3ecdc7ea1d0ab6ce6407a6925c1f91c64e5e07169941fdf104ad8d6067e",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-12T02:07:59Z",
+            "headline": "How Is NetApp’s Stock Performance Compared to Other Tech Software Stocks",
+            "url": "https://finnhub.io/api/news?id=bbb4fa297637ad08b87d98ffab77408021f8d709f2d3f107d417a34aa50a6507",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T12:50:04Z",
             "primary": false,
             "symbol": "NTAP"
           },
           {
-            "headline": "What NetApp Stock Still Has Left To Prove",
-            "url": "https://finnhub.io/api/news?id=e2790ab5b3bb5f6fe4ba00503cdb14f8671ddf17670280dfb2ff09798807ba17",
-            "source": "Yahoo",
-            "published_at": "2026-12-10T13:13:08Z",
+            "headline": "NetApp (NASDAQ:NTAP) Fits Dividend Quality Screen With Strong Profitability and Adequate Financial Health",
+            "url": "https://finnhub.io/api/news?id=bd31cf945c9c4ac27e8bdd7559ffa8454f931ee5d3380d68de48acdce74127ca",
+            "source": "ChartMill",
+            "published_at": "2026-12-15T11:00:45Z",
             "primary": false,
             "symbol": "NTAP"
           }
@@ -7717,12 +7717,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 133.03,
-          "entry_floor": 119.72,
-          "exit_review_low": 170.55,
-          "exit_review_high": 208.27,
-          "bear_case": 90.44,
-          "scenario_upside_pct": 0.5,
+          "entry_ceiling": 139.35,
+          "entry_floor": 125.42,
+          "exit_review_low": 178.66,
+          "exit_review_high": 218.18,
+          "bear_case": 94.74,
+          "scenario_upside_pct": 5.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7735,12 +7735,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.56,
+            "trailing_pe": 20.58,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 19.88,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T12:23:13Z"
+            "metrics_retrieved_at": "2026-12-16T00:22:11Z"
           }
         },
         "ranking_score": 86,
@@ -7752,7 +7752,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 11.6×; TTM revenue growth 32.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 11.3×; TTM revenue growth 32.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7766,35 +7766,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T12:23:13Z",
+            "timestamp": "2026-12-16T00:22:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
-            "timestamp": "2026-12-11T15:40:03Z",
-            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f"
+            "value": "Northern Trust Launches ETFs Targeting Critical Natural Resources and U.S. Power Demand",
+            "timestamp": "2026-12-14T14:30:00Z",
+            "url": "https://finnhub.io/api/news?id=94f5e4ad21105aa370ddf040112f33c62b715dc1a86bffda5cee47d76741c182"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T12:23:13Z",
+        "fundamentals_at": "2026-12-16T00:22:11Z",
         "price": 149.71,
         "currency": "USD",
         "change_pct": -1.823,
         "news": [
           {
-            "headline": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
-            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f",
+            "headline": "Northern Trust Launches ETFs Targeting Critical Natural Resources and U.S. Power Demand",
+            "url": "https://finnhub.io/api/news?id=94f5e4ad21105aa370ddf040112f33c62b715dc1a86bffda5cee47d76741c182",
             "source": "Yahoo",
-            "published_at": "2026-12-11T15:40:03Z",
+            "published_at": "2026-12-14T14:30:00Z",
             "primary": false,
             "symbol": "NTRS"
           },
           {
-            "headline": "What Explains The Move In Northern Trust Stock?",
-            "url": "https://finnhub.io/api/news?id=8517ec88c091cf954748c6bda00e667538c3d23be3afe3ed4480b5790c40cdc8",
+            "headline": "KEY vs. NTRS: Which Stock Should Value Investors Buy Now?",
+            "url": "https://finnhub.io/api/news?id=0632d6e0af88cf71574f492b13633d04fdeda88ec40f4fa0c6e957b6f6b4a32f",
             "source": "Yahoo",
-            "published_at": "2026-12-10T15:51:54Z",
+            "published_at": "2026-12-11T15:40:03Z",
             "primary": false,
             "symbol": "NTRS"
           }
@@ -7831,7 +7831,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Semiconductors",
-        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.6×; TTM revenue growth 14.6% YoY",
+        "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 18.8×; TTM revenue growth 14.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7845,35 +7845,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T14:35:05Z",
+            "timestamp": "2026-12-16T00:22:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
-            "timestamp": "2026-12-11T12:17:10Z",
-            "url": "https://finnhub.io/api/news?id=96f8aa0bf26688b37709c74c17e44a3efbde96206c98d8984ae2fc984584021f"
+            "value": "Why Is NXP Semiconductors (NXPI) Stock Trending?",
+            "timestamp": "2026-12-15T01:44:31Z",
+            "url": "https://finnhub.io/api/news?id=c7ee3dc2d1e5bd302221aee88a76709882e9667cc2e97a4c039b222d2d9ddfa1"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T14:35:05Z",
+        "fundamentals_at": "2026-12-16T00:22:11Z",
         "price": 241.66,
         "currency": "USD",
         "change_pct": 0.461,
         "news": [
           {
-            "headline": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
-            "url": "https://finnhub.io/api/news?id=96f8aa0bf26688b37709c74c17e44a3efbde96206c98d8984ae2fc984584021f",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T12:17:10Z",
+            "headline": "Why Is NXP Semiconductors (NXPI) Stock Trending?",
+            "url": "https://finnhub.io/api/news?id=c7ee3dc2d1e5bd302221aee88a76709882e9667cc2e97a4c039b222d2d9ddfa1",
+            "source": "Benzinga",
+            "published_at": "2026-12-15T01:44:31Z",
             "primary": false,
             "symbol": "NXPI"
           },
           {
-            "headline": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
-            "url": "https://finnhub.io/api/news?id=f34897cdb81854ab9e90e3b0fd6e0ab3d4a041fc8bef582036834eac4cb6ec0f",
+            "headline": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+            "url": "https://finnhub.io/api/news?id=f5c271edc222f5c52e7012519830fee27ea814920cc4352b73bd661399470b68",
             "source": "Yahoo",
-            "published_at": "2026-12-11T10:12:20Z",
+            "published_at": "2026-12-14T23:30:01Z",
             "primary": false,
             "symbol": "NXPI"
           }
@@ -7883,12 +7883,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 189.28,
-          "entry_floor": 170.35,
-          "exit_review_low": 242.67,
-          "exit_review_high": 291.94,
-          "bear_case": 131.64,
-          "scenario_upside_pct": 0.4,
+          "entry_ceiling": 197.71,
+          "entry_floor": 177.94,
+          "exit_review_low": 253.47,
+          "exit_review_high": 304.93,
+          "bear_case": 137.5,
+          "scenario_upside_pct": 4.9,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7901,12 +7901,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.62,
+            "trailing_pe": 18.78,
             "earnings_growth_assumed_pct": 6.55,
             "scenario_exit_pe": 18.49,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T14:35:05Z"
+            "metrics_retrieved_at": "2026-12-16T00:22:11Z"
           }
         },
         "ranking_score": 86,
@@ -10447,7 +10447,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 15.8×; TTM revenue growth 21.8% YoY",
+        "why": "Net profit margin 9.3% (TTM); Return on equity 16.5% (TTM); Trailing P/E 15.3×; TTM revenue growth 21.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10461,35 +10461,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T14:35:05Z",
+            "timestamp": "2026-12-16T00:22:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Nucor (NYSE:NUE): A Decent Value Steel Stock Trading at an Undemanding Valuation",
-            "timestamp": "2026-12-11T11:20:48Z",
-            "url": "https://finnhub.io/api/news?id=f24017fa368209060b3539980f4e090b236ded54eaa03e4dd2a50f34fe3c8dc1"
+            "value": "Nucor (NUE) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "timestamp": "2026-12-15T22:15:03Z",
+            "url": "https://finnhub.io/api/news?id=bc86cbd733cdfd714290bb12833a8fb8619b197d863a42356013b48181f117b5"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T14:35:05Z",
+        "fundamentals_at": "2026-12-16T00:22:11Z",
         "price": 240.9,
         "currency": "USD",
         "change_pct": -1.617,
         "news": [
           {
-            "headline": "Nucor (NYSE:NUE): A Decent Value Steel Stock Trading at an Undemanding Valuation",
-            "url": "https://finnhub.io/api/news?id=f24017fa368209060b3539980f4e090b236ded54eaa03e4dd2a50f34fe3c8dc1",
-            "source": "ChartMill",
-            "published_at": "2026-12-11T11:20:48Z",
+            "headline": "Nucor (NUE) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "url": "https://finnhub.io/api/news?id=bc86cbd733cdfd714290bb12833a8fb8619b197d863a42356013b48181f117b5",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T22:15:03Z",
             "primary": false,
             "symbol": "NUE"
           },
           {
-            "headline": "Is Nucor Corporation Stock Outperforming the S&P 500?",
-            "url": "https://finnhub.io/api/news?id=0da5ee7c3eaa62ecfebba6a96b2542eac23832c4fab8388d12004673479a9a20",
+            "headline": "Nucor Announces Increase in Cash Dividend",
+            "url": "https://finnhub.io/api/news?id=1436181dffdfc52e70062a83463d957d641e65a5b4d08ce8ea1b19c92d347680",
             "source": "Yahoo",
-            "published_at": "2026-12-10T15:00:36Z",
+            "published_at": "2026-12-15T19:00:00Z",
             "primary": false,
             "symbol": "NUE"
           }
@@ -10501,10 +10501,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 221.35,
           "entry_floor": 199.22,
-          "exit_review_low": 336.09,
-          "exit_review_high": 410.44,
-          "bear_case": 178.22,
-          "scenario_upside_pct": 39.5,
+          "exit_review_low": 347.57,
+          "exit_review_high": 424.46,
+          "bear_case": 184.31,
+          "scenario_upside_pct": 44.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10517,12 +10517,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.81,
+            "trailing_pe": 15.28,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.23,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T14:35:05Z"
+            "metrics_retrieved_at": "2026-12-16T00:22:11Z"
           }
         },
         "ranking_score": 82,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-15T22:26:32Z",
+      "generated_at": "2026-12-16T00:22:11Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2147,
