@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:57:26Z",
+  "generated_at": "2026-12-16T11:54:30Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T10:57:26Z",
+      "checked_at": "2026-12-16T11:54:30Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T10:57:26Z",
+      "checked_at": "2026-12-16T11:54:30Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T10:57:26Z",
+      "checked_at": "2026-12-16T11:54:30Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T10:57:26Z",
+      "checked_at": "2026-12-16T11:54:30Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T10:57:26Z",
+      "checked_at": "2026-12-16T11:54:30Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T10:57:26Z",
+    "generated_at": "2026-12-16T11:54:30Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7420,7 +7420,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Banking",
-        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.2×; TTM revenue growth 109.0% YoY",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 11.7×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -7434,35 +7434,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T08:12:39Z",
+            "timestamp": "2026-12-16T11:54:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
-            "timestamp": "2026-12-12T00:35:30Z",
-            "url": "https://finnhub.io/api/news?id=370e72536c7d72beb61e2b40b33407e67215fc5af89634e265390e33a7fabec3"
+            "value": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+            "timestamp": "2026-12-16T01:19:07Z",
+            "url": "https://finnhub.io/api/news?id=b964ef263d1719a9e4a0169e4672e8d2e7260df77343374b770f591b2e728047"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T08:12:39Z",
+        "fundamentals_at": "2026-12-16T11:54:30Z",
         "price": 290.41,
         "currency": "USD",
         "change_pct": -1.251,
         "news": [
           {
-            "headline": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
-            "url": "https://finnhub.io/api/news?id=370e72536c7d72beb61e2b40b33407e67215fc5af89634e265390e33a7fabec3",
+            "headline": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+            "url": "https://finnhub.io/api/news?id=b964ef263d1719a9e4a0169e4672e8d2e7260df77343374b770f591b2e728047",
             "source": "Yahoo",
-            "published_at": "2026-12-12T00:35:30Z",
+            "published_at": "2026-12-16T01:19:07Z",
             "primary": false,
             "symbol": "JPM"
           },
           {
-            "headline": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
-            "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T20:53:26Z",
+            "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
+            "url": "https://finnhub.io/api/news?id=1f34894464e13fa92d5a9ed1906ed65c064ea11e918e2eb0c56e0a181d1a2866",
+            "source": "Fintel",
+            "published_at": "2026-12-16T01:08:53Z",
             "primary": false,
             "symbol": "JPM"
           }
@@ -10961,7 +10961,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Unclassified",
-        "why": "Net profit margin 10.5% (TTM); Return on equity 15.6% (TTM); Trailing P/E 16.1×; TTM revenue growth 19.5% YoY",
+        "why": "Net profit margin 10.5% (TTM); Return on equity 15.6% (TTM); Trailing P/E 16.0×; TTM revenue growth 19.5% YoY",
         "risks": [
           "Industry not independently classified; cross-sector scores are not directly comparable"
         ],
@@ -10975,35 +10975,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T09:54:05Z",
+            "timestamp": "2026-12-16T11:54:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-            "timestamp": "2026-12-11T20:19:37Z",
-            "url": "https://finnhub.io/api/news?id=283c01aa12041d3622ae3bedbd25fe468a87d51da5ae3909a98f6263f97ea2c6"
+            "value": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
+            "timestamp": "2026-12-15T01:20:00Z",
+            "url": "https://finnhub.io/api/news?id=b55bcbd50d11c288a1427057d174b3f0f728d08d8dd11f58a1c4966b9becc408"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T09:54:05Z",
+        "fundamentals_at": "2026-12-16T11:54:30Z",
         "price": 146.63,
         "currency": "USD",
         "change_pct": -3.042,
         "news": [
           {
-            "headline": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-            "url": "https://finnhub.io/api/news?id=283c01aa12041d3622ae3bedbd25fe468a87d51da5ae3909a98f6263f97ea2c6",
+            "headline": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
+            "url": "https://finnhub.io/api/news?id=b55bcbd50d11c288a1427057d174b3f0f728d08d8dd11f58a1c4966b9becc408",
             "source": "Yahoo",
-            "published_at": "2026-12-11T20:19:37Z",
+            "published_at": "2026-12-15T01:20:00Z",
             "primary": false,
             "symbol": "XOM"
           },
           {
-            "headline": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=f2cc957ce24c5efedc275c7708171b579541d3b76c4fd71f30dff75dd37a62bd",
+            "headline": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
+            "url": "https://finnhub.io/api/news?id=283c01aa12041d3622ae3bedbd25fe468a87d51da5ae3909a98f6263f97ea2c6",
             "source": "Yahoo",
-            "published_at": "2026-12-10T21:45:05Z",
+            "published_at": "2026-12-11T20:19:37Z",
             "primary": false,
             "symbol": "XOM"
           }
@@ -11673,7 +11673,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.3×; TTM revenue growth 10.5% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.1×; TTM revenue growth 10.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11687,35 +11687,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T08:12:39Z",
+            "timestamp": "2026-12-16T11:54:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
-            "timestamp": "2026-12-12T16:48:45Z",
-            "url": "https://finnhub.io/api/news?id=58dd59021176033c33df9209a90f9ad324b5e7d8b846f2055c9331a827c808c3"
+            "value": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+            "timestamp": "2026-12-16T08:16:52Z",
+            "url": "https://finnhub.io/api/news?id=5055019191a215fc3ba2aef35de4ae6a3576bc27d056097bc9ce2ce387206b9a"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T08:12:39Z",
+        "fundamentals_at": "2026-12-16T11:54:30Z",
         "price": 773.76,
         "currency": "USD",
         "change_pct": -0.586,
         "news": [
           {
-            "headline": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
-            "url": "https://finnhub.io/api/news?id=58dd59021176033c33df9209a90f9ad324b5e7d8b846f2055c9331a827c808c3",
+            "headline": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+            "url": "https://finnhub.io/api/news?id=5055019191a215fc3ba2aef35de4ae6a3576bc27d056097bc9ce2ce387206b9a",
             "source": "Yahoo",
-            "published_at": "2026-12-12T16:48:45Z",
+            "published_at": "2026-12-16T08:16:52Z",
             "primary": false,
             "symbol": "GS"
           },
           {
-            "headline": "Stephanie Link Says Don’t Sell Target After Goldman’s Downgrade",
-            "url": "https://finnhub.io/api/news?id=730acdee159345f820cfd3bf8be75e2d37e0e88dc3d8cf710ee1e1fb03301e0b",
+            "headline": "Goldman Sachs sees $900 billion catch in Anthropic stock",
+            "url": "https://finnhub.io/api/news?id=1bfabd24d1563c6abb81f9dfdab7df9ca0ba49384c9912faa12ce5d6f3e8948c",
             "source": "Yahoo",
-            "published_at": "2026-12-12T12:17:32Z",
+            "published_at": "2026-12-16T04:17:00Z",
             "primary": false,
             "symbol": "GS"
           }
@@ -15584,7 +15584,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T10:57:26Z",
+      "generated_at": "2026-12-16T11:54:30Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2148,
