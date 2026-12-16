@@ -210249,6 +210249,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|PEP|ABOVE BASE CASE",
+      "week": "2026-12-14",
+      "symbol": "PEP",
+      "name": "PepsiCo, Inc.",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-16T13:03:53Z",
+      "quote_at": "2026-12-15T21:00:00Z",
+      "reference_price": 137.36,
+      "score": 78,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 105.67,
+      "sell_review": 135.47,
+      "bear_case": 76.13,
+      "why": "Net profit margin 11.1% (TTM); Return on equity 50.6% (TTM); Trailing P/E 17.2×; TTM revenue growth 6.4% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-16T13:03:53Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
