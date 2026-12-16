@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:04:58Z",
+  "generated_at": "2026-12-16T09:59:30Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T09:04:58Z",
+      "checked_at": "2026-12-16T09:59:30Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T09:04:58Z",
+      "checked_at": "2026-12-16T09:59:30Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T09:04:58Z",
+      "checked_at": "2026-12-16T09:59:30Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T09:04:58Z",
+      "checked_at": "2026-12-16T09:59:30Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T09:04:58Z",
+      "checked_at": "2026-12-16T09:59:30Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T09:04:58Z",
+    "generated_at": "2026-12-16T09:59:30Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7333,7 +7333,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Retail",
-        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 20.2×; TTM revenue growth 15.3% YoY",
+        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 20.3×; TTM revenue growth 15.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7347,35 +7347,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
+            "timestamp": "2026-12-16T09:59:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Dollar General takes on Walmart, Amazon with new delivery service",
-            "timestamp": "2026-12-12T16:17:00Z",
-            "url": "https://finnhub.io/api/news?id=ffb508dbaa5fed005b03fec84a21e8e7c283c08cbf40dc6b09ce8f696cec0038"
+            "value": "Amazon & Meta shares could rise before their free cash flow rebounds",
+            "timestamp": "2026-12-16T02:56:41Z",
+            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
         "price": 250.87,
         "currency": "USD",
         "change_pct": -0.952,
         "news": [
           {
-            "headline": "Dollar General takes on Walmart, Amazon with new delivery service",
-            "url": "https://finnhub.io/api/news?id=ffb508dbaa5fed005b03fec84a21e8e7c283c08cbf40dc6b09ce8f696cec0038",
+            "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
+            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40",
             "source": "Yahoo",
-            "published_at": "2026-12-12T16:17:00Z",
+            "published_at": "2026-12-16T02:56:41Z",
             "primary": false,
             "symbol": "AMZN"
           },
           {
-            "headline": "“You Have to Be Thinking Two Years Out” on Memory, Says Amazon’s Devices Chief. Micron’s Pricing Power Lasts",
-            "url": "https://finnhub.io/api/news?id=18229b74016a018139bbf5b098d2c68247a8faeda9f495d9fd55b82e95ac5d0e",
+            "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+            "url": "https://finnhub.io/api/news?id=f58012afa50795561771776c59df5e309cfe5acb772ff82deea8b9d8ec94f9b7",
             "source": "Yahoo",
-            "published_at": "2026-12-12T12:51:21Z",
+            "published_at": "2026-12-15T23:07:05Z",
             "primary": false,
             "symbol": "AMZN"
           }
@@ -7385,12 +7385,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 192.99,
-          "entry_floor": 173.69,
-          "exit_review_low": 247.42,
-          "exit_review_high": 298.33,
-          "bear_case": 133.77,
-          "scenario_upside_pct": -1.4,
+          "entry_ceiling": 192.31,
+          "entry_floor": 173.08,
+          "exit_review_low": 246.56,
+          "exit_review_high": 297.28,
+          "bear_case": 133.3,
+          "scenario_upside_pct": -1.7,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7403,12 +7403,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.25,
+            "trailing_pe": 20.32,
             "earnings_growth_assumed_pct": 6.91,
             "scenario_exit_pe": 18.68,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
           }
         },
         "ranking_score": 86,
@@ -8005,7 +8005,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Technology",
-        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 22.9×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 22.3×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8019,35 +8019,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
+            "timestamp": "2026-12-16T09:59:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-            "timestamp": "2026-12-13T00:20:34Z",
-            "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b"
+            "value": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "timestamp": "2026-12-16T06:03:27Z",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
         "price": 422.28,
         "currency": "USD",
         "change_pct": -1.38,
         "news": [
           {
-            "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-            "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
+            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
             "source": "Yahoo",
-            "published_at": "2026-12-13T00:20:34Z",
+            "published_at": "2026-12-16T06:03:27Z",
             "primary": false,
             "symbol": "MSFT"
           },
           {
-            "headline": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
-            "url": "https://finnhub.io/api/news?id=a7453dd947d4e670fc4d03149382e0435d9897e3655bc83ebf4475d10f668a20",
+            "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+            "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
             "source": "Yahoo",
-            "published_at": "2026-12-12T19:21:00Z",
+            "published_at": "2026-12-15T22:39:16Z",
             "primary": false,
             "symbol": "MSFT"
           }
@@ -8057,12 +8057,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 299.92,
-          "entry_floor": 269.92,
-          "exit_review_low": 384.51,
-          "exit_review_high": 466.92,
-          "bear_case": 205.67,
-          "scenario_upside_pct": -8.9,
+          "entry_ceiling": 308.13,
+          "entry_floor": 277.31,
+          "exit_review_low": 395.03,
+          "exit_review_high": 479.7,
+          "bear_case": 211.3,
+          "scenario_upside_pct": -6.5,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8075,12 +8075,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.9,
+            "trailing_pe": 22.29,
             "earnings_growth_assumed_pct": 8.06,
             "scenario_exit_pe": 19.3,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
           }
         },
         "ranking_score": 83,
@@ -8092,7 +8092,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 23.3×; TTM revenue growth 27.5% YoY",
+        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 22.4×; TTM revenue growth 27.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8106,35 +8106,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T06:13:46Z",
+            "timestamp": "2026-12-16T09:59:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-            "timestamp": "2026-12-12T13:33:33Z",
-            "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d"
+            "value": "Amazon & Meta shares could rise before their free cash flow rebounds",
+            "timestamp": "2026-12-16T02:56:41Z",
+            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T06:13:46Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
         "price": 657.72,
         "currency": "USD",
         "change_pct": -0.215,
         "news": [
           {
-            "headline": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-            "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d",
+            "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
+            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40",
             "source": "Yahoo",
-            "published_at": "2026-12-12T13:33:33Z",
+            "published_at": "2026-12-16T02:56:41Z",
             "primary": false,
             "symbol": "META"
           },
           {
-            "headline": "Meta: A JPMorgan Top Pick Into 2027, FCF Risks Overblown",
-            "url": "https://finnhub.io/api/news?id=3c57204be1caca00076a615307ad63970e1b379751c2a5c22eaa57d6b8806786",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-12T10:34:27Z",
+            "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+            "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T22:50:56Z",
             "primary": false,
             "symbol": "META"
           }
@@ -8144,12 +8144,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 517.54,
-          "entry_floor": 465.79,
-          "exit_review_low": 663.51,
-          "exit_review_high": 810.29,
-          "bear_case": 351.85,
-          "scenario_upside_pct": 0.9,
+          "entry_ceiling": 539.68,
+          "entry_floor": 485.71,
+          "exit_review_low": 691.9,
+          "exit_review_high": 844.96,
+          "bear_case": 366.9,
+          "scenario_upside_pct": 5.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8162,12 +8162,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 23.35,
+            "trailing_pe": 22.39,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.61,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T06:13:46Z"
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
           }
         },
         "ranking_score": 83,
@@ -10787,7 +10787,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.0×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10801,35 +10801,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
+            "timestamp": "2026-12-16T09:59:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
-            "timestamp": "2026-12-12T23:11:57Z",
-            "url": "https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26"
+            "value": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "timestamp": "2026-12-16T06:03:27Z",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
         "price": 262.57,
         "currency": "USD",
         "change_pct": -1.508,
         "news": [
           {
-            "headline": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
-            "url": "https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26",
+            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
             "source": "Yahoo",
-            "published_at": "2026-12-12T23:11:57Z",
+            "published_at": "2026-12-16T06:03:27Z",
             "primary": false,
             "symbol": "GOOGL"
           },
           {
-            "headline": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
-            "url": "https://finnhub.io/api/news?id=75ca32b30111594ae85336d19bef3ef0e6b2c68d2bddac5dbe09c91041ff8d97",
+            "headline": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+            "url": "https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5",
             "source": "Yahoo",
-            "published_at": "2026-12-12T17:06:21Z",
+            "published_at": "2026-12-16T00:31:54Z",
             "primary": false,
             "symbol": "GOOGL"
           }
@@ -10839,12 +10839,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 323.63,
-          "entry_floor": 291.27,
-          "exit_review_low": 414.91,
-          "exit_review_high": 506.7,
-          "bear_case": 220.02,
-          "scenario_upside_pct": 58.0,
+          "entry_ceiling": 328.38,
+          "entry_floor": 295.54,
+          "exit_review_low": 420.99,
+          "exit_review_high": 514.12,
+          "bear_case": 223.24,
+          "scenario_upside_pct": 60.3,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10857,12 +10857,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.02,
+            "trailing_pe": 13.82,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
           }
         },
         "ranking_score": 79,
@@ -14382,7 +14382,7 @@
         "status": "WATCH",
         "score": 70,
         "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 13.5×; TTM revenue growth 93.3% YoY",
+        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 13.1×; TTM revenue growth 93.3% YoY",
         "risks": [
           "Large drawdown: recovery is not assured",
           "Price near reported 52-week low"
@@ -14397,35 +14397,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
+            "timestamp": "2026-12-16T09:59:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-            "timestamp": "2026-12-13T00:50:30Z",
-            "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d"
+            "value": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+            "timestamp": "2026-12-16T07:44:36Z",
+            "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
         "price": 119.22,
         "currency": "USD",
         "change_pct": -3.559,
         "news": [
           {
-            "headline": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-            "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d",
+            "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+            "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
             "source": "Yahoo",
-            "published_at": "2026-12-13T00:50:30Z",
+            "published_at": "2026-12-16T07:44:36Z",
             "primary": false,
             "symbol": "NVDA"
           },
           {
-            "headline": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
-            "url": "https://finnhub.io/api/news?id=70ccb265f79bedc0bcd11b7550f9b86d388383870e19ef275b049db8c793fade",
+            "headline": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
+            "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
             "source": "Yahoo",
-            "published_at": "2026-12-13T00:35:24Z",
+            "published_at": "2026-12-16T07:27:21Z",
             "primary": false,
             "symbol": "NVDA"
           }
@@ -14435,12 +14435,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 166.34,
-          "entry_floor": 149.71,
-          "exit_review_low": 213.26,
-          "exit_review_high": 260.43,
-          "bear_case": 113.09,
-          "scenario_upside_pct": 78.9,
+          "entry_ceiling": 171.6,
+          "entry_floor": 154.44,
+          "exit_review_low": 220.0,
+          "exit_review_high": 268.67,
+          "bear_case": 116.66,
+          "scenario_upside_pct": 84.5,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14453,12 +14453,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.53,
+            "trailing_pe": 13.11,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
           }
         },
         "ranking_score": 70,
@@ -14640,6 +14640,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$262.57",
+            "timestamp": "2026-12-15T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-16T09:59:30Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "timestamp": "2026-12-16T06:03:27Z",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d"
+          }
+        ],
+        "as_of": "2026-12-15T21:00:00Z",
+        "fundamentals_at": "2026-12-16T09:59:30Z",
+        "price": 262.57,
+        "currency": "USD",
+        "change_pct": -1.508,
+        "news": [
+          {
+            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T06:03:27Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          },
+          {
+            "headline": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+            "url": "https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T00:31:54Z",
+            "primary": false,
+            "symbol": "GOOGL"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 328.38,
+          "entry_floor": 295.54,
+          "exit_review_low": 420.99,
+          "exit_review_high": 514.12,
+          "bear_case": 223.24,
+          "scenario_upside_pct": 60.3,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-15T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 13.82,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "HON",
         "name": "Honeywell International Inc.",
         "status": "WATCH",
@@ -14724,93 +14811,6 @@
           }
         },
         "ranking_score": 63,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.0×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$262.57",
-            "timestamp": "2026-12-15T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T03:55:19Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
-            "timestamp": "2026-12-12T23:11:57Z",
-            "url": "https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26"
-          }
-        ],
-        "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T03:55:19Z",
-        "price": 262.57,
-        "currency": "USD",
-        "change_pct": -1.508,
-        "news": [
-          {
-            "headline": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
-            "url": "https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26",
-            "source": "Yahoo",
-            "published_at": "2026-12-12T23:11:57Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          },
-          {
-            "headline": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
-            "url": "https://finnhub.io/api/news?id=75ca32b30111594ae85336d19bef3ef0e6b2c68d2bddac5dbe09c91041ff8d97",
-            "source": "Yahoo",
-            "published_at": "2026-12-12T17:06:21Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 323.63,
-          "entry_floor": 291.27,
-          "exit_review_low": 414.91,
-          "exit_review_high": 506.7,
-          "bear_case": 220.02,
-          "scenario_upside_pct": 58.0,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-15T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.02,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T03:55:19Z"
-          }
-        },
-        "ranking_score": 79,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T09:04:58Z",
+      "generated_at": "2026-12-16T09:59:30Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2148,
