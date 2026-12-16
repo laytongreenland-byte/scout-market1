@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:05:23Z",
+  "generated_at": "2026-12-16T02:51:33Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T02:05:23Z",
+      "checked_at": "2026-12-16T02:51:33Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T02:05:23Z",
+      "checked_at": "2026-12-16T02:51:33Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T02:05:23Z",
+      "checked_at": "2026-12-16T02:51:33Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T02:05:23Z",
+      "checked_at": "2026-12-16T02:51:33Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T02:05:23Z",
+      "checked_at": "2026-12-16T02:51:33Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T02:05:23Z",
+    "generated_at": "2026-12-16T02:51:33Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11420,7 +11420,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 21.9×; TTM revenue growth 12.8% YoY",
+        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 21.0×; TTM revenue growth 12.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11434,35 +11434,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T18:11:05Z",
+            "timestamp": "2026-12-16T02:51:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
-            "timestamp": "2026-12-11T22:15:03Z",
-            "url": "https://finnhub.io/api/news?id=9cdd9903adcc36348d5ad77f7e2e34830cfca08ac3be3aa08f13670cc935d77d"
+            "value": "Mindy Grossman walked away from Ralph Lauren with no job. Then Ralph called.",
+            "timestamp": "2026-12-12T21:59:26Z",
+            "url": "https://finnhub.io/api/news?id=43344930c0b40c5e502664f6fe1ec82c18eb1a004fb20bb48fb244c94ffe94d4"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T18:11:05Z",
+        "fundamentals_at": "2026-12-16T02:51:33Z",
         "price": 376.02,
         "currency": "USD",
         "change_pct": -2.348,
         "news": [
           {
-            "headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
-            "url": "https://finnhub.io/api/news?id=9cdd9903adcc36348d5ad77f7e2e34830cfca08ac3be3aa08f13670cc935d77d",
+            "headline": "Mindy Grossman walked away from Ralph Lauren with no job. Then Ralph called.",
+            "url": "https://finnhub.io/api/news?id=43344930c0b40c5e502664f6fe1ec82c18eb1a004fb20bb48fb244c94ffe94d4",
             "source": "Yahoo",
-            "published_at": "2026-12-11T22:15:03Z",
+            "published_at": "2026-12-12T21:59:26Z",
             "primary": false,
             "symbol": "RL"
           },
           {
-            "headline": "Ralph Lauren Corporation Declares Quarterly Dividend",
-            "url": "https://finnhub.io/api/news?id=f5ee9176a0721d2640ff33943127730da76dd5233dae5bf156d72c7b4b5bb5e7",
+            "headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
+            "url": "https://finnhub.io/api/news?id=9cdd9903adcc36348d5ad77f7e2e34830cfca08ac3be3aa08f13670cc935d77d",
             "source": "Yahoo",
-            "published_at": "2026-12-11T21:01:00Z",
+            "published_at": "2026-12-11T22:15:03Z",
             "primary": false,
             "symbol": "RL"
           }
@@ -11472,12 +11472,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 256.49,
-          "entry_floor": 230.84,
-          "exit_review_low": 328.83,
-          "exit_review_high": 393.57,
-          "bear_case": 179.73,
-          "scenario_upside_pct": -12.6,
+          "entry_ceiling": 267.08,
+          "entry_floor": 240.37,
+          "exit_review_low": 342.41,
+          "exit_review_high": 409.82,
+          "bear_case": 187.15,
+          "scenario_upside_pct": -8.9,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11490,12 +11490,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.85,
+            "trailing_pe": 20.98,
             "earnings_growth_assumed_pct": 5.75,
             "scenario_exit_pe": 18.07,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T18:11:05Z"
+            "metrics_retrieved_at": "2026-12-16T02:51:33Z"
           }
         },
         "ranking_score": 79,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T02:05:23Z",
+      "generated_at": "2026-12-16T02:51:33Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2147,
