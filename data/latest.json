@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:53:10Z",
+  "generated_at": "2026-12-16T05:50:16Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T04:53:10Z",
+      "checked_at": "2026-12-16T05:50:16Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T04:53:10Z",
+      "checked_at": "2026-12-16T05:50:16Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T04:53:10Z",
+      "checked_at": "2026-12-16T05:50:16Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T04:53:10Z",
+      "checked_at": "2026-12-16T05:50:16Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T04:53:10Z",
+      "checked_at": "2026-12-16T05:50:16Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T04:53:10Z",
+    "generated_at": "2026-12-16T05:50:16Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7918,7 +7918,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 17.5×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 17.9×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7932,7 +7932,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T23:08:50Z",
+            "timestamp": "2026-12-16T05:50:16Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -7943,7 +7943,7 @@
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T23:08:50Z",
+        "fundamentals_at": "2026-12-16T05:50:16Z",
         "price": 201.22,
         "currency": "USD",
         "change_pct": -0.73,
@@ -7970,12 +7970,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 178.34,
-          "entry_floor": 160.51,
-          "exit_review_low": 228.64,
-          "exit_review_high": 275.57,
-          "bear_case": 123.7,
-          "scenario_upside_pct": 13.6,
+          "entry_ceiling": 175.06,
+          "entry_floor": 157.55,
+          "exit_review_low": 224.44,
+          "exit_review_high": 270.49,
+          "bear_case": 121.42,
+          "scenario_upside_pct": 11.5,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7988,12 +7988,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.54,
+            "trailing_pe": 17.86,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
+            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
           }
         },
         "ranking_score": 86,
@@ -8582,7 +8582,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.0×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.5×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8596,7 +8596,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T23:08:50Z",
+            "timestamp": "2026-12-16T05:50:16Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -8607,7 +8607,7 @@
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T23:08:50Z",
+        "fundamentals_at": "2026-12-16T05:50:16Z",
         "price": 117.61,
         "currency": "USD",
         "change_pct": -2.978,
@@ -8634,12 +8634,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 119.01,
-          "entry_floor": 107.11,
-          "exit_review_low": 152.58,
-          "exit_review_high": 183.1,
-          "bear_case": 83.07,
-          "scenario_upside_pct": 29.7,
+          "entry_ceiling": 122.94,
+          "entry_floor": 110.64,
+          "exit_review_low": 157.61,
+          "exit_review_high": 189.14,
+          "bear_case": 85.81,
+          "scenario_upside_pct": 34.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8652,12 +8652,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.96,
+            "trailing_pe": 14.48,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
+            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
           }
         },
         "ranking_score": 83,
@@ -10534,7 +10534,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.3×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.0×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10548,35 +10548,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T21:17:26Z",
+            "timestamp": "2026-12-16T05:50:16Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
-            "timestamp": "2026-12-11T13:14:00Z",
-            "url": "https://finnhub.io/api/news?id=eb14696ef8f2d0398133fdb8882024f7fc611f74849eb777debda0965b5d472f"
+            "value": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
+            "timestamp": "2026-12-14T19:30:00Z",
+            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T21:17:26Z",
+        "fundamentals_at": "2026-12-16T05:50:16Z",
         "price": 205.6,
         "currency": "USD",
         "change_pct": -0.421,
         "news": [
           {
-            "headline": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
-            "url": "https://finnhub.io/api/news?id=eb14696ef8f2d0398133fdb8882024f7fc611f74849eb777debda0965b5d472f",
+            "headline": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
+            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e",
             "source": "Yahoo",
-            "published_at": "2026-12-11T13:14:00Z",
+            "published_at": "2026-12-14T19:30:00Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "Are Options Traders Betting on a Big Move in Steel Dynamics Stock?",
-            "url": "https://finnhub.io/api/news?id=ed980ca34c1daeb2c6eea48bac7d084f845009e546f7b3ddde77c8868396c81a",
+            "headline": "How Hard Was It To Hold Steel Dynamics Stock?",
+            "url": "https://finnhub.io/api/news?id=26f1d1af06aa33b93b55cb4c5ff0901fcec9662bc4e5270066d8601e766fb961",
             "source": "Yahoo",
-            "published_at": "2026-12-11T12:45:00Z",
+            "published_at": "2026-12-14T14:09:14Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -10588,10 +10588,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 310.14,
-          "exit_review_high": 378.75,
-          "bear_case": 164.46,
-          "scenario_upside_pct": 50.8,
+          "exit_review_low": 317.38,
+          "exit_review_high": 387.58,
+          "bear_case": 168.3,
+          "scenario_upside_pct": 54.4,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10604,12 +10604,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.35,
+            "trailing_pe": 15.0,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T21:17:26Z"
+            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
           }
         },
         "ranking_score": 82,
@@ -14119,7 +14119,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 15.0×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.5×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14133,7 +14133,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T23:08:50Z",
+            "timestamp": "2026-12-16T05:50:16Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -14144,7 +14144,7 @@
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T23:08:50Z",
+        "fundamentals_at": "2026-12-16T05:50:16Z",
         "price": 117.61,
         "currency": "USD",
         "change_pct": -2.978,
@@ -14171,12 +14171,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 119.01,
-          "entry_floor": 107.11,
-          "exit_review_low": 152.58,
-          "exit_review_high": 183.1,
-          "bear_case": 83.07,
-          "scenario_upside_pct": 29.7,
+          "entry_ceiling": 122.94,
+          "entry_floor": 110.64,
+          "exit_review_low": 157.61,
+          "exit_review_high": 189.14,
+          "bear_case": 85.81,
+          "scenario_upside_pct": 34.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14189,12 +14189,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.96,
+            "trailing_pe": 14.48,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T23:08:50Z"
+            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
           }
         },
         "ranking_score": 83,
@@ -14206,7 +14206,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.3×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.0×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14220,35 +14220,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-12T21:17:26Z",
+            "timestamp": "2026-12-16T05:50:16Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
-            "timestamp": "2026-12-11T13:14:00Z",
-            "url": "https://finnhub.io/api/news?id=eb14696ef8f2d0398133fdb8882024f7fc611f74849eb777debda0965b5d472f"
+            "value": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
+            "timestamp": "2026-12-14T19:30:00Z",
+            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-12T21:17:26Z",
+        "fundamentals_at": "2026-12-16T05:50:16Z",
         "price": 205.6,
         "currency": "USD",
         "change_pct": -0.421,
         "news": [
           {
-            "headline": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
-            "url": "https://finnhub.io/api/news?id=eb14696ef8f2d0398133fdb8882024f7fc611f74849eb777debda0965b5d472f",
+            "headline": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
+            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e",
             "source": "Yahoo",
-            "published_at": "2026-12-11T13:14:00Z",
+            "published_at": "2026-12-14T19:30:00Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "Are Options Traders Betting on a Big Move in Steel Dynamics Stock?",
-            "url": "https://finnhub.io/api/news?id=ed980ca34c1daeb2c6eea48bac7d084f845009e546f7b3ddde77c8868396c81a",
+            "headline": "How Hard Was It To Hold Steel Dynamics Stock?",
+            "url": "https://finnhub.io/api/news?id=26f1d1af06aa33b93b55cb4c5ff0901fcec9662bc4e5270066d8601e766fb961",
             "source": "Yahoo",
-            "published_at": "2026-12-11T12:45:00Z",
+            "published_at": "2026-12-14T14:09:14Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -14260,10 +14260,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 310.14,
-          "exit_review_high": 378.75,
-          "bear_case": 164.46,
-          "scenario_upside_pct": 50.8,
+          "exit_review_low": 317.38,
+          "exit_review_high": 387.58,
+          "bear_case": 168.3,
+          "scenario_upside_pct": 54.4,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14276,12 +14276,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.35,
+            "trailing_pe": 15.0,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-12T21:17:26Z"
+            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
           }
         },
         "ranking_score": 82,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T04:53:10Z",
+      "generated_at": "2026-12-16T05:50:16Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2148,
