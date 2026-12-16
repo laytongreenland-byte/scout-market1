@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:50:16Z",
+  "generated_at": "2026-12-16T07:06:10Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T05:50:16Z",
+      "checked_at": "2026-12-16T07:06:10Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T05:50:16Z",
+      "checked_at": "2026-12-16T07:06:10Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T05:50:16Z",
+      "checked_at": "2026-12-16T07:06:10Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T05:50:16Z",
+      "checked_at": "2026-12-16T07:06:10Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T05:50:16Z",
+      "checked_at": "2026-12-16T07:06:10Z",
       "error": ""
     }
   ],
@@ -7320,7 +7320,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T05:50:16Z",
+    "generated_at": "2026-12-16T07:06:10Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11586,7 +11586,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Technology",
-        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.8×; TTM revenue growth 19.1% YoY",
+        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 19.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11600,35 +11600,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-13T00:16:11Z",
+            "timestamp": "2026-12-16T07:06:10Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
-            "timestamp": "2026-12-11T04:30:43Z",
-            "url": "https://finnhub.io/api/news?id=16adaeef5aa390202ef396af9e59ffd72a20e54ab31fe6d45e3c5e4e71a89723"
+            "value": "HireQuotient Named a 2026 Twilio AI Startup Searchlight Awards Honoree",
+            "timestamp": "2026-12-14T19:31:00Z",
+            "url": "https://finnhub.io/api/news?id=28ae6fb125c0fab0563346b01ae272fc723f33ab6a639da7c8bb5eccbc20b16c"
           }
         ],
         "as_of": "2026-12-15T21:00:00Z",
-        "fundamentals_at": "2026-12-13T00:16:11Z",
+        "fundamentals_at": "2026-12-16T07:06:10Z",
         "price": 176.66,
         "currency": "USD",
         "change_pct": 4.304,
         "news": [
           {
-            "headline": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
-            "url": "https://finnhub.io/api/news?id=16adaeef5aa390202ef396af9e59ffd72a20e54ab31fe6d45e3c5e4e71a89723",
+            "headline": "HireQuotient Named a 2026 Twilio AI Startup Searchlight Awards Honoree",
+            "url": "https://finnhub.io/api/news?id=28ae6fb125c0fab0563346b01ae272fc723f33ab6a639da7c8bb5eccbc20b16c",
             "source": "Yahoo",
-            "published_at": "2026-12-11T04:30:43Z",
+            "published_at": "2026-12-14T19:31:00Z",
             "primary": false,
             "symbol": "TWLO"
           },
           {
-            "headline": "How Long Should You Wait For Twilio Stock To Recover?",
-            "url": "https://finnhub.io/api/news?id=5b16e9873872906ce021e44b4557bd83cff46f40b8b6fcb00230f3be90ebffd2",
+            "headline": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
+            "url": "https://finnhub.io/api/news?id=16adaeef5aa390202ef396af9e59ffd72a20e54ab31fe6d45e3c5e4e71a89723",
             "source": "Yahoo",
-            "published_at": "2026-12-10T14:12:39Z",
+            "published_at": "2026-12-11T04:30:43Z",
             "primary": false,
             "symbol": "TWLO"
           }
@@ -11638,12 +11638,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 134.33,
-          "entry_floor": 120.9,
-          "exit_review_low": 172.22,
-          "exit_review_high": 209.81,
-          "bear_case": 91.66,
-          "scenario_upside_pct": -2.5,
+          "entry_ceiling": 136.41,
+          "entry_floor": 122.77,
+          "exit_review_low": 174.89,
+          "exit_review_high": 213.07,
+          "bear_case": 93.08,
+          "scenario_upside_pct": -1.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11656,12 +11656,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.81,
+            "trailing_pe": 21.48,
             "earnings_growth_assumed_pct": 8.6,
             "scenario_exit_pe": 19.58,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-13T00:16:11Z"
+            "metrics_retrieved_at": "2026-12-16T07:06:10Z"
           }
         },
         "ranking_score": 79,
@@ -15575,7 +15575,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T05:50:16Z",
+      "generated_at": "2026-12-16T07:06:10Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2148,
