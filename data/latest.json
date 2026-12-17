@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:42:51Z",
+  "generated_at": "2026-12-17T23:40:29Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T22:42:51Z",
+      "checked_at": "2026-12-17T23:40:29Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T22:42:51Z",
+      "checked_at": "2026-12-17T23:40:29Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T22:42:51Z",
+      "checked_at": "2026-12-17T23:40:29Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T22:42:51Z",
+      "checked_at": "2026-12-17T23:40:29Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T22:42:51Z",
+      "checked_at": "2026-12-17T23:40:29Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T22:42:51Z",
+    "generated_at": "2026-12-17T23:40:29Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7737,7 +7737,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 16.7×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7751,35 +7751,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T03:52:11Z",
+            "timestamp": "2026-12-17T23:40:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
-            "timestamp": "2026-12-14T21:34:28Z",
-            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21"
+            "value": "Wells Fargo Maintains Equal-Weight on Rockwell Automation, Lowers Price Target to $390",
+            "timestamp": "2026-12-15T11:10:14Z",
+            "url": "https://finnhub.io/api/news?id=6ea026405e2f2deaf166627a5628fa25b670ff897a5a5aa56d0caa22f8f245a6"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T03:52:11Z",
+        "fundamentals_at": "2026-12-17T23:40:29Z",
         "price": 389.72,
         "currency": "USD",
         "change_pct": 2.469,
         "news": [
           {
-            "headline": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
-            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T21:34:28Z",
+            "headline": "Wells Fargo Maintains Equal-Weight on Rockwell Automation, Lowers Price Target to $390",
+            "url": "https://finnhub.io/api/news?id=6ea026405e2f2deaf166627a5628fa25b670ff897a5a5aa56d0caa22f8f245a6",
+            "source": "Benzinga",
+            "published_at": "2026-12-15T11:10:14Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Is Rockwell Automation Stock Underperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=f05410bc311b88edebb5bb56de5b275a37b04706bd43c980a444c0c4740367cd",
+            "headline": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
+            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21",
             "source": "Yahoo",
-            "published_at": "2026-12-14T11:28:23Z",
+            "published_at": "2026-12-14T21:34:28Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -7791,10 +7791,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 422.44,
           "entry_floor": 380.2,
-          "exit_review_low": 563.83,
-          "exit_review_high": 688.55,
-          "bear_case": 298.98,
-          "scenario_upside_pct": 44.7,
+          "exit_review_low": 569.5,
+          "exit_review_high": 695.48,
+          "bear_case": 301.99,
+          "scenario_upside_pct": 46.1,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7807,12 +7807,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.73,
+            "trailing_pe": 16.56,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T03:52:11Z"
+            "metrics_retrieved_at": "2026-12-17T23:40:29Z"
           }
         },
         "ranking_score": 86,
@@ -12061,7 +12061,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 18.2×; TTM revenue growth 9.7% YoY",
+        "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 18.0×; TTM revenue growth 9.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12075,35 +12075,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T03:52:11Z",
+            "timestamp": "2026-12-17T23:40:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Royal Caribbean (RCL) Suffers a Larger Drop Than the General Market: Key Insights",
-            "timestamp": "2026-12-15T21:45:03Z",
-            "url": "https://finnhub.io/api/news?id=89a22116e439b9bab90fb605d3085ec5c4b68ebd21f5cc26a8037a52ead5ad59"
+            "value": "Royal Caribbean Cruises Ltd. (RCL) Is a Trending Stock: Facts to Know Before Betting on It",
+            "timestamp": "2026-12-17T13:00:04Z",
+            "url": "https://finnhub.io/api/news?id=ae3b9ad4bd3aa2a727d031842518ff37ccb0114ba30a61f654283f5823c07d34"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T03:52:11Z",
+        "fundamentals_at": "2026-12-17T23:40:29Z",
         "price": 307.08,
         "currency": "USD",
         "change_pct": 0.297,
         "news": [
           {
-            "headline": "Royal Caribbean (RCL) Suffers a Larger Drop Than the General Market: Key Insights",
-            "url": "https://finnhub.io/api/news?id=89a22116e439b9bab90fb605d3085ec5c4b68ebd21f5cc26a8037a52ead5ad59",
+            "headline": "Royal Caribbean Cruises Ltd. (RCL) Is a Trending Stock: Facts to Know Before Betting on It",
+            "url": "https://finnhub.io/api/news?id=ae3b9ad4bd3aa2a727d031842518ff37ccb0114ba30a61f654283f5823c07d34",
             "source": "Yahoo",
-            "published_at": "2026-12-15T21:45:03Z",
+            "published_at": "2026-12-17T13:00:04Z",
             "primary": false,
             "symbol": "RCL"
           },
           {
-            "headline": "U.S. Ocean and Waterway Shipping Industry Revenue Forecast to Reach $95.6 Billion by 2033, Profiling Carnival, Royal Caribbean, Matson & 14 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=19bd80ee441b41d598c604510dbcd76af06b704770829707ea972874a863a33b",
+            "headline": "What Is Behind Royal Caribbean's Lead Over Its Industry?",
+            "url": "https://finnhub.io/api/news?id=590d19b651074e2359a234c5662374952a1bb7875ccc49141d2139b1ebcf233f",
             "source": "Yahoo",
-            "published_at": "2026-12-15T17:09:00Z",
+            "published_at": "2026-12-17T12:23:52Z",
             "primary": false,
             "symbol": "RCL"
           }
@@ -12112,14 +12112,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 238.36,
-          "entry_floor": 214.52,
-          "exit_review_low": 305.58,
-          "exit_review_high": 362.48,
-          "bear_case": 169.22,
-          "scenario_upside_pct": -0.5,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 240.92,
+          "entry_floor": 216.83,
+          "exit_review_low": 308.88,
+          "exit_review_high": 366.39,
+          "bear_case": 171.04,
+          "scenario_upside_pct": 0.6,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -12131,12 +12131,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.19,
+            "trailing_pe": 17.99,
             "earnings_growth_assumed_pct": 4.38,
             "scenario_exit_pe": 17.34,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T03:52:11Z"
+            "metrics_retrieved_at": "2026-12-17T23:40:29Z"
           }
         },
         "ranking_score": 79,
@@ -14000,7 +14000,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 16.7×; TTM revenue growth 87.6% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 87.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14014,35 +14014,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T03:52:11Z",
+            "timestamp": "2026-12-17T23:40:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
-            "timestamp": "2026-12-14T21:34:28Z",
-            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21"
+            "value": "Wells Fargo Maintains Equal-Weight on Rockwell Automation, Lowers Price Target to $390",
+            "timestamp": "2026-12-15T11:10:14Z",
+            "url": "https://finnhub.io/api/news?id=6ea026405e2f2deaf166627a5628fa25b670ff897a5a5aa56d0caa22f8f245a6"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T03:52:11Z",
+        "fundamentals_at": "2026-12-17T23:40:29Z",
         "price": 389.72,
         "currency": "USD",
         "change_pct": 2.469,
         "news": [
           {
-            "headline": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
-            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T21:34:28Z",
+            "headline": "Wells Fargo Maintains Equal-Weight on Rockwell Automation, Lowers Price Target to $390",
+            "url": "https://finnhub.io/api/news?id=6ea026405e2f2deaf166627a5628fa25b670ff897a5a5aa56d0caa22f8f245a6",
+            "source": "Benzinga",
+            "published_at": "2026-12-15T11:10:14Z",
             "primary": false,
             "symbol": "ROK"
           },
           {
-            "headline": "Is Rockwell Automation Stock Underperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=f05410bc311b88edebb5bb56de5b275a37b04706bd43c980a444c0c4740367cd",
+            "headline": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
+            "url": "https://finnhub.io/api/news?id=61ac80fc03c88e78930f5d4027eae352eb0b55db8615916f6b00951c981e9b21",
             "source": "Yahoo",
-            "published_at": "2026-12-14T11:28:23Z",
+            "published_at": "2026-12-14T21:34:28Z",
             "primary": false,
             "symbol": "ROK"
           }
@@ -14054,10 +14054,10 @@
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 422.44,
           "entry_floor": 380.2,
-          "exit_review_low": 563.83,
-          "exit_review_high": 688.55,
-          "bear_case": 298.98,
-          "scenario_upside_pct": 44.7,
+          "exit_review_low": 569.5,
+          "exit_review_high": 695.48,
+          "bear_case": 301.99,
+          "scenario_upside_pct": 46.1,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14070,12 +14070,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.73,
+            "trailing_pe": 16.56,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T03:52:11Z"
+            "metrics_retrieved_at": "2026-12-17T23:40:29Z"
           }
         },
         "ranking_score": 86,
@@ -15542,23 +15542,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T22:42:51Z",
+      "generated_at": "2026-12-17T23:40:29Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2159,
-        "purchase_scenarios": 196,
+        "recorded": 2160,
+        "purchase_scenarios": 197,
         "opened": 61,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 85,
-        "waiting": 111,
+        "waiting": 112,
         "unverified": 0,
         "skipped": 1963,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|RCL|WAIT FOR ENTRY",
+          "symbol": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-17T23:40:29Z",
+          "quote_at": "2026-12-17T21:00:00Z",
+          "reference_price": 307.08,
+          "buy_ceiling": 240.92,
+          "sell_review": 308.88,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 18.0×; TTM revenue growth 9.7% YoY",
+          "score": 79,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|OTIS|WAIT FOR ENTRY",
           "symbol": "OTIS",
@@ -17943,26 +17963,6 @@
           "risk": "Earnings per share declining",
           "why": "Net profit margin 56.5% (TTM); Return on equity 8.2% (TTM); Trailing P/E 11.2×; TTM revenue growth 4.7% YoY",
           "score": 61,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|NTES|NO RELIABLE PRICE RANGE",
-          "symbol": "NTES",
-          "name": "NetEase, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 110.24,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Earnings per share declining",
-          "why": "Net profit margin 27.8% (TTM); Return on equity 19.4% (TTM); Trailing P/E 13.9×; TTM revenue growth 3.8% YoY",
-          "score": 65,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
