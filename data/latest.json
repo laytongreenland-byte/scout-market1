@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T03:50:29Z",
-  "status": "partial",
+  "generated_at": "2026-12-17T04:55:11Z",
+  "status": "ok",
   "coverage": {
     "configured_symbols": 587,
     "equity_symbols": 523,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T03:50:29Z",
+      "checked_at": "2026-12-17T04:55:11Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
-      "ok": false,
-      "count": 0,
-      "checked_at": "2026-12-17T03:50:29Z",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "ok": true,
+      "count": 20,
+      "checked_at": "2026-12-17T04:55:11Z",
+      "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T03:50:29Z",
+      "checked_at": "2026-12-17T04:55:11Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T03:50:29Z",
+      "checked_at": "2026-12-17T04:55:11Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T03:50:29Z",
+      "checked_at": "2026-12-17T04:55:11Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T03:50:29Z",
+    "generated_at": "2026-12-17T04:55:11Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11373,7 +11373,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Building",
-        "why": "Net profit margin 15.7% (TTM); Return on equity 32.7% (TTM); Trailing P/E 22.7×; TTM revenue growth 10.3% YoY",
+        "why": "Net profit margin 15.7% (TTM); Return on equity 32.7% (TTM); Trailing P/E 21.8×; TTM revenue growth 10.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11387,35 +11387,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T18:32:16Z",
+            "timestamp": "2026-12-17T04:55:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More",
-            "timestamp": "2026-12-14T12:17:00Z",
-            "url": "https://finnhub.io/api/news?id=a3e9062c15b597a38afcff198c81bcf8565238e7279634f8d325e2743367b16b"
+            "value": "Are Industrial Products Stocks Lagging  Allegion (ALLE) This Year?",
+            "timestamp": "2026-12-16T19:40:47Z",
+            "url": "https://finnhub.io/api/news?id=a240b5a32c37100091b7ebedf2468f92d13370f3ef759622f26da5862d7503f0"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T18:32:16Z",
+        "fundamentals_at": "2026-12-17T04:55:11Z",
         "price": 179.61,
         "currency": "USD",
         "change_pct": 0.459,
         "news": [
           {
-            "headline": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More",
-            "url": "https://finnhub.io/api/news?id=a3e9062c15b597a38afcff198c81bcf8565238e7279634f8d325e2743367b16b",
+            "headline": "Are Industrial Products Stocks Lagging  Allegion (ALLE) This Year?",
+            "url": "https://finnhub.io/api/news?id=a240b5a32c37100091b7ebedf2468f92d13370f3ef759622f26da5862d7503f0",
             "source": "Yahoo",
-            "published_at": "2026-12-14T12:17:00Z",
+            "published_at": "2026-12-16T19:40:47Z",
             "primary": false,
             "symbol": "ALLE"
           },
           {
-            "headline": "Allegion plc Appoints Louis V. Pinkham to Board of Directors",
-            "url": "https://finnhub.io/api/news?id=48e29e91afe934298d2ece58eb2cd17bfd31829f29320df853196cb2629fcf3d",
-            "source": "Fintel",
-            "published_at": "2026-12-08T01:39:22Z",
+            "headline": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More",
+            "url": "https://finnhub.io/api/news?id=a3e9062c15b597a38afcff198c81bcf8565238e7279634f8d325e2743367b16b",
+            "source": "Yahoo",
+            "published_at": "2026-12-14T12:17:00Z",
             "primary": false,
             "symbol": "ALLE"
           }
@@ -11425,12 +11425,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 111.12,
-          "entry_floor": 100.01,
-          "exit_review_low": 142.46,
-          "exit_review_high": 167.48,
-          "bear_case": 79.9,
-          "scenario_upside_pct": -20.7,
+          "entry_ceiling": 115.7,
+          "entry_floor": 104.13,
+          "exit_review_low": 148.33,
+          "exit_review_high": 174.38,
+          "bear_case": 83.19,
+          "scenario_upside_pct": -17.4,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11443,12 +11443,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.71,
+            "trailing_pe": 21.81,
             "earnings_growth_assumed_pct": 3.06,
             "scenario_exit_pe": 17.48,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T18:32:16Z"
+            "metrics_retrieved_at": "2026-12-17T04:55:11Z"
           }
         },
         "ranking_score": 79,
@@ -11460,7 +11460,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.0×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11474,35 +11474,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T18:32:16Z",
+            "timestamp": "2026-12-17T04:55:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
-            "timestamp": "2026-12-14T17:50:44Z",
-            "url": "https://finnhub.io/api/news?id=d64f35130e3325a3985b3cf743ecf300ae72b5ecb4e3fcd2ee8e5da6a71febd0"
+            "value": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+            "timestamp": "2026-12-16T21:45:04Z",
+            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T18:32:16Z",
+        "fundamentals_at": "2026-12-17T04:55:11Z",
         "price": 261.96,
         "currency": "USD",
         "change_pct": 1.174,
         "news": [
           {
-            "headline": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
-            "url": "https://finnhub.io/api/news?id=d64f35130e3325a3985b3cf743ecf300ae72b5ecb4e3fcd2ee8e5da6a71febd0",
+            "headline": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39",
             "source": "Yahoo",
-            "published_at": "2026-12-14T17:50:44Z",
+            "published_at": "2026-12-16T21:45:04Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "“It Now Appears That AI Agents Are as Accurate as Superforecasters”, per Michael Mauboussin. Alphabet and Microsoft Sell Them",
-            "url": "https://finnhub.io/api/news?id=72c36dfcbde0409cbc440abaa4e85b30cc75334a4c606b43b4dd1bd8e7f9844a",
+            "headline": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
+            "url": "https://finnhub.io/api/news?id=00d71e2024cac425705292aeeef580b9aed4b7be21843779f0b9fe29a40cf9de",
             "source": "Yahoo",
-            "published_at": "2026-12-14T15:52:03Z",
+            "published_at": "2026-12-16T21:45:04Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -11512,12 +11512,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 322.88,
-          "entry_floor": 290.59,
-          "exit_review_low": 413.95,
-          "exit_review_high": 505.52,
-          "bear_case": 219.51,
-          "scenario_upside_pct": 58.0,
+          "entry_ceiling": 329.19,
+          "entry_floor": 296.27,
+          "exit_review_low": 422.04,
+          "exit_review_high": 515.4,
+          "bear_case": 223.8,
+          "scenario_upside_pct": 61.1,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11530,12 +11530,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.02,
+            "trailing_pe": 13.75,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T18:32:16Z"
+            "metrics_retrieved_at": "2026-12-17T04:55:11Z"
           }
         },
         "ranking_score": 79,
@@ -14711,6 +14711,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Price near reported 52-week low"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$261.96",
+            "timestamp": "2026-12-16T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-17T04:55:11Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+            "timestamp": "2026-12-16T21:45:04Z",
+            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39"
+          }
+        ],
+        "as_of": "2026-12-16T21:00:00Z",
+        "fundamentals_at": "2026-12-17T04:55:11Z",
+        "price": 261.96,
+        "currency": "USD",
+        "change_pct": 1.174,
+        "news": [
+          {
+            "headline": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T21:45:04Z",
+            "primary": false,
+            "symbol": "GOOG"
+          },
+          {
+            "headline": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
+            "url": "https://finnhub.io/api/news?id=00d71e2024cac425705292aeeef580b9aed4b7be21843779f0b9fe29a40cf9de",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T21:45:04Z",
+            "primary": false,
+            "symbol": "GOOG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 329.19,
+          "entry_floor": 296.27,
+          "exit_review_low": 422.04,
+          "exit_review_high": 515.4,
+          "bear_case": 223.8,
+          "scenario_upside_pct": 61.1,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-16T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 13.75,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-17T04:55:11Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14792,93 +14879,6 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-16T09:59:30Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.0×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$261.96",
-            "timestamp": "2026-12-16T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T18:32:16Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
-            "timestamp": "2026-12-14T17:50:44Z",
-            "url": "https://finnhub.io/api/news?id=d64f35130e3325a3985b3cf743ecf300ae72b5ecb4e3fcd2ee8e5da6a71febd0"
-          }
-        ],
-        "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T18:32:16Z",
-        "price": 261.96,
-        "currency": "USD",
-        "change_pct": 1.174,
-        "news": [
-          {
-            "headline": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
-            "url": "https://finnhub.io/api/news?id=d64f35130e3325a3985b3cf743ecf300ae72b5ecb4e3fcd2ee8e5da6a71febd0",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T17:50:44Z",
-            "primary": false,
-            "symbol": "GOOG"
-          },
-          {
-            "headline": "“It Now Appears That AI Agents Are as Accurate as Superforecasters”, per Michael Mauboussin. Alphabet and Microsoft Sell Them",
-            "url": "https://finnhub.io/api/news?id=72c36dfcbde0409cbc440abaa4e85b30cc75334a4c606b43b4dd1bd8e7f9844a",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T15:52:03Z",
-            "primary": false,
-            "symbol": "GOOG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 322.88,
-          "entry_floor": 290.59,
-          "exit_review_low": 413.95,
-          "exit_review_high": 505.52,
-          "bear_case": 219.51,
-          "scenario_upside_pct": 58.0,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-16T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.02,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T18:32:16Z"
           }
         },
         "ranking_score": 79,
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T03:50:29Z",
+      "generated_at": "2026-12-17T04:55:11Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
