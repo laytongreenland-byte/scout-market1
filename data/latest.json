@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:07:35Z",
+  "generated_at": "2026-12-17T08:59:03Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T08:07:35Z",
+      "checked_at": "2026-12-17T08:59:03Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T08:07:35Z",
+      "checked_at": "2026-12-17T08:59:03Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T08:07:35Z",
+      "checked_at": "2026-12-17T08:59:03Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T08:07:35Z",
+      "checked_at": "2026-12-17T08:59:03Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T08:07:35Z",
+      "checked_at": "2026-12-17T08:59:03Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T08:07:35Z",
+    "generated_at": "2026-12-17T08:59:03Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7824,7 +7824,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Chemicals",
-        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.2×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.1×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7838,35 +7838,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T00:21:17Z",
+            "timestamp": "2026-12-17T08:59:03Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027",
-            "timestamp": "2026-12-12T13:07:18Z",
-            "url": "https://finnhub.io/api/news?id=8a23f20e0a33d0d24b39a4ea0ec05c9e04f46da20a61cba296c0374cb0ac7911"
+            "value": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
+            "timestamp": "2026-12-15T09:00:48Z",
+            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T00:21:17Z",
+        "fundamentals_at": "2026-12-17T08:59:03Z",
         "price": 105.42,
         "currency": "USD",
         "change_pct": -0.585,
         "news": [
           {
-            "headline": "CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027",
-            "url": "https://finnhub.io/api/news?id=8a23f20e0a33d0d24b39a4ea0ec05c9e04f46da20a61cba296c0374cb0ac7911",
-            "source": "Yahoo",
-            "published_at": "2026-12-12T13:07:18Z",
+            "headline": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
+            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808",
+            "source": "ChartMill",
+            "published_at": "2026-12-15T09:00:48Z",
             "primary": false,
             "symbol": "CF"
           },
           {
-            "headline": "CF Industries: Downgrading To Hold As Pricing Falters",
-            "url": "https://finnhub.io/api/news?id=1ed725651c22833d8c70e3ed575de68d0254eccf7057f67da1ef5f763ae714d8",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-12T08:34:07Z",
+            "headline": "CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027",
+            "url": "https://finnhub.io/api/news?id=8a23f20e0a33d0d24b39a4ea0ec05c9e04f46da20a61cba296c0374cb0ac7911",
+            "source": "Yahoo",
+            "published_at": "2026-12-12T13:07:18Z",
             "primary": false,
             "symbol": "CF"
           }
@@ -9792,7 +9792,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Insurance",
-        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 10.2×; TTM revenue growth 6.0% YoY",
+        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 10.0×; TTM revenue growth 6.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9806,7 +9806,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T02:54:05Z",
+            "timestamp": "2026-12-17T08:59:03Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -9817,7 +9817,7 @@
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T02:54:05Z",
+        "fundamentals_at": "2026-12-17T08:59:03Z",
         "price": 172.62,
         "currency": "USD",
         "change_pct": -0.542,
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T08:07:35Z",
+      "generated_at": "2026-12-17T08:59:03Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
