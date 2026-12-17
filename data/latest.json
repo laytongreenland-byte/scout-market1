@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:48:16Z",
+  "generated_at": "2026-12-17T12:59:43Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T11:48:16Z",
+      "checked_at": "2026-12-17T12:59:43Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T11:48:16Z",
+      "checked_at": "2026-12-17T12:59:43Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T11:48:16Z",
+      "checked_at": "2026-12-17T12:59:43Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T11:48:16Z",
+      "checked_at": "2026-12-17T12:59:43Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T11:48:16Z",
+      "checked_at": "2026-12-17T12:59:43Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T11:48:16Z",
+    "generated_at": "2026-12-17T12:59:43Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13500,7 +13500,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 6.9×; TTM revenue growth 29.1% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 6.7×; TTM revenue growth 29.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -13514,35 +13514,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T09:12:00Z",
+            "timestamp": "2026-12-17T12:59:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Expand Energy: A High Quality Counter-Cyclical Investment",
-            "timestamp": "2026-12-12T01:25:47Z",
-            "url": "https://finnhub.io/api/news?id=06ed16aca31ad8f7a9eaf9e1e6ae59a6679c10249d054718223d6d7cd4f73a1b"
+            "value": "Expand Energy Corporation Names William Lin to Board of Directors",
+            "timestamp": "2026-12-16T21:10:00Z",
+            "url": "https://finnhub.io/api/news?id=29f9a8799b05d044498ee06a6eea31ae13528b357b8dfc7c35fbc460fc0c85c6"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T09:12:00Z",
+        "fundamentals_at": "2026-12-17T12:59:43Z",
         "price": 80.2,
         "currency": "USD",
         "change_pct": -0.57,
         "news": [
           {
-            "headline": "Expand Energy: A High Quality Counter-Cyclical Investment",
-            "url": "https://finnhub.io/api/news?id=06ed16aca31ad8f7a9eaf9e1e6ae59a6679c10249d054718223d6d7cd4f73a1b",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-12T01:25:47Z",
+            "headline": "Expand Energy Corporation Names William Lin to Board of Directors",
+            "url": "https://finnhub.io/api/news?id=29f9a8799b05d044498ee06a6eea31ae13528b357b8dfc7c35fbc460fc0c85c6",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T21:10:00Z",
             "primary": false,
             "symbol": "EXE"
           },
           {
-            "headline": "UBS Maintains Buy on Expand Energy, Lowers Price Target to $116",
-            "url": "https://finnhub.io/api/news?id=fc47de4b197805c5277a7210882938f2cafeb8b0bd3196bb0a1f1ef730f3ea33",
-            "source": "Benzinga",
-            "published_at": "2026-12-11T15:16:58Z",
+            "headline": "Expand Energy: A High Quality Counter-Cyclical Investment",
+            "url": "https://finnhub.io/api/news?id=06ed16aca31ad8f7a9eaf9e1e6ae59a6679c10249d054718223d6d7cd4f73a1b",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-12T01:25:47Z",
             "primary": false,
             "symbol": "EXE"
           }
@@ -13579,7 +13579,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.8×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.0×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13593,35 +13593,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T09:12:00Z",
+            "timestamp": "2026-12-17T12:59:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Expedia: Don't Fear AI, Bookings Are Trending Well",
-            "timestamp": "2026-12-14T06:30:00Z",
-            "url": "https://finnhub.io/api/news?id=7552e8975a2fa1278348712a2790449d3715ce9689e6d9b2420ac310733b3455"
+            "value": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+            "timestamp": "2026-12-16T15:40:04Z",
+            "url": "https://finnhub.io/api/news?id=7c49226a867f7eb7603d8ea30b53caf5d72aff5716290420beb7c693ae4c51e0"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T09:12:00Z",
+        "fundamentals_at": "2026-12-17T12:59:43Z",
         "price": 229.88,
         "currency": "USD",
         "change_pct": 0.446,
         "news": [
           {
-            "headline": "Expedia: Don't Fear AI, Bookings Are Trending Well",
-            "url": "https://finnhub.io/api/news?id=7552e8975a2fa1278348712a2790449d3715ce9689e6d9b2420ac310733b3455",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-14T06:30:00Z",
+            "headline": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=7c49226a867f7eb7603d8ea30b53caf5d72aff5716290420beb7c693ae4c51e0",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T15:40:04Z",
             "primary": false,
             "symbol": "EXPE"
           },
           {
-            "headline": "Expedia’s CEO on AI agents: “Any time there’s a big technology shift, it’s always an opportunity”",
-            "url": "https://finnhub.io/api/news?id=d6ef828a2f9b781eb3d60007f9f5078419e691f98324578af3f36716a44dcdb7",
+            "headline": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day",
+            "url": "https://finnhub.io/api/news?id=684dfac07a983185be320929ec15d1c3ee5ba58bc7697c85d49814778c97b006",
             "source": "Yahoo",
-            "published_at": "2026-12-14T03:00:13Z",
+            "published_at": "2026-12-16T14:27:00Z",
             "primary": false,
             "symbol": "EXPE"
           }
@@ -13631,12 +13631,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 248.2,
-          "entry_floor": 223.38,
-          "exit_review_low": 318.21,
-          "exit_review_high": 381.01,
-          "bear_case": 173.83,
-          "scenario_upside_pct": 38.4,
+          "entry_ceiling": 263.67,
+          "entry_floor": 237.3,
+          "exit_review_low": 338.81,
+          "exit_review_high": 405.68,
+          "bear_case": 185.08,
+          "scenario_upside_pct": 47.4,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13649,12 +13649,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.84,
+            "trailing_pe": 12.99,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-15T09:12:00Z"
+            "metrics_retrieved_at": "2026-12-17T12:59:43Z"
           }
         },
         "ranking_score": 78,
@@ -14885,57 +14885,56 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "FICO",
-        "name": "Fair Isaac Corporation",
-        "status": "WATCH",
-        "score": 66,
-        "industry": "Technology",
-        "why": "Net profit margin 32.9% (TTM); Return on equity 145.7% (TTM); Trailing P/E 16.1×; TTM revenue growth 27.3% YoY",
+        "symbol": "EXPE",
+        "name": "Expedia Group, Inc.",
+        "status": "INVESTIGATE",
+        "score": 78,
+        "industry": "Hotels, Restaurants & Leisure",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.0×; TTM revenue growth 12.9% YoY",
         "risks": [
-          "Large drawdown: recovery is not assured",
-          "Large one-session price move (+7.9%)"
+          "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
             "label": "Quote (USD)",
-            "value": "$658.01",
+            "value": "$229.88",
             "timestamp": "2026-12-16T21:00:00Z",
             "url": "https://finnhub.io/docs/api/quote"
           },
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T09:12:00Z",
+            "timestamp": "2026-12-17T12:59:43Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Model Risk Management Software for AI Market Forecast to Grow from $7.91 Billion (2026) to $15.71 Billion by 2031, Profiling IBM, Microsoft, SAS, FICO, Credo AI & 19 Other Key Players",
-            "timestamp": "2026-12-14T16:07:00Z",
-            "url": "https://finnhub.io/api/news?id=7dc09e514233e85053d6250c0a46ba694dd04d4b6fec5944cbe6b2e00d7b153b"
+            "value": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+            "timestamp": "2026-12-16T15:40:04Z",
+            "url": "https://finnhub.io/api/news?id=7c49226a867f7eb7603d8ea30b53caf5d72aff5716290420beb7c693ae4c51e0"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T09:12:00Z",
-        "price": 658.01,
+        "fundamentals_at": "2026-12-17T12:59:43Z",
+        "price": 229.88,
         "currency": "USD",
-        "change_pct": 7.878,
+        "change_pct": 0.446,
         "news": [
           {
-            "headline": "Model Risk Management Software for AI Market Forecast to Grow from $7.91 Billion (2026) to $15.71 Billion by 2031, Profiling IBM, Microsoft, SAS, FICO, Credo AI & 19 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=7dc09e514233e85053d6250c0a46ba694dd04d4b6fec5944cbe6b2e00d7b153b",
+            "headline": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=7c49226a867f7eb7603d8ea30b53caf5d72aff5716290420beb7c693ae4c51e0",
             "source": "Yahoo",
-            "published_at": "2026-12-14T16:07:00Z",
+            "published_at": "2026-12-16T15:40:04Z",
             "primary": false,
-            "symbol": "FICO"
+            "symbol": "EXPE"
           },
           {
-            "headline": "How Much Should Fair Isaac's Fall Change Your View?",
-            "url": "https://finnhub.io/api/news?id=c917349818a45ebf9973dbf3ded23c5c91e30c069fd46430be53c8ffa8d306f1",
+            "headline": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day",
+            "url": "https://finnhub.io/api/news?id=684dfac07a983185be320929ec15d1c3ee5ba58bc7697c85d49814778c97b006",
             "source": "Yahoo",
-            "published_at": "2026-12-14T11:00:48Z",
+            "published_at": "2026-12-16T14:27:00Z",
             "primary": false,
-            "symbol": "FICO"
+            "symbol": "EXPE"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
@@ -14943,12 +14942,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 750.87,
-          "entry_floor": 675.78,
-          "exit_review_low": 962.65,
-          "exit_review_high": 1175.6,
-          "bear_case": 510.47,
-          "scenario_upside_pct": 46.3,
+          "entry_ceiling": 263.67,
+          "entry_floor": 237.3,
+          "exit_review_low": 338.81,
+          "exit_review_high": 405.68,
+          "bear_case": 185.08,
+          "scenario_upside_pct": 47.4,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14961,15 +14960,15 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.06,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 21.56,
+            "trailing_pe": 12.99,
+            "earnings_growth_assumed_pct": 5.81,
+            "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-15T09:12:00Z"
+            "metrics_retrieved_at": "2026-12-17T12:59:43Z"
           }
         },
-        "ranking_score": 66,
+        "ranking_score": 78,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15560,7 +15559,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T11:48:16Z",
+      "generated_at": "2026-12-17T12:59:43Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
