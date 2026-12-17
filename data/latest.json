@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:47:23Z",
+  "generated_at": "2026-12-17T22:42:51Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T21:47:23Z",
+      "checked_at": "2026-12-17T22:42:51Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T21:47:23Z",
+      "checked_at": "2026-12-17T22:42:51Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T21:47:23Z",
+      "checked_at": "2026-12-17T22:42:51Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T21:47:23Z",
+      "checked_at": "2026-12-17T22:42:51Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T21:47:23Z",
+      "checked_at": "2026-12-17T22:42:51Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T21:47:23Z",
+    "generated_at": "2026-12-17T22:42:51Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9990,7 +9990,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 21.0×; TTM revenue growth 12.8% YoY",
+        "why": "Net profit margin 12.6% (TTM); Return on equity 38.4% (TTM); Trailing P/E 21.3×; TTM revenue growth 12.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10004,35 +10004,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T02:51:33Z",
+            "timestamp": "2026-12-17T22:42:51Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Mindy Grossman walked away from Ralph Lauren with no job. Then Ralph called.",
-            "timestamp": "2026-12-12T21:59:26Z",
-            "url": "https://finnhub.io/api/news?id=43344930c0b40c5e502664f6fe1ec82c18eb1a004fb20bb48fb244c94ffe94d4"
+            "value": "Ralph Lauren vs. PVH Corp.: Which Stock is the Better Investment Bet?",
+            "timestamp": "2026-12-17T17:32:00Z",
+            "url": "https://finnhub.io/api/news?id=d3e93a683c6cebca198f6a1731e73675d150d5c0a53d5cc573c87dfa225f175d"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T02:51:33Z",
+        "fundamentals_at": "2026-12-17T22:42:51Z",
         "price": 375.99,
         "currency": "USD",
         "change_pct": -1.922,
         "news": [
           {
-            "headline": "Mindy Grossman walked away from Ralph Lauren with no job. Then Ralph called.",
-            "url": "https://finnhub.io/api/news?id=43344930c0b40c5e502664f6fe1ec82c18eb1a004fb20bb48fb244c94ffe94d4",
+            "headline": "Ralph Lauren vs. PVH Corp.: Which Stock is the Better Investment Bet?",
+            "url": "https://finnhub.io/api/news?id=d3e93a683c6cebca198f6a1731e73675d150d5c0a53d5cc573c87dfa225f175d",
             "source": "Yahoo",
-            "published_at": "2026-12-12T21:59:26Z",
+            "published_at": "2026-12-17T17:32:00Z",
             "primary": false,
             "symbol": "RL"
           },
           {
-            "headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
-            "url": "https://finnhub.io/api/news?id=9cdd9903adcc36348d5ad77f7e2e34830cfca08ac3be3aa08f13670cc935d77d",
+            "headline": "Ralph Lauren Stock Rises 15% in 3 Months: Is There More Room to Run?",
+            "url": "https://finnhub.io/api/news?id=f5776ec10f007504c72d495616cefbe02d0a7824b90cda0c993c99e780650236",
             "source": "Yahoo",
-            "published_at": "2026-12-11T22:15:03Z",
+            "published_at": "2026-12-17T15:49:00Z",
             "primary": false,
             "symbol": "RL"
           }
@@ -10042,12 +10042,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 267.05,
-          "entry_floor": 240.35,
-          "exit_review_low": 342.38,
-          "exit_review_high": 409.79,
-          "bear_case": 187.13,
-          "scenario_upside_pct": -8.9,
+          "entry_ceiling": 262.85,
+          "entry_floor": 236.57,
+          "exit_review_low": 336.99,
+          "exit_review_high": 403.34,
+          "bear_case": 184.19,
+          "scenario_upside_pct": -10.4,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10060,12 +10060,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.98,
+            "trailing_pe": 21.32,
             "earnings_growth_assumed_pct": 5.75,
             "scenario_exit_pe": 18.07,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T02:51:33Z"
+            "metrics_retrieved_at": "2026-12-17T22:42:51Z"
           }
         },
         "ranking_score": 82,
@@ -11982,7 +11982,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 8.9×; TTM revenue growth 45.4% YoY",
+        "why": "Net profit margin 30.5% (TTM); Return on equity 12.3% (TTM); Trailing P/E 8.6×; TTM revenue growth 45.4% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -11996,35 +11996,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T03:52:11Z",
+            "timestamp": "2026-12-17T22:42:51Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Regions Financial Sees 25% Jump in Loan Pipeline, Margin Tailwinds Into 2027",
-            "timestamp": "2026-12-13T16:12:14Z",
-            "url": "https://finnhub.io/api/news?id=500a3b6872eb1f93d59d538b1ab4ba5bde8e7fa26f3c1b30efab9b721a705a26"
+            "value": "A 65-Year-Old With $500,000 in Comcast, Regions Financial and Portland General Electric Collects $2,092 a Month in Dividends. How Safe Is Each Check?",
+            "timestamp": "2026-12-16T21:12:30Z",
+            "url": "https://finnhub.io/api/news?id=d074d08de66f3a7faa8b885fcf14d6435f93cd0440f983cbb8d71e7b20a06f02"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T03:52:11Z",
+        "fundamentals_at": "2026-12-17T22:42:51Z",
         "price": 23.92,
         "currency": "USD",
         "change_pct": 1.657,
         "news": [
           {
-            "headline": "Regions Financial Sees 25% Jump in Loan Pipeline, Margin Tailwinds Into 2027",
-            "url": "https://finnhub.io/api/news?id=500a3b6872eb1f93d59d538b1ab4ba5bde8e7fa26f3c1b30efab9b721a705a26",
+            "headline": "A 65-Year-Old With $500,000 in Comcast, Regions Financial and Portland General Electric Collects $2,092 a Month in Dividends. How Safe Is Each Check?",
+            "url": "https://finnhub.io/api/news?id=d074d08de66f3a7faa8b885fcf14d6435f93cd0440f983cbb8d71e7b20a06f02",
             "source": "Yahoo",
-            "published_at": "2026-12-13T16:12:14Z",
+            "published_at": "2026-12-16T21:12:30Z",
             "primary": false,
             "symbol": "RF"
           },
           {
-            "headline": "Regions Bank Launches Payments Switcher to Expand Mobile Banking Convenience for New and Existing Customers",
-            "url": "https://finnhub.io/api/news?id=5f1c39bcef210e7962f54346ddfa9daa6cd1996cffd1359b63aa4d3f23e1417f",
+            "headline": "Regions Financial Sees 25% Jump in Loan Pipeline, Margin Tailwinds Into 2027",
+            "url": "https://finnhub.io/api/news?id=500a3b6872eb1f93d59d538b1ab4ba5bde8e7fa26f3c1b30efab9b721a705a26",
             "source": "Yahoo",
-            "published_at": "2026-12-10T14:00:00Z",
+            "published_at": "2026-12-13T16:12:14Z",
             "primary": false,
             "symbol": "RF"
           }
@@ -13753,7 +13753,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Financial Services",
-        "why": "Net profit margin 13.5% (TTM); Return on equity 18.6% (TTM); Trailing P/E 12.2×; TTM revenue growth 10.2% YoY",
+        "why": "Net profit margin 13.5% (TTM); Return on equity 18.6% (TTM); Trailing P/E 11.9×; TTM revenue growth 10.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13767,35 +13767,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T02:51:33Z",
+            "timestamp": "2026-12-17T22:42:51Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
-            "timestamp": "2026-12-15T12:32:22Z",
-            "url": "https://finnhub.io/api/news?id=0e9a6244f434dc98cb8b3e42911f1d4b9769d28f55868a587bc7863fafcfe786"
+            "value": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+            "timestamp": "2026-12-16T18:31:13Z",
+            "url": "https://finnhub.io/api/news?id=a180212422e142e3872cd795688946116e8f3f6bd43f80e52eb4d0f57c8915d8"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T02:51:33Z",
+        "fundamentals_at": "2026-12-17T22:42:51Z",
         "price": 149.87,
         "currency": "USD",
         "change_pct": 1.724,
         "news": [
           {
-            "headline": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=0e9a6244f434dc98cb8b3e42911f1d4b9769d28f55868a587bc7863fafcfe786",
+            "headline": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+            "url": "https://finnhub.io/api/news?id=a180212422e142e3872cd795688946116e8f3f6bd43f80e52eb4d0f57c8915d8",
             "source": "Yahoo",
-            "published_at": "2026-12-15T12:32:22Z",
+            "published_at": "2026-12-16T18:31:13Z",
             "primary": false,
             "symbol": "RJF"
           },
           {
-            "headline": "Raymond James Selects LTM to Accelerate Technology Transformation",
-            "url": "https://finnhub.io/api/news?id=1680969a7a759d2a1ea0d33d5782555117b32ceebff491d859aa4d1b06f1e082",
+            "headline": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=0e9a6244f434dc98cb8b3e42911f1d4b9769d28f55868a587bc7863fafcfe786",
             "source": "Yahoo",
-            "published_at": "2026-12-15T12:30:00Z",
+            "published_at": "2026-12-15T12:32:22Z",
             "primary": false,
             "symbol": "RJF"
           }
@@ -15542,7 +15542,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T21:47:23Z",
+      "generated_at": "2026-12-17T22:42:51Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2159,
