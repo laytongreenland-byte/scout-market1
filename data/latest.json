@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:55:11Z",
+  "generated_at": "2026-12-17T05:51:25Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T04:55:11Z",
+      "checked_at": "2026-12-17T05:51:25Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T04:55:11Z",
+      "checked_at": "2026-12-17T05:51:25Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T04:55:11Z",
+      "checked_at": "2026-12-17T05:51:25Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T04:55:11Z",
+      "checked_at": "2026-12-17T05:51:25Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T04:55:11Z",
+      "checked_at": "2026-12-17T05:51:25Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T04:55:11Z",
+    "generated_at": "2026-12-17T05:51:25Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9713,7 +9713,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 9.7×; TTM revenue growth 8.8% YoY",
+        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 9.5×; TTM revenue growth 8.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9727,35 +9727,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T18:32:16Z",
+            "timestamp": "2026-12-17T05:51:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Financial Advisor with $180 Million in Assets Joins Ameriprise Financial for Financial Planning Capabilities and Collaborative Culture",
-            "timestamp": "2026-12-09T19:54:00Z",
-            "url": "https://finnhub.io/api/news?id=471489ce5848e70aeacff70b0ec38a2ebb2d77f4bb96eac2558875a06ee0a33a"
+            "value": "Ameriprise Financial (AMP) Wins A $410 Million Team, Is The Pullback A Discount?",
+            "timestamp": "2026-12-16T19:10:51Z",
+            "url": "https://finnhub.io/api/news?id=36c74360126155d8bc312fcf85b64124cb3c99f9dc7ab98d6b8579dc0f8a0361"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T18:32:16Z",
+        "fundamentals_at": "2026-12-17T05:51:25Z",
         "price": 455.33,
         "currency": "USD",
         "change_pct": 0.02,
         "news": [
           {
-            "headline": "Financial Advisor with $180 Million in Assets Joins Ameriprise Financial for Financial Planning Capabilities and Collaborative Culture",
-            "url": "https://finnhub.io/api/news?id=471489ce5848e70aeacff70b0ec38a2ebb2d77f4bb96eac2558875a06ee0a33a",
+            "headline": "Ameriprise Financial (AMP) Wins A $410 Million Team, Is The Pullback A Discount?",
+            "url": "https://finnhub.io/api/news?id=36c74360126155d8bc312fcf85b64124cb3c99f9dc7ab98d6b8579dc0f8a0361",
             "source": "Yahoo",
-            "published_at": "2026-12-09T19:54:00Z",
+            "published_at": "2026-12-16T19:10:51Z",
             "primary": false,
             "symbol": "AMP"
           },
           {
-            "headline": "How Is Ameriprise Financial's Stock Performance Compared to Other Financial Service Stocks?",
-            "url": "https://finnhub.io/api/news?id=22aa8704aa56d212e3e43c116e5a48cfe1a87ebe37fe41250999bffead779bf5",
+            "headline": "Ameriprise Financial (AMP) Stock Could Be A Bargain On Earnings Power",
+            "url": "https://finnhub.io/api/news?id=ea53b1b994b4de7ab211d33cac49208ec14dfde3b5d543dd266581f4817b48be",
             "source": "Yahoo",
-            "published_at": "2026-12-09T14:23:50Z",
+            "published_at": "2026-12-16T18:15:36Z",
             "primary": false,
             "symbol": "AMP"
           }
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T04:55:11Z",
+      "generated_at": "2026-12-17T05:51:25Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
