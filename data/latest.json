@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:59:43Z",
+  "generated_at": "2026-12-17T14:04:47Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T12:59:43Z",
+      "checked_at": "2026-12-17T14:04:47Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T12:59:43Z",
+      "checked_at": "2026-12-17T14:04:47Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T12:59:43Z",
+      "checked_at": "2026-12-17T14:04:47Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T12:59:43Z",
+      "checked_at": "2026-12-17T14:04:47Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T12:59:43Z",
+      "checked_at": "2026-12-17T14:04:47Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T12:59:43Z",
+    "generated_at": "2026-12-17T14:04:47Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7903,7 +7903,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Technology",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 15.3×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 46.7% (TTM); Trailing P/E 14.9×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7917,39 +7917,16 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T12:41:39Z",
+            "timestamp": "2026-12-17T14:04:47Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
-            "timestamp": "2026-12-09T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=4ee97787ccf8e173457925b18caa7f62a935262d8496f8610e426e4690d2d623"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T12:41:39Z",
+        "fundamentals_at": "2026-12-17T14:04:47Z",
         "price": 30.37,
         "currency": "USD",
         "change_pct": -0.881,
-        "news": [
-          {
-            "headline": "Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
-            "url": "https://finnhub.io/api/news?id=4ee97787ccf8e173457925b18caa7f62a935262d8496f8610e426e4690d2d623",
-            "source": "Yahoo",
-            "published_at": "2026-12-09T14:00:00Z",
-            "primary": false,
-            "symbol": "GEN"
-          },
-          {
-            "headline": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings",
-            "url": "https://finnhub.io/api/news?id=39d12a1ee9c3c65d5754f55b3946ed14b6f74744e2373c80a1a5a4664d494123",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T16:09:29Z",
-            "primary": false,
-            "symbol": "GEN"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
@@ -7957,10 +7934,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 25.43,
           "entry_floor": 22.88,
-          "exit_review_low": 40.64,
-          "exit_review_high": 49.22,
-          "bear_case": 21.83,
-          "scenario_upside_pct": 33.8,
+          "exit_review_low": 41.67,
+          "exit_review_high": 50.46,
+          "bear_case": 22.38,
+          "scenario_upside_pct": 37.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7973,12 +7950,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.32,
+            "trailing_pe": 14.94,
             "earnings_growth_assumed_pct": 7.6,
             "scenario_exit_pe": 19.05,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-15T12:41:39Z"
+            "metrics_retrieved_at": "2026-12-17T14:04:47Z"
           }
         },
         "ranking_score": 86,
@@ -15559,7 +15536,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T12:59:43Z",
+      "generated_at": "2026-12-17T14:04:47Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
