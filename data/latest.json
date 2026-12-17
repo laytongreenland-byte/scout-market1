@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:58:34Z",
+  "generated_at": "2026-12-17T02:53:29Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T01:58:34Z",
+      "checked_at": "2026-12-17T02:53:29Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T01:58:34Z",
+      "checked_at": "2026-12-17T02:53:29Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T01:58:34Z",
+      "checked_at": "2026-12-17T02:53:29Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T01:58:34Z",
+      "checked_at": "2026-12-17T02:53:29Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T01:58:34Z",
+      "checked_at": "2026-12-17T02:53:29Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T01:58:34Z",
+    "generated_at": "2026-12-17T02:53:29Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9476,7 +9476,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Utilities",
-        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 14.4×; TTM revenue growth 22.8% YoY",
+        "why": "Net profit margin 13.4% (TTM); Return on equity 48.2% (TTM); Trailing P/E 15.3×; TTM revenue growth 22.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9490,35 +9490,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T12:53:54Z",
+            "timestamp": "2026-12-17T02:53:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Vistra Corp (NYSE:VST) Looks Undervalued on a Decent Value Screen",
-            "timestamp": "2026-12-14T09:01:07Z",
-            "url": "https://finnhub.io/api/news?id=a4b108e158fa5a2fdd4e5f5c416e6ad9cf9c13adb2b39f7fb4eb583e211f9520"
+            "value": "Could Vistra Actually Climb 63%? Or Is Morgan Stanley Asking Too Much?",
+            "timestamp": "2026-12-16T14:47:12Z",
+            "url": "https://finnhub.io/api/news?id=2a9b6b227bf31f17b17346ce8ac37001e56a3572c8749c4be8212b4454bbea07"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T12:53:54Z",
+        "fundamentals_at": "2026-12-17T02:53:29Z",
         "price": 130.27,
         "currency": "USD",
         "change_pct": 0.657,
         "news": [
           {
-            "headline": "Vistra Corp (NYSE:VST) Looks Undervalued on a Decent Value Screen",
-            "url": "https://finnhub.io/api/news?id=a4b108e158fa5a2fdd4e5f5c416e6ad9cf9c13adb2b39f7fb4eb583e211f9520",
-            "source": "ChartMill",
-            "published_at": "2026-12-14T09:01:07Z",
+            "headline": "Could Vistra Actually Climb 63%? Or Is Morgan Stanley Asking Too Much?",
+            "url": "https://finnhub.io/api/news?id=2a9b6b227bf31f17b17346ce8ac37001e56a3572c8749c4be8212b4454bbea07",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T14:47:12Z",
             "primary": false,
             "symbol": "VST"
           },
           {
-            "headline": "Texas Delayed 18 Large Projects That “Couldn’t Prove Financing or Land Ownership,” Unusual Whales Says. That’s a Warning for Vistra",
-            "url": "https://finnhub.io/api/news?id=49e1e70cbde15e15ed9e49309ff7a3e067b7a92e47e637b2303a90c3e6f5d567",
+            "headline": "Is Vistra Stock Increasing Your Market Risk?",
+            "url": "https://finnhub.io/api/news?id=41cf6e641b106e72e71479a6987a4aefb8f4bb1800f6091ae88dffcd0dad02c8",
             "source": "Yahoo",
-            "published_at": "2026-12-12T06:45:44Z",
+            "published_at": "2026-12-16T11:29:52Z",
             "primary": false,
             "symbol": "VST"
           }
@@ -9555,7 +9555,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.2×; TTM revenue growth 84.1% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 12.6% (TTM); Trailing P/E 10.0×; TTM revenue growth 84.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -9569,35 +9569,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T12:53:54Z",
+            "timestamp": "2026-12-17T02:53:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A 72-Year-Old With $350,000 in U.S. Bancorp, PNC and Iron Mountain Collects $1,154 a Month in Dividends. How Safe Is Each Check?",
-            "timestamp": "2026-12-11T18:24:30Z",
-            "url": "https://finnhub.io/api/news?id=de37e4ea449cd23b2b408a05e24044d7b785666ddd1ab2eab9d74bcdc6b5f1c8"
+            "value": "Better Dividend Stock for Retirees: U.S. Bancorp vs. Hartford Insurance",
+            "timestamp": "2026-12-14T17:42:31Z",
+            "url": "https://finnhub.io/api/news?id=8d012a116c4f88442639e2dd23fe084f3a1815a32a7c53269480412e4a07800b"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T12:53:54Z",
+        "fundamentals_at": "2026-12-17T02:53:29Z",
         "price": 50.74,
         "currency": "USD",
         "change_pct": 0.495,
         "news": [
           {
-            "headline": "A 72-Year-Old With $350,000 in U.S. Bancorp, PNC and Iron Mountain Collects $1,154 a Month in Dividends. How Safe Is Each Check?",
-            "url": "https://finnhub.io/api/news?id=de37e4ea449cd23b2b408a05e24044d7b785666ddd1ab2eab9d74bcdc6b5f1c8",
+            "headline": "Better Dividend Stock for Retirees: U.S. Bancorp vs. Hartford Insurance",
+            "url": "https://finnhub.io/api/news?id=8d012a116c4f88442639e2dd23fe084f3a1815a32a7c53269480412e4a07800b",
             "source": "Yahoo",
-            "published_at": "2026-12-11T18:24:30Z",
+            "published_at": "2026-12-14T17:42:31Z",
             "primary": false,
             "symbol": "USB"
           },
           {
-            "headline": "U.S. Bancorp Sees Strong Fourth Quarter, Pledges Positive Operating Leverage in 2027",
-            "url": "https://finnhub.io/api/news?id=e85bd00823d3ff38d14435ce616331968ee205f89e66ee092182777330d471a7",
+            "headline": "U.S. Bancorp vs. Cincinnati Financial: Which Dividend Stock Pays You More in 10 Years?",
+            "url": "https://finnhub.io/api/news?id=478190468d281a0edc7eb93b0d8a5a66b3f5b43b0b60725b058208c6b2358ea4",
             "source": "Yahoo",
-            "published_at": "2026-12-11T17:12:33Z",
+            "published_at": "2026-12-14T15:21:56Z",
             "primary": false,
             "symbol": "USB"
           }
@@ -9634,7 +9634,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 28.8% (TTM); Return on equity 12.6% (TTM); Trailing P/E 9.9×; TTM revenue growth 72.3% YoY",
+        "why": "Net profit margin 28.8% (TTM); Return on equity 12.6% (TTM); Trailing P/E 9.6×; TTM revenue growth 72.3% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -9648,35 +9648,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T15:04:37Z",
+            "timestamp": "2026-12-17T02:53:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears",
-            "timestamp": "2026-12-12T01:12:07Z",
-            "url": "https://finnhub.io/api/news?id=259175fda8b7aaf26a3a8f65ca74527e73bf9258d074e39d4d21ec0c6b2b8cf3"
+            "value": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here’s What Happens if One Cuts",
+            "timestamp": "2026-12-16T23:21:00Z",
+            "url": "https://finnhub.io/api/news?id=4369a2ef6fc8d1bb26531670e902fc673754dd06a25d19bd14060f24ff7593ce"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T15:04:37Z",
+        "fundamentals_at": "2026-12-17T02:53:29Z",
         "price": 191.48,
         "currency": "USD",
         "change_pct": 0.562,
         "news": [
           {
-            "headline": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears",
-            "url": "https://finnhub.io/api/news?id=259175fda8b7aaf26a3a8f65ca74527e73bf9258d074e39d4d21ec0c6b2b8cf3",
+            "headline": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://finnhub.io/api/news?id=4369a2ef6fc8d1bb26531670e902fc673754dd06a25d19bd14060f24ff7593ce",
             "source": "Yahoo",
-            "published_at": "2026-12-12T01:12:07Z",
+            "published_at": "2026-12-16T23:21:00Z",
             "primary": false,
             "symbol": "PNC"
           },
           {
-            "headline": "A 72-Year-Old With $350,000 in U.S. Bancorp, PNC and Iron Mountain Collects $1,154 a Month in Dividends. How Safe Is Each Check?",
-            "url": "https://finnhub.io/api/news?id=de37e4ea449cd23b2b408a05e24044d7b785666ddd1ab2eab9d74bcdc6b5f1c8",
+            "headline": "PNC Financial Services Group (PNC) Stock May Still Be A Bargain On Earnings",
+            "url": "https://finnhub.io/api/news?id=3aa80027fbdca8c05829c80e13610707df3bf86876aa98b132bcb00ec59e37f2",
             "source": "Yahoo",
-            "published_at": "2026-12-11T18:24:30Z",
+            "published_at": "2026-12-16T01:12:21Z",
             "primary": false,
             "symbol": "PNC"
           }
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T01:58:34Z",
+      "generated_at": "2026-12-17T02:53:29Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
