@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:07:47Z",
+  "generated_at": "2026-12-17T08:07:35Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T07:07:47Z",
+      "checked_at": "2026-12-17T08:07:35Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T07:07:47Z",
+      "checked_at": "2026-12-17T08:07:35Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T07:07:47Z",
+      "checked_at": "2026-12-17T08:07:35Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T07:07:47Z",
+      "checked_at": "2026-12-17T08:07:35Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T07:07:47Z",
+      "checked_at": "2026-12-17T08:07:35Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T07:07:47Z",
+    "generated_at": "2026-12-17T08:07:35Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11547,7 +11547,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Insurance",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 19.9×; TTM revenue growth 26.1% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 19.4×; TTM revenue growth 26.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11561,35 +11561,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T22:20:30Z",
+            "timestamp": "2026-12-17T08:07:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Brown & Brown (NYSE:BRO) Breakout Setup Gains Traction on Technical Strength",
-            "timestamp": "2026-12-14T13:30:55Z",
-            "url": "https://finnhub.io/api/news?id=a6cda68a94f3edc0b9a230f39fa015bebd6d409a3eeaa4f0788e6b6693232139"
+            "value": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
+            "timestamp": "2026-12-16T10:41:37Z",
+            "url": "https://finnhub.io/api/news?id=949112e37aab32a6bcd0d3297202e47bf20110cf823d879fcdea25a2b251472e"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T22:20:30Z",
+        "fundamentals_at": "2026-12-17T08:07:35Z",
         "price": 71.61,
         "currency": "USD",
         "change_pct": -1.132,
         "news": [
           {
-            "headline": "Brown & Brown (NYSE:BRO) Breakout Setup Gains Traction on Technical Strength",
-            "url": "https://finnhub.io/api/news?id=a6cda68a94f3edc0b9a230f39fa015bebd6d409a3eeaa4f0788e6b6693232139",
-            "source": "ChartMill",
-            "published_at": "2026-12-14T13:30:55Z",
+            "headline": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
+            "url": "https://finnhub.io/api/news?id=949112e37aab32a6bcd0d3297202e47bf20110cf823d879fcdea25a2b251472e",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T10:41:37Z",
             "primary": false,
             "symbol": "BRO"
           },
           {
-            "headline": "UBS Maintains Neutral on Brown & Brown, Raises Price Target to $80",
-            "url": "https://finnhub.io/api/news?id=6e2121cd84f2381b4ca7efd73fa820d4c3d7487b34ac8eeb48e050e25a008e7e",
-            "source": "Benzinga",
-            "published_at": "2026-12-11T14:43:19Z",
+            "headline": "Brown & Brown (NYSE:BRO) Breakout Setup Gains Traction on Technical Strength",
+            "url": "https://finnhub.io/api/news?id=a6cda68a94f3edc0b9a230f39fa015bebd6d409a3eeaa4f0788e6b6693232139",
+            "source": "ChartMill",
+            "published_at": "2026-12-14T13:30:55Z",
             "primary": false,
             "symbol": "BRO"
           }
@@ -13160,7 +13160,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 16.1×; TTM revenue growth 11.5% YoY",
+        "why": "Net profit margin 24.7% (TTM); Return on equity 139.6% (TTM); Trailing P/E 15.2×; TTM revenue growth 11.5% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -13174,35 +13174,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T22:20:30Z",
+            "timestamp": "2026-12-17T08:07:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Chewy vs. Booking: Here's the Stock I'd Choose",
-            "timestamp": "2026-12-14T15:28:13Z",
-            "url": "https://finnhub.io/api/news?id=07e2ab32ef08910ff71d8050de0de0bb806983da1d825bd75616a69763eb66aa"
+            "value": "Booking Holdings (BKNG) Stock Still Looks Like a Bargain On Its 57% Run",
+            "timestamp": "2026-12-17T00:16:42Z",
+            "url": "https://finnhub.io/api/news?id=2ac429726b5e0afbf3fa8c535135ae182ccf875588030a860bd99c4660bc24bb"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T22:20:30Z",
+        "fundamentals_at": "2026-12-17T08:07:35Z",
         "price": 146.09,
         "currency": "USD",
         "change_pct": -0.287,
         "news": [
           {
-            "headline": "Chewy vs. Booking: Here's the Stock I'd Choose",
-            "url": "https://finnhub.io/api/news?id=07e2ab32ef08910ff71d8050de0de0bb806983da1d825bd75616a69763eb66aa",
+            "headline": "Booking Holdings (BKNG) Stock Still Looks Like a Bargain On Its 57% Run",
+            "url": "https://finnhub.io/api/news?id=2ac429726b5e0afbf3fa8c535135ae182ccf875588030a860bd99c4660bc24bb",
             "source": "Yahoo",
-            "published_at": "2026-12-14T15:28:13Z",
+            "published_at": "2026-12-17T00:16:42Z",
             "primary": false,
             "symbol": "BKNG"
           },
           {
-            "headline": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
-            "url": "https://finnhub.io/api/news?id=80c0c8a9eda9b0fa3d3bcd3e2139b9e5647086954da77971534c00441376b6ea",
+            "headline": "Booking Holdings (BKNG) Dropped, So What Is Drawing Fresh Attention?",
+            "url": "https://finnhub.io/api/news?id=66b81345c54671a240255377f034c645b307f9a7a219ff63eee9b402f9dfd377",
             "source": "Yahoo",
-            "published_at": "2026-12-11T16:35:01Z",
+            "published_at": "2026-12-16T21:12:41Z",
             "primary": false,
             "symbol": "BKNG"
           }
@@ -13212,12 +13212,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 132.05,
-          "entry_floor": 118.84,
-          "exit_review_low": 169.29,
-          "exit_review_high": 201.85,
-          "bear_case": 93.05,
-          "scenario_upside_pct": 15.9,
+          "entry_ceiling": 140.27,
+          "entry_floor": 126.24,
+          "exit_review_low": 179.83,
+          "exit_review_high": 214.42,
+          "bear_case": 98.84,
+          "scenario_upside_pct": 23.1,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13230,12 +13230,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.11,
+            "trailing_pe": 15.16,
             "earnings_growth_assumed_pct": 5.16,
             "scenario_exit_pe": 17.75,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T22:20:30Z"
+            "metrics_retrieved_at": "2026-12-17T08:07:35Z"
           }
         },
         "ranking_score": 78,
@@ -13247,7 +13247,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Professional Services",
-        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 21.1×; TTM revenue growth 7.1% YoY",
+        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 20.4×; TTM revenue growth 7.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13261,35 +13261,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T22:20:30Z",
+            "timestamp": "2026-12-17T08:07:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
-            "timestamp": "2026-12-12T00:20:59Z",
-            "url": "https://finnhub.io/api/news?id=dce6cf8e23e16ac3637348dab517e01156985b928da6aea5843950affea6c111"
+            "value": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+            "timestamp": "2026-12-16T11:52:16Z",
+            "url": "https://finnhub.io/api/news?id=e147e6a3d66a00a7512bdd29d9a585d6457121d472281cf97816de904f888c81"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T22:20:30Z",
+        "fundamentals_at": "2026-12-17T08:07:35Z",
         "price": 191.15,
         "currency": "USD",
         "change_pct": 0.473,
         "news": [
           {
-            "headline": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
-            "url": "https://finnhub.io/api/news?id=dce6cf8e23e16ac3637348dab517e01156985b928da6aea5843950affea6c111",
+            "headline": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=e147e6a3d66a00a7512bdd29d9a585d6457121d472281cf97816de904f888c81",
             "source": "Yahoo",
-            "published_at": "2026-12-12T00:20:59Z",
+            "published_at": "2026-12-16T11:52:16Z",
             "primary": false,
             "symbol": "BR"
           },
           {
-            "headline": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Shares. What That Actually Means for BR Stock.",
-            "url": "https://finnhub.io/api/news?id=b6a6556548da711192a71a04ac76ff015a6dabed2dbba2787d3bfd44e9e12f98",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T17:03:41Z",
+            "headline": "Broadridge Partners With Superstate On Tokenized Securities, Beginning With Onchain Proxy And Governance",
+            "url": "https://finnhub.io/api/news?id=a0f7faad5c0ba1972f0aeb62f7261239f8d16ada0bf6158ab297717ebd63e395",
+            "source": "Benzinga",
+            "published_at": "2026-12-15T07:10:40Z",
             "primary": false,
             "symbol": "BR"
           }
@@ -13299,12 +13299,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 121.51,
-          "entry_floor": 109.36,
-          "exit_review_low": 155.78,
-          "exit_review_high": 183.3,
-          "bear_case": 87.26,
-          "scenario_upside_pct": -18.5,
+          "entry_ceiling": 125.8,
+          "entry_floor": 113.22,
+          "exit_review_low": 161.28,
+          "exit_review_high": 189.78,
+          "bear_case": 90.34,
+          "scenario_upside_pct": -15.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13317,12 +13317,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.15,
+            "trailing_pe": 20.42,
             "earnings_growth_assumed_pct": 3.19,
             "scenario_exit_pe": 16.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T22:20:30Z"
+            "metrics_retrieved_at": "2026-12-17T08:07:35Z"
           }
         },
         "ranking_score": 78,
@@ -13334,7 +13334,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 11.4% (TTM); Return on equity 23.9% (TTM); Trailing P/E 12.6×; TTM revenue growth 5.2% YoY",
+        "why": "Net profit margin 11.4% (TTM); Return on equity 23.9% (TTM); Trailing P/E 12.1×; TTM revenue growth 5.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13348,35 +13348,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T00:21:17Z",
+            "timestamp": "2026-12-17T08:07:35Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bank of America Makes Bold Call on Carnival Stock for 2027",
-            "timestamp": "2026-12-14T17:45:09Z",
-            "url": "https://finnhub.io/api/news?id=ba627c3b70eea83e26014dcda9206f97e27ed18b292c9a3b9a3d678b8bdebeef"
+            "value": "Dear Carnival Stock Fans, Mark Your Calendars for December 18",
+            "timestamp": "2026-12-16T16:22:42Z",
+            "url": "https://finnhub.io/api/news?id=dcb8f0112b352acac69f685ddd24b7d706b13ea5993feaf1c4c9cf8353983161"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T00:21:17Z",
+        "fundamentals_at": "2026-12-17T08:07:35Z",
         "price": 28.68,
         "currency": "USD",
         "change_pct": 1.307,
         "news": [
           {
-            "headline": "Bank of America Makes Bold Call on Carnival Stock for 2027",
-            "url": "https://finnhub.io/api/news?id=ba627c3b70eea83e26014dcda9206f97e27ed18b292c9a3b9a3d678b8bdebeef",
+            "headline": "Dear Carnival Stock Fans, Mark Your Calendars for December 18",
+            "url": "https://finnhub.io/api/news?id=dcb8f0112b352acac69f685ddd24b7d706b13ea5993feaf1c4c9cf8353983161",
             "source": "Yahoo",
-            "published_at": "2026-12-14T17:45:09Z",
+            "published_at": "2026-12-16T16:22:42Z",
             "primary": false,
             "symbol": "CCL"
           },
           {
-            "headline": "Carnival Q4 Earnings Preview: What To Expect From Upcoming Report",
-            "url": "https://finnhub.io/api/news?id=00145ba15bdf090c6e4933736a9521a5bddca2404a7a4c0f98164d75b90f391a",
+            "headline": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
+            "url": "https://finnhub.io/api/news?id=7852bfb714bbe04c5862c438179bc02b6937bc76fd30db84bf348c893c430221",
             "source": "Yahoo",
-            "published_at": "2026-12-14T11:39:41Z",
+            "published_at": "2026-12-16T14:33:00Z",
             "primary": false,
             "symbol": "CCL"
           }
@@ -13388,10 +13388,10 @@
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 27.74,
           "entry_floor": 24.97,
-          "exit_review_low": 37.77,
-          "exit_review_high": 44.18,
-          "bear_case": 21.33,
-          "scenario_upside_pct": 31.7,
+          "exit_review_low": 39.31,
+          "exit_review_high": 45.98,
+          "bear_case": 22.2,
+          "scenario_upside_pct": 37.0,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13404,12 +13404,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.63,
+            "trailing_pe": 12.13,
             "earnings_growth_assumed_pct": 2.34,
             "scenario_exit_pe": 16.25,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-15T00:21:17Z"
+            "metrics_retrieved_at": "2026-12-17T08:07:35Z"
           }
         },
         "ranking_score": 78,
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T07:07:47Z",
+      "generated_at": "2026-12-17T08:07:35Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
