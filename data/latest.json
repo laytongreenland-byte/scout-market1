@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:59:03Z",
+  "generated_at": "2026-12-17T09:55:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T08:59:03Z",
+      "checked_at": "2026-12-17T09:55:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T08:59:03Z",
+      "checked_at": "2026-12-17T09:55:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T08:59:03Z",
+      "checked_at": "2026-12-17T09:55:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T08:59:03Z",
+      "checked_at": "2026-12-17T09:55:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T08:59:03Z",
+      "checked_at": "2026-12-17T09:55:41Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T08:59:03Z",
+    "generated_at": "2026-12-17T09:55:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9863,7 +9863,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 10.1×; TTM revenue growth 62.7% YoY",
+        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 62.7% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -9877,35 +9877,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-15T02:54:05Z",
+            "timestamp": "2026-12-17T09:55:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Citizens Commits $1 Million to Expand Pathways Into Healthcare and Life Sciences Careers Across Massachusetts",
-            "timestamp": "2026-12-14T19:00:00Z",
-            "url": "https://finnhub.io/api/news?id=2ba0864e82be585d1fc3fcb7e11abfaa4431867e27cf50178b0d4f3c409a01e6"
+            "value": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+            "timestamp": "2026-12-16T14:04:00Z",
+            "url": "https://finnhub.io/api/news?id=3989505c0eec28d2aceb016531a500eb05da225b4f283bf47e0243292e9ef5b2"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-15T02:54:05Z",
+        "fundamentals_at": "2026-12-17T09:55:41Z",
         "price": 53.37,
         "currency": "USD",
         "change_pct": 1.156,
         "news": [
           {
-            "headline": "Citizens Commits $1 Million to Expand Pathways Into Healthcare and Life Sciences Careers Across Massachusetts",
-            "url": "https://finnhub.io/api/news?id=2ba0864e82be585d1fc3fcb7e11abfaa4431867e27cf50178b0d4f3c409a01e6",
+            "headline": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+            "url": "https://finnhub.io/api/news?id=3989505c0eec28d2aceb016531a500eb05da225b4f283bf47e0243292e9ef5b2",
             "source": "Yahoo",
-            "published_at": "2026-12-14T19:00:00Z",
+            "published_at": "2026-12-16T14:04:00Z",
             "primary": false,
             "symbol": "CFG"
           },
           {
-            "headline": "Citizens Financial Group Announces Prime Rate Change",
-            "url": "https://finnhub.io/api/news?id=d960c90f15a4f0a797a26d74f8583a2ee5fecaf0783447595185f591f4e8f3fe",
+            "headline": "Citizens Financial Group Targets Over 16% Return in 2027 as Private Bank Grows",
+            "url": "https://finnhub.io/api/news?id=f336b49d11bc91512547a53346af6b794c5cce65b43080f212f2b19c44ae137c",
             "source": "Yahoo",
-            "published_at": "2026-12-09T22:18:00Z",
+            "published_at": "2026-12-15T11:12:11Z",
             "primary": false,
             "symbol": "CFG"
           }
@@ -15560,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T08:59:03Z",
+      "generated_at": "2026-12-17T09:55:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
