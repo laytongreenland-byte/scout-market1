@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:42:15Z",
+  "generated_at": "2026-12-17T01:06:48Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-16T23:42:15Z",
+      "checked_at": "2026-12-17T01:06:48Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-16T23:42:15Z",
+      "checked_at": "2026-12-17T01:06:48Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-16T23:42:15Z",
+      "checked_at": "2026-12-17T01:06:48Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-16T23:42:15Z",
+      "checked_at": "2026-12-17T01:06:48Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-16T23:42:15Z",
+      "checked_at": "2026-12-17T01:06:48Z",
       "error": ""
     }
   ],
@@ -7321,7 +7321,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-16T23:42:15Z",
+    "generated_at": "2026-12-17T01:06:48Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13073,7 +13073,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.8×; TTM revenue growth 5.8% YoY",
+        "why": "Net profit margin 8.6% (TTM); Return on equity 695.7% (TTM); Trailing P/E 14.7×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13087,22 +13087,30 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-14T08:33:48Z",
+            "timestamp": "2026-12-17T01:06:48Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is HCA Healthcare Stock Increasing Your Market Risk?",
-            "timestamp": "2026-12-11T11:27:46Z",
-            "url": "https://finnhub.io/api/news?id=57f1d14184d33b6adfd772acee9eaa218da447b4d17908879406829b4692794e"
+            "value": "Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, DaVita & 16 Other Key Players",
+            "timestamp": "2026-12-15T20:27:00Z",
+            "url": "https://finnhub.io/api/news?id=ff0e6c28635f8bc6e1cc321a0e6921250a6c855fc06e7cdab49cd3dbe5f3cbb0"
           }
         ],
         "as_of": "2026-12-16T21:00:00Z",
-        "fundamentals_at": "2026-12-14T08:33:48Z",
+        "fundamentals_at": "2026-12-17T01:06:48Z",
         "price": 478.97,
         "currency": "USD",
         "change_pct": 1.848,
         "news": [
+          {
+            "headline": "Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, DaVita & 16 Other Key Players",
+            "url": "https://finnhub.io/api/news?id=ff0e6c28635f8bc6e1cc321a0e6921250a6c855fc06e7cdab49cd3dbe5f3cbb0",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T20:27:00Z",
+            "primary": false,
+            "symbol": "HCA"
+          },
           {
             "headline": "Is HCA Healthcare Stock Increasing Your Market Risk?",
             "url": "https://finnhub.io/api/news?id=57f1d14184d33b6adfd772acee9eaa218da447b4d17908879406829b4692794e",
@@ -13117,12 +13125,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 423.75,
-          "entry_floor": 381.38,
-          "exit_review_low": 543.27,
-          "exit_review_high": 636.73,
-          "bear_case": 305.99,
-          "scenario_upside_pct": 13.4,
+          "entry_ceiling": 426.56,
+          "entry_floor": 383.9,
+          "exit_review_low": 546.87,
+          "exit_review_high": 640.94,
+          "bear_case": 308.02,
+          "scenario_upside_pct": 14.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13135,12 +13143,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.84,
+            "trailing_pe": 14.74,
             "earnings_growth_assumed_pct": 2.62,
             "scenario_exit_pe": 16.4,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-14T08:33:48Z"
+            "metrics_retrieved_at": "2026-12-17T01:06:48Z"
           }
         },
         "ranking_score": 78,
@@ -15552,7 +15560,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-16T23:42:15Z",
+      "generated_at": "2026-12-17T01:06:48Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2154,
