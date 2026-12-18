@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:49:34Z",
+  "generated_at": "2026-12-18T13:00:27Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T11:49:34Z",
+      "checked_at": "2026-12-18T13:00:27Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T11:49:34Z",
+      "checked_at": "2026-12-18T13:00:27Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T11:49:34Z",
+      "checked_at": "2026-12-18T13:00:27Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T11:49:34Z",
+      "checked_at": "2026-12-18T13:00:27Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T11:49:34Z",
+      "checked_at": "2026-12-18T13:00:27Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T11:49:34Z",
+    "generated_at": "2026-12-18T13:00:27Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8177,7 +8177,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.2×; TTM revenue growth 12.0% YoY",
+        "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.7×; TTM revenue growth 12.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8191,35 +8191,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T16:50:25Z",
+            "timestamp": "2026-12-18T13:00:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Buyers Are “Putting Down Multiple Billions” in Deposits for 2031 Memory, per Morgan Stanley. Busts Don’t Start This Way",
-            "timestamp": "2026-12-16T15:20:50Z",
-            "url": "https://finnhub.io/api/news?id=2d236fb200df6fd2f86c546b8b4557851891d0a44fd1526919df5d76811cfebe"
+            "value": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
+            "timestamp": "2026-12-18T05:20:32Z",
+            "url": "https://finnhub.io/api/news?id=3037cfe5fcc698b710f9dd354c4b67b99936c5202844eb8e63a0f145dc67b064"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T16:50:25Z",
+        "fundamentals_at": "2026-12-18T13:00:27Z",
         "price": 167.8,
         "currency": "USD",
         "change_pct": 3.991,
         "news": [
           {
-            "headline": "Buyers Are “Putting Down Multiple Billions” in Deposits for 2031 Memory, per Morgan Stanley. Busts Don’t Start This Way",
-            "url": "https://finnhub.io/api/news?id=2d236fb200df6fd2f86c546b8b4557851891d0a44fd1526919df5d76811cfebe",
+            "headline": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
+            "url": "https://finnhub.io/api/news?id=3037cfe5fcc698b710f9dd354c4b67b99936c5202844eb8e63a0f145dc67b064",
             "source": "Yahoo",
-            "published_at": "2026-12-16T15:20:50Z",
+            "published_at": "2026-12-18T05:20:32Z",
             "primary": false,
             "symbol": "MS"
           },
           {
-            "headline": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-            "url": "https://finnhub.io/api/news?id=106998a68f40ef8d1a2b07f8e18d6b0a11acf5c746f567b11a833eee0370a483",
+            "headline": "Morgan Stanley spots rare entry point in AI cloud stock",
+            "url": "https://finnhub.io/api/news?id=49b19042d4e474f1b715400eb70e1a840145378d8e44feb99313a75b232c5c05",
             "source": "Yahoo",
-            "published_at": "2026-12-16T15:18:39Z",
+            "published_at": "2026-12-18T02:03:00Z",
             "primary": false,
             "symbol": "MS"
           }
@@ -12572,7 +12572,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 19.6% (TTM); Return on equity 11.5% (TTM); Trailing P/E 19.2×; TTM revenue growth 11.7% YoY",
+        "why": "Net profit margin 19.6% (TTM); Return on equity 11.5% (TTM); Trailing P/E 19.6×; TTM revenue growth 11.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12586,35 +12586,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T17:44:20Z",
+            "timestamp": "2026-12-18T13:00:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Kinder Morgan, Inc. (KMI) is Attracting Investor Attention: Here is What You Should Know",
-            "timestamp": "2026-12-16T13:00:04Z",
-            "url": "https://finnhub.io/api/news?id=5feab6796eb00f9bbdf5f9f8cbadedcaee6dcda95e56e405c7e9fddf90603903"
+            "value": "Kinder Morgan (KMI) Rises Yet Lags Behind Market: Some Facts Worth Knowing",
+            "timestamp": "2026-12-17T21:50:03Z",
+            "url": "https://finnhub.io/api/news?id=e8f847fd0f0bed37a599c90ac1012a83a58dc0e15d7793c332b3b39c6ccbea73"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T17:44:20Z",
+        "fundamentals_at": "2026-12-18T13:00:27Z",
         "price": 31.79,
         "currency": "USD",
         "change_pct": 2.814,
         "news": [
           {
-            "headline": "Kinder Morgan, Inc. (KMI) is Attracting Investor Attention: Here is What You Should Know",
-            "url": "https://finnhub.io/api/news?id=5feab6796eb00f9bbdf5f9f8cbadedcaee6dcda95e56e405c7e9fddf90603903",
+            "headline": "Kinder Morgan (KMI) Rises Yet Lags Behind Market: Some Facts Worth Knowing",
+            "url": "https://finnhub.io/api/news?id=e8f847fd0f0bed37a599c90ac1012a83a58dc0e15d7793c332b3b39c6ccbea73",
             "source": "Yahoo",
-            "published_at": "2026-12-16T13:00:04Z",
+            "published_at": "2026-12-17T21:50:03Z",
             "primary": false,
             "symbol": "KMI"
           },
           {
-            "headline": "Kinder Morgan: Every New Data Center Needs Natural Gas, And The Backlog Just Grew To $14.4 Billion",
-            "url": "https://finnhub.io/api/news?id=bb336a7f53de3eb20e6c83eb7a6912a1dd119d4b8dac0bed72e7ba84a5e5c091",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-16T08:30:00Z",
+            "headline": "Is Kinder Morgan (KMI) Fairly Priced For Its Cash Flow Outlook?",
+            "url": "https://finnhub.io/api/news?id=55277271d72051e66cc24c82e9a9a32150b4abcc8025d0814910c03be549fb93",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T02:14:48Z",
             "primary": false,
             "symbol": "KMI"
           }
@@ -13764,35 +13764,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T16:50:25Z",
+            "timestamp": "2026-12-18T13:00:27Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Is Phillips 66 (PSX) Raising Spending On The Western Gateway Pipeline?",
-            "timestamp": "2026-12-16T11:09:04Z",
-            "url": "https://finnhub.io/api/news?id=409ee06f5230dd8abb3b636deedd5a5fb8058186156585f6d7e165a723890783"
+            "value": "Phillips 66 Poised for Margin Gains as Crude Costs Ease",
+            "timestamp": "2026-12-17T13:06:00Z",
+            "url": "https://finnhub.io/api/news?id=64bd5ea1108520280d716f091834df1754163af21e5d3d1d65674e17160fda24"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T16:50:25Z",
+        "fundamentals_at": "2026-12-18T13:00:27Z",
         "price": 241.44,
         "currency": "USD",
         "change_pct": 2.749,
         "news": [
           {
-            "headline": "Why Is Phillips 66 (PSX) Raising Spending On The Western Gateway Pipeline?",
-            "url": "https://finnhub.io/api/news?id=409ee06f5230dd8abb3b636deedd5a5fb8058186156585f6d7e165a723890783",
+            "headline": "Phillips 66 Poised for Margin Gains as Crude Costs Ease",
+            "url": "https://finnhub.io/api/news?id=64bd5ea1108520280d716f091834df1754163af21e5d3d1d65674e17160fda24",
             "source": "Yahoo",
-            "published_at": "2026-12-16T11:09:04Z",
+            "published_at": "2026-12-17T13:06:00Z",
             "primary": false,
             "symbol": "PSX"
           },
           {
-            "headline": "Phillips 66's Medium-Term Growth Expected From Midstream, Chemical Recovery, RBC Says",
-            "url": "https://finnhub.io/api/news?id=75ff94564cbf54fdec81c69a3b8f00ddeca7afbc64eedf353d5a9b85ee237ff6",
+            "headline": "How Investors May Respond To Phillips 66 Stock Russell Top 200 Addition",
+            "url": "https://finnhub.io/api/news?id=6cecdf8fc7cab9d1b7f2a45cb6217b71989eab11a887f0b2a527297576d382c7",
             "source": "Yahoo",
-            "published_at": "2026-12-15T16:13:42Z",
+            "published_at": "2026-12-17T00:13:46Z",
             "primary": false,
             "symbol": "PSX"
           }
@@ -15460,7 +15460,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T11:49:34Z",
+      "generated_at": "2026-12-18T13:00:27Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2163,
