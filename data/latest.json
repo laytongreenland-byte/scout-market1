@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:51:33Z",
+  "generated_at": "2026-12-18T07:09:12Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T05:51:33Z",
+      "checked_at": "2026-12-18T07:09:12Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T05:51:33Z",
+      "checked_at": "2026-12-18T07:09:12Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T05:51:33Z",
+      "checked_at": "2026-12-18T07:09:12Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T05:51:33Z",
+      "checked_at": "2026-12-18T07:09:12Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T05:51:33Z",
+      "checked_at": "2026-12-18T07:09:12Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T05:51:33Z",
+    "generated_at": "2026-12-18T07:09:12Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8019,7 +8019,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Banking",
-        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 11.7×; TTM revenue growth 109.0% YoY",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.1×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8033,35 +8033,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T11:54:30Z",
+            "timestamp": "2026-12-18T07:09:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
-            "timestamp": "2026-12-16T01:19:07Z",
-            "url": "https://finnhub.io/api/news?id=b964ef263d1719a9e4a0169e4672e8d2e7260df77343374b770f591b2e728047"
+            "value": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+            "timestamp": "2026-12-18T04:24:21Z",
+            "url": "https://finnhub.io/api/news?id=5dee5a08ce7f04326bf9959c1d3ccbb7c259c20ddb994b936a5482e2a978f5c3"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T11:54:30Z",
+        "fundamentals_at": "2026-12-18T07:09:12Z",
         "price": 300.9,
         "currency": "USD",
         "change_pct": 3.044,
         "news": [
           {
-            "headline": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
-            "url": "https://finnhub.io/api/news?id=b964ef263d1719a9e4a0169e4672e8d2e7260df77343374b770f591b2e728047",
+            "headline": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+            "url": "https://finnhub.io/api/news?id=5dee5a08ce7f04326bf9959c1d3ccbb7c259c20ddb994b936a5482e2a978f5c3",
             "source": "Yahoo",
-            "published_at": "2026-12-16T01:19:07Z",
+            "published_at": "2026-12-18T04:24:21Z",
             "primary": false,
             "symbol": "JPM"
           },
           {
-            "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
-            "url": "https://finnhub.io/api/news?id=1f34894464e13fa92d5a9ed1906ed65c064ea11e918e2eb0c56e0a181d1a2866",
-            "source": "Fintel",
-            "published_at": "2026-12-16T01:08:53Z",
+            "headline": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
+            "url": "https://finnhub.io/api/news?id=0a3c6c35fcd9e01c6bdbee6ff1d3e212cf08a5ebb6257ec33d4bb546164e5da2",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T02:17:00Z",
             "primary": false,
             "symbol": "JPM"
           }
@@ -8422,7 +8422,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Media",
-        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.2×; TTM revenue growth 14.7% YoY",
+        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 16.5×; TTM revenue growth 14.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8436,35 +8436,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T10:57:26Z",
+            "timestamp": "2026-12-18T07:09:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Netflix is betting big on something subscribers barely watch",
-            "timestamp": "2026-12-16T03:47:00Z",
-            "url": "https://finnhub.io/api/news?id=620544102559bb7641c91fa4ae6ac9f490236ca4ed7c911593cbb19199864eec"
+            "value": "‘Does He Know You Pay for Cable TV?’: Ross Gerber Slams Zohran Mamdani After NYC Mayor Pushes Back Against Netflix FIFA Deal",
+            "timestamp": "2026-12-18T00:30:05Z",
+            "url": "https://finnhub.io/api/news?id=4b98430f3c4c7dc1f1bdf4ac2ab0f5314579749f75edde3896bc09df44e71a1b"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T10:57:26Z",
+        "fundamentals_at": "2026-12-18T07:09:12Z",
         "price": 60.48,
         "currency": "USD",
         "change_pct": 1.477,
         "news": [
           {
-            "headline": "Netflix is betting big on something subscribers barely watch",
-            "url": "https://finnhub.io/api/news?id=620544102559bb7641c91fa4ae6ac9f490236ca4ed7c911593cbb19199864eec",
+            "headline": "‘Does He Know You Pay for Cable TV?’: Ross Gerber Slams Zohran Mamdani After NYC Mayor Pushes Back Against Netflix FIFA Deal",
+            "url": "https://finnhub.io/api/news?id=4b98430f3c4c7dc1f1bdf4ac2ab0f5314579749f75edde3896bc09df44e71a1b",
             "source": "Yahoo",
-            "published_at": "2026-12-16T03:47:00Z",
+            "published_at": "2026-12-18T00:30:05Z",
             "primary": false,
             "symbol": "NFLX"
           },
           {
-            "headline": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
-            "url": "https://finnhub.io/api/news?id=c44c89a83b489a0cd76bbe452384cb1e90c5786a62164aecfd5fb96668bb0cdf",
+            "headline": "Netflix confirms deal for World Cup US broadcasting rights",
+            "url": "https://finnhub.io/api/news?id=a95f0726951c9228984628fc814e3e86c455d4c5e9890b026ae76633ce31ae09",
             "source": "Yahoo",
-            "published_at": "2026-12-16T03:20:02Z",
+            "published_at": "2026-12-17T23:03:30Z",
             "primary": false,
             "symbol": "NFLX"
           }
@@ -8474,12 +8474,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 57.63,
-          "entry_floor": 51.87,
-          "exit_review_low": 73.88,
-          "exit_review_high": 88.91,
-          "bear_case": 40.07,
-          "scenario_upside_pct": 22.2,
+          "entry_ceiling": 56.41,
+          "entry_floor": 50.77,
+          "exit_review_low": 72.32,
+          "exit_review_high": 87.02,
+          "bear_case": 39.21,
+          "scenario_upside_pct": 19.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8492,12 +8492,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.16,
+            "trailing_pe": 16.51,
             "earnings_growth_assumed_pct": 6.59,
             "scenario_exit_pe": 18.52,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T10:57:26Z"
+            "metrics_retrieved_at": "2026-12-18T07:09:12Z"
           }
         },
         "ranking_score": 82,
@@ -10525,9 +10525,9 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Banking",
-        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.4×; TTM revenue growth 99.4% YoY",
+        "why": "Net profit margin 30.2% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 99.4% YoY",
         "risks": [
-          "Price near reported 52-week low"
+          "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
@@ -10539,35 +10539,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T11:54:30Z",
+            "timestamp": "2026-12-18T07:09:12Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-            "timestamp": "2026-12-16T06:03:27Z",
-            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d"
+            "value": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
+            "timestamp": "2026-12-18T03:23:48Z",
+            "url": "https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T11:54:30Z",
+        "fundamentals_at": "2026-12-18T07:09:12Z",
         "price": 46.11,
         "currency": "USD",
         "change_pct": 2.97,
         "news": [
           {
-            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
+            "headline": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
+            "url": "https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420",
             "source": "Yahoo",
-            "published_at": "2026-12-16T06:03:27Z",
+            "published_at": "2026-12-18T03:23:48Z",
             "primary": false,
             "symbol": "BAC"
           },
           {
-            "headline": "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund",
-            "url": "https://finnhub.io/api/news?id=7f9061083d851729c3b84f1c7bf9e33775a52a1e02417b627522d0cac918d93a",
+            "headline": "Bank Of America Reportedly Adopts New DEI-Related Policy For Black Hires",
+            "url": "https://finnhub.io/api/news?id=1cfbb5f3759eec080a5beca73bb65515dffa4b7b85656f73e686574198f6e9be",
             "source": "Yahoo",
-            "published_at": "2026-12-16T03:13:00Z",
+            "published_at": "2026-12-17T20:54:27Z",
             "primary": false,
             "symbol": "BAC"
           }
@@ -15476,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T05:51:33Z",
+      "generated_at": "2026-12-18T07:09:12Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2162,
