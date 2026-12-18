@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:55:20Z",
+  "generated_at": "2026-12-18T04:55:14Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T03:55:20Z",
+      "checked_at": "2026-12-18T04:55:14Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T03:55:20Z",
+      "checked_at": "2026-12-18T04:55:14Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T03:55:20Z",
+      "checked_at": "2026-12-18T04:55:14Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T03:55:20Z",
+      "checked_at": "2026-12-18T04:55:14Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T03:55:20Z",
+      "checked_at": "2026-12-18T04:55:14Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T03:55:20Z",
+    "generated_at": "2026-12-18T04:55:14Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10177,7 +10177,7 @@
         "status": "INVESTIGATE",
         "score": 80,
         "industry": "Technology",
-        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 22.3×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 22.0×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10191,35 +10191,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T09:59:30Z",
+            "timestamp": "2026-12-18T04:55:14Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-            "timestamp": "2026-12-16T06:03:27Z",
-            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d"
+            "value": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+            "timestamp": "2026-12-17T23:02:27Z",
+            "url": "https://finnhub.io/api/news?id=b0c777c6b28b4845f837fa874c36db8fb06cc421bf8b69290ea6e20ddb56fe5b"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T09:59:30Z",
+        "fundamentals_at": "2026-12-18T04:55:14Z",
         "price": 439.2,
         "currency": "USD",
         "change_pct": 4.004,
         "news": [
           {
-            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
+            "headline": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+            "url": "https://finnhub.io/api/news?id=b0c777c6b28b4845f837fa874c36db8fb06cc421bf8b69290ea6e20ddb56fe5b",
             "source": "Yahoo",
-            "published_at": "2026-12-16T06:03:27Z",
+            "published_at": "2026-12-17T23:02:27Z",
             "primary": false,
             "symbol": "MSFT"
           },
           {
-            "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-            "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
+            "headline": "Why Microsoft could be the 'best cybersecurity company in the world'",
+            "url": "https://finnhub.io/api/news?id=edf11e56ee615253aebd1d9f83cd86d26da96633c3e1ae0598cc941ed9d2b05e",
             "source": "Yahoo",
-            "published_at": "2026-12-15T22:39:16Z",
+            "published_at": "2026-12-17T19:48:27Z",
             "primary": false,
             "symbol": "MSFT"
           }
@@ -10229,12 +10229,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 320.47,
-          "entry_floor": 288.43,
-          "exit_review_low": 410.86,
-          "exit_review_high": 498.92,
-          "bear_case": 219.77,
-          "scenario_upside_pct": -6.5,
+          "entry_ceiling": 324.95,
+          "entry_floor": 292.45,
+          "exit_review_low": 416.6,
+          "exit_review_high": 505.89,
+          "bear_case": 222.84,
+          "scenario_upside_pct": -5.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10247,12 +10247,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.29,
+            "trailing_pe": 21.99,
             "earnings_growth_assumed_pct": 8.06,
             "scenario_exit_pe": 19.3,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
+            "metrics_retrieved_at": "2026-12-18T04:55:14Z"
           }
         },
         "ranking_score": 80,
@@ -12243,93 +12243,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "ZBRA",
-        "name": "Zebra Technologies Corp",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Electrical Equipment",
-        "why": "Net profit margin 9.8% (TTM); Return on equity 17.1% (TTM); Trailing P/E 23.0×; TTM revenue growth 16.9% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$323.18",
-            "timestamp": "2026-12-17T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T09:04:58Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Pharmaceutical Traceability Market Forecast to Grow from $18.90 Billion (2026) to $62.71 Billion by 2032, Profiling TraceLink, Antares Vision, Zebra Technologies & 22 Other Key Players",
-            "timestamp": "2026-12-14T14:32:00Z",
-            "url": "https://finnhub.io/api/news?id=db603716530f264099bc0cbc7c4e629bf8b05e4a32d237dba5c1d665d9155cdd"
-          }
-        ],
-        "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T09:04:58Z",
-        "price": 323.18,
-        "currency": "USD",
-        "change_pct": 4.033,
-        "news": [
-          {
-            "headline": "Pharmaceutical Traceability Market Forecast to Grow from $18.90 Billion (2026) to $62.71 Billion by 2032, Profiling TraceLink, Antares Vision, Zebra Technologies & 22 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=db603716530f264099bc0cbc7c4e629bf8b05e4a32d237dba5c1d665d9155cdd",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T14:32:00Z",
-            "primary": false,
-            "symbol": "ZBRA"
-          },
-          {
-            "headline": "Truist Securities Maintains Hold on Zebra Technologies, Lowers Price Target to $369",
-            "url": "https://finnhub.io/api/news?id=8848e4a157bf3e2a94c70af98c95accee338f4a3fb3a22e68fd6a844e04e99fb",
-            "source": "Benzinga",
-            "published_at": "2026-12-14T13:56:15Z",
-            "primary": false,
-            "symbol": "ZBRA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 224.3,
-          "entry_floor": 201.87,
-          "exit_review_low": 287.56,
-          "exit_review_high": 348.19,
-          "bear_case": 154.49,
-          "scenario_upside_pct": -11.0,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-17T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 23.03,
-            "earnings_growth_assumed_pct": 7.59,
-            "scenario_exit_pe": 19.05,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T09:04:58Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "CVX",
         "name": "Chevron Corporation",
         "status": "INVESTIGATE",
@@ -13838,6 +13751,93 @@
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "DXCM",
+        "name": "Dexcom Inc",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Health Care",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 29.2×; TTM revenue growth 13.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$79.50",
+            "timestamp": "2026-12-17T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-16T23:42:15Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "DexCom vs. Medtronic and peers: which medical device stock stands out",
+            "timestamp": "2026-12-16T13:24:47Z",
+            "url": "https://finnhub.io/api/news?id=61fbcba212484ef4cbde42a796d0c539c63b8f302c9c3ec31e213d6a7f41ab4a"
+          }
+        ],
+        "as_of": "2026-12-17T21:00:00Z",
+        "fundamentals_at": "2026-12-16T23:42:15Z",
+        "price": 79.5,
+        "currency": "USD",
+        "change_pct": 2.093,
+        "news": [
+          {
+            "headline": "DexCom vs. Medtronic and peers: which medical device stock stands out",
+            "url": "https://finnhub.io/api/news?id=61fbcba212484ef4cbde42a796d0c539c63b8f302c9c3ec31e213d6a7f41ab4a",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T13:24:47Z",
+            "primary": false,
+            "symbol": "DXCM"
+          },
+          {
+            "headline": "Dexcom Expands Glucose Monitoring Access Across Asia Pacific",
+            "url": "https://finnhub.io/api/news?id=2b296b9bbe22760c56431834857513b6b03e7bbbc4b2d5fe1f0d811ce3b54e9b",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T16:01:00Z",
+            "primary": false,
+            "symbol": "DXCM"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 40.78,
+          "entry_floor": 36.71,
+          "exit_review_low": 52.29,
+          "exit_review_high": 62.63,
+          "bear_case": 28.55,
+          "scenario_upside_pct": -34.2,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-17T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 29.18,
+            "earnings_growth_assumed_pct": 5.86,
+            "scenario_exit_pe": 18.13,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-16T23:42:15Z"
+          }
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -14192,93 +14192,6 @@
     ],
     "entry_watch": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "status": "WATCH",
-        "score": 72,
-        "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 13.1×; TTM revenue growth 93.3% YoY",
-        "risks": [
-          "Large one-session price move (+11.8%)"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$137.77",
-            "timestamp": "2026-12-17T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T09:59:30Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-            "timestamp": "2026-12-16T07:44:36Z",
-            "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d"
-          }
-        ],
-        "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T09:59:30Z",
-        "price": 137.77,
-        "currency": "USD",
-        "change_pct": 11.754,
-        "news": [
-          {
-            "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-            "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T07:44:36Z",
-            "primary": false,
-            "symbol": "NVDA"
-          },
-          {
-            "headline": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
-            "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T07:27:21Z",
-            "primary": false,
-            "symbol": "NVDA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 183.46,
-          "entry_floor": 165.11,
-          "exit_review_low": 254.24,
-          "exit_review_high": 310.48,
-          "bear_case": 134.81,
-          "scenario_upside_pct": 84.5,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-17T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 13.11,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T09:59:30Z"
-          }
-        },
-        "ranking_score": 72,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "DECK",
         "name": "Deckers Outdoor Corporation",
         "status": "WATCH",
@@ -14450,6 +14363,93 @@
           }
         },
         "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "status": "WATCH",
+        "score": 72,
+        "industry": "Semiconductors",
+        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 13.1×; TTM revenue growth 93.3% YoY",
+        "risks": [
+          "Large one-session price move (+11.8%)"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$137.77",
+            "timestamp": "2026-12-17T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-18T04:55:14Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
+            "timestamp": "2026-12-18T03:44:07Z",
+            "url": "https://finnhub.io/api/news?id=9076a62bde440aa5a21f549009f04079812ab14ba9aa2db939d0d006e612d745"
+          }
+        ],
+        "as_of": "2026-12-17T21:00:00Z",
+        "fundamentals_at": "2026-12-18T04:55:14Z",
+        "price": 137.77,
+        "currency": "USD",
+        "change_pct": 11.754,
+        "news": [
+          {
+            "headline": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
+            "url": "https://finnhub.io/api/news?id=9076a62bde440aa5a21f549009f04079812ab14ba9aa2db939d0d006e612d745",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T03:44:07Z",
+            "primary": false,
+            "symbol": "NVDA"
+          },
+          {
+            "headline": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+            "url": "https://finnhub.io/api/news?id=648329fc3d84db61da9110d01ad5d07a163136cf7850507f06584b76904534e7",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T03:34:36Z",
+            "primary": false,
+            "symbol": "NVDA"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 180.81,
+          "entry_floor": 162.73,
+          "exit_review_low": 254.93,
+          "exit_review_high": 311.33,
+          "bear_case": 135.19,
+          "scenario_upside_pct": 85.0,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-17T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 13.08,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-18T04:55:14Z"
+          }
+        },
+        "ranking_score": 72,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -15476,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T03:55:20Z",
+      "generated_at": "2026-12-18T04:55:14Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2161,
