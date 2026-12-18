@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:59:00Z",
+  "generated_at": "2026-12-18T02:54:24Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T01:59:00Z",
+      "checked_at": "2026-12-18T02:54:24Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T01:59:00Z",
+      "checked_at": "2026-12-18T02:54:24Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T01:59:00Z",
+      "checked_at": "2026-12-18T02:54:24Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T01:59:00Z",
+      "checked_at": "2026-12-18T02:54:24Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T01:59:00Z",
+      "checked_at": "2026-12-18T02:54:24Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T01:59:00Z",
+    "generated_at": "2026-12-18T02:54:24Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10090,7 +10090,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 19.1% YoY",
+        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 22.1×; TTM revenue growth 19.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10104,35 +10104,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T07:06:10Z",
+            "timestamp": "2026-12-18T02:54:24Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "HireQuotient Named a 2026 Twilio AI Startup Searchlight Awards Honoree",
-            "timestamp": "2026-12-14T19:31:00Z",
-            "url": "https://finnhub.io/api/news?id=28ae6fb125c0fab0563346b01ae272fc723f33ab6a639da7c8bb5eccbc20b16c"
+            "value": "Keybanc Reiterates Overweight on Twilio, Maintains $250 Price Target",
+            "timestamp": "2026-12-17T08:09:08Z",
+            "url": "https://finnhub.io/api/news?id=ccb00ddf83320400fd19b753a32df892a67780578d80cb085898da73c5949c76"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T07:06:10Z",
+        "fundamentals_at": "2026-12-18T02:54:24Z",
         "price": 177.18,
         "currency": "USD",
         "change_pct": -1.078,
         "news": [
           {
-            "headline": "HireQuotient Named a 2026 Twilio AI Startup Searchlight Awards Honoree",
-            "url": "https://finnhub.io/api/news?id=28ae6fb125c0fab0563346b01ae272fc723f33ab6a639da7c8bb5eccbc20b16c",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T19:31:00Z",
+            "headline": "Keybanc Reiterates Overweight on Twilio, Maintains $250 Price Target",
+            "url": "https://finnhub.io/api/news?id=ccb00ddf83320400fd19b753a32df892a67780578d80cb085898da73c5949c76",
+            "source": "Benzinga",
+            "published_at": "2026-12-17T08:09:08Z",
             "primary": false,
             "symbol": "TWLO"
           },
           {
-            "headline": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
-            "url": "https://finnhub.io/api/news?id=16adaeef5aa390202ef396af9e59ffd72a20e54ab31fe6d45e3c5e4e71a89723",
+            "headline": "HireQuotient Named a 2026 Twilio AI Startup Searchlight Awards Honoree",
+            "url": "https://finnhub.io/api/news?id=28ae6fb125c0fab0563346b01ae272fc723f33ab6a639da7c8bb5eccbc20b16c",
             "source": "Yahoo",
-            "published_at": "2026-12-11T04:30:43Z",
+            "published_at": "2026-12-14T19:31:00Z",
             "primary": false,
             "symbol": "TWLO"
           }
@@ -10142,12 +10142,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 136.82,
-          "entry_floor": 123.13,
-          "exit_review_low": 175.41,
-          "exit_review_high": 213.7,
-          "bear_case": 93.36,
-          "scenario_upside_pct": -1.0,
+          "entry_ceiling": 133.26,
+          "entry_floor": 119.93,
+          "exit_review_low": 170.84,
+          "exit_review_high": 208.14,
+          "bear_case": 90.93,
+          "scenario_upside_pct": -3.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10160,12 +10160,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.48,
+            "trailing_pe": 22.05,
             "earnings_growth_assumed_pct": 8.6,
             "scenario_exit_pe": 19.58,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T07:06:10Z"
+            "metrics_retrieved_at": "2026-12-18T02:54:24Z"
           }
         },
         "ranking_score": 82,
@@ -15476,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T01:59:00Z",
+      "generated_at": "2026-12-18T02:54:24Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2160,
