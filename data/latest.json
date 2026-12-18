@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:54:24Z",
+  "generated_at": "2026-12-18T03:55:20Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T02:54:24Z",
+      "checked_at": "2026-12-18T03:55:20Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T02:54:24Z",
+      "checked_at": "2026-12-18T03:55:20Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T02:54:24Z",
+      "checked_at": "2026-12-18T03:55:20Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T02:54:24Z",
+      "checked_at": "2026-12-18T03:55:20Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T02:54:24Z",
+      "checked_at": "2026-12-18T03:55:20Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T02:54:24Z",
+    "generated_at": "2026-12-18T03:55:20Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14458,7 +14458,7 @@
         "status": "WATCH",
         "score": 66,
         "industry": "Technology",
-        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 10.5×; TTM revenue growth 43.0% YoY",
+        "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 12.2×; TTM revenue growth 43.0% YoY",
         "risks": [
           "Large drawdown: recovery is not assured",
           "Large one-session price move (+9.3%)"
@@ -14473,35 +14473,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T09:04:58Z",
+            "timestamp": "2026-12-18T03:55:20Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
-            "timestamp": "2026-12-15T18:24:02Z",
-            "url": "https://finnhub.io/api/news?id=d77f910121a205d006ce956fda7a97fd907281ae3d41c3411f36c6ff9dd25a12"
+            "value": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+            "timestamp": "2026-12-18T01:01:36Z",
+            "url": "https://finnhub.io/api/news?id=7ae9e7e24adb25ad3118b6ea0bd2acba9bb438c597c64ad8d236f1a48b481554"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T09:04:58Z",
+        "fundamentals_at": "2026-12-18T03:55:20Z",
         "price": 380.03,
         "currency": "USD",
         "change_pct": 9.267,
         "news": [
           {
-            "headline": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
-            "url": "https://finnhub.io/api/news?id=d77f910121a205d006ce956fda7a97fd907281ae3d41c3411f36c6ff9dd25a12",
+            "headline": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+            "url": "https://finnhub.io/api/news?id=7ae9e7e24adb25ad3118b6ea0bd2acba9bb438c597c64ad8d236f1a48b481554",
             "source": "Yahoo",
-            "published_at": "2026-12-15T18:24:02Z",
+            "published_at": "2026-12-18T01:01:36Z",
             "primary": false,
             "symbol": "WDC"
           },
           {
-            "headline": "A 65-Year-Old Who Bought 1,000 Western Digital Shares at $172 Just Watched the Stock Rise 4%. Here’s How Much His Gain Has Grown",
-            "url": "https://finnhub.io/api/news?id=6f0cd77921d03004bb96d81c337ac90087910274817cf8778da425685f5089fc",
+            "headline": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
+            "url": "https://finnhub.io/api/news?id=b8bf95f1460bdda4e08d95c844809677b36db1dda9062e446bc5b6dfc5bb49a1",
             "source": "Yahoo",
-            "published_at": "2026-12-15T16:56:42Z",
+            "published_at": "2026-12-17T18:08:31Z",
             "primary": false,
             "symbol": "WDC"
           }
@@ -14510,14 +14510,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "POSSIBLE VALUE TRAP",
+          "signal": "QUALITY GATE NOT MET",
           "entry_ceiling": 482.67,
-          "entry_floor": 465.76,
-          "exit_review_low": 878.33,
-          "exit_review_high": 1072.63,
-          "bear_case": 465.76,
-          "scenario_upside_pct": 131.1,
-          "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
+          "entry_floor": 434.4,
+          "exit_review_low": 752.76,
+          "exit_review_high": 919.28,
+          "bear_case": 399.17,
+          "scenario_upside_pct": 98.1,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -14529,12 +14529,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 10.47,
+            "trailing_pe": 12.22,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T09:04:58Z"
+            "metrics_retrieved_at": "2026-12-18T03:55:20Z"
           }
         },
         "ranking_score": 66,
@@ -15476,10 +15476,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T02:54:24Z",
+      "generated_at": "2026-12-18T03:55:20Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2160,
+        "recorded": 2161,
         "purchase_scenarios": 197,
         "opened": 61,
         "closed": 0,
@@ -15489,10 +15489,30 @@
         "not_triggered": 85,
         "waiting": 112,
         "unverified": 0,
-        "skipped": 1963,
+        "skipped": 1964,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|WDC|QUALITY GATE NOT MET",
+          "symbol": "WDC",
+          "name": "Western Digital Corp",
+          "signal": "QUALITY GATE NOT MET",
+          "decision_at": "2026-12-18T03:55:20Z",
+          "quote_at": "2026-12-17T21:00:00Z",
+          "reference_price": 380.03,
+          "buy_ceiling": 482.67,
+          "sell_review": 752.76,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 69.2% (TTM); Return on equity 113.8% (TTM); Trailing P/E 12.2×; TTM revenue growth 43.0% YoY",
+          "score": 66,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|RCL|WAIT FOR ENTRY",
           "symbol": "RCL",
@@ -17877,26 +17897,6 @@
           "risk": "Earnings per share declining",
           "why": "Net profit margin 13.1% (TTM); Return on equity 49.8% (TTM); Trailing P/E 21.8×; TTM revenue growth 22.5% YoY",
           "score": 67,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|VICI|NO RELIABLE PRICE RANGE",
-          "symbol": "VICI",
-          "name": "VICI Properties Inc",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 23.84,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Earnings per share declining",
-          "why": "Net profit margin 56.5% (TTM); Return on equity 8.2% (TTM); Trailing P/E 11.2×; TTM revenue growth 4.7% YoY",
-          "score": 61,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
