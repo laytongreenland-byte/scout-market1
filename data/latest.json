@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:13:11Z",
+  "generated_at": "2026-12-18T08:58:33Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T08:13:11Z",
+      "checked_at": "2026-12-18T08:58:33Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T08:13:11Z",
+      "checked_at": "2026-12-18T08:58:33Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T08:13:11Z",
+      "checked_at": "2026-12-18T08:58:33Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T08:13:11Z",
+      "checked_at": "2026-12-18T08:58:33Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T08:13:11Z",
+      "checked_at": "2026-12-18T08:58:33Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T08:13:11Z",
+    "generated_at": "2026-12-18T08:58:33Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10604,7 +10604,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Utilities",
-        "why": "Net profit margin 40.4% (TTM); Return on equity 20.4% (TTM); Trailing P/E 14.4×; TTM revenue growth 9.6% YoY",
+        "why": "Net profit margin 40.4% (TTM); Return on equity 20.4% (TTM); Trailing P/E 14.6×; TTM revenue growth 9.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10618,35 +10618,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T13:03:53Z",
+            "timestamp": "2026-12-18T08:58:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NextEra Energy (NEE) Declines More Than Market: Some Information for Investors",
-            "timestamp": "2026-12-15T21:45:05Z",
-            "url": "https://finnhub.io/api/news?id=b85e5959e88db12440ca2cda3ceb1d55970882961e18b4ec12986e7adc5b889b"
+            "value": "Why NextEra Energy (NEE) Is Getting Attention Today",
+            "timestamp": "2026-12-17T22:11:13Z",
+            "url": "https://finnhub.io/api/news?id=596342028aa6b2363649cf2379883f97b8cff6e22af3440e3e5cd5fa900dd9dc"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T13:03:53Z",
+        "fundamentals_at": "2026-12-18T08:58:33Z",
         "price": 81.33,
         "currency": "USD",
         "change_pct": 1.548,
         "news": [
           {
-            "headline": "NextEra Energy (NEE) Declines More Than Market: Some Information for Investors",
-            "url": "https://finnhub.io/api/news?id=b85e5959e88db12440ca2cda3ceb1d55970882961e18b4ec12986e7adc5b889b",
+            "headline": "Why NextEra Energy (NEE) Is Getting Attention Today",
+            "url": "https://finnhub.io/api/news?id=596342028aa6b2363649cf2379883f97b8cff6e22af3440e3e5cd5fa900dd9dc",
             "source": "Yahoo",
-            "published_at": "2026-12-15T21:45:05Z",
+            "published_at": "2026-12-17T22:11:13Z",
             "primary": false,
             "symbol": "NEE"
           },
           {
-            "headline": "NextEra Energy: Earnings Keep Growing While The Stock Goes Nowhere",
-            "url": "https://finnhub.io/api/news?id=65675d33b8d15d557854f53bc34faea2d933eec1e3a27937bc1e7ce9e897c77b",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-15T11:53:58Z",
+            "headline": "Constellation Energy vs. NextEra Energy: Which Nuclear Power Giant Is Seeing Superior Revenue Trends?",
+            "url": "https://finnhub.io/api/news?id=a273167155827b7f857ea477a78c81d3a50174c0286b80479f4f9b851ea071f9",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T18:50:01Z",
             "primary": false,
             "symbol": "NEE"
           }
@@ -12327,7 +12327,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Aerospace & Defense",
-        "why": "Net profit margin 8.2% (TTM); Return on equity 78.8% (TTM); Trailing P/E 21.5×; TTM revenue growth 7.9% YoY",
+        "why": "Net profit margin 8.2% (TTM); Return on equity 78.8% (TTM); Trailing P/E 20.6×; TTM revenue growth 7.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12341,35 +12341,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T13:03:53Z",
+            "timestamp": "2026-12-18T08:58:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Cyber Warfare Market Forecast to Grow from $45.1 Billion (2025) to $142.2 Billion by 2032, Profiling Lockheed Martin, BAE Systems, Booz Allen Hamilton & Other Key Players",
-            "timestamp": "2026-12-15T20:25:00Z",
-            "url": "https://finnhub.io/api/news?id=3aa018d084dc1714c253bdfa4420d74b0330c61efe7f4cf20f2374e18c44e6f1"
+            "value": "Global Integrated Air and Missile Defense Market Report 2026 | Secure Share of $28.54 Billion by 2030 Against RTX, Lockheed Martin, Northrop Grumman and Thales",
+            "timestamp": "2026-12-17T15:02:00Z",
+            "url": "https://finnhub.io/api/news?id=62c07b0769e8cc16c465a050b84574efd2988f22768a4211739bcfa76c837c5d"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T13:03:53Z",
+        "fundamentals_at": "2026-12-18T08:58:33Z",
         "price": 582.65,
         "currency": "USD",
         "change_pct": 0.752,
         "news": [
           {
-            "headline": "Cyber Warfare Market Forecast to Grow from $45.1 Billion (2025) to $142.2 Billion by 2032, Profiling Lockheed Martin, BAE Systems, Booz Allen Hamilton & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=3aa018d084dc1714c253bdfa4420d74b0330c61efe7f4cf20f2374e18c44e6f1",
+            "headline": "Global Integrated Air and Missile Defense Market Report 2026 | Secure Share of $28.54 Billion by 2030 Against RTX, Lockheed Martin, Northrop Grumman and Thales",
+            "url": "https://finnhub.io/api/news?id=62c07b0769e8cc16c465a050b84574efd2988f22768a4211739bcfa76c837c5d",
             "source": "Yahoo",
-            "published_at": "2026-12-15T20:25:00Z",
+            "published_at": "2026-12-17T15:02:00Z",
             "primary": false,
             "symbol": "LMT"
           },
           {
-            "headline": "Directed Energy Weapons Market Forecast to Grow from $8.2 Billion (2024) to $20.4 Billion by 2030, Profiling Lockheed Martin, RTX, Rheinmetall & 39 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=a6ce0dfe151dea0fffa9d68d69628c72dd79352bcd14fef4bb81f7e16b0b58d1",
+            "headline": "Anti Sniper Detection System for Defense - Global Market Report 2026 | Capture Growth to $1.63B by 2030 | Track RTX, Lockheed Martin, BAE Systems, Thales, and Acoem",
+            "url": "https://finnhub.io/api/news?id=1e91725e991a86d2fc014983446da9d73ff6d6c8019a953815179388ed9d898e",
             "source": "Yahoo",
-            "published_at": "2026-12-15T20:24:00Z",
+            "published_at": "2026-12-17T14:59:00Z",
             "primary": false,
             "symbol": "LMT"
           }
@@ -12379,12 +12379,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 369.67,
-          "entry_floor": 332.71,
-          "exit_review_low": 473.94,
-          "exit_review_high": 559.01,
-          "bear_case": 264.57,
-          "scenario_upside_pct": -18.7,
+          "entry_ceiling": 385.16,
+          "entry_floor": 346.64,
+          "exit_review_low": 493.79,
+          "exit_review_high": 582.42,
+          "bear_case": 275.65,
+          "scenario_upside_pct": -15.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12397,12 +12397,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.5,
+            "trailing_pe": 20.63,
             "earnings_growth_assumed_pct": 3.54,
             "scenario_exit_pe": 16.89,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T13:03:53Z"
+            "metrics_retrieved_at": "2026-12-18T08:58:33Z"
           }
         },
         "ranking_score": 78,
@@ -12414,7 +12414,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Beverages",
-        "why": "Net profit margin 11.1% (TTM); Return on equity 50.6% (TTM); Trailing P/E 17.2×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 11.1% (TTM); Return on equity 50.6% (TTM); Trailing P/E 17.1×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12428,35 +12428,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T13:03:53Z",
+            "timestamp": "2026-12-18T08:58:33Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A stock slump, an activist, and the CEO’s wife in meetings: PepsiCo’s succession question gets urgent",
-            "timestamp": "2026-12-16T08:00:00Z",
-            "url": "https://finnhub.io/api/news?id=1a072d3f4bb4842404b6047ee4f9e8746e0f54714348e46af9f8a5747fdc6b98"
+            "value": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
+            "timestamp": "2026-12-17T21:24:54Z",
+            "url": "https://finnhub.io/api/news?id=1b620d18eaccd981a8c3f1bcd42ad29847aaa254f1deb85367ee07cfb703acbc"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T13:03:53Z",
+        "fundamentals_at": "2026-12-18T08:58:33Z",
         "price": 136.47,
         "currency": "USD",
         "change_pct": 0.272,
         "news": [
           {
-            "headline": "A stock slump, an activist, and the CEO’s wife in meetings: PepsiCo’s succession question gets urgent",
-            "url": "https://finnhub.io/api/news?id=1a072d3f4bb4842404b6047ee4f9e8746e0f54714348e46af9f8a5747fdc6b98",
+            "headline": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
+            "url": "https://finnhub.io/api/news?id=1b620d18eaccd981a8c3f1bcd42ad29847aaa254f1deb85367ee07cfb703acbc",
             "source": "Yahoo",
-            "published_at": "2026-12-16T08:00:00Z",
+            "published_at": "2026-12-17T21:24:54Z",
             "primary": false,
             "symbol": "PEP"
           },
           {
-            "headline": "PepsiCo shifts North American spending toward marketing to revive sales volumes",
-            "url": "https://finnhub.io/api/news?id=a69e57c82f9ad5d603352d5e1db723b7f5c83137288542f42c52e2fda624f6b6",
+            "headline": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
+            "url": "https://finnhub.io/api/news?id=5de3cd49ea931de478641a8398d3fac89b7b95d36bd9a4751383ce0ccf12d25f",
             "source": "Yahoo",
-            "published_at": "2026-12-15T20:30:00Z",
+            "published_at": "2026-12-17T16:35:01Z",
             "primary": false,
             "symbol": "PEP"
           }
@@ -12466,12 +12466,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 104.99,
-          "entry_floor": 94.49,
-          "exit_review_low": 134.6,
-          "exit_review_high": 158.01,
-          "bear_case": 75.63,
-          "scenario_upside_pct": -1.4,
+          "entry_ceiling": 106.04,
+          "entry_floor": 95.44,
+          "exit_review_low": 135.95,
+          "exit_review_high": 159.6,
+          "bear_case": 76.39,
+          "scenario_upside_pct": -0.4,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12484,12 +12484,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.24,
+            "trailing_pe": 17.07,
             "earnings_growth_assumed_pct": 2.86,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T13:03:53Z"
+            "metrics_retrieved_at": "2026-12-18T08:58:33Z"
           }
         },
         "ranking_score": 78,
@@ -15476,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T08:13:11Z",
+      "generated_at": "2026-12-18T08:58:33Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2163,
