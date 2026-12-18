@@ -218787,6 +218787,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|CAT|ABOVE BASE CASE",
+      "week": "2026-12-14",
+      "symbol": "CAT",
+      "name": "Caterpillar Inc",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-18T08:13:11Z",
+      "quote_at": "2026-12-17T21:00:00Z",
+      "reference_price": 569.64,
+      "score": 73,
+      "quality_status": "WATCH",
+      "buy_ceiling": 438.39,
+      "sell_review": 562.04,
+      "bear_case": 298.03,
+      "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 21.9×; TTM revenue growth 20.3% YoY",
+      "risk": "Large drawdown: recovery is not assured",
+      "financials_retrieved_at": "2026-12-18T08:13:11Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }

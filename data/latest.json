@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:09:12Z",
+  "generated_at": "2026-12-18T08:13:11Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T07:09:12Z",
+      "checked_at": "2026-12-18T08:13:11Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T07:09:12Z",
+      "checked_at": "2026-12-18T08:13:11Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T07:09:12Z",
+      "checked_at": "2026-12-18T08:13:11Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T07:09:12Z",
+      "checked_at": "2026-12-18T08:13:11Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T07:09:12Z",
+      "checked_at": "2026-12-18T08:13:11Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T07:09:12Z",
+    "generated_at": "2026-12-18T08:13:11Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8509,7 +8509,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.1×; TTM revenue growth 10.5% YoY",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 17.9% (TTM); Trailing P/E 10.3×; TTM revenue growth 10.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8523,35 +8523,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T11:54:30Z",
+            "timestamp": "2026-12-18T08:13:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-            "timestamp": "2026-12-16T08:16:52Z",
-            "url": "https://finnhub.io/api/news?id=5055019191a215fc3ba2aef35de4ae6a3576bc27d056097bc9ce2ce387206b9a"
+            "value": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease",
+            "timestamp": "2026-12-18T06:01:57Z",
+            "url": "https://finnhub.io/api/news?id=913d5b0c0fd1cde8039239a89fddaf19bea48ab924dc35858b20d9cf48886a09"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T11:54:30Z",
+        "fundamentals_at": "2026-12-18T08:13:11Z",
         "price": 814.51,
         "currency": "USD",
         "change_pct": 2.72,
         "news": [
           {
-            "headline": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-            "url": "https://finnhub.io/api/news?id=5055019191a215fc3ba2aef35de4ae6a3576bc27d056097bc9ce2ce387206b9a",
+            "headline": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease",
+            "url": "https://finnhub.io/api/news?id=913d5b0c0fd1cde8039239a89fddaf19bea48ab924dc35858b20d9cf48886a09",
             "source": "Yahoo",
-            "published_at": "2026-12-16T08:16:52Z",
+            "published_at": "2026-12-18T06:01:57Z",
             "primary": false,
             "symbol": "GS"
           },
           {
-            "headline": "Goldman Sachs sees $900 billion catch in Anthropic stock",
-            "url": "https://finnhub.io/api/news?id=1bfabd24d1563c6abb81f9dfdab7df9ca0ba49384c9912faa12ce5d6f3e8948c",
+            "headline": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
+            "url": "https://finnhub.io/api/news?id=6d1f4f24844fb97b52e2aab2155b05dbb660ee34207e0e3d5b5b65d5ec1c2b95",
             "source": "Yahoo",
-            "published_at": "2026-12-16T04:17:00Z",
+            "published_at": "2026-12-17T21:45:03Z",
             "primary": false,
             "symbol": "GS"
           }
@@ -8588,7 +8588,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Unclassified",
-        "why": "Net profit margin 10.5% (TTM); Return on equity 15.6% (TTM); Trailing P/E 16.0×; TTM revenue growth 19.5% YoY",
+        "why": "Net profit margin 10.5% (TTM); Return on equity 15.6% (TTM); Trailing P/E 15.8×; TTM revenue growth 19.5% YoY",
         "risks": [
           "Industry not independently classified; cross-sector scores are not directly comparable"
         ],
@@ -8602,35 +8602,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T11:54:30Z",
+            "timestamp": "2026-12-18T08:13:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
-            "timestamp": "2026-12-15T01:20:00Z",
-            "url": "https://finnhub.io/api/news?id=b55bcbd50d11c288a1427057d174b3f0f728d08d8dd11f58a1c4966b9becc408"
+            "value": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+            "timestamp": "2026-12-17T21:45:04Z",
+            "url": "https://finnhub.io/api/news?id=1adef78480e9eca86d610853dcff427ffbb356674bdd19e300f2beaa37765038"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T11:54:30Z",
+        "fundamentals_at": "2026-12-18T08:13:11Z",
         "price": 150.13,
         "currency": "USD",
         "change_pct": 2.199,
         "news": [
           {
-            "headline": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
-            "url": "https://finnhub.io/api/news?id=b55bcbd50d11c288a1427057d174b3f0f728d08d8dd11f58a1c4966b9becc408",
+            "headline": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+            "url": "https://finnhub.io/api/news?id=1adef78480e9eca86d610853dcff427ffbb356674bdd19e300f2beaa37765038",
             "source": "Yahoo",
-            "published_at": "2026-12-15T01:20:00Z",
+            "published_at": "2026-12-17T21:45:04Z",
             "primary": false,
             "symbol": "XOM"
           },
           {
-            "headline": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-            "url": "https://finnhub.io/api/news?id=283c01aa12041d3622ae3bedbd25fe468a87d51da5ae3909a98f6263f97ea2c6",
+            "headline": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
+            "url": "https://finnhub.io/api/news?id=86d00f6a9bfdf904a55f26c4af3486be3ec68b9f538c06f419e604b9e73e3ef1",
             "source": "Yahoo",
-            "published_at": "2026-12-11T20:19:37Z",
+            "published_at": "2026-12-17T16:08:57Z",
             "primary": false,
             "symbol": "XOM"
           }
@@ -12248,7 +12248,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Energy",
-        "why": "Net profit margin 11.9% (TTM); Return on equity 14.3% (TTM); Trailing P/E 14.0×; TTM revenue growth 20.8% YoY",
+        "why": "Net profit margin 11.9% (TTM); Return on equity 14.3% (TTM); Trailing P/E 14.3×; TTM revenue growth 20.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12262,35 +12262,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T13:03:53Z",
+            "timestamp": "2026-12-18T08:13:11Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock?",
-            "timestamp": "2026-12-15T14:02:00Z",
-            "url": "https://finnhub.io/api/news?id=a3014b871a97558f12ce7fcf4496ca69a783291fce21789aa280397acd970055"
+            "value": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+            "timestamp": "2026-12-17T21:45:04Z",
+            "url": "https://finnhub.io/api/news?id=bd8c0f3aa136307813356c95fe98ac5dbaa14a0b15b94f18f6fd187fafbf2849"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T13:03:53Z",
+        "fundamentals_at": "2026-12-18T08:13:11Z",
         "price": 196.74,
         "currency": "USD",
         "change_pct": 2.038,
         "news": [
           {
-            "headline": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock?",
-            "url": "https://finnhub.io/api/news?id=a3014b871a97558f12ce7fcf4496ca69a783291fce21789aa280397acd970055",
+            "headline": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+            "url": "https://finnhub.io/api/news?id=bd8c0f3aa136307813356c95fe98ac5dbaa14a0b15b94f18f6fd187fafbf2849",
             "source": "Yahoo",
-            "published_at": "2026-12-15T14:02:00Z",
+            "published_at": "2026-12-17T21:45:04Z",
             "primary": false,
             "symbol": "CVX"
           },
           {
-            "headline": "Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift?",
-            "url": "https://finnhub.io/api/news?id=53e71ef6ff0441a9741c2c933b60b17c0d1c9ebb142ad9fcd50fb033c3b767eb",
+            "headline": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+            "url": "https://finnhub.io/api/news?id=63f48881ca9dc34660e46c955b65539d202947cc2748346b60239ce893418353",
             "source": "Yahoo",
-            "published_at": "2026-12-15T13:09:15Z",
+            "published_at": "2026-12-17T19:22:57Z",
             "primary": false,
             "symbol": "CVX"
           }
@@ -15476,10 +15476,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T07:09:12Z",
+      "generated_at": "2026-12-18T08:13:11Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2162,
+        "recorded": 2163,
         "purchase_scenarios": 198,
         "opened": 61,
         "closed": 0,
@@ -15489,10 +15489,30 @@
         "not_triggered": 85,
         "waiting": 113,
         "unverified": 0,
-        "skipped": 1964,
+        "skipped": 1965,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|CAT|ABOVE BASE CASE",
+          "symbol": "CAT",
+          "name": "Caterpillar Inc",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-18T08:13:11Z",
+          "quote_at": "2026-12-17T21:00:00Z",
+          "reference_price": 569.64,
+          "buy_ceiling": 438.39,
+          "sell_review": 562.04,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 15.2% (TTM); Return on equity 58.5% (TTM); Trailing P/E 21.9×; TTM revenue growth 20.3% YoY",
+          "score": 73,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|ORCL|WAIT FOR ENTRY",
           "symbol": "ORCL",
@@ -17877,26 +17897,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 28.5% (TTM); Return on equity 15.1% (TTM); Trailing P/E 22.8×; TTM revenue growth 18.6% YoY",
           "score": 76,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|ETN|ABOVE BASE CASE",
-          "symbol": "ETN",
-          "name": "Eaton Corporation PLC",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 320.37,
-          "buy_ceiling": 149.7,
-          "sell_review": 191.93,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 12.2% (TTM); Return on equity 19.4% (TTM); Trailing P/E 33.1×; TTM revenue growth 20.1% YoY",
-          "score": 66,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
