@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:55:04Z",
+  "generated_at": "2026-12-18T10:52:02Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T09:55:04Z",
+      "checked_at": "2026-12-18T10:52:02Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T09:55:04Z",
+      "checked_at": "2026-12-18T10:52:02Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T09:55:04Z",
+      "checked_at": "2026-12-18T10:52:02Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T09:55:04Z",
+      "checked_at": "2026-12-18T10:52:02Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T09:55:04Z",
+      "checked_at": "2026-12-18T10:52:02Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T09:55:04Z",
+    "generated_at": "2026-12-18T10:52:02Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7347,7 +7347,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 5.9×; TTM revenue growth 16.6% YoY",
+        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.0×; TTM revenue growth 16.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7361,35 +7361,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T14:57:47Z",
+            "timestamp": "2026-12-18T10:52:02Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "How Much More Could Occidental Stock Fall?",
-            "timestamp": "2026-12-15T11:04:55Z",
-            "url": "https://finnhub.io/api/news?id=f1a4f17a3a2fdaa65e2d5ed649e5728144add276be64d749d135e73844208048"
+            "value": "Truist Securities Maintains Hold on Occidental Petroleum, Lowers Price Target to $62",
+            "timestamp": "2026-12-16T13:00:05Z",
+            "url": "https://finnhub.io/api/news?id=98de1b833b2c863bb5be866f03538c89d087ce4b4dedcaf4e790a476896f7813"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T14:57:47Z",
+        "fundamentals_at": "2026-12-18T10:52:02Z",
         "price": 49.24,
         "currency": "USD",
         "change_pct": 1.862,
         "news": [
           {
-            "headline": "How Much More Could Occidental Stock Fall?",
-            "url": "https://finnhub.io/api/news?id=f1a4f17a3a2fdaa65e2d5ed649e5728144add276be64d749d135e73844208048",
-            "source": "Yahoo",
-            "published_at": "2026-12-15T11:04:55Z",
+            "headline": "Truist Securities Maintains Hold on Occidental Petroleum, Lowers Price Target to $62",
+            "url": "https://finnhub.io/api/news?id=98de1b833b2c863bb5be866f03538c89d087ce4b4dedcaf4e790a476896f7813",
+            "source": "Benzinga",
+            "published_at": "2026-12-16T13:00:05Z",
             "primary": false,
             "symbol": "OXY"
           },
           {
-            "headline": "Goldman Sachs Maintains Buy on Occidental Petroleum, Lowers Price Target to $65",
-            "url": "https://finnhub.io/api/news?id=79f28db93cded401d8fd30f25e79f3acd2c8aed5fac0bec3a6af2ee0f15e7d39",
-            "source": "Benzinga",
-            "published_at": "2026-12-15T08:53:34Z",
+            "headline": "How Much More Could Occidental Stock Fall?",
+            "url": "https://finnhub.io/api/news?id=f1a4f17a3a2fdaa65e2d5ed649e5728144add276be64d749d135e73844208048",
+            "source": "Yahoo",
+            "published_at": "2026-12-15T11:04:55Z",
             "primary": false,
             "symbol": "OXY"
           }
@@ -10678,12 +10678,83 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "SPG",
+        "name": "Simon Property Group Inc",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Real Estate",
+        "why": "Net profit margin 63.1% (TTM); Return on equity 97.1% (TTM); Trailing P/E 15.8×; TTM revenue growth 16.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$221.94",
+            "timestamp": "2026-12-17T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-18T10:52:02Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
+            "timestamp": "2026-12-10T13:13:06Z",
+            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83"
+          }
+        ],
+        "as_of": "2026-12-17T21:00:00Z",
+        "fundamentals_at": "2026-12-18T10:52:02Z",
+        "price": 221.94,
+        "currency": "USD",
+        "change_pct": 1.44,
+        "news": [
+          {
+            "headline": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
+            "url": "https://finnhub.io/api/news?id=956fb70a70bc066f86da985fe1dfece0ca1fe8dfedb571990604c2b1a7fdbd83",
+            "source": "Yahoo",
+            "published_at": "2026-12-10T13:13:06Z",
+            "primary": false,
+            "symbol": "SPG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Real Estate; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-17T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GEV",
         "name": "GE Vernova Inc.",
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 18.0×; TTM revenue growth 16.9% YoY",
+        "why": "Net profit margin 23.5% (TTM); Return on equity 85.6% (TTM); Trailing P/E 19.6×; TTM revenue growth 16.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10697,35 +10768,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T15:49:47Z",
+            "timestamp": "2026-12-18T10:52:02Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "GE Vernova's Story Changed. Should Shareholders Worry?",
-            "timestamp": "2026-12-16T12:24:37Z",
-            "url": "https://finnhub.io/api/news?id=cf3e3299db6b1b84d88d377d977784e263aca5d1966682e052a9d1282809a84d"
+            "value": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+            "timestamp": "2026-12-17T22:19:00Z",
+            "url": "https://finnhub.io/api/news?id=89c5df20c108a9b5af588d817c73b104ea82a9cce92cefc8b31f389235f79580"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T15:49:47Z",
+        "fundamentals_at": "2026-12-18T10:52:02Z",
         "price": 805.2,
         "currency": "USD",
         "change_pct": 4.971,
         "news": [
           {
-            "headline": "GE Vernova's Story Changed. Should Shareholders Worry?",
-            "url": "https://finnhub.io/api/news?id=cf3e3299db6b1b84d88d377d977784e263aca5d1966682e052a9d1282809a84d",
+            "headline": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+            "url": "https://finnhub.io/api/news?id=89c5df20c108a9b5af588d817c73b104ea82a9cce92cefc8b31f389235f79580",
             "source": "Yahoo",
-            "published_at": "2026-12-16T12:24:37Z",
+            "published_at": "2026-12-17T22:19:00Z",
             "primary": false,
             "symbol": "GEV"
           },
           {
-            "headline": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock",
-            "url": "https://finnhub.io/api/news?id=d35881d61c21fab5da845c22cda6a2f3d57794d059c74cf846261c129e174736",
+            "headline": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
+            "url": "https://finnhub.io/api/news?id=4056a4437ad0010b2aa8c5523cef2cef100e9482782b3ac2d20fab6814f8cfb4",
             "source": "Yahoo",
-            "published_at": "2026-12-16T11:42:50Z",
+            "published_at": "2026-12-17T20:37:00Z",
             "primary": false,
             "symbol": "GEV"
           }
@@ -10735,12 +10806,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 717.13,
-          "entry_floor": 645.42,
-          "exit_review_low": 919.4,
-          "exit_review_high": 1113.38,
-          "bear_case": 493.83,
-          "scenario_upside_pct": 14.2,
+          "entry_ceiling": 657.77,
+          "entry_floor": 591.99,
+          "exit_review_low": 843.3,
+          "exit_review_high": 1021.23,
+          "bear_case": 452.96,
+          "scenario_upside_pct": 4.7,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -10753,12 +10824,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.96,
+            "trailing_pe": 19.58,
             "earnings_growth_assumed_pct": 7.61,
             "scenario_exit_pe": 19.06,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T15:49:47Z"
+            "metrics_retrieved_at": "2026-12-18T10:52:02Z"
           }
         },
         "ranking_score": 79,
@@ -10770,7 +10841,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Energy",
-        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.4×; TTM revenue growth 30.6% YoY",
+        "why": "Net profit margin 8.3% (TTM); Return on equity 76.6% (TTM); Trailing P/E 6.3×; TTM revenue growth 30.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10784,35 +10855,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T15:49:47Z",
+            "timestamp": "2026-12-18T10:52:02Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-            "timestamp": "2026-12-16T10:12:13Z",
-            "url": "https://finnhub.io/api/news?id=2d9b051e643d9e8d4aaf9da8888574fd2e4aec68df0cf2ef1e6f8cf6010baa2a"
+            "value": "Marathon Petroleum Corp. to Report Fourth-Quarter and Full-Year Financial Results on February 2, 2027",
+            "timestamp": "2026-12-17T21:15:00Z",
+            "url": "https://finnhub.io/api/news?id=132ac0515a968515f660ef1c300663682345eb506b980ec8490acf7ff2998ba2"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T15:49:47Z",
+        "fundamentals_at": "2026-12-18T10:52:02Z",
         "price": 353.0,
         "currency": "USD",
         "change_pct": 3.68,
         "news": [
           {
-            "headline": "CVR Energy completes $4.2bn purchase of two Marathon refineries",
-            "url": "https://finnhub.io/api/news?id=2d9b051e643d9e8d4aaf9da8888574fd2e4aec68df0cf2ef1e6f8cf6010baa2a",
+            "headline": "Marathon Petroleum Corp. to Report Fourth-Quarter and Full-Year Financial Results on February 2, 2027",
+            "url": "https://finnhub.io/api/news?id=132ac0515a968515f660ef1c300663682345eb506b980ec8490acf7ff2998ba2",
             "source": "Yahoo",
-            "published_at": "2026-12-16T10:12:13Z",
+            "published_at": "2026-12-17T21:15:00Z",
             "primary": false,
             "symbol": "MPC"
           },
           {
-            "headline": "Marathon Petroleum (MPC) Declines More Than Market: Some Information for Investors",
-            "url": "https://finnhub.io/api/news?id=f50c3ba9c569b51708e52de941240ed16f7c11bdc1a508074441ffb1bbc5e92c",
+            "headline": "Marathon Petroleum (MPC) Completes $4.8 Billion Refinery And Midstream Asset Deal",
+            "url": "https://finnhub.io/api/news?id=3ecce63bc7dd94676f94eaa1e621d983fd025720f4bdeb0b101954f2b6d38f77",
             "source": "Yahoo",
-            "published_at": "2026-12-15T21:45:02Z",
+            "published_at": "2026-12-17T11:16:08Z",
             "primary": false,
             "symbol": "MPC"
           }
@@ -13751,93 +13822,6 @@
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "DXCM",
-        "name": "Dexcom Inc",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Health Care",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 29.2×; TTM revenue growth 13.0% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$79.50",
-            "timestamp": "2026-12-17T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T23:42:15Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "DexCom vs. Medtronic and peers: which medical device stock stands out",
-            "timestamp": "2026-12-16T13:24:47Z",
-            "url": "https://finnhub.io/api/news?id=61fbcba212484ef4cbde42a796d0c539c63b8f302c9c3ec31e213d6a7f41ab4a"
-          }
-        ],
-        "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T23:42:15Z",
-        "price": 79.5,
-        "currency": "USD",
-        "change_pct": 2.093,
-        "news": [
-          {
-            "headline": "DexCom vs. Medtronic and peers: which medical device stock stands out",
-            "url": "https://finnhub.io/api/news?id=61fbcba212484ef4cbde42a796d0c539c63b8f302c9c3ec31e213d6a7f41ab4a",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T13:24:47Z",
-            "primary": false,
-            "symbol": "DXCM"
-          },
-          {
-            "headline": "Dexcom Expands Glucose Monitoring Access Across Asia Pacific",
-            "url": "https://finnhub.io/api/news?id=2b296b9bbe22760c56431834857513b6b03e7bbbc4b2d5fe1f0d811ce3b54e9b",
-            "source": "Yahoo",
-            "published_at": "2026-12-15T16:01:00Z",
-            "primary": false,
-            "symbol": "DXCM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 40.78,
-          "entry_floor": 36.71,
-          "exit_review_low": 52.29,
-          "exit_review_high": 62.63,
-          "bear_case": 28.55,
-          "scenario_upside_pct": -34.2,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-17T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 29.18,
-            "earnings_growth_assumed_pct": 5.86,
-            "scenario_exit_pe": 18.13,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T23:42:15Z"
-          }
-        },
-        "ranking_score": 77,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -15476,7 +15460,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T09:55:04Z",
+      "generated_at": "2026-12-18T10:52:02Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2163,
