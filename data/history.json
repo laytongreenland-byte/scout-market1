@@ -218766,6 +218766,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|ORCL|WAIT FOR ENTRY",
+      "week": "2026-12-14",
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "signal": "WAIT FOR ENTRY",
+      "decision_at": "2026-12-18T05:51:33Z",
+      "quote_at": "2026-12-17T21:00:00Z",
+      "reference_price": 120.01,
+      "score": 66,
+      "quality_status": "WATCH",
+      "buy_ceiling": 105.16,
+      "sell_review": 134.82,
+      "bear_case": 74.98,
+      "why": "Net profit margin 22.7% (TTM); Return on equity 30.8% (TTM); Trailing P/E 20.0×; TTM revenue growth 27.5% YoY",
+      "risk": "Large drawdown: recovery is not assured",
+      "financials_retrieved_at": "2026-12-18T05:51:33Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
