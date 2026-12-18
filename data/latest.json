@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:40:29Z",
+  "generated_at": "2026-12-18T01:05:39Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-17T23:40:29Z",
+      "checked_at": "2026-12-18T01:05:39Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-17T23:40:29Z",
+      "checked_at": "2026-12-18T01:05:39Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-17T23:40:29Z",
+      "checked_at": "2026-12-18T01:05:39Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-17T23:40:29Z",
+      "checked_at": "2026-12-18T01:05:39Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-17T23:40:29Z",
+      "checked_at": "2026-12-18T01:05:39Z",
       "error": ""
     }
   ],
@@ -7252,76 +7252,10 @@
       "published_at": "2026-12-08T21:38:52Z",
       "sentiment": "neutral",
       "form": "8-K"
-    },
-    {
-      "id": "f549a853cf601534ec16",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BFG] SPH Notice - Mason Family Trust",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/burger-fuel",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "b8f389b626886a8121d3",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CHI] FY26 Results Date and Webcast Details",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/channel-infrastructure",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "d44034cef38f70681efd",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] CO2's NTA as at 7 December 2026: 1.5436",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "2ba1c10a555e3c236e10",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[RYM] Amended Initial Disclosure Notice – Graeme Wong",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/ryman-healthcare",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "7ebcffa7df2524a29bb2",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SMI] Bendigo-Ophir Gold Project - Draft Consent Update",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "4f33a2a7c4a5cee14590",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Net Asset Value as at 4 December 2026",
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-17T23:40:29Z",
+    "generated_at": "2026-12-18T01:05:39Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10077,7 +10011,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 11.2×; TTM revenue growth 181.2% YoY",
+        "why": "Net profit margin 20.5% (TTM); Return on equity 13.1% (TTM); Trailing P/E 11.4×; TTM revenue growth 181.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10091,35 +10025,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T04:53:10Z",
+            "timestamp": "2026-12-18T01:05:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "State Street explores deals for UBS businesses: Report",
-            "timestamp": "2026-12-15T03:49:04Z",
-            "url": "https://finnhub.io/api/news?id=4f5da09b4f5d8b1ce50e74912c5fb3e12bb5d3c2738d231ba6435ce86bf8f9a9"
+            "value": "State Street Corporation Declares Common Stock Dividend",
+            "timestamp": "2026-12-17T22:00:00Z",
+            "url": "https://finnhub.io/api/news?id=450e114a14977ff59d8bfc63c2cd1dcb402c239eb3ee052a6e9d757af918b5c4"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T04:53:10Z",
+        "fundamentals_at": "2026-12-18T01:05:39Z",
         "price": 154.72,
         "currency": "USD",
         "change_pct": 2.688,
         "news": [
           {
-            "headline": "State Street explores deals for UBS businesses: Report",
-            "url": "https://finnhub.io/api/news?id=4f5da09b4f5d8b1ce50e74912c5fb3e12bb5d3c2738d231ba6435ce86bf8f9a9",
-            "source": "CNBC",
-            "published_at": "2026-12-15T03:49:04Z",
+            "headline": "State Street Corporation Declares Common Stock Dividend",
+            "url": "https://finnhub.io/api/news?id=450e114a14977ff59d8bfc63c2cd1dcb402c239eb3ee052a6e9d757af918b5c4",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T22:00:00Z",
             "primary": false,
             "symbol": "STT"
           },
           {
-            "headline": "'State Street Explores Deals for UBS Businesses' - FT",
-            "url": "https://finnhub.io/api/news?id=b5c5d5d6ffa01dd41d53b0dd4dee178b0809d91a5d0d1a920451c694521a1c72",
-            "source": "Benzinga",
-            "published_at": "2026-12-15T01:50:08Z",
+            "headline": "Is State Street Stock Outperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=617e4db4781ff2f79bcb4f0ee1850b7e0ddbab74160f89b54b8c4e0a486e8ca2",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T14:08:06Z",
             "primary": false,
             "symbol": "STT"
           }
@@ -12148,7 +12082,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.0×; TTM revenue growth 26.0% YoY",
+        "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 14.7×; TTM revenue growth 26.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12162,35 +12096,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T05:50:16Z",
+            "timestamp": "2026-12-18T01:05:39Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
-            "timestamp": "2026-12-14T19:30:00Z",
-            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e"
+            "value": "Steel Prices Are Rising. Steel Dynamics’ Stock Is Falling.",
+            "timestamp": "2026-12-17T20:26:00Z",
+            "url": "https://finnhub.io/api/news?id=7f9c04ce8cc693a647d291f3ace79001f3cf82ff046a9b4bcff5854b440e0b39"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T05:50:16Z",
+        "fundamentals_at": "2026-12-18T01:05:39Z",
         "price": 204.81,
         "currency": "USD",
         "change_pct": -2.094,
         "news": [
           {
-            "headline": "Steel Dynamics Appoints Paul Edgerley to the Company's Board of Directors",
-            "url": "https://finnhub.io/api/news?id=140f933fd36b923fac99e96e292746ca4e4b7c8a67a5dedda99a8e8bb9d7f71e",
+            "headline": "Steel Prices Are Rising. Steel Dynamics’ Stock Is Falling.",
+            "url": "https://finnhub.io/api/news?id=7f9c04ce8cc693a647d291f3ace79001f3cf82ff046a9b4bcff5854b440e0b39",
             "source": "Yahoo",
-            "published_at": "2026-12-14T19:30:00Z",
+            "published_at": "2026-12-17T20:26:00Z",
             "primary": false,
             "symbol": "STLD"
           },
           {
-            "headline": "How Hard Was It To Hold Steel Dynamics Stock?",
-            "url": "https://finnhub.io/api/news?id=26f1d1af06aa33b93b55cb4c5ff0901fcec9662bc4e5270066d8601e766fb961",
+            "headline": "Steel Dynamics faces aluminum headwinds as steel margins improve",
+            "url": "https://finnhub.io/api/news?id=4652db8c0ad85c82602c3d80538d99f8e7ae0495ec19f38c1a94024811e62ed0",
             "source": "Yahoo",
-            "published_at": "2026-12-14T14:09:14Z",
+            "published_at": "2026-12-17T20:15:00Z",
             "primary": false,
             "symbol": "STLD"
           }
@@ -12202,10 +12136,10 @@
           "signal": "QUALITY GATE NOT MET",
           "entry_ceiling": 225.45,
           "entry_floor": 202.91,
-          "exit_review_low": 316.16,
-          "exit_review_high": 386.09,
-          "bear_case": 167.65,
-          "scenario_upside_pct": 54.4,
+          "exit_review_low": 322.11,
+          "exit_review_high": 393.37,
+          "bear_case": 170.81,
+          "scenario_upside_pct": 57.3,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12218,12 +12152,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 15.0,
+            "trailing_pe": 14.72,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 21.24,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
+            "metrics_retrieved_at": "2026-12-18T01:05:39Z"
           }
         },
         "ranking_score": 79,
@@ -15542,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-17T23:40:29Z",
+      "generated_at": "2026-12-18T01:05:39Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2160,
