@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:43:59Z",
+  "generated_at": "2026-12-18T22:42:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T21:43:59Z",
+      "checked_at": "2026-12-18T22:42:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T21:43:59Z",
+      "checked_at": "2026-12-18T22:42:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T21:43:59Z",
+      "checked_at": "2026-12-18T22:42:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T21:43:59Z",
+      "checked_at": "2026-12-18T22:42:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T21:43:59Z",
+      "checked_at": "2026-12-18T22:42:41Z",
       "error": ""
     }
   ],
@@ -7243,7 +7243,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T21:43:59Z",
+    "generated_at": "2026-12-18T22:42:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9883,7 +9883,7 @@
         "industry": "Banking",
         "why": "Net profit margin 28.8% (TTM); Return on equity 12.6% (TTM); Trailing P/E 9.6×; TTM revenue growth 72.3% YoY",
         "risks": [
-          "Price near reported 52-week low"
+          "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
@@ -9895,35 +9895,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T02:53:29Z",
+            "timestamp": "2026-12-18T22:42:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here’s What Happens if One Cuts",
-            "timestamp": "2026-12-16T23:21:00Z",
-            "url": "https://finnhub.io/api/news?id=4369a2ef6fc8d1bb26531670e902fc673754dd06a25d19bd14060f24ff7593ce"
+            "value": "US Financial 15 Split Corp. Preferred Dividend Declared",
+            "timestamp": "2026-12-18T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=4210f8d81d1407e3c4fd0e01a5cb9d524b4cbf56026efb62570dc2bdf943815a"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T02:53:29Z",
+        "fundamentals_at": "2026-12-18T22:42:41Z",
         "price": 199.09,
         "currency": "USD",
         "change_pct": 1.571,
         "news": [
           {
-            "headline": "An $850,000 Portfolio in Extra Space Storage, PNC and American Homes 4 Rent Pays $34,970 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://finnhub.io/api/news?id=4369a2ef6fc8d1bb26531670e902fc673754dd06a25d19bd14060f24ff7593ce",
+            "headline": "US Financial 15 Split Corp. Preferred Dividend Declared",
+            "url": "https://finnhub.io/api/news?id=4210f8d81d1407e3c4fd0e01a5cb9d524b4cbf56026efb62570dc2bdf943815a",
             "source": "Yahoo",
-            "published_at": "2026-12-16T23:21:00Z",
+            "published_at": "2026-12-18T14:00:00Z",
             "primary": false,
             "symbol": "PNC"
           },
           {
-            "headline": "PNC Financial Services Group (PNC) Stock May Still Be A Bargain On Earnings",
-            "url": "https://finnhub.io/api/news?id=3aa80027fbdca8c05829c80e13610707df3bf86876aa98b132bcb00ec59e37f2",
+            "headline": "A 65-Year-Old With $1,250,000 in PNC, American Homes 4 Rent and Associated Banc-Corp Collects $4,165 a Month in Dividends. How Safe Is Each Check?",
+            "url": "https://finnhub.io/api/news?id=b59085618e22e8d7a138eeb088be8b0b1f338a47172ae5030ae62796df660da3",
             "source": "Yahoo",
-            "published_at": "2026-12-16T01:12:21Z",
+            "published_at": "2026-12-17T17:51:15Z",
             "primary": false,
             "symbol": "PNC"
           }
@@ -15424,7 +15424,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T21:43:59Z",
+      "generated_at": "2026-12-18T22:42:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2169,
