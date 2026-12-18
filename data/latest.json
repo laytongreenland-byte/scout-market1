@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:42:41Z",
+  "generated_at": "2026-12-18T23:39:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T22:42:41Z",
+      "checked_at": "2026-12-18T23:39:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T22:42:41Z",
+      "checked_at": "2026-12-18T23:39:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T22:42:41Z",
+      "checked_at": "2026-12-18T23:39:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T22:42:41Z",
+      "checked_at": "2026-12-18T23:39:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T22:42:41Z",
+      "checked_at": "2026-12-18T23:39:41Z",
       "error": ""
     }
   ],
@@ -7243,7 +7243,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T22:42:41Z",
+    "generated_at": "2026-12-18T23:39:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7651,7 +7651,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.6×; TTM revenue growth 23.7% YoY",
+        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.8×; TTM revenue growth 23.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7665,35 +7665,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T03:50:29Z",
+            "timestamp": "2026-12-18T23:39:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-            "timestamp": "2026-12-16T12:14:00Z",
-            "url": "https://finnhub.io/api/news?id=1bda8679de87c252b023ae62eb4533663c7f9d0d33d8d07ff63005511223c8d3"
+            "value": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
+            "timestamp": "2026-12-18T15:31:32Z",
+            "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T03:50:29Z",
+        "fundamentals_at": "2026-12-18T23:39:41Z",
         "price": 106.12,
         "currency": "USD",
         "change_pct": 1.347,
         "news": [
           {
-            "headline": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-            "url": "https://finnhub.io/api/news?id=1bda8679de87c252b023ae62eb4533663c7f9d0d33d8d07ff63005511223c8d3",
+            "headline": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
+            "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78",
             "source": "Yahoo",
-            "published_at": "2026-12-16T12:14:00Z",
+            "published_at": "2026-12-18T15:31:32Z",
             "primary": false,
             "symbol": "NEM"
           },
           {
-            "headline": "Newmont Is Up 6% in a Year, 23% Off Its August High. Are Precious Metals “the Opportunity of a Generation”?",
-            "url": "https://finnhub.io/api/news?id=fbf9f99911972a191dd0d2175dc4743aa1aff14608a24cb5a8a6fd4e49188ffa",
+            "headline": "Where Could Newmont Stock Be A Year From Now?",
+            "url": "https://finnhub.io/api/news?id=0459d3e84cffd73a70a3d9c4be389b960c226b873751b21b8334715cbf0ef26c",
             "source": "Yahoo",
-            "published_at": "2026-12-15T17:20:55Z",
+            "published_at": "2026-12-17T11:04:29Z",
             "primary": false,
             "symbol": "NEM"
           }
@@ -7704,11 +7704,11 @@
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 112.02,
-          "entry_floor": 109.76,
-          "exit_review_low": 206.98,
-          "exit_review_high": 252.76,
-          "bear_case": 109.76,
-          "scenario_upside_pct": 95.0,
+          "entry_floor": 107.82,
+          "exit_review_low": 203.32,
+          "exit_review_high": 248.3,
+          "bear_case": 107.82,
+          "scenario_upside_pct": 91.6,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7721,12 +7721,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 11.57,
+            "trailing_pe": 11.78,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T03:50:29Z"
+            "metrics_retrieved_at": "2026-12-18T23:39:41Z"
           }
         },
         "ranking_score": 86,
@@ -13796,7 +13796,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Metals & Mining",
-        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.6×; TTM revenue growth 23.7% YoY",
+        "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.8×; TTM revenue growth 23.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13810,35 +13810,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T03:50:29Z",
+            "timestamp": "2026-12-18T23:39:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-            "timestamp": "2026-12-16T12:14:00Z",
-            "url": "https://finnhub.io/api/news?id=1bda8679de87c252b023ae62eb4533663c7f9d0d33d8d07ff63005511223c8d3"
+            "value": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
+            "timestamp": "2026-12-18T15:31:32Z",
+            "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T03:50:29Z",
+        "fundamentals_at": "2026-12-18T23:39:41Z",
         "price": 106.12,
         "currency": "USD",
         "change_pct": 1.347,
         "news": [
           {
-            "headline": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-            "url": "https://finnhub.io/api/news?id=1bda8679de87c252b023ae62eb4533663c7f9d0d33d8d07ff63005511223c8d3",
+            "headline": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
+            "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78",
             "source": "Yahoo",
-            "published_at": "2026-12-16T12:14:00Z",
+            "published_at": "2026-12-18T15:31:32Z",
             "primary": false,
             "symbol": "NEM"
           },
           {
-            "headline": "Newmont Is Up 6% in a Year, 23% Off Its August High. Are Precious Metals “the Opportunity of a Generation”?",
-            "url": "https://finnhub.io/api/news?id=fbf9f99911972a191dd0d2175dc4743aa1aff14608a24cb5a8a6fd4e49188ffa",
+            "headline": "Where Could Newmont Stock Be A Year From Now?",
+            "url": "https://finnhub.io/api/news?id=0459d3e84cffd73a70a3d9c4be389b960c226b873751b21b8334715cbf0ef26c",
             "source": "Yahoo",
-            "published_at": "2026-12-15T17:20:55Z",
+            "published_at": "2026-12-17T11:04:29Z",
             "primary": false,
             "symbol": "NEM"
           }
@@ -13849,11 +13849,11 @@
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
           "entry_ceiling": 112.02,
-          "entry_floor": 109.76,
-          "exit_review_low": 206.98,
-          "exit_review_high": 252.76,
-          "bear_case": 109.76,
-          "scenario_upside_pct": 95.0,
+          "entry_floor": 107.82,
+          "exit_review_low": 203.32,
+          "exit_review_high": 248.3,
+          "bear_case": 107.82,
+          "scenario_upside_pct": 91.6,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13866,12 +13866,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 11.57,
+            "trailing_pe": 11.78,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T03:50:29Z"
+            "metrics_retrieved_at": "2026-12-18T23:39:41Z"
           }
         },
         "ranking_score": 86,
@@ -15424,7 +15424,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T22:42:41Z",
+      "generated_at": "2026-12-18T23:39:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2169,
