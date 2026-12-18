@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:05:39Z",
+  "generated_at": "2026-12-18T01:59:00Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T01:05:39Z",
+      "checked_at": "2026-12-18T01:59:00Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T01:05:39Z",
+      "checked_at": "2026-12-18T01:59:00Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T01:05:39Z",
+      "checked_at": "2026-12-18T01:59:00Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T01:05:39Z",
+      "checked_at": "2026-12-18T01:59:00Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T01:05:39Z",
+      "checked_at": "2026-12-18T01:59:00Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T01:05:39Z",
+    "generated_at": "2026-12-18T01:59:00Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7758,7 +7758,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.5×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.4×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7772,35 +7772,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T05:50:16Z",
+            "timestamp": "2026-12-18T01:59:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
-            "timestamp": "2026-12-11T20:16:59Z",
-            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca"
+            "value": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals",
+            "timestamp": "2026-12-16T17:15:00Z",
+            "url": "https://finnhub.io/api/news?id=a45c6d7cf24ac1bd1f3b0df89ba6de08e9411bc819e2547ff54e7ca26cf19e72"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T05:50:16Z",
+        "fundamentals_at": "2026-12-18T01:59:00Z",
         "price": 118.81,
         "currency": "USD",
         "change_pct": -0.176,
         "news": [
           {
-            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
-            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
+            "headline": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals",
+            "url": "https://finnhub.io/api/news?id=a45c6d7cf24ac1bd1f3b0df89ba6de08e9411bc819e2547ff54e7ca26cf19e72",
             "source": "Yahoo",
-            "published_at": "2026-12-11T20:16:59Z",
+            "published_at": "2026-12-16T17:15:00Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Wolverine vs. Tapestry: Which Fashion Stock Looks More Attractive?",
-            "url": "https://finnhub.io/api/news?id=924ecf76baa12c8363910cc21a8822d7d84b643a68e442d470c497bef6809f79",
+            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
             "source": "Yahoo",
-            "published_at": "2026-12-11T17:29:00Z",
+            "published_at": "2026-12-11T20:16:59Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -7810,12 +7810,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 124.19,
-          "entry_floor": 111.77,
-          "exit_review_low": 159.22,
-          "exit_review_high": 191.07,
-          "bear_case": 86.69,
-          "scenario_upside_pct": 34.0,
+          "entry_ceiling": 124.47,
+          "entry_floor": 112.02,
+          "exit_review_low": 159.58,
+          "exit_review_high": 191.5,
+          "bear_case": 86.88,
+          "scenario_upside_pct": 34.3,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7828,12 +7828,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.48,
+            "trailing_pe": 14.45,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
+            "metrics_retrieved_at": "2026-12-18T01:59:00Z"
           }
         },
         "ranking_score": 86,
@@ -7845,7 +7845,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Electrical Equipment",
-        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 17.9×; TTM revenue growth 15.2% YoY",
+        "why": "Net profit margin 16.4% (TTM); Return on equity 24.5% (TTM); Trailing P/E 18.0×; TTM revenue growth 15.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7859,35 +7859,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T05:50:16Z",
+            "timestamp": "2026-12-18T01:59:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Asia-Pacific Wire-to-Board EV Connectors Market Forecast to Grow from $440.1 Million (2024) to $2.46 Billion by 2031, Profiling Yazaki, Sumitomo Electric, TE Connectivity, Molex, Aptiv & 5 Other Key Players",
-            "timestamp": "2026-12-11T16:50:00Z",
-            "url": "https://finnhub.io/api/news?id=54896538890c2ae9d881964c241805d50a735f77bc089bd005a60c9d4f0a2aa8"
+            "value": "Barclays Downgrades TE Connectivity to Equal-Weight, Lowers Price Target to $242",
+            "timestamp": "2026-12-16T15:48:10Z",
+            "url": "https://finnhub.io/api/news?id=9f84f74d0da7bbfe420cf4465f092cc1b9adca33709dfc2dc351fcdeaf1db890"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T05:50:16Z",
+        "fundamentals_at": "2026-12-18T01:59:00Z",
         "price": 209.45,
         "currency": "USD",
         "change_pct": 2.586,
         "news": [
           {
-            "headline": "Asia-Pacific Wire-to-Board EV Connectors Market Forecast to Grow from $440.1 Million (2024) to $2.46 Billion by 2031, Profiling Yazaki, Sumitomo Electric, TE Connectivity, Molex, Aptiv & 5 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=54896538890c2ae9d881964c241805d50a735f77bc089bd005a60c9d4f0a2aa8",
-            "source": "Yahoo",
-            "published_at": "2026-12-11T16:50:00Z",
+            "headline": "Barclays Downgrades TE Connectivity to Equal-Weight, Lowers Price Target to $242",
+            "url": "https://finnhub.io/api/news?id=9f84f74d0da7bbfe420cf4465f092cc1b9adca33709dfc2dc351fcdeaf1db890",
+            "source": "Benzinga",
+            "published_at": "2026-12-16T15:48:10Z",
             "primary": false,
             "symbol": "TEL"
           },
           {
-            "headline": "TE Connectivity (TEL): Unpacking the Fund’s Latest Buy",
-            "url": "https://finnhub.io/api/news?id=731a9e8d07eea60ddbc2041ed1c5669f66cd48f3a4ab3e076b8ba0054bacf3df",
+            "headline": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
+            "url": "https://finnhub.io/api/news?id=2f58fde7140a2907c15674ea36eb9dbc98e633a00041d0f8eefe59643bef2b18",
             "source": "Yahoo",
-            "published_at": "2026-12-11T15:14:20Z",
+            "published_at": "2026-12-16T07:55:00Z",
             "primary": false,
             "symbol": "TEL"
           }
@@ -7897,12 +7897,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 182.22,
-          "entry_floor": 164.0,
-          "exit_review_low": 233.62,
-          "exit_review_high": 281.56,
-          "bear_case": 126.39,
-          "scenario_upside_pct": 11.5,
+          "entry_ceiling": 180.91,
+          "entry_floor": 162.82,
+          "exit_review_low": 231.93,
+          "exit_review_high": 279.53,
+          "bear_case": 125.48,
+          "scenario_upside_pct": 10.7,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7915,12 +7915,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.86,
+            "trailing_pe": 17.99,
             "earnings_growth_assumed_pct": 6.84,
             "scenario_exit_pe": 18.65,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
+            "metrics_retrieved_at": "2026-12-18T01:59:00Z"
           }
         },
         "ranking_score": 86,
@@ -12169,7 +12169,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 9.1×; TTM revenue growth 6.9% YoY",
+        "why": "Net profit margin 28.4% (TTM); Return on equity 19.9% (TTM); Trailing P/E 9.2×; TTM revenue growth 6.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12183,35 +12183,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T05:50:16Z",
+            "timestamp": "2026-12-18T01:59:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is T. Rowe Price Stock Underperforming the S&P 500?",
-            "timestamp": "2026-12-15T15:46:15Z",
-            "url": "https://finnhub.io/api/news?id=e69afa9ae585c879fb6782c2ea19f56027c8040ad396e8d64ada8755d6fa435d"
+            "value": "T. Rowe Price (TROW) Ascends But Remains Behind Market: Some Facts to Note",
+            "timestamp": "2026-12-17T22:15:03Z",
+            "url": "https://finnhub.io/api/news?id=46ad5723d380785fc5c03cee069ffcb5418c1cb380d806e22b7064cadf90ecf6"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T05:50:16Z",
+        "fundamentals_at": "2026-12-18T01:59:00Z",
         "price": 93.82,
         "currency": "USD",
         "change_pct": 1.868,
         "news": [
           {
-            "headline": "Is T. Rowe Price Stock Underperforming the S&P 500?",
-            "url": "https://finnhub.io/api/news?id=e69afa9ae585c879fb6782c2ea19f56027c8040ad396e8d64ada8755d6fa435d",
+            "headline": "T. Rowe Price (TROW) Ascends But Remains Behind Market: Some Facts to Note",
+            "url": "https://finnhub.io/api/news?id=46ad5723d380785fc5c03cee069ffcb5418c1cb380d806e22b7064cadf90ecf6",
             "source": "Yahoo",
-            "published_at": "2026-12-15T15:46:15Z",
+            "published_at": "2026-12-17T22:15:03Z",
             "primary": false,
             "symbol": "TROW"
           },
           {
-            "headline": "Kurtosys Launches New Fund Data Assurance Capability; T. Rowe Price Joins as a First Mover Across Its European Business",
-            "url": "https://finnhub.io/api/news?id=78886ecfc841576c710d664dad40623c0f97ea189b0bdbd2d3afd099577f9e9c",
+            "headline": "T. Rowe Price Group (TROW) Stock Still Looks Below Fair Value Following A 39% Five Year Slide",
+            "url": "https://finnhub.io/api/news?id=abe9b05c0f9fb6de362ce3665fb2b9c429a5b254586a3845c388b65421c75fe3",
             "source": "Yahoo",
-            "published_at": "2026-12-15T12:02:00Z",
+            "published_at": "2026-12-17T07:09:30Z",
             "primary": false,
             "symbol": "TROW"
           }
@@ -14021,7 +14021,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.5×; TTM revenue growth 13.7% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.4×; TTM revenue growth 13.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -14035,35 +14035,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T05:50:16Z",
+            "timestamp": "2026-12-18T01:59:00Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
-            "timestamp": "2026-12-11T20:16:59Z",
-            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca"
+            "value": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals",
+            "timestamp": "2026-12-16T17:15:00Z",
+            "url": "https://finnhub.io/api/news?id=a45c6d7cf24ac1bd1f3b0df89ba6de08e9411bc819e2547ff54e7ca26cf19e72"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T05:50:16Z",
+        "fundamentals_at": "2026-12-18T01:59:00Z",
         "price": 118.81,
         "currency": "USD",
         "change_pct": -0.176,
         "news": [
           {
-            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
-            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
+            "headline": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals",
+            "url": "https://finnhub.io/api/news?id=a45c6d7cf24ac1bd1f3b0df89ba6de08e9411bc819e2547ff54e7ca26cf19e72",
             "source": "Yahoo",
-            "published_at": "2026-12-11T20:16:59Z",
+            "published_at": "2026-12-16T17:15:00Z",
             "primary": false,
             "symbol": "TPR"
           },
           {
-            "headline": "Wolverine vs. Tapestry: Which Fashion Stock Looks More Attractive?",
-            "url": "https://finnhub.io/api/news?id=924ecf76baa12c8363910cc21a8822d7d84b643a68e442d470c497bef6809f79",
+            "headline": "Why Tapestry (TPR) Shares Dropped And What Investors Are Watching",
+            "url": "https://finnhub.io/api/news?id=65df64641ef1c2212eb1564b5b5c2a3c5869e636d953407acea2cee6f34669ca",
             "source": "Yahoo",
-            "published_at": "2026-12-11T17:29:00Z",
+            "published_at": "2026-12-11T20:16:59Z",
             "primary": false,
             "symbol": "TPR"
           }
@@ -14073,12 +14073,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 124.19,
-          "entry_floor": 111.77,
-          "exit_review_low": 159.22,
-          "exit_review_high": 191.07,
-          "bear_case": 86.69,
-          "scenario_upside_pct": 34.0,
+          "entry_ceiling": 124.47,
+          "entry_floor": 112.02,
+          "exit_review_low": 159.58,
+          "exit_review_high": 191.5,
+          "bear_case": 86.88,
+          "scenario_upside_pct": 34.3,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -14091,12 +14091,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.48,
+            "trailing_pe": 14.45,
             "earnings_growth_assumed_pct": 6.16,
             "scenario_exit_pe": 18.28,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T05:50:16Z"
+            "metrics_retrieved_at": "2026-12-18T01:59:00Z"
           }
         },
         "ranking_score": 86,
@@ -15476,7 +15476,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T01:05:39Z",
+      "generated_at": "2026-12-18T01:59:00Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2160,
