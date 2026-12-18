@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:00:27Z",
+  "generated_at": "2026-12-18T13:58:55Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T13:00:27Z",
+      "checked_at": "2026-12-18T13:58:55Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T13:00:27Z",
+      "checked_at": "2026-12-18T13:58:55Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T13:00:27Z",
+      "checked_at": "2026-12-18T13:58:55Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T13:00:27Z",
+      "checked_at": "2026-12-18T13:58:55Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T13:00:27Z",
+      "checked_at": "2026-12-18T13:58:55Z",
       "error": ""
     }
   ],
@@ -7255,7 +7255,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T13:00:27Z",
+    "generated_at": "2026-12-18T13:58:55Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -8256,7 +8256,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Financial Services",
-        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 14.6×; TTM revenue growth 12.3% YoY",
+        "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 14.8×; TTM revenue growth 12.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8270,35 +8270,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T17:44:20Z",
+            "timestamp": "2026-12-18T13:58:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "IBKR vs. SCHW: Which Brokerage Stock Looks Better Going Into 2027?",
-            "timestamp": "2026-12-15T14:12:00Z",
-            "url": "https://finnhub.io/api/news?id=3225d88f6b3e39cb14ce04ef85ef83d728db762677efb34fd6a2974ca533689a"
+            "value": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results",
+            "timestamp": "2026-12-18T01:37:39Z",
+            "url": "https://finnhub.io/api/news?id=c53e3b0f8bdd0da428d1961bf2265058d29b60e67f59ea40cca4fc7a0cc3eab6"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T17:44:20Z",
+        "fundamentals_at": "2026-12-18T13:58:55Z",
         "price": 91.96,
         "currency": "USD",
         "change_pct": 2.726,
         "news": [
           {
-            "headline": "IBKR vs. SCHW: Which Brokerage Stock Looks Better Going Into 2027?",
-            "url": "https://finnhub.io/api/news?id=3225d88f6b3e39cb14ce04ef85ef83d728db762677efb34fd6a2974ca533689a",
+            "headline": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results",
+            "url": "https://finnhub.io/api/news?id=c53e3b0f8bdd0da428d1961bf2265058d29b60e67f59ea40cca4fc7a0cc3eab6",
             "source": "Yahoo",
-            "published_at": "2026-12-15T14:12:00Z",
+            "published_at": "2026-12-18T01:37:39Z",
             "primary": false,
             "symbol": "SCHW"
           },
           {
-            "headline": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
-            "url": "https://finnhub.io/api/news?id=fcbaf48fdbd8a1a513c0dd1c5c3a67cb74c602813a0b1734a3074194ee4ba2fb",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T17:32:25Z",
+            "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+            "url": "https://finnhub.io/api/news?id=21b3cb183fdf5a4e73dd4c95410b83f5ab1768afbc1c68396a4d0d90e658a7d7",
+            "source": "CNBC",
+            "published_at": "2026-12-17T10:37:15Z",
             "primary": false,
             "symbol": "SCHW"
           }
@@ -8746,7 +8746,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Retail",
-        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 23.1×; TTM revenue growth 14.0% YoY",
+        "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 23.7×; TTM revenue growth 14.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8760,42 +8760,27 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T17:44:20Z",
+            "timestamp": "2026-12-18T13:58:55Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
-            "timestamp": "2026-12-08T17:56:00Z",
-            "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a"
           }
         ],
         "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T17:44:20Z",
+        "fundamentals_at": "2026-12-18T13:58:55Z",
         "price": 198.21,
         "currency": "USD",
         "change_pct": 0.111,
-        "news": [
-          {
-            "headline": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
-            "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a",
-            "source": "Yahoo",
-            "published_at": "2026-12-08T17:56:00Z",
-            "primary": false,
-            "symbol": "ROST"
-          }
-        ],
+        "news": [],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 130.71,
-          "entry_floor": 117.64,
-          "exit_review_low": 167.58,
-          "exit_review_high": 201.3,
-          "bear_case": 91.11,
-          "scenario_upside_pct": -15.5,
+          "entry_ceiling": 127.53,
+          "entry_floor": 114.78,
+          "exit_review_low": 163.5,
+          "exit_review_high": 196.4,
+          "bear_case": 88.9,
+          "scenario_upside_pct": -17.5,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8808,12 +8793,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 23.09,
+            "trailing_pe": 23.66,
             "earnings_growth_assumed_pct": 6.31,
             "scenario_exit_pe": 18.36,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T17:44:20Z"
+            "metrics_retrieved_at": "2026-12-18T13:58:55Z"
           }
         },
         "ranking_score": 82,
@@ -14437,6 +14422,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "HON",
+        "name": "Honeywell International Inc.",
+        "status": "WATCH",
+        "score": 66,
+        "industry": "Industrial Conglomerates",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 9.7×; TTM revenue growth 4.2% YoY",
+        "risks": [
+          "Large drawdown: recovery is not assured"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$221.11",
+            "timestamp": "2026-12-17T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-18T13:58:55Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Honeywell International Inc. (HON) Rises But Trails Market: What Investors Should Know",
+            "timestamp": "2026-12-17T22:15:02Z",
+            "url": "https://finnhub.io/api/news?id=2c286e239d7fe782f300235892d482f9797a50c0e1811c9aafb14383fe900787"
+          }
+        ],
+        "as_of": "2026-12-17T21:00:00Z",
+        "fundamentals_at": "2026-12-18T13:58:55Z",
+        "price": 221.11,
+        "currency": "USD",
+        "change_pct": 2.394,
+        "news": [
+          {
+            "headline": "Honeywell International Inc. (HON) Rises But Trails Market: What Investors Should Know",
+            "url": "https://finnhub.io/api/news?id=2c286e239d7fe782f300235892d482f9797a50c0e1811c9aafb14383fe900787",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T22:15:02Z",
+            "primary": false,
+            "symbol": "HON"
+          },
+          {
+            "headline": "SSUMY vs. HON: Which Stock Is the Better Value Option?",
+            "url": "https://finnhub.io/api/news?id=cae2ea85e1bcaa21ed85f90566aa6e63b7abfed09945c6b3fcac144bf0d82a8f",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T15:40:02Z",
+            "primary": false,
+            "symbol": "HON"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 289.29,
+          "entry_floor": 260.36,
+          "exit_review_low": 370.89,
+          "exit_review_high": 432.43,
+          "bear_case": 210.42,
+          "scenario_upside_pct": 67.7,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-17T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 9.72,
+            "earnings_growth_assumed_pct": 1.88,
+            "scenario_exit_pe": 16.0,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-18T13:58:55Z"
+          }
+        },
+        "ranking_score": 66,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "WDC",
         "name": "Western Digital Corp",
         "status": "WATCH",
@@ -14519,93 +14591,6 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-18T03:55:20Z"
-          }
-        },
-        "ranking_score": 66,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "HON",
-        "name": "Honeywell International Inc.",
-        "status": "WATCH",
-        "score": 66,
-        "industry": "Industrial Conglomerates",
-        "why": "Net profit margin 23.0% (TTM); Return on equity 41.2% (TTM); Trailing P/E 10.1×; TTM revenue growth 4.2% YoY",
-        "risks": [
-          "Large drawdown: recovery is not assured"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$221.11",
-            "timestamp": "2026-12-17T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-16T17:44:20Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Air Coolers - Global Strategic Business Report 2026: Capitalize on a Market Doubling to $3.6 Billion by 2032 - Track Daikin, Honeywell, Symphony, and Voltas",
-            "timestamp": "2026-12-16T14:45:00Z",
-            "url": "https://finnhub.io/api/news?id=5c336e77cda29681ec873c7c2c7cdd5f5f476a756eecd32b65dbb175f15357e0"
-          }
-        ],
-        "as_of": "2026-12-17T21:00:00Z",
-        "fundamentals_at": "2026-12-16T17:44:20Z",
-        "price": 221.11,
-        "currency": "USD",
-        "change_pct": 2.394,
-        "news": [
-          {
-            "headline": "Air Coolers - Global Strategic Business Report 2026: Capitalize on a Market Doubling to $3.6 Billion by 2032 - Track Daikin, Honeywell, Symphony, and Voltas",
-            "url": "https://finnhub.io/api/news?id=5c336e77cda29681ec873c7c2c7cdd5f5f476a756eecd32b65dbb175f15357e0",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T14:45:00Z",
-            "primary": false,
-            "symbol": "HON"
-          },
-          {
-            "headline": "HVAC Controls - Global Strategic Business Report 2026: Capitalize on the $5.4 Billion Shift by 2032 Against  Honeywell, Siemens, Daikin Industries and Johnson Controls",
-            "url": "https://finnhub.io/api/news?id=16272e8e4acf323ce288672b24b6c4a2945c74cdfdc8c1ce25aab9c5c48ec38f",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T14:44:00Z",
-            "primary": false,
-            "symbol": "HON"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 278.68,
-          "entry_floor": 250.81,
-          "exit_review_low": 357.28,
-          "exit_review_high": 416.55,
-          "bear_case": 202.69,
-          "scenario_upside_pct": 61.6,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-17T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 10.09,
-            "earnings_growth_assumed_pct": 1.88,
-            "scenario_exit_pe": 16.0,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-16T17:44:20Z"
           }
         },
         "ranking_score": 66,
@@ -15460,7 +15445,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T13:00:27Z",
+      "generated_at": "2026-12-18T13:58:55Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2163,
