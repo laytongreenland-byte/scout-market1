@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:07:34.521693Z",
+  "generated_at": "2026-12-19T09:56:12.583150Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 2163,
+      "recorded": 2170,
       "opened": 61,
       "closed": 0,
       "with_verified_return": 0,
       "losing": 0,
-      "no_entry": 85,
+      "no_entry": 86,
       "unverified": 0,
-      "pending": 14,
+      "pending": 16,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {},
       "recent_records_audited": 180
@@ -25,9 +25,9 @@
       "closed": 0,
       "with_verified_return": 0,
       "losing": 0,
-      "no_entry": 2,
+      "no_entry": 4,
       "unverified": 0,
-      "pending": 3,
+      "pending": 1,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {}
     },
@@ -51,6 +51,16 @@
       "detail": "Scout cannot tell you which selection rules are profitable until later verified closes, costs and sufficient independent weeks have been recorded. It must not call a pending paper idea a win or a mistake.",
       "evidence_count": 0,
       "change": "Keep collecting outcomes without rewriting the original rules."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "NTAP",
+      "title": "US: NTAP was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-04T02:28:28Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
@@ -260,16 +270,6 @@
       "title": "US: CTSH was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
       "original_decision_at": "2026-11-25T15:17:49Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "AMZN",
-      "title": "US: AMZN was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-23T20:12:20Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
     }
   ],
