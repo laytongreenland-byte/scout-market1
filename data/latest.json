@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:50:09Z",
+  "generated_at": "2026-12-19T04:48:54Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T03:50:09Z",
+      "checked_at": "2026-12-19T04:48:54Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T03:50:09Z",
+      "checked_at": "2026-12-19T04:48:54Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T03:50:09Z",
+      "checked_at": "2026-12-19T04:48:54Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T03:50:09Z",
+      "checked_at": "2026-12-19T04:48:54Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T03:50:09Z",
+      "checked_at": "2026-12-19T04:48:54Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T03:50:09Z",
+    "generated_at": "2026-12-19T04:48:54Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7518,7 +7518,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Chemicals",
-        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.1×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.2×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7532,35 +7532,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T08:59:03Z",
+            "timestamp": "2026-12-19T04:48:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
-            "timestamp": "2026-12-15T09:00:48Z",
-            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808"
+            "value": "CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings",
+            "timestamp": "2026-12-17T12:13:21Z",
+            "url": "https://finnhub.io/api/news?id=8a2d87470e8fdb143949902d9f87b9d26f8d1b944edbd5dc8854ec92acf262d6"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T08:59:03Z",
+        "fundamentals_at": "2026-12-19T04:48:54Z",
         "price": 108.95,
         "currency": "USD",
         "change_pct": 1.756,
         "news": [
           {
-            "headline": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
-            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808",
-            "source": "ChartMill",
-            "published_at": "2026-12-15T09:00:48Z",
+            "headline": "CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings",
+            "url": "https://finnhub.io/api/news?id=8a2d87470e8fdb143949902d9f87b9d26f8d1b944edbd5dc8854ec92acf262d6",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T12:13:21Z",
             "primary": false,
             "symbol": "CF"
           },
           {
-            "headline": "CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027",
-            "url": "https://finnhub.io/api/news?id=8a23f20e0a33d0d24b39a4ea0ec05c9e04f46da20a61cba296c0374cb0ac7911",
-            "source": "Yahoo",
-            "published_at": "2026-12-12T13:07:18Z",
+            "headline": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
+            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808",
+            "source": "ChartMill",
+            "published_at": "2026-12-15T09:00:48Z",
             "primary": false,
             "symbol": "CF"
           }
@@ -9819,7 +9819,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Insurance",
-        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 10.0×; TTM revenue growth 6.0% YoY",
+        "why": "Net profit margin 22.1% (TTM); Return on equity 16.5% (TTM); Trailing P/E 10.2×; TTM revenue growth 6.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9833,22 +9833,30 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T08:59:03Z",
+            "timestamp": "2026-12-19T04:48:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "U.S. Bancorp vs. Cincinnati Financial: Which Dividend Stock Pays You More in 10 Years?",
-            "timestamp": "2026-12-14T15:21:56Z",
-            "url": "https://finnhub.io/api/news?id=478190468d281a0edc7eb93b0d8a5a66b3f5b43b0b60725b058208c6b2358ea4"
+            "value": "Is Cincinnati Financial Stock Outperforming the Dow?",
+            "timestamp": "2026-12-18T09:52:20Z",
+            "url": "https://finnhub.io/api/news?id=64ac55603a9f4364aecb1798969b422cd57920d3c7c8091fded5278b909aa113"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T08:59:03Z",
+        "fundamentals_at": "2026-12-19T04:48:54Z",
         "price": 176.57,
         "currency": "USD",
         "change_pct": 0.828,
         "news": [
+          {
+            "headline": "Is Cincinnati Financial Stock Outperforming the Dow?",
+            "url": "https://finnhub.io/api/news?id=64ac55603a9f4364aecb1798969b422cd57920d3c7c8091fded5278b909aa113",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T09:52:20Z",
+            "primary": false,
+            "symbol": "CINF"
+          },
           {
             "headline": "U.S. Bancorp vs. Cincinnati Financial: Which Dividend Stock Pays You More in 10 Years?",
             "url": "https://finnhub.io/api/news?id=478190468d281a0edc7eb93b0d8a5a66b3f5b43b0b60725b058208c6b2358ea4",
@@ -9890,7 +9898,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 62.7% YoY",
+        "why": "Net profit margin 24.6% (TTM); Return on equity 8.7% (TTM); Trailing P/E 10.1×; TTM revenue growth 62.7% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -9904,35 +9912,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T09:55:41Z",
+            "timestamp": "2026-12-19T04:48:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
-            "timestamp": "2026-12-16T14:04:00Z",
-            "url": "https://finnhub.io/api/news?id=3989505c0eec28d2aceb016531a500eb05da225b4f283bf47e0243292e9ef5b2"
+            "value": "JP Morgan Maintains Overweight on Citizens Financial Group, Lowers Price Target to $66.5",
+            "timestamp": "2026-12-17T14:21:29Z",
+            "url": "https://finnhub.io/api/news?id=62cca46e521a1769dbb5d96ca2accb38a9b12ca2c06e02607ffbd58c7d31854b"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T09:55:41Z",
+        "fundamentals_at": "2026-12-19T04:48:54Z",
         "price": 54.71,
         "currency": "USD",
         "change_pct": 0.348,
         "news": [
           {
-            "headline": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
-            "url": "https://finnhub.io/api/news?id=3989505c0eec28d2aceb016531a500eb05da225b4f283bf47e0243292e9ef5b2",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T14:04:00Z",
+            "headline": "JP Morgan Maintains Overweight on Citizens Financial Group, Lowers Price Target to $66.5",
+            "url": "https://finnhub.io/api/news?id=62cca46e521a1769dbb5d96ca2accb38a9b12ca2c06e02607ffbd58c7d31854b",
+            "source": "Benzinga",
+            "published_at": "2026-12-17T14:21:29Z",
             "primary": false,
             "symbol": "CFG"
           },
           {
-            "headline": "Citizens Financial Group Targets Over 16% Return in 2027 as Private Bank Grows",
-            "url": "https://finnhub.io/api/news?id=f336b49d11bc91512547a53346af6b794c5cce65b43080f212f2b19c44ae137c",
+            "headline": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+            "url": "https://finnhub.io/api/news?id=3989505c0eec28d2aceb016531a500eb05da225b4f283bf47e0243292e9ef5b2",
             "source": "Yahoo",
-            "published_at": "2026-12-15T11:12:11Z",
+            "published_at": "2026-12-16T14:04:00Z",
             "primary": false,
             "symbol": "CFG"
           }
@@ -15204,7 +15212,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T03:50:09Z",
+      "generated_at": "2026-12-19T04:48:54Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2169,
