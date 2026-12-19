@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:24:25Z",
+  "generated_at": "2026-12-19T22:06:23Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T18:24:25Z",
+      "checked_at": "2026-12-19T22:06:23Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T18:24:25Z",
+      "checked_at": "2026-12-19T22:06:23Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T18:24:25Z",
+      "checked_at": "2026-12-19T22:06:23Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T18:24:25Z",
+      "checked_at": "2026-12-19T22:06:23Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T18:24:25Z",
+      "checked_at": "2026-12-19T22:06:23Z",
       "error": ""
     }
   ],
@@ -6962,68 +6962,10 @@
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
-    },
-    {
-      "id": "84e4058f4e9573969d69",
-      "type": "SEC",
-      "ticker": "NVDA",
-      "title": "NVDA: 10-Q filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source": "SEC EDGAR",
-      "primary": true,
-      "published_at": "2026-12-09T21:41:29Z",
-      "sentiment": "neutral",
-      "form": "10-Q"
-    },
-    {
-      "id": "961a79490a1d8f6135e5",
-      "type": "SEC",
-      "ticker": "NVDA",
-      "title": "NVDA: 8-K filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-      "source": "SEC EDGAR",
-      "primary": true,
-      "published_at": "2026-12-09T21:39:34Z",
-      "sentiment": "neutral",
-      "form": "8-K"
-    },
-    {
-      "id": "1b9db32e421e3aef2181",
-      "type": "SEC",
-      "ticker": "MSFT",
-      "title": "MSFT: 8-K filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
-      "source": "SEC EDGAR",
-      "primary": true,
-      "published_at": "2026-12-09T21:11:18Z",
-      "sentiment": "neutral",
-      "form": "8-K"
-    },
-    {
-      "id": "d98f7c19d1f5065f038d",
-      "type": "MACRO",
-      "ticker": null,
-      "title": "Federal Reserve issues FOMC statement",
-      "published_at": "2026-12-09T19:00:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8ffbde75f7e6e90ba1f5",
-      "type": "MACRO",
-      "ticker": null,
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "published_at": "2026-12-09T19:00:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T18:24:25Z",
+    "generated_at": "2026-12-19T22:06:23Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -7597,7 +7539,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 11.2×; TTM revenue growth 32.9% YoY",
+        "why": "Net profit margin 23.1% (TTM); Return on equity 18.4% (TTM); Trailing P/E 11.6×; TTM revenue growth 32.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7611,35 +7553,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T20:48:30Z",
+            "timestamp": "2026-12-19T22:06:23Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
-            "timestamp": "2026-12-17T16:47:16Z",
-            "url": "https://finnhub.io/api/news?id=d9d82f93efc8a2696c5289a84ac64993f59aa208e0f938be7cf81809b45685ed"
+            "value": "A Northern Trust Director Just Bought $503,000 of Stock. Even Wall Street’s Lowest Target Is Above What He Paid",
+            "timestamp": "2026-12-18T13:37:46Z",
+            "url": "https://finnhub.io/api/news?id=497a94cb45732642069f740d3a29282fd9a651c0f65a2838f104005f14969f6a"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T20:48:30Z",
+        "fundamentals_at": "2026-12-19T22:06:23Z",
         "price": 155.26,
         "currency": "USD",
         "change_pct": 0.681,
         "news": [
           {
-            "headline": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
-            "url": "https://finnhub.io/api/news?id=d9d82f93efc8a2696c5289a84ac64993f59aa208e0f938be7cf81809b45685ed",
+            "headline": "A Northern Trust Director Just Bought $503,000 of Stock. Even Wall Street’s Lowest Target Is Above What He Paid",
+            "url": "https://finnhub.io/api/news?id=497a94cb45732642069f740d3a29282fd9a651c0f65a2838f104005f14969f6a",
             "source": "Yahoo",
-            "published_at": "2026-12-17T16:47:16Z",
+            "published_at": "2026-12-18T13:37:46Z",
             "primary": false,
             "symbol": "NTRS"
           },
           {
-            "headline": "Is ETF Expansion Altering The Investment Case For Northern Trust (NTRS)?",
-            "url": "https://finnhub.io/api/news?id=068f0127048857baae027e6101982125c58b12861517bce0edaed25685c5fc4c",
+            "headline": "How Is Northern Trust’s Stock Performance Compared to Other Financial Stocks?",
+            "url": "https://finnhub.io/api/news?id=4c2ae566d3cda25aad6ce025fe21b9bafebbe36666498b94cdbafea45d852e39",
             "source": "Yahoo",
-            "published_at": "2026-12-16T23:19:26Z",
+            "published_at": "2026-12-18T10:13:03Z",
             "primary": false,
             "symbol": "NTRS"
           }
@@ -8277,7 +8219,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Technology",
-        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 21.2×; TTM revenue growth 20.3% YoY",
+        "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 23.8×; TTM revenue growth 20.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8291,35 +8233,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T19:46:58Z",
+            "timestamp": "2026-12-19T22:06:23Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "NetApp, Inc. (NTAP) is Attracting Investor Attention: Here is What You Should Know",
-            "timestamp": "2026-12-17T13:00:02Z",
-            "url": "https://finnhub.io/api/news?id=f0d3218b8595faeb918115cd941cd4765a18293d594f3bd5ab597c9bdcb319ef"
+            "value": "NetApp (NTAP) Could Be 4% Undervalued As Zacks Rank Upgrade Lifts Sentiment",
+            "timestamp": "2026-12-19T02:10:38Z",
+            "url": "https://finnhub.io/api/news?id=d2b247b4a198b5250b842c69f0bf9c9301157a973b040db3ae46b4814ad322cb"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T19:46:58Z",
+        "fundamentals_at": "2026-12-19T22:06:23Z",
         "price": 198.07,
         "currency": "USD",
         "change_pct": 3.843,
         "news": [
           {
-            "headline": "NetApp, Inc. (NTAP) is Attracting Investor Attention: Here is What You Should Know",
-            "url": "https://finnhub.io/api/news?id=f0d3218b8595faeb918115cd941cd4765a18293d594f3bd5ab597c9bdcb319ef",
+            "headline": "NetApp (NTAP) Could Be 4% Undervalued As Zacks Rank Upgrade Lifts Sentiment",
+            "url": "https://finnhub.io/api/news?id=d2b247b4a198b5250b842c69f0bf9c9301157a973b040db3ae46b4814ad322cb",
             "source": "Yahoo",
-            "published_at": "2026-12-17T13:00:02Z",
+            "published_at": "2026-12-19T02:10:38Z",
             "primary": false,
             "symbol": "NTAP"
           },
           {
-            "headline": "NetApp Lifts FY27 Revenue View by $950M: Can Growth Accelerate?",
-            "url": "https://finnhub.io/api/news?id=307ae5561895624c766ccb01e02e6f725836eb253fb3793abbd1a97a2cdb6c58",
+            "headline": "NetApp, Inc. (NTAP) is Attracting Investor Attention: Here is What You Should Know",
+            "url": "https://finnhub.io/api/news?id=f0d3218b8595faeb918115cd941cd4765a18293d594f3bd5ab597c9bdcb319ef",
             "source": "Yahoo",
-            "published_at": "2026-12-17T12:45:00Z",
+            "published_at": "2026-12-17T13:00:02Z",
             "primary": false,
             "symbol": "NTAP"
           }
@@ -8328,14 +8270,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 158.07,
-          "entry_floor": 142.27,
-          "exit_review_low": 202.66,
-          "exit_review_high": 247.49,
-          "bear_case": 107.47,
-          "scenario_upside_pct": 2.3,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 140.63,
+          "entry_floor": 126.57,
+          "exit_review_low": 180.29,
+          "exit_review_high": 220.18,
+          "bear_case": 95.61,
+          "scenario_upside_pct": -9.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -8347,12 +8289,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 21.18,
+            "trailing_pe": 23.81,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 19.88,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T19:46:58Z"
+            "metrics_retrieved_at": "2026-12-19T22:06:23Z"
           }
         },
         "ranking_score": 83,
@@ -15196,10 +15138,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T18:24:25Z",
+      "generated_at": "2026-12-19T22:06:23Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2171,
+        "recorded": 2172,
         "purchase_scenarios": 200,
         "opened": 61,
         "closed": 0,
@@ -15209,10 +15151,30 @@
         "not_triggered": 87,
         "waiting": 113,
         "unverified": 0,
-        "skipped": 1971,
+        "skipped": 1972,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|NTAP|ABOVE BASE CASE",
+          "symbol": "NTAP",
+          "name": "NetApp Inc",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-19T22:06:23Z",
+          "quote_at": "2026-12-18T21:00:00Z",
+          "reference_price": 198.07,
+          "buy_ceiling": 140.63,
+          "sell_review": 180.29,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 23.8×; TTM revenue growth 20.3% YoY",
+          "score": 83,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|KR|NO RELIABLE PRICE RANGE",
           "symbol": "KR",
@@ -17598,26 +17560,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 20.4% (TTM); Return on equity 17.8% (TTM); Trailing P/E 27.7×; TTM revenue growth 7.9% YoY",
           "score": 73,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|ROST|ABOVE BASE CASE",
-          "symbol": "ROST",
-          "name": "Ross Stores Inc",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 190.33,
-          "buy_ceiling": 124.88,
-          "sell_review": 160.1,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 10.8% (TTM); Return on equity 42.3% (TTM); Trailing P/E 23.2×; TTM revenue growth 14.0% YoY",
-          "score": 82,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
