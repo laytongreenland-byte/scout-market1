@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:39:41Z",
+  "generated_at": "2026-12-19T01:04:44Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-18T23:39:41Z",
+      "checked_at": "2026-12-19T01:04:44Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-18T23:39:41Z",
+      "checked_at": "2026-12-19T01:04:44Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-18T23:39:41Z",
+      "checked_at": "2026-12-19T01:04:44Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-18T23:39:41Z",
+      "checked_at": "2026-12-19T01:04:44Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-18T23:39:41Z",
+      "checked_at": "2026-12-19T01:04:44Z",
       "error": ""
     }
   ],
@@ -7020,230 +7020,10 @@
       "source": "Federal Reserve press releases",
       "primary": true,
       "sentiment": "neutral"
-    },
-    {
-      "id": "c2a8812f279744c01085",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] share buyback",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bf2c78140745161730a9",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BPG] Capital Change Notice",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/black-pearl",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "26d15dbf7738ce4983d3",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[WBC] 259C Exemption Notice - WBC",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/westpac-banking",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "9903ec42d1dbe88dfd92",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PHL] Promisia exercises Golden View Village early buyout option",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/promisia-healthcare",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "444ecfdb1556ffe548d8",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SMI] New High-Grade Lens Keeps Growing",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/santana-minerals",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "dcd9a156e9b69bc0d7e0",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HLG] The Chairman and CEO's Address at the AGM",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/hallenstein-glasson",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "27830dee1d8f86851738",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FBU] Half Year Results Announcement Date",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fletcher-building",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "5bfe172c7789db89758b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NZM] Ongoing Disclosure Notice",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/nzme",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "3b37c955f223e4847c20",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TCM] Final Fast Track Approval",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/taiko-critical-minerals",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "a4ef18325d4f10ec7d6b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MEX] Targeted Gold trenching program underway at Oturehua",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/minerals-exploration",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "dd6c7e9fc2744d9cf929",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[NTL] NTL Rights Offer Allotment & Capital Change Notice",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/new-talisman-gold-mines",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "f4a90ea82431b6f4364d",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HLG] Summary of the results of the AGM held on 9 December 2026",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/hallenstein-glasson",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "c7d59bd10b615c82e1dc",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KMD] SPH Notice - FirstCape Group Limited & Harbour Asset Mngmt",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kmd-brands",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1d96dacf27bb46fc939b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MPG] Offer Declared Unconditional - Rule 49C(3) Takeovers Code",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "5ff602c6ef61b831adac",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[STU] Steel & Tube - Ongoing Disclosure Notices",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/steel-and-tube",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "914669b94c3948096bb9",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[WHS] WHS Ongoing Disclosure Notice - John Journee",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-warehouse",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8c2399deb4083f94d096",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CO2] CO2's NTA as at 8 December 2026: 1.5418",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/carbon-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "5f036fdefcd32fe62517",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Net Asset Value as at 7 December 2026",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "ba88af3210cc24e67e37",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MKR] Manuka Resources Ltd (“MKR”) – Trading Halt of Securities",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/manuka-resources",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "negative"
-    },
-    {
-      "id": "1a659410b5d02b8e22ce",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[WIN] Winton - Executive Resignation",
-      "published_at": "2026-12-09T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/winton-land",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-18T23:39:41Z",
+    "generated_at": "2026-12-19T01:04:44Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9960,7 +9740,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 9.5×; TTM revenue growth 8.8% YoY",
+        "why": "Net profit margin 20.7% (TTM); Return on equity 68.7% (TTM); Trailing P/E 9.8×; TTM revenue growth 8.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -9974,35 +9754,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T05:51:25Z",
+            "timestamp": "2026-12-19T01:04:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Ameriprise Financial (AMP) Wins A $410 Million Team, Is The Pullback A Discount?",
-            "timestamp": "2026-12-16T19:10:51Z",
-            "url": "https://finnhub.io/api/news?id=36c74360126155d8bc312fcf85b64124cb3c99f9dc7ab98d6b8579dc0f8a0361"
+            "value": "Ameriprise Financial Honored on Newsweek’s \"America’s Greatest Companies\" Ranking for 2026",
+            "timestamp": "2026-12-17T15:00:00Z",
+            "url": "https://finnhub.io/api/news?id=ddff3401b932ce37e49743de423134f7d648544682c82005fe28d2a85a50e1a8"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T05:51:25Z",
+        "fundamentals_at": "2026-12-19T01:04:44Z",
         "price": 470.05,
         "currency": "USD",
         "change_pct": 1.21,
         "news": [
           {
-            "headline": "Ameriprise Financial (AMP) Wins A $410 Million Team, Is The Pullback A Discount?",
-            "url": "https://finnhub.io/api/news?id=36c74360126155d8bc312fcf85b64124cb3c99f9dc7ab98d6b8579dc0f8a0361",
+            "headline": "Ameriprise Financial Honored on Newsweek’s \"America’s Greatest Companies\" Ranking for 2026",
+            "url": "https://finnhub.io/api/news?id=ddff3401b932ce37e49743de423134f7d648544682c82005fe28d2a85a50e1a8",
             "source": "Yahoo",
-            "published_at": "2026-12-16T19:10:51Z",
+            "published_at": "2026-12-17T15:00:00Z",
             "primary": false,
             "symbol": "AMP"
           },
           {
-            "headline": "Ameriprise Financial (AMP) Stock Could Be A Bargain On Earnings Power",
-            "url": "https://finnhub.io/api/news?id=ea53b1b994b4de7ab211d33cac49208ec14dfde3b5d543dd266581f4817b48be",
+            "headline": "Ameriprise Financial (AMP) Wins A $410 Million Team, Is The Pullback A Discount?",
+            "url": "https://finnhub.io/api/news?id=36c74360126155d8bc312fcf85b64124cb3c99f9dc7ab98d6b8579dc0f8a0361",
             "source": "Yahoo",
-            "published_at": "2026-12-16T18:15:36Z",
+            "published_at": "2026-12-16T19:10:51Z",
             "primary": false,
             "symbol": "AMP"
           }
@@ -11327,7 +11107,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.7×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11341,35 +11121,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T04:55:11Z",
+            "timestamp": "2026-12-19T01:04:44Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
-            "timestamp": "2026-12-16T21:45:04Z",
-            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39"
+            "value": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
+            "timestamp": "2026-12-18T20:24:03Z",
+            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T04:55:11Z",
+        "fundamentals_at": "2026-12-19T01:04:44Z",
         "price": 278.61,
         "currency": "USD",
         "change_pct": 1.206,
         "news": [
           {
-            "headline": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
-            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39",
+            "headline": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
+            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed",
             "source": "Yahoo",
-            "published_at": "2026-12-16T21:45:04Z",
+            "published_at": "2026-12-18T20:24:03Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
-            "url": "https://finnhub.io/api/news?id=00d71e2024cac425705292aeeef580b9aed4b7be21843779f0b9fe29a40cf9de",
+            "headline": "Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast",
+            "url": "https://finnhub.io/api/news?id=1c04550e837bbbefadf6d42a0fc6163dc30460edeb78394bb2330cc2ec9f4a5e",
             "source": "Yahoo",
-            "published_at": "2026-12-16T21:45:04Z",
+            "published_at": "2026-12-18T20:02:34Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -11379,12 +11159,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 335.34,
-          "entry_floor": 301.81,
-          "exit_review_low": 448.86,
-          "exit_review_high": 548.16,
-          "bear_case": 238.02,
-          "scenario_upside_pct": 61.1,
+          "entry_ceiling": 326.76,
+          "entry_floor": 294.09,
+          "exit_review_low": 418.93,
+          "exit_review_high": 511.6,
+          "bear_case": 222.15,
+          "scenario_upside_pct": 50.4,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11397,12 +11177,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 13.75,
+            "trailing_pe": 14.74,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T04:55:11Z"
+            "metrics_retrieved_at": "2026-12-19T01:04:44Z"
           }
         },
         "ranking_score": 79,
@@ -14663,93 +14443,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 13.8×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$278.61",
-            "timestamp": "2026-12-18T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T04:55:11Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
-            "timestamp": "2026-12-16T21:45:04Z",
-            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39"
-          }
-        ],
-        "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T04:55:11Z",
-        "price": 278.61,
-        "currency": "USD",
-        "change_pct": 1.206,
-        "news": [
-          {
-            "headline": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
-            "url": "https://finnhub.io/api/news?id=0dda9ec87fb4d4d7664d22c43c81d8cff38bd0f5bb69a2cc63e3332262017e39",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T21:45:04Z",
-            "primary": false,
-            "symbol": "GOOG"
-          },
-          {
-            "headline": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
-            "url": "https://finnhub.io/api/news?id=00d71e2024cac425705292aeeef580b9aed4b7be21843779f0b9fe29a40cf9de",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T21:45:04Z",
-            "primary": false,
-            "symbol": "GOOG"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 335.34,
-          "entry_floor": 301.81,
-          "exit_review_low": 448.86,
-          "exit_review_high": 548.16,
-          "bear_case": 238.02,
-          "scenario_upside_pct": 61.1,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-18T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 13.75,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T04:55:11Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14831,6 +14524,93 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-18T05:51:33Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.7×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$278.61",
+            "timestamp": "2026-12-18T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-19T01:04:44Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
+            "timestamp": "2026-12-18T20:24:03Z",
+            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed"
+          }
+        ],
+        "as_of": "2026-12-18T21:00:00Z",
+        "fundamentals_at": "2026-12-19T01:04:44Z",
+        "price": 278.61,
+        "currency": "USD",
+        "change_pct": 1.206,
+        "news": [
+          {
+            "headline": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
+            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T20:24:03Z",
+            "primary": false,
+            "symbol": "GOOG"
+          },
+          {
+            "headline": "Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast",
+            "url": "https://finnhub.io/api/news?id=1c04550e837bbbefadf6d42a0fc6163dc30460edeb78394bb2330cc2ec9f4a5e",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T20:02:34Z",
+            "primary": false,
+            "symbol": "GOOG"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "QUALITY GATE NOT MET",
+          "entry_ceiling": 326.76,
+          "entry_floor": 294.09,
+          "exit_review_low": 418.93,
+          "exit_review_high": 511.6,
+          "bear_case": 222.15,
+          "scenario_upside_pct": 50.4,
+          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-18T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 14.74,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 20.33,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-19T01:04:44Z"
           }
         },
         "ranking_score": 79,
@@ -15424,7 +15204,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-18T23:39:41Z",
+      "generated_at": "2026-12-19T01:04:44Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2169,
