@@ -223103,6 +223103,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|FIX|ABOVE BASE CASE",
+      "week": "2026-12-14",
+      "symbol": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-19T05:44:54Z",
+      "quote_at": "2026-12-18T21:00:00Z",
+      "reference_price": 1217.38,
+      "score": 72,
+      "quality_status": "WATCH",
+      "buy_ceiling": 886.15,
+      "sell_review": 1136.09,
+      "bear_case": 602.44,
+      "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 25.9×; TTM revenue growth 50.7% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-19T05:44:54Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }

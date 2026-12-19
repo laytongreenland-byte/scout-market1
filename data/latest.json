@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:48:54Z",
+  "generated_at": "2026-12-19T05:44:54Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T04:48:54Z",
+      "checked_at": "2026-12-19T05:44:54Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T04:48:54Z",
+      "checked_at": "2026-12-19T05:44:54Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T04:48:54Z",
+      "checked_at": "2026-12-19T05:44:54Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T04:48:54Z",
+      "checked_at": "2026-12-19T05:44:54Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T04:48:54Z",
+      "checked_at": "2026-12-19T05:44:54Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T04:48:54Z",
+    "generated_at": "2026-12-19T05:44:54Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11281,7 +11281,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 22.3×; TTM revenue growth 21.2% YoY",
+        "why": "Net profit margin 23.7% (TTM); Return on equity 34.9% (TTM); Trailing P/E 23.8×; TTM revenue growth 21.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11295,35 +11295,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T09:55:41Z",
+            "timestamp": "2026-12-19T05:44:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Corpay Cross-Border and WTA Extend Exclusive Partnership",
-            "timestamp": "2026-12-16T21:08:00Z",
-            "url": "https://finnhub.io/api/news?id=3e826a2d90fb13162fe912ec7413a5eeae6e465493fa0aa5a8c86213ff6645c3"
+            "value": "Does WTA Partnership Renewal Change The Bull Case For Corpay Stock (CPAY)?",
+            "timestamp": "2026-12-18T17:10:43Z",
+            "url": "https://finnhub.io/api/news?id=8775d9a0cc0acdc6042e28773041d16ac4c08ffe3e3f18efa8f258b7a0c11487"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T09:55:41Z",
+        "fundamentals_at": "2026-12-19T05:44:54Z",
         "price": 471.49,
         "currency": "USD",
         "change_pct": 1.942,
         "news": [
           {
-            "headline": "Corpay Cross-Border and WTA Extend Exclusive Partnership",
-            "url": "https://finnhub.io/api/news?id=3e826a2d90fb13162fe912ec7413a5eeae6e465493fa0aa5a8c86213ff6645c3",
+            "headline": "Does WTA Partnership Renewal Change The Bull Case For Corpay Stock (CPAY)?",
+            "url": "https://finnhub.io/api/news?id=8775d9a0cc0acdc6042e28773041d16ac4c08ffe3e3f18efa8f258b7a0c11487",
             "source": "Yahoo",
-            "published_at": "2026-12-16T21:08:00Z",
+            "published_at": "2026-12-18T17:10:43Z",
             "primary": false,
             "symbol": "CPAY"
           },
           {
-            "headline": "BMO Capital Initiates Coverage On Corpay with Outperform Rating, Announces Price Target of $551",
-            "url": "https://finnhub.io/api/news?id=b184218fc631acede7675f52515391c27c7eee19c076e673303181efb6b477cb",
-            "source": "Benzinga",
-            "published_at": "2026-12-11T07:54:19Z",
+            "headline": "Is Corpay Stock Outperforming the Dow?",
+            "url": "https://finnhub.io/api/news?id=2e4114a4a395a503c668b67cf61e2a78986a2596b164d3dbddc8e3f4ad1b8528",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T10:45:37Z",
             "primary": false,
             "symbol": "CPAY"
           }
@@ -12905,99 +12905,12 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "FIX",
-        "name": "Comfort Systems USA, Inc.",
-        "status": "INVESTIGATE",
-        "score": 78,
-        "industry": "Construction",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 23.9×; TTM revenue growth 50.7% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$1217.38",
-            "timestamp": "2026-12-18T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T09:55:41Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Comfort Systems USA (FIX) Stock May Be 46% Undervalued On Cash Flow",
-            "timestamp": "2026-12-17T07:08:53Z",
-            "url": "https://finnhub.io/api/news?id=6e9da6b237fc472b6f7ebc2bcd54bd379bf1193903caef97dd336fd7b2234435"
-          }
-        ],
-        "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T09:55:41Z",
-        "price": 1217.38,
-        "currency": "USD",
-        "change_pct": 0.616,
-        "news": [
-          {
-            "headline": "Comfort Systems USA (FIX) Stock May Be 46% Undervalued On Cash Flow",
-            "url": "https://finnhub.io/api/news?id=6e9da6b237fc472b6f7ebc2bcd54bd379bf1193903caef97dd336fd7b2234435",
-            "source": "Yahoo",
-            "published_at": "2026-12-17T07:08:53Z",
-            "primary": false,
-            "symbol": "FIX"
-          },
-          {
-            "headline": "Comfort Systems vs. MYR Group: Which Data Center Stock Is the Better Buy?",
-            "url": "https://finnhub.io/api/news?id=022978b9d2b69d4a83b638181256b21973057bf61e964031eaf598749ac03ac9",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T16:19:00Z",
-            "primary": false,
-            "symbol": "FIX"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 960.13,
-          "entry_floor": 864.11,
-          "exit_review_low": 1230.93,
-          "exit_review_high": 1503.23,
-          "bear_case": 652.73,
-          "scenario_upside_pct": 1.1,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-18T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 23.93,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T09:55:41Z"
-          }
-        },
-        "ranking_score": 78,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "DELL",
         "name": "Dell Technologies Inc",
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Technology",
-        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 12.9×; TTM revenue growth 72.1% YoY",
+        "why": "Net profit margin 8.7% (TTM); Return on equity 130.7% (TTM); Trailing P/E 14.2×; TTM revenue growth 72.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13011,35 +12924,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T10:52:06Z",
+            "timestamp": "2026-12-19T05:44:54Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Dell Is Down 49%. Is It a Buy for 2027?",
-            "timestamp": "2026-12-17T08:37:01Z",
-            "url": "https://finnhub.io/api/news?id=4e243008874556e53314b2c975525c1e0288595b9f4dc067e6a4c54eda8da972"
+            "value": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+            "timestamp": "2026-12-19T00:25:47Z",
+            "url": "https://finnhub.io/api/news?id=f5ae6044466818d9f46d6fa0b797ffee1f01329c39a4f4a0ad2db6898b80de9a"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T10:52:06Z",
+        "fundamentals_at": "2026-12-19T05:44:54Z",
         "price": 354.25,
         "currency": "USD",
         "change_pct": 1.284,
         "news": [
           {
-            "headline": "Dell Is Down 49%. Is It a Buy for 2027?",
-            "url": "https://finnhub.io/api/news?id=4e243008874556e53314b2c975525c1e0288595b9f4dc067e6a4c54eda8da972",
+            "headline": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+            "url": "https://finnhub.io/api/news?id=f5ae6044466818d9f46d6fa0b797ffee1f01329c39a4f4a0ad2db6898b80de9a",
             "source": "Yahoo",
-            "published_at": "2026-12-17T08:37:01Z",
+            "published_at": "2026-12-19T00:25:47Z",
             "primary": false,
             "symbol": "DELL"
           },
           {
-            "headline": "Dell Technologies (DELL), Why Is Fresh Attention Building Now?",
-            "url": "https://finnhub.io/api/news?id=6c2e046b0121287a063628c427a19653d8528c00b2b8aab5989828268cfcee57",
+            "headline": "Chips Reached Megaspeed via a Packager “Like Dell or Super Micro,” Says Trump’s Commerce Chief. Super Micro Holders Should Worry",
+            "url": "https://finnhub.io/api/news?id=a6e543c14ce4bfed1d97b4fc25a916b5ec52d332262f2f2de40cd96e9214d636",
             "source": "Yahoo",
-            "published_at": "2026-12-16T19:12:59Z",
+            "published_at": "2026-12-18T21:06:35Z",
             "primary": false,
             "symbol": "DELL"
           }
@@ -13050,11 +12963,11 @@
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
           "entry_ceiling": 352.87,
-          "entry_floor": 352.38,
-          "exit_review_low": 664.52,
-          "exit_review_high": 811.53,
-          "bear_case": 352.38,
-          "scenario_upside_pct": 87.6,
+          "entry_floor": 319.69,
+          "exit_review_low": 602.88,
+          "exit_review_high": 736.25,
+          "bear_case": 319.69,
+          "scenario_upside_pct": 70.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13067,12 +12980,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.9,
+            "trailing_pe": 14.22,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 22.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T10:52:06Z"
+            "metrics_retrieved_at": "2026-12-19T05:44:54Z"
           }
         },
         "ranking_score": 78,
@@ -13574,6 +13487,85 @@
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 78,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "PSX",
+        "name": "Phillips 66",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Energy",
+        "why": "Net profit margin 7.5% (TTM); Return on equity 40.8% (TTM); Trailing P/E 7.3×; TTM revenue growth 27.5% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$246.47",
+            "timestamp": "2026-12-18T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-18T13:00:27Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Phillips 66 Poised for Margin Gains as Crude Costs Ease",
+            "timestamp": "2026-12-17T13:06:00Z",
+            "url": "https://finnhub.io/api/news?id=64bd5ea1108520280d716f091834df1754163af21e5d3d1d65674e17160fda24"
+          }
+        ],
+        "as_of": "2026-12-18T21:00:00Z",
+        "fundamentals_at": "2026-12-18T13:00:27Z",
+        "price": 246.47,
+        "currency": "USD",
+        "change_pct": 2.083,
+        "news": [
+          {
+            "headline": "Phillips 66 Poised for Margin Gains as Crude Costs Ease",
+            "url": "https://finnhub.io/api/news?id=64bd5ea1108520280d716f091834df1754163af21e5d3d1d65674e17160fda24",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T13:06:00Z",
+            "primary": false,
+            "symbol": "PSX"
+          },
+          {
+            "headline": "How Investors May Respond To Phillips 66 Stock Russell Top 200 Addition",
+            "url": "https://finnhub.io/api/news?id=6cecdf8fc7cab9d1b7f2a45cb6217b71989eab11a887f0b2a527297576d382c7",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T00:13:46Z",
+            "primary": false,
+            "symbol": "PSX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Energy; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-18T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15212,10 +15204,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T04:48:54Z",
+      "generated_at": "2026-12-19T05:44:54Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2169,
+        "recorded": 2170,
         "purchase_scenarios": 200,
         "opened": 61,
         "closed": 0,
@@ -15225,10 +15217,30 @@
         "not_triggered": 86,
         "waiting": 114,
         "unverified": 0,
-        "skipped": 1969,
+        "skipped": 1970,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-14|FIX|ABOVE BASE CASE",
+          "symbol": "FIX",
+          "name": "Comfort Systems USA, Inc.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-19T05:44:54Z",
+          "quote_at": "2026-12-18T21:00:00Z",
+          "reference_price": 1217.38,
+          "buy_ceiling": 886.15,
+          "sell_review": 1136.09,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 13.0% (TTM); Return on equity 55.2% (TTM); Trailing P/E 25.9×; TTM revenue growth 50.7% YoY",
+          "score": 72,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-14|INTU|QUALITY GATE NOT MET",
           "symbol": "INTU",
@@ -17614,26 +17626,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 34.9% (TTM); Return on equity 21.3% (TTM); Trailing P/E 15.2×; TTM revenue growth 12.3% YoY",
           "score": 80,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-14|VRTX|NO RELIABLE PRICE RANGE",
-          "symbol": "VRTX",
-          "name": "Vertex Pharmaceuticals Incorporated",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-13T11:32:07Z",
-          "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 521.38,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 30.7% (TTM); Return on equity 20.1% (TTM); Trailing P/E 32.3×; TTM revenue growth 10.5% YoY",
-          "score": 70,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
