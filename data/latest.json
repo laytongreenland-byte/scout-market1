@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:44:54Z",
+  "generated_at": "2026-12-19T06:57:15Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T05:44:54Z",
+      "checked_at": "2026-12-19T06:57:15Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T05:44:54Z",
+      "checked_at": "2026-12-19T06:57:15Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T05:44:54Z",
+      "checked_at": "2026-12-19T06:57:15Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T05:44:54Z",
+      "checked_at": "2026-12-19T06:57:15Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T05:44:54Z",
+      "checked_at": "2026-12-19T06:57:15Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T05:44:54Z",
+    "generated_at": "2026-12-19T06:57:15Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -12997,7 +12997,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Retail",
-        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 20.9×; TTM revenue growth 15.7% YoY",
+        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 21.1×; TTM revenue growth 15.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13011,35 +13011,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T11:48:16Z",
+            "timestamp": "2026-12-19T06:57:15Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Trim Or Add To eBay Stock After Its Drop?",
-            "timestamp": "2026-12-16T11:06:25Z",
-            "url": "https://finnhub.io/api/news?id=f1a9a462a4d8034fd06d0dd469e65850d1a4d35ea4e6ee5d65a0705db75d28fd"
+            "value": "Jamie Iannone worked out how to save eBay—stop trying to fight Amazon",
+            "timestamp": "2026-12-18T10:02:56Z",
+            "url": "https://finnhub.io/api/news?id=d04ad860e90bff67e8b810571af5fb44e05fe0d50ae3eec6dc2d52d1965a7661"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T11:48:16Z",
+        "fundamentals_at": "2026-12-19T06:57:15Z",
         "price": 101.08,
         "currency": "USD",
         "change_pct": 1.455,
         "news": [
           {
-            "headline": "Trim Or Add To eBay Stock After Its Drop?",
-            "url": "https://finnhub.io/api/news?id=f1a9a462a4d8034fd06d0dd469e65850d1a4d35ea4e6ee5d65a0705db75d28fd",
+            "headline": "Jamie Iannone worked out how to save eBay—stop trying to fight Amazon",
+            "url": "https://finnhub.io/api/news?id=d04ad860e90bff67e8b810571af5fb44e05fe0d50ae3eec6dc2d52d1965a7661",
             "source": "Yahoo",
-            "published_at": "2026-12-16T11:06:25Z",
+            "published_at": "2026-12-18T10:02:56Z",
             "primary": false,
             "symbol": "EBAY"
           },
           {
-            "headline": "eBay Stock: Is EBAY Outperforming the Consumer Discretionary Sector?",
-            "url": "https://finnhub.io/api/news?id=15c66560f5280f3f991ed4070a5f9e4c9d857cf67460a0f335e0b8bcf0e00783",
+            "headline": "eBay (EBAY) Launches Mastercard Credit Card With Rewards Built Into Checkout",
+            "url": "https://finnhub.io/api/news?id=cb704e9095eae5e149601492bc5b853d1b219a82827a57946a2f7fd3ace08b3d",
             "source": "Yahoo",
-            "published_at": "2026-12-15T11:02:42Z",
+            "published_at": "2026-12-17T18:11:01Z",
             "primary": false,
             "symbol": "EBAY"
           }
@@ -15204,7 +15204,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T05:44:54Z",
+      "generated_at": "2026-12-19T06:57:15Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2170,
