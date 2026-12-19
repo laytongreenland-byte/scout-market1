@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:46:33Z",
+  "generated_at": "2026-12-19T18:24:25Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T13:46:33Z",
+      "checked_at": "2026-12-19T18:24:25Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T13:46:33Z",
+      "checked_at": "2026-12-19T18:24:25Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T13:46:33Z",
+      "checked_at": "2026-12-19T18:24:25Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T13:46:33Z",
+      "checked_at": "2026-12-19T18:24:25Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T13:46:33Z",
+      "checked_at": "2026-12-19T18:24:25Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T13:46:33Z",
+    "generated_at": "2026-12-19T18:24:25Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10214,7 +10214,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 8.8×; TTM revenue growth 86.2% YoY",
+        "why": "Net profit margin 30.7% (TTM); Return on equity 10.7% (TTM); Trailing P/E 9.0×; TTM revenue growth 86.2% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10228,7 +10228,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T18:53:43Z",
+            "timestamp": "2026-12-19T18:24:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -10239,7 +10239,7 @@
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T18:53:43Z",
+        "fundamentals_at": "2026-12-19T18:24:25Z",
         "price": 188.84,
         "currency": "USD",
         "change_pct": 0.468,
@@ -10293,7 +10293,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Food Products",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.7×; TTM revenue growth 13.2% YoY",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.5×; TTM revenue growth 13.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -10307,35 +10307,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T18:53:43Z",
+            "timestamp": "2026-12-19T18:24:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "McCormick or Energy Transfer: The One Dividend Stock I’d Hold for the Next 20 Years",
-            "timestamp": "2026-12-17T16:23:09Z",
-            "url": "https://finnhub.io/api/news?id=eb0ba7e80606697f6566800844d40c0281ed4883fd8c2925e884023502fa8f7b"
+            "value": "Better Dividend Stock for Retirees: McCormick vs. A. O. Smith",
+            "timestamp": "2026-12-18T13:37:17Z",
+            "url": "https://finnhub.io/api/news?id=d2d0318f5c5b688526a17b1b9896ee9c5132fb873bd0ddd2bb6c0146d40cced6"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T18:53:43Z",
+        "fundamentals_at": "2026-12-19T18:24:25Z",
         "price": 47.18,
         "currency": "USD",
         "change_pct": 0.383,
         "news": [
           {
-            "headline": "McCormick or Energy Transfer: The One Dividend Stock I’d Hold for the Next 20 Years",
-            "url": "https://finnhub.io/api/news?id=eb0ba7e80606697f6566800844d40c0281ed4883fd8c2925e884023502fa8f7b",
+            "headline": "Better Dividend Stock for Retirees: McCormick vs. A. O. Smith",
+            "url": "https://finnhub.io/api/news?id=d2d0318f5c5b688526a17b1b9896ee9c5132fb873bd0ddd2bb6c0146d40cced6",
             "source": "Yahoo",
-            "published_at": "2026-12-17T16:23:09Z",
+            "published_at": "2026-12-18T13:37:17Z",
             "primary": false,
             "symbol": "MKC"
           },
           {
-            "headline": "McCormick & Company Stock: Is MKC Underperforming the Consumer Staples Sector?",
-            "url": "https://finnhub.io/api/news?id=ad36bd18638ba18262b99a27b4fcec5c4183d638138daf67e3f30874371f7dd9",
+            "headline": "McCormick or Energy Transfer: The One Dividend Stock I’d Hold for the Next 20 Years",
+            "url": "https://finnhub.io/api/news?id=eb0ba7e80606697f6566800844d40c0281ed4883fd8c2925e884023502fa8f7b",
             "source": "Yahoo",
-            "published_at": "2026-12-17T10:41:33Z",
+            "published_at": "2026-12-17T16:23:09Z",
             "primary": false,
             "symbol": "MKC"
           }
@@ -10344,14 +10344,14 @@
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 57.83,
-          "entry_floor": 57.19,
-          "exit_review_low": 104.82,
-          "exit_review_high": 125.63,
-          "bear_case": 57.19,
-          "scenario_upside_pct": 122.2,
-          "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Scenario mathematics produced inconsistent or unusable levels.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -10361,15 +10361,7 @@
             "Finnhub US share quote",
             "Finnhub P/E, growth and 52-week range"
           ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 8.67,
-            "earnings_growth_assumed_pct": 5.95,
-            "scenario_exit_pe": 18.18,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T18:53:43Z"
-          }
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
         },
         "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
@@ -11661,7 +11653,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Construction",
-        "why": "Net profit margin 31.9% (TTM); Return on equity 18.2% (TTM); Trailing P/E 16.9×; TTM revenue growth 8.6% YoY",
+        "why": "Net profit margin 31.9% (TTM); Return on equity 18.2% (TTM); Trailing P/E 16.6×; TTM revenue growth 8.6% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11675,35 +11667,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T18:53:43Z",
+            "timestamp": "2026-12-19T18:24:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Martin Marietta Materials (MLM) Stock Looks Reasonable After Its 33% Five Year Run",
-            "timestamp": "2026-12-12T11:11:50Z",
-            "url": "https://finnhub.io/api/news?id=252cd52f1a0daa318362f646294c55578c0aea27241c76d952682b5d2742085b"
+            "value": "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
+            "timestamp": "2026-12-18T14:33:35Z",
+            "url": "https://finnhub.io/api/news?id=177d6ef5dca911e04e407c2f1c4d66f89db2a59209222d7fe3d7a82baec83405"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T18:53:43Z",
+        "fundamentals_at": "2026-12-19T18:24:25Z",
         "price": 545.24,
         "currency": "USD",
         "change_pct": 1.491,
         "news": [
           {
-            "headline": "Martin Marietta Materials (MLM) Stock Looks Reasonable After Its 33% Five Year Run",
-            "url": "https://finnhub.io/api/news?id=252cd52f1a0daa318362f646294c55578c0aea27241c76d952682b5d2742085b",
+            "headline": "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
+            "url": "https://finnhub.io/api/news?id=177d6ef5dca911e04e407c2f1c4d66f89db2a59209222d7fe3d7a82baec83405",
             "source": "Yahoo",
-            "published_at": "2026-12-12T11:11:50Z",
+            "published_at": "2026-12-18T14:33:35Z",
             "primary": false,
             "symbol": "MLM"
           },
           {
-            "headline": "Interest-Rate Concerns Weighed on Martin Marietta Materials (MLM) Amid Strong Operational Performance",
-            "url": "https://finnhub.io/api/news?id=4b1d79bbd63333afdbe78ae206ceb4fd48d6689414336648329487f3ae1c6413",
+            "headline": "Martin Marietta Materials (MLM) Stock Looks Reasonable After Its 33% Five Year Run",
+            "url": "https://finnhub.io/api/news?id=252cd52f1a0daa318362f646294c55578c0aea27241c76d952682b5d2742085b",
             "source": "Yahoo",
-            "published_at": "2026-12-11T18:11:23Z",
+            "published_at": "2026-12-12T11:11:50Z",
             "primary": false,
             "symbol": "MLM"
           }
@@ -11713,12 +11705,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 445.64,
-          "entry_floor": 401.07,
-          "exit_review_low": 571.33,
-          "exit_review_high": 675.34,
-          "bear_case": 317.96,
-          "scenario_upside_pct": 4.8,
+          "entry_ceiling": 453.42,
+          "entry_floor": 408.08,
+          "exit_review_low": 581.31,
+          "exit_review_high": 687.14,
+          "bear_case": 323.51,
+          "scenario_upside_pct": 6.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11731,12 +11723,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.91,
+            "trailing_pe": 16.62,
             "earnings_growth_assumed_pct": 3.86,
             "scenario_exit_pe": 17.06,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T18:53:43Z"
+            "metrics_retrieved_at": "2026-12-19T18:24:25Z"
           }
         },
         "ranking_score": 79,
@@ -13242,7 +13234,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Food Products",
-        "why": "Net profit margin 10.2% (TTM); Return on equity 15.6% (TTM); Trailing P/E 19.7×; TTM revenue growth 6.0% YoY",
+        "why": "Net profit margin 10.2% (TTM); Return on equity 15.6% (TTM); Trailing P/E 19.4×; TTM revenue growth 6.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13256,35 +13248,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T19:46:58Z",
+            "timestamp": "2026-12-19T18:24:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Wells Fargo Maintains Overweight on Mondelez International, Raises Price Target to $75",
-            "timestamp": "2026-12-16T11:22:52Z",
-            "url": "https://finnhub.io/api/news?id=ed030983cbf6965df201e4f1c4315859ef64860bb7606ceb18cd17edbe156d76"
+            "value": "Oreo Maker Mondelez Bets on Its Next Big Growth Engine",
+            "timestamp": "2026-12-18T18:26:23Z",
+            "url": "https://finnhub.io/api/news?id=ed65125890764a8a8130d79746739e5bcd7cf03f7bb8eda5f24d9b8e34fc83b6"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T19:46:58Z",
+        "fundamentals_at": "2026-12-19T18:24:25Z",
         "price": 63.11,
         "currency": "USD",
         "change_pct": 0.782,
         "news": [
           {
-            "headline": "Wells Fargo Maintains Overweight on Mondelez International, Raises Price Target to $75",
-            "url": "https://finnhub.io/api/news?id=ed030983cbf6965df201e4f1c4315859ef64860bb7606ceb18cd17edbe156d76",
-            "source": "Benzinga",
-            "published_at": "2026-12-16T11:22:52Z",
+            "headline": "Oreo Maker Mondelez Bets on Its Next Big Growth Engine",
+            "url": "https://finnhub.io/api/news?id=ed65125890764a8a8130d79746739e5bcd7cf03f7bb8eda5f24d9b8e34fc83b6",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T18:26:23Z",
             "primary": false,
             "symbol": "MDLZ"
           },
           {
-            "headline": "BMO Capital Initiates Coverage On Mondelez International with Outperform Rating, Announces Price Target of $75",
-            "url": "https://finnhub.io/api/news?id=5c5cad839be9893580e8d006b6d18cfc61c43cb6ff8cec2e1d6ca7ae440d8cc9",
-            "source": "Benzinga",
-            "published_at": "2026-12-16T06:32:58Z",
+            "headline": "MDLZ vs. HSY: Which Snacking Stock Offers Better Growth Prospects?",
+            "url": "https://finnhub.io/api/news?id=92b48583da28a2ee2e915dcf87cf61a63c70a49833b927c1ab472c05bd0b8ff8",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T14:20:00Z",
             "primary": false,
             "symbol": "MDLZ"
           }
@@ -13294,12 +13286,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 42.28,
-          "entry_floor": 38.05,
-          "exit_review_low": 54.21,
-          "exit_review_high": 63.56,
-          "bear_case": 30.51,
-          "scenario_upside_pct": -14.1,
+          "entry_ceiling": 42.75,
+          "entry_floor": 38.48,
+          "exit_review_low": 54.81,
+          "exit_review_high": 64.27,
+          "bear_case": 30.85,
+          "scenario_upside_pct": -13.1,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13312,12 +13304,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 19.65,
+            "trailing_pe": 19.44,
             "earnings_growth_assumed_pct": 2.69,
             "scenario_exit_pe": 16.44,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T19:46:58Z"
+            "metrics_retrieved_at": "2026-12-19T18:24:25Z"
           }
         },
         "ranking_score": 78,
@@ -14356,93 +14348,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "MKC",
-        "name": "McCormick & Company, Incorporated",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Food Products",
-        "why": "Net profit margin 19.4% (TTM); Return on equity 22.3% (TTM); Trailing P/E 8.7×; TTM revenue growth 13.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$47.18",
-            "timestamp": "2026-12-18T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T18:53:43Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "McCormick or Energy Transfer: The One Dividend Stock I’d Hold for the Next 20 Years",
-            "timestamp": "2026-12-17T16:23:09Z",
-            "url": "https://finnhub.io/api/news?id=eb0ba7e80606697f6566800844d40c0281ed4883fd8c2925e884023502fa8f7b"
-          }
-        ],
-        "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T18:53:43Z",
-        "price": 47.18,
-        "currency": "USD",
-        "change_pct": 0.383,
-        "news": [
-          {
-            "headline": "McCormick or Energy Transfer: The One Dividend Stock I’d Hold for the Next 20 Years",
-            "url": "https://finnhub.io/api/news?id=eb0ba7e80606697f6566800844d40c0281ed4883fd8c2925e884023502fa8f7b",
-            "source": "Yahoo",
-            "published_at": "2026-12-17T16:23:09Z",
-            "primary": false,
-            "symbol": "MKC"
-          },
-          {
-            "headline": "McCormick & Company Stock: Is MKC Underperforming the Consumer Staples Sector?",
-            "url": "https://finnhub.io/api/news?id=ad36bd18638ba18262b99a27b4fcec5c4183d638138daf67e3f30874371f7dd9",
-            "source": "Yahoo",
-            "published_at": "2026-12-17T10:41:33Z",
-            "primary": false,
-            "symbol": "MKC"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "POSSIBLE VALUE TRAP",
-          "entry_ceiling": 57.83,
-          "entry_floor": 57.19,
-          "exit_review_low": 104.82,
-          "exit_review_high": 125.63,
-          "bear_case": 57.19,
-          "scenario_upside_pct": 122.2,
-          "reason": "Share price is beneath the downside scenario. Verify whether the business has deteriorated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-18T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 8.67,
-            "earnings_growth_assumed_pct": 5.95,
-            "scenario_exit_pe": 18.18,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T18:53:43Z"
-          }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "status": "INVESTIGATE",
@@ -14614,6 +14519,93 @@
           }
         },
         "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "CRM",
+        "name": "Salesforce, Inc.",
+        "status": "INVESTIGATE",
+        "score": 82,
+        "industry": "Technology",
+        "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.0×; TTM revenue growth 12.4% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$157.66",
+            "timestamp": "2026-12-18T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-18T05:51:33Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+            "timestamp": "2026-12-18T01:30:07Z",
+            "url": "https://finnhub.io/api/news?id=522624dbe8eb9183a9a9a55eef3357319d8c16bb823f3ec1ce1d7d00e6c222d7"
+          }
+        ],
+        "as_of": "2026-12-18T21:00:00Z",
+        "fundamentals_at": "2026-12-18T05:51:33Z",
+        "price": 157.66,
+        "currency": "USD",
+        "change_pct": -0.992,
+        "news": [
+          {
+            "headline": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+            "url": "https://finnhub.io/api/news?id=522624dbe8eb9183a9a9a55eef3357319d8c16bb823f3ec1ce1d7d00e6c222d7",
+            "source": "Yahoo",
+            "published_at": "2026-12-18T01:30:07Z",
+            "primary": false,
+            "symbol": "CRM"
+          },
+          {
+            "headline": "Salesforce Stock Is Down 57% and Just Got a Sell Rating",
+            "url": "https://finnhub.io/api/news?id=982b54e2ad92519f8b4a26f9a69cd8e6a85dd6fb3461835bba716a6d01f4c2ff",
+            "source": "Yahoo",
+            "published_at": "2026-12-17T14:52:27Z",
+            "primary": false,
+            "symbol": "CRM"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 179.66,
+          "entry_floor": 161.69,
+          "exit_review_low": 230.33,
+          "exit_review_high": 275.37,
+          "bear_case": 126.11,
+          "scenario_upside_pct": 46.1,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-18T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 12.99,
+            "earnings_growth_assumed_pct": 5.57,
+            "scenario_exit_pe": 17.97,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-18T05:51:33Z"
+          }
+        },
+        "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
       }
     ],
@@ -15204,7 +15196,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T13:46:33Z",
+      "generated_at": "2026-12-19T18:24:25Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2171,
@@ -15214,8 +15206,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 86,
-        "waiting": 114,
+        "not_triggered": 87,
+        "waiting": 113,
         "unverified": 0,
         "skipped": 1971,
         "benchmark_beaten": 0
@@ -17634,6 +17626,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-30|ORCL|WAIT FOR ENTRY",
+          "symbol": "ORCL",
+          "name": "Oracle Corporation",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-04T18:12:38Z",
+          "quote_at": "2026-12-04T18:12:40Z",
+          "reference_price": 96.9,
+          "buy_ceiling": 94.41,
+          "sell_review": 121.03,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 26.4% (TTM); Return on equity 42.6% (TTM); Trailing P/E 17.6×; TTM revenue growth 21.6% YoY",
+          "score": 69,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-18",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-30|NTAP|WAIT FOR ENTRY",
           "symbol": "NTAP",
           "name": "NetApp Inc",
@@ -18926,28 +18940,6 @@
             "status": "NO_ENTRY",
             "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
             "entry_window_ended": "2026-12-06",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|NOC|WAIT FOR ENTRY",
-          "symbol": "NOC",
-          "name": "Northrop Grumman Corp",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-11-22T04:00:48Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 534.31,
-          "buy_ceiling": 423.01,
-          "sell_review": 542.32,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 10.4% (TTM); Return on equity 25.7% (TTM); Trailing P/E 16.8×; TTM revenue growth 6.5% YoY",
-          "score": 71,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
             "session_count": 9
           },
           "method": "daily-close-paper-v1",
