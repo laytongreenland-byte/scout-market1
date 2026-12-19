@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:58:48Z",
+  "generated_at": "2026-12-19T02:51:40Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T01:58:48Z",
+      "checked_at": "2026-12-19T02:51:40Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T01:58:48Z",
+      "checked_at": "2026-12-19T02:51:40Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T01:58:48Z",
+      "checked_at": "2026-12-19T02:51:40Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T01:58:48Z",
+      "checked_at": "2026-12-19T02:51:40Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T01:58:48Z",
+      "checked_at": "2026-12-19T02:51:40Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T01:58:48Z",
+    "generated_at": "2026-12-19T02:51:40Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -11194,7 +11194,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Insurance",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 19.4×; TTM revenue growth 26.1% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 9.7% (TTM); Trailing P/E 19.9×; TTM revenue growth 26.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11208,35 +11208,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T08:07:35Z",
+            "timestamp": "2026-12-19T02:51:40Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
-            "timestamp": "2026-12-16T10:41:37Z",
-            "url": "https://finnhub.io/api/news?id=949112e37aab32a6bcd0d3297202e47bf20110cf823d879fcdea25a2b251472e"
+            "value": "B of A Securities Maintains Neutral on Brown & Brown, Lowers Price Target to $78",
+            "timestamp": "2026-12-17T08:52:03Z",
+            "url": "https://finnhub.io/api/news?id=e7b09b05f678e19b3daa3966131dc91913fea13f71bcb12dc302fab51b337aed"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T08:07:35Z",
+        "fundamentals_at": "2026-12-19T02:51:40Z",
         "price": 72.68,
         "currency": "USD",
         "change_pct": 1.836,
         "news": [
           {
-            "headline": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
-            "url": "https://finnhub.io/api/news?id=949112e37aab32a6bcd0d3297202e47bf20110cf823d879fcdea25a2b251472e",
-            "source": "Yahoo",
-            "published_at": "2026-12-16T10:41:37Z",
+            "headline": "B of A Securities Maintains Neutral on Brown & Brown, Lowers Price Target to $78",
+            "url": "https://finnhub.io/api/news?id=e7b09b05f678e19b3daa3966131dc91913fea13f71bcb12dc302fab51b337aed",
+            "source": "Benzinga",
+            "published_at": "2026-12-17T08:52:03Z",
             "primary": false,
             "symbol": "BRO"
           },
           {
-            "headline": "Brown & Brown (NYSE:BRO) Breakout Setup Gains Traction on Technical Strength",
-            "url": "https://finnhub.io/api/news?id=a6cda68a94f3edc0b9a230f39fa015bebd6d409a3eeaa4f0788e6b6693232139",
-            "source": "ChartMill",
-            "published_at": "2026-12-14T13:30:55Z",
+            "headline": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
+            "url": "https://finnhub.io/api/news?id=949112e37aab32a6bcd0d3297202e47bf20110cf823d879fcdea25a2b251472e",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T10:41:37Z",
             "primary": false,
             "symbol": "BRO"
           }
@@ -12815,7 +12815,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Professional Services",
-        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 20.4×; TTM revenue growth 7.1% YoY",
+        "why": "Net profit margin 13.9% (TTM); Return on equity 37.8% (TTM); Trailing P/E 20.5×; TTM revenue growth 7.1% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12829,35 +12829,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T08:07:35Z",
+            "timestamp": "2026-12-19T02:51:40Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
-            "timestamp": "2026-12-16T11:52:16Z",
-            "url": "https://finnhub.io/api/news?id=e147e6a3d66a00a7512bdd29d9a585d6457121d472281cf97816de904f888c81"
+            "value": "Broadridge and Superstate partner on tokenised share proxy voting",
+            "timestamp": "2026-12-18T12:11:24Z",
+            "url": "https://finnhub.io/api/news?id=7abee45ba23153400e59fb48a345dee28ffd86e70228b0e02917676792e04c3e"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T08:07:35Z",
+        "fundamentals_at": "2026-12-19T02:51:40Z",
         "price": 191.51,
         "currency": "USD",
         "change_pct": 0.278,
         "news": [
           {
-            "headline": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=e147e6a3d66a00a7512bdd29d9a585d6457121d472281cf97816de904f888c81",
+            "headline": "Broadridge and Superstate partner on tokenised share proxy voting",
+            "url": "https://finnhub.io/api/news?id=7abee45ba23153400e59fb48a345dee28ffd86e70228b0e02917676792e04c3e",
             "source": "Yahoo",
-            "published_at": "2026-12-16T11:52:16Z",
+            "published_at": "2026-12-18T12:11:24Z",
             "primary": false,
             "symbol": "BR"
           },
           {
-            "headline": "Broadridge Partners With Superstate On Tokenized Securities, Beginning With Onchain Proxy And Governance",
-            "url": "https://finnhub.io/api/news?id=a0f7faad5c0ba1972f0aeb62f7261239f8d16ada0bf6158ab297717ebd63e395",
-            "source": "Benzinga",
-            "published_at": "2026-12-15T07:10:40Z",
+            "headline": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+            "url": "https://finnhub.io/api/news?id=e147e6a3d66a00a7512bdd29d9a585d6457121d472281cf97816de904f888c81",
+            "source": "Yahoo",
+            "published_at": "2026-12-16T11:52:16Z",
             "primary": false,
             "symbol": "BR"
           }
@@ -12867,12 +12867,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 126.04,
-          "entry_floor": 113.44,
-          "exit_review_low": 161.59,
-          "exit_review_high": 190.14,
-          "bear_case": 90.51,
-          "scenario_upside_pct": -15.6,
+          "entry_ceiling": 125.56,
+          "entry_floor": 113.0,
+          "exit_review_low": 160.97,
+          "exit_review_high": 189.41,
+          "bear_case": 90.16,
+          "scenario_upside_pct": -15.9,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12885,12 +12885,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 20.42,
+            "trailing_pe": 20.5,
             "earnings_growth_assumed_pct": 3.19,
             "scenario_exit_pe": 16.7,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T08:07:35Z"
+            "metrics_retrieved_at": "2026-12-19T02:51:40Z"
           }
         },
         "ranking_score": 78,
@@ -15204,7 +15204,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T01:58:48Z",
+      "generated_at": "2026-12-19T02:51:40Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2169,
@@ -15214,8 +15214,8 @@
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 85,
-        "waiting": 115,
+        "not_triggered": 86,
+        "waiting": 114,
         "unverified": 0,
         "skipped": 1969,
         "benchmark_beaten": 0
@@ -17634,6 +17634,28 @@
           "currency": "USD"
         },
         {
+          "id": "2026-11-30|NTAP|WAIT FOR ENTRY",
+          "symbol": "NTAP",
+          "name": "NetApp Inc",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-04T02:28:28Z",
+          "quote_at": "2026-12-03T21:00:00Z",
+          "reference_price": 175.19,
+          "buy_ceiling": 141.6,
+          "sell_review": 181.54,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 19.6% (TTM); Return on equity 110.7% (TTM); Trailing P/E 20.9×; TTM revenue growth 20.3% YoY",
+          "score": 83,
+          "result": {
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-17",
+            "session_count": 10
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
           "id": "2026-11-30|AMZN|WAIT FOR ENTRY",
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
@@ -18922,28 +18944,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 10.4% (TTM); Return on equity 25.7% (TTM); Trailing P/E 16.8×; TTM revenue growth 6.5% YoY",
           "score": 71,
-          "result": {
-            "status": "NO_ENTRY",
-            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
-            "entry_window_ended": "2026-12-05",
-            "session_count": 9
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-11-16|TPR|ENTRY CANDIDATE",
-          "symbol": "TPR",
-          "name": "Tapestry, Inc.",
-          "signal": "ENTRY CANDIDATE",
-          "decision_at": "2026-11-21T16:55:12Z",
-          "quote_at": "2026-11-20T21:00:00Z",
-          "reference_price": 120.02,
-          "buy_ceiling": 121.62,
-          "sell_review": 155.92,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 19.7% (TTM); Return on equity 284.2% (TTM); Trailing P/E 14.9×; TTM revenue growth 13.7% YoY",
-          "score": 83,
           "result": {
             "status": "NO_ENTRY",
             "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
