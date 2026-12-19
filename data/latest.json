@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:40:55Z",
+  "generated_at": "2026-12-19T12:54:29Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T11:40:55Z",
+      "checked_at": "2026-12-19T12:54:29Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T11:40:55Z",
+      "checked_at": "2026-12-19T12:54:29Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T11:40:55Z",
+      "checked_at": "2026-12-19T12:54:29Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T11:40:55Z",
+      "checked_at": "2026-12-19T12:54:29Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T11:40:55Z",
+      "checked_at": "2026-12-19T12:54:29Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T11:40:55Z",
+    "generated_at": "2026-12-19T12:54:29Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -10135,7 +10135,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Banking",
-        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 8.6×; TTM revenue growth 57.1% YoY",
+        "why": "Net profit margin 19.2% (TTM); Return on equity 10.9% (TTM); Trailing P/E 8.9×; TTM revenue growth 57.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -10149,35 +10149,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T17:44:31Z",
+            "timestamp": "2026-12-19T12:54:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "A $1,200,000 Portfolio in UDR, KeyCorp and HP Pays $55,433 a Year in Dividends. Here’s What Happens if One Cuts",
-            "timestamp": "2026-12-16T21:12:28Z",
-            "url": "https://finnhub.io/api/news?id=28374eb62af36e83d57fbe1540da7aa8c0a7940d1948a4f2909be9b9be8d791a"
+            "value": "KeyCorp (KEY) Stock Looks Below Fair Value On Current Returns",
+            "timestamp": "2026-12-18T09:16:34Z",
+            "url": "https://finnhub.io/api/news?id=680ddebb377b5546667df1d686f02e40debdadcceeaaea7107c1746574db1648"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T17:44:31Z",
+        "fundamentals_at": "2026-12-19T12:54:29Z",
         "price": 17.91,
         "currency": "USD",
         "change_pct": 0.618,
         "news": [
           {
-            "headline": "A $1,200,000 Portfolio in UDR, KeyCorp and HP Pays $55,433 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://finnhub.io/api/news?id=28374eb62af36e83d57fbe1540da7aa8c0a7940d1948a4f2909be9b9be8d791a",
+            "headline": "KeyCorp (KEY) Stock Looks Below Fair Value On Current Returns",
+            "url": "https://finnhub.io/api/news?id=680ddebb377b5546667df1d686f02e40debdadcceeaaea7107c1746574db1648",
             "source": "Yahoo",
-            "published_at": "2026-12-16T21:12:28Z",
+            "published_at": "2026-12-18T09:16:34Z",
             "primary": false,
             "symbol": "KEY"
           },
           {
-            "headline": "What Makes KeyCorp (KEY) an Attractive Prospect for Hedge Funds?",
-            "url": "https://finnhub.io/api/news?id=8589677d72c4288585c261ddad75bd13bee4067b05a6384697ab1fffd52947c5",
+            "headline": "Is KeyCorp (KEY) Cheap As Its Repricing Narrative Meets SBA Lending Strength?",
+            "url": "https://finnhub.io/api/news?id=f0d195ff1199624e6e80c57131a5bb6d9b4c25e00bd8304ab5e4bdc7965bda6e",
             "source": "Yahoo",
-            "published_at": "2026-12-16T20:43:55Z",
+            "published_at": "2026-12-18T04:24:07Z",
             "primary": false,
             "symbol": "KEY"
           }
@@ -11582,7 +11582,7 @@
         "status": "INVESTIGATE",
         "score": 79,
         "industry": "Financial Services",
-        "why": "Net profit margin 20.0% (TTM); Return on equity 24.5% (TTM); Trailing P/E 19.4×; TTM revenue growth 7.5% YoY",
+        "why": "Net profit margin 20.0% (TTM); Return on equity 24.5% (TTM); Trailing P/E 20.4×; TTM revenue growth 7.5% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -11596,7 +11596,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T16:51:54Z",
+            "timestamp": "2026-12-19T12:54:29Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -11607,7 +11607,7 @@
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T16:51:54Z",
+        "fundamentals_at": "2026-12-19T12:54:29Z",
         "price": 152.39,
         "currency": "USD",
         "change_pct": 1.94,
@@ -15204,7 +15204,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T11:40:55Z",
+      "generated_at": "2026-12-19T12:54:29Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2170,
