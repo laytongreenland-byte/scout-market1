@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:57:15Z",
+  "generated_at": "2026-12-19T07:53:04Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-19T06:57:15Z",
+      "checked_at": "2026-12-19T07:53:04Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-19T06:57:15Z",
+      "checked_at": "2026-12-19T07:53:04Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-19T06:57:15Z",
+      "checked_at": "2026-12-19T07:53:04Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-19T06:57:15Z",
+      "checked_at": "2026-12-19T07:53:04Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-19T06:57:15Z",
+      "checked_at": "2026-12-19T07:53:04Z",
       "error": ""
     }
   ],
@@ -7023,7 +7023,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-19T06:57:15Z",
+    "generated_at": "2026-12-19T07:53:04Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -9977,7 +9977,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Energy",
-        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 6.7×; TTM revenue growth 29.1% YoY",
+        "why": "Net profit margin 19.7% (TTM); Return on equity 14.3% (TTM); Trailing P/E 7.0×; TTM revenue growth 29.1% YoY",
         "risks": [
           "Price near reported 52-week low"
         ],
@@ -9991,7 +9991,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T12:59:43Z",
+            "timestamp": "2026-12-19T07:53:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -10002,7 +10002,7 @@
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T12:59:43Z",
+        "fundamentals_at": "2026-12-19T07:53:04Z",
         "price": 83.0,
         "currency": "USD",
         "change_pct": 2.066,
@@ -10016,10 +10016,10 @@
             "symbol": "EXE"
           },
           {
-            "headline": "Expand Energy: A High Quality Counter-Cyclical Investment",
-            "url": "https://finnhub.io/api/news?id=06ed16aca31ad8f7a9eaf9e1e6ae59a6679c10249d054718223d6d7cd4f73a1b",
-            "source": "SeekingAlpha",
-            "published_at": "2026-12-12T01:25:47Z",
+            "headline": "Truist Securities Maintains Buy on Expand Energy, Lowers Price Target to $117",
+            "url": "https://finnhub.io/api/news?id=5d3c709d5c32ed16e3dbf2ae55fd5d45328a5e33dcc52361c6b25fbb158f4b6d",
+            "source": "Benzinga",
+            "published_at": "2026-12-16T12:52:05Z",
             "primary": false,
             "symbol": "EXE"
           }
@@ -13076,7 +13076,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Hotels, Restaurants & Leisure",
-        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.0×; TTM revenue growth 12.9% YoY",
+        "why": "Net profit margin 13.0% (TTM); Return on equity 178.5% (TTM); Trailing P/E 13.4×; TTM revenue growth 12.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13090,7 +13090,7 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T12:59:43Z",
+            "timestamp": "2026-12-19T07:53:04Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
@@ -13101,7 +13101,7 @@
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T12:59:43Z",
+        "fundamentals_at": "2026-12-19T07:53:04Z",
         "price": 234.95,
         "currency": "USD",
         "change_pct": 0.552,
@@ -13128,12 +13128,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 263.67,
-          "entry_floor": 237.3,
-          "exit_review_low": 346.28,
-          "exit_review_high": 414.63,
-          "bear_case": 189.16,
-          "scenario_upside_pct": 47.4,
+          "entry_ceiling": 262.41,
+          "entry_floor": 236.17,
+          "exit_review_low": 336.42,
+          "exit_review_high": 402.81,
+          "bear_case": 183.77,
+          "scenario_upside_pct": 43.2,
           "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13146,12 +13146,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.99,
+            "trailing_pe": 13.38,
             "earnings_growth_assumed_pct": 5.81,
             "scenario_exit_pe": 18.1,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T12:59:43Z"
+            "metrics_retrieved_at": "2026-12-19T07:53:04Z"
           }
         },
         "ranking_score": 78,
@@ -15204,7 +15204,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-19T06:57:15Z",
+      "generated_at": "2026-12-19T07:53:04Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2170,
