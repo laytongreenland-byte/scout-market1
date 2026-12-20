@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:31:50Z",
+  "generated_at": "2026-12-20T17:45:09Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-20T12:31:50Z",
+      "checked_at": "2026-12-20T17:45:09Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-20T12:31:50Z",
+      "checked_at": "2026-12-20T17:45:09Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-20T12:31:50Z",
+      "checked_at": "2026-12-20T17:45:09Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-20T12:31:50Z",
+      "checked_at": "2026-12-20T17:45:09Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-20T12:31:50Z",
+      "checked_at": "2026-12-20T17:45:09Z",
       "error": ""
     }
   ],
@@ -6742,21 +6742,10 @@
       "published_at": "2026-12-10T21:20:01Z",
       "sentiment": "neutral",
       "form": "8-K"
-    },
-    {
-      "id": "dc647bc3654975861480",
-      "type": "MACRO",
-      "ticker": null,
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "published_at": "2026-12-10T16:45:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-20T12:31:50Z",
+    "generated_at": "2026-12-20T17:45:09Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14913,10 +14902,10 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-20T12:31:50Z",
+      "generated_at": "2026-12-20T17:45:09Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2580,
+        "recorded": 2582,
         "purchase_scenarios": 229,
         "opened": 61,
         "closed": 0,
@@ -14926,10 +14915,50 @@
         "not_triggered": 88,
         "waiting": 141,
         "unverified": 0,
-        "skipped": 2351,
+        "skipped": 2353,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-21|RCL|ABOVE BASE CASE",
+          "symbol": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-20T17:45:09Z",
+          "quote_at": "2026-12-18T21:00:00Z",
+          "reference_price": 325.23,
+          "buy_ceiling": 240.21,
+          "sell_review": 307.96,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 19.1×; TTM revenue growth 9.7% YoY",
+          "score": 72,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-12-21|SNDK|NO RELIABLE PRICE RANGE",
+          "symbol": "SNDK",
+          "name": "SanDisk Corporation",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-20T17:45:09Z",
+          "quote_at": "2026-12-18T21:00:00Z",
+          "reference_price": 92.32,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 67.0% (TTM); Return on equity 134.3% (TTM); Trailing P/E 5.4×; TTM revenue growth 272.4% YoY",
+          "score": 65,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-21|AAPL|ABOVE BASE CASE",
           "symbol": "AAPL",
@@ -17286,46 +17315,6 @@
           "result": {
             "status": "WAITING_TO_BUY",
             "reason": "No later observed daily close has met the original buy ceiling"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-21|TT|ABOVE BASE CASE",
-          "symbol": "TT",
-          "name": "Trane Technologies PLC",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-20T12:31:50Z",
-          "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 396.3,
-          "buy_ceiling": 205.75,
-          "sell_review": 263.78,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 13.6% (TTM); Return on equity 36.1% (TTM); Trailing P/E 27.1×; TTM revenue growth 10.3% YoY",
-          "score": 69,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-21|SO|NO RELIABLE PRICE RANGE",
-          "symbol": "SO",
-          "name": "Southern Co",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-20T12:31:50Z",
-          "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 91.78,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.7% (TTM); Return on equity 12.9% (TTM); Trailing P/E 21.3×; TTM revenue growth 8.2% YoY",
-          "score": 71,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"

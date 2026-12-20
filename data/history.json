@@ -249714,6 +249714,48 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-21|RCL|ABOVE BASE CASE",
+      "week": "2026-12-21",
+      "symbol": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-20T17:45:09Z",
+      "quote_at": "2026-12-18T21:00:00Z",
+      "reference_price": 325.23,
+      "score": 72,
+      "quality_status": "WATCH",
+      "buy_ceiling": 240.21,
+      "sell_review": 307.96,
+      "bear_case": 170.53,
+      "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 19.1×; TTM revenue growth 9.7% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-20T17:45:09Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-21|SNDK|NO RELIABLE PRICE RANGE",
+      "week": "2026-12-21",
+      "symbol": "SNDK",
+      "name": "SanDisk Corporation",
+      "signal": "NO RELIABLE PRICE RANGE",
+      "decision_at": "2026-12-20T17:45:09Z",
+      "quote_at": "2026-12-18T21:00:00Z",
+      "reference_price": 92.32,
+      "score": 65,
+      "quality_status": "WATCH",
+      "buy_ceiling": null,
+      "sell_review": null,
+      "bear_case": null,
+      "why": "Net profit margin 67.0% (TTM); Return on equity 134.3% (TTM); Trailing P/E 5.4×; TTM revenue growth 272.4% YoY",
+      "risk": "Large drawdown: recovery is not assured",
+      "financials_retrieved_at": "2026-12-20T17:45:09Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
