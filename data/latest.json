@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:55:39Z",
+  "generated_at": "2026-12-20T06:17:17Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-20T00:55:39Z",
+      "checked_at": "2026-12-20T06:17:17Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-20T00:55:39Z",
+      "checked_at": "2026-12-20T06:17:17Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-20T00:55:39Z",
+      "checked_at": "2026-12-20T06:17:17Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-20T00:55:39Z",
+      "checked_at": "2026-12-20T06:17:17Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-20T00:55:39Z",
+      "checked_at": "2026-12-20T06:17:17Z",
       "error": ""
     }
   ],
@@ -6756,7 +6756,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-20T00:55:39Z",
+    "generated_at": "2026-12-20T06:17:17Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -13054,7 +13054,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Chemicals",
-        "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.1×; TTM revenue growth 6.4% YoY",
+        "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.3×; TTM revenue growth 6.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13068,35 +13068,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-17T21:47:23Z",
+            "timestamp": "2026-12-20T06:17:17Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "PPG Appoints Jose Luis Josan as Vice President, Global Manufacturing",
-            "timestamp": "2026-12-14T14:00:00Z",
-            "url": "https://finnhub.io/api/news?id=cbc70b4791875ee655e64cc38a8a891b003e6eafd5df9e92c8b918d4a83b72a6"
+            "value": "PPG to announce fourth quarter and full-year 2026 results Jan. 26",
+            "timestamp": "2026-12-18T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=a96bb21b98bc3fb6c6ebe5f86ebc2a85ff209ae6b19dcf6d252237c39384bd48"
           }
         ],
         "as_of": "2026-12-18T21:00:00Z",
-        "fundamentals_at": "2026-12-17T21:47:23Z",
+        "fundamentals_at": "2026-12-20T06:17:17Z",
         "price": 115.92,
         "currency": "USD",
         "change_pct": 1.693,
         "news": [
           {
-            "headline": "PPG Appoints Jose Luis Josan as Vice President, Global Manufacturing",
-            "url": "https://finnhub.io/api/news?id=cbc70b4791875ee655e64cc38a8a891b003e6eafd5df9e92c8b918d4a83b72a6",
+            "headline": "PPG to announce fourth quarter and full-year 2026 results Jan. 26",
+            "url": "https://finnhub.io/api/news?id=a96bb21b98bc3fb6c6ebe5f86ebc2a85ff209ae6b19dcf6d252237c39384bd48",
             "source": "Yahoo",
-            "published_at": "2026-12-14T14:00:00Z",
+            "published_at": "2026-12-18T14:00:00Z",
             "primary": false,
             "symbol": "PPG"
           },
           {
-            "headline": "PPG Industries Stock: Is PPG Outperforming the Basic Material Sector?",
-            "url": "https://finnhub.io/api/news?id=32aed0c3752eea4aa30415fcabd08629931d287a6df5fb8c7c58dda57a199e1e",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T11:44:59Z",
+            "headline": "PPG Industries To Rally Over 22%? Here Are 10 Top Analyst Forecasts For Friday",
+            "url": "https://finnhub.io/api/news?id=e1fb387b9671e03c6f66bdb3e158817b71e7c00ea3a40d91435ce5b152c1463e",
+            "source": "Benzinga",
+            "published_at": "2026-12-18T09:43:36Z",
             "primary": false,
             "symbol": "PPG"
           }
@@ -13106,12 +13106,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 95.78,
-          "entry_floor": 86.2,
-          "exit_review_low": 122.8,
-          "exit_review_high": 144.18,
-          "bear_case": 68.99,
-          "scenario_upside_pct": 5.9,
+          "entry_ceiling": 94.28,
+          "entry_floor": 84.85,
+          "exit_review_low": 120.87,
+          "exit_review_high": 141.92,
+          "bear_case": 67.91,
+          "scenario_upside_pct": 4.3,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13124,12 +13124,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 16.05,
+            "trailing_pe": 16.31,
             "earnings_growth_assumed_pct": 2.88,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-17T21:47:23Z"
+            "metrics_retrieved_at": "2026-12-20T06:17:17Z"
           }
         },
         "ranking_score": 78,
@@ -14929,7 +14929,7 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-20T00:55:39Z",
+      "generated_at": "2026-12-20T06:17:17Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2173,
