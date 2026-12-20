@@ -223172,6 +223172,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-14|NXPI|ABOVE BASE CASE",
+      "week": "2026-12-14",
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors NV",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-20T00:55:39Z",
+      "quote_at": "2026-12-18T21:00:00Z",
+      "reference_price": 273.59,
+      "score": 86,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 196.8,
+      "sell_review": 252.31,
+      "bear_case": 136.87,
+      "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 21.4×; TTM revenue growth 14.6% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-20T00:55:39Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
