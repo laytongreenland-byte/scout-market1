@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:35:18Z",
+  "generated_at": "2026-12-21T01:16:07Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-20T21:35:18Z",
+      "checked_at": "2026-12-21T01:16:07Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-20T21:35:18Z",
+      "checked_at": "2026-12-21T01:16:07Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-20T21:35:18Z",
+      "checked_at": "2026-12-21T01:16:07Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-20T21:35:18Z",
+      "checked_at": "2026-12-21T01:16:07Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-20T21:35:18Z",
+      "checked_at": "2026-12-21T01:16:07Z",
       "error": ""
     }
   ],
@@ -6347,14 +6347,14 @@
       "sentiment": "neutral"
     },
     {
-      "id": "573da45dc261f723a4c3",
-      "type": "MACRO",
+      "id": "cb53b4148aa8dfb26e5a",
+      "type": "NZX",
       "ticker": null,
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "published_at": "2026-12-11T16:00:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
+      "title": "[AFI] Notification of buy-back",
+      "published_at": "2026-12-14T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
       "sentiment": "neutral"
     },
     {
@@ -6362,30 +6362,8 @@
       "type": "NZX",
       "ticker": null,
       "title": "[BIT] Net Asset Value(s)",
-      "published_at": "2026-12-11T00:00:00Z",
+      "published_at": "2026-12-14T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "3fd0b261baf68569b623",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[TEM] Transaction in Own Shares",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "1e7ee506773daba205ab",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[DOW] Ceasing to be a substantial shareholder",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/downer-edi",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6395,316 +6373,8 @@
       "type": "NZX",
       "ticker": null,
       "title": "[PCT] Capital Change Notice - Stapled Shares Buyback",
-      "published_at": "2026-12-11T00:00:00Z",
+      "published_at": "2026-12-14T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/precinct-properties",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8e82305c60c0536cc33b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[SDL] Acquisition of ordinary shares",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/solution-dynamics",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "8b3f47cbf148382b109f",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Transaction in Own Shares",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "249fff9c5155b8e2c661",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KPG] SPH Notice - SPH Wealth Holdings Limited and group entities",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kiwi-property",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "c3da982b95a4bfe4227f",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KMD] SPH Notice - New Gravel Pty Ltd",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kmd-brands",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "6df565c4515673fe2ea9",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BGP] Disclosure Notices",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/briscoe",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "860dfc01499ab0bf28f6",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MKR] A$5.90 Million Capital Raising Undertaken",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/manuka-resources",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cb37307ae96e4bfcc338",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BGP] Capital Change Notice",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/briscoe",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "c614647bef9d8cc1c480",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BPG] D&O Disclosure Notice - Hugo Fisher",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/black-pearl",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "60bd2c707c2d7b62ffc9",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[CMO] Geely brand representation",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-colonial-motor",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bb52072d52dc29c540fa",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FCT] Net Asset Value as at 9 December 2026",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fandc-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "b4b48f2bdd5abddbea22",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[GNE] D&O Ongoing Disclosure Notice",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/genesis-energy",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "e0a57dac12f202e288b3",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[FPH] Notification of AUD FX Rate for FY27 Interim Dividend",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/fisher-and-paykel-healthcare",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "93fb74cefaad152b58cc",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MHJ] Final Director's Interest Notice",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/michael-hill-international",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "2e63e36227d0c861cd30",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KFL] KFL – December 2026 monthly update",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kingfish",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "3d09150a3499ff914318",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MLN] MLN – December 2026 monthly update",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/marlin-global",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "b5dafa9394a92b067cbd",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[PLP] PLP – Updated Disclosure Documents",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/private-land-and-property-fund",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "680328ef8c177648836b",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KFL] KFL – Notice of acquisition of securities - 10 December 26",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kingfish",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "433283634364f576c4af",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BRM] BRM – December 2026 monthly update",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/barramundi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "ab186ff68916fb1ba96f",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[HGH] Notification of Allotment of Securities",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/heartland",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "d9e60684c1a890b50404",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[ANZ] Notification regarding unquoted securities - ANZ",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/anz",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "b076a05ab98063074de7",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BRM] BRM – Notice of acquisition of securities - 10 December 26",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/barramundi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "9beaa73958478cb51855",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BRM] DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/barramundi",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "13bc0939e4903f839e49",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[KFL] DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/kingfish",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "bac44214030dab3c9b58",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MCY] Initial Disclosure Notice",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/mercury",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "11a8787f233d9ac01155",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MKR] Manuka Resources Ltd (“MKR”) – Trading to resume at 1.07pm",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/manuka-resources",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "e977c5b51b584243704e",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MLN] MLN – Notice of acquisition of securities - 10 December 26",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/marlin-global",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "0e7300de7d4a1695e92d",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MLN] DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/marlin-global",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "15564251eec15be174dd",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[MPG] SPH Notice - Amari Metals Australia Pty Limited",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/metro-performance-glass",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6714,26 +6384,26 @@
       "type": "NZX",
       "ticker": null,
       "title": "[GNZ] Capital Change Notice - Stapled Shares buyback",
-      "published_at": "2026-12-11T00:00:00Z",
+      "published_at": "2026-12-14T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/goodman-property-trust",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
     },
     {
-      "id": "cb53b4148aa8dfb26e5a",
-      "type": "NZX",
+      "id": "573da45dc261f723a4c3",
+      "type": "MACRO",
       "ticker": null,
-      "title": "[AFI] Notification of buy-back",
-      "published_at": "2026-12-11T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "published_at": "2026-12-11T16:00:00Z",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "Federal Reserve press releases",
+      "primary": true,
       "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-20T21:35:18Z",
+    "generated_at": "2026-12-21T01:16:07Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -14729,23 +14399,43 @@
       "usable_rule_weeks": 0
     },
     "scoreboard": {
-      "generated_at": "2026-12-20T21:35:18Z",
+      "generated_at": "2026-12-21T01:16:07Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2582,
-        "purchase_scenarios": 229,
+        "recorded": 2583,
+        "purchase_scenarios": 230,
         "opened": 61,
         "closed": 0,
         "positive": 0,
         "negative": 0,
         "targets_reached": 0,
         "not_triggered": 88,
-        "waiting": 141,
+        "waiting": 142,
         "unverified": 0,
         "skipped": 2353,
         "benchmark_beaten": 0
       },
       "records": [
+        {
+          "id": "2026-12-21|TWLO|WAIT FOR ENTRY",
+          "symbol": "TWLO",
+          "name": "Twilio Inc.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-21T01:16:07Z",
+          "quote_at": "2026-12-18T21:00:00Z",
+          "reference_price": 168.91,
+          "buy_ceiling": 131.9,
+          "sell_review": 169.1,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.2×; TTM revenue growth 19.1% YoY",
+          "score": 73,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-21|RCL|ABOVE BASE CASE",
           "symbol": "RCL",
@@ -17122,26 +16812,6 @@
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-21|MDT|WAIT FOR ENTRY",
-          "symbol": "MDT",
-          "name": "Medtronic PLC",
-          "signal": "WAIT FOR ENTRY",
-          "decision_at": "2026-12-20T12:31:50Z",
-          "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 93.21,
-          "buy_ceiling": 74.87,
-          "sell_review": 95.99,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.4×; TTM revenue growth 9.2% YoY",
-          "score": 78,
-          "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
