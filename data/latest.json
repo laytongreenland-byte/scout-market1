@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:27:38Z",
+  "generated_at": "2026-12-23T02:17:41Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 587,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-22T21:27:38Z",
+      "checked_at": "2026-12-23T02:17:41Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-22T21:27:38Z",
+      "checked_at": "2026-12-23T02:17:41Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-22T21:27:38Z",
+      "checked_at": "2026-12-23T02:17:41Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 587,
-      "checked_at": "2026-12-22T21:27:38Z",
+      "checked_at": "2026-12-23T02:17:41Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-22T21:27:38Z",
+      "checked_at": "2026-12-23T02:17:41Z",
       "error": ""
     }
   ],
@@ -6403,7 +6403,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-22T21:27:38Z",
+    "generated_at": "2026-12-23T02:17:41Z",
     "universe_size": 587,
     "equity_universe_size": 523,
     "etf_universe_size": 64,
@@ -6495,7 +6495,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Energy",
-        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.6×; TTM revenue growth 13.3% YoY",
+        "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.5×; TTM revenue growth 13.3% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -6509,35 +6509,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T09:55:04Z",
+            "timestamp": "2026-12-23T02:17:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
-            "timestamp": "2026-12-17T22:00:02Z",
-            "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4"
+            "value": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
+            "timestamp": "2026-12-21T15:30:00Z",
+            "url": "https://finnhub.io/api/news?id=ec17ca3145841e1a1a3c4f9f73c6f183e8c05a639e7e4883d290183722074ff9"
           }
         ],
         "as_of": "2026-12-22T21:00:00Z",
-        "fundamentals_at": "2026-12-18T09:55:04Z",
+        "fundamentals_at": "2026-12-23T02:17:41Z",
         "price": 135.24,
         "currency": "USD",
         "change_pct": 2.168,
         "news": [
           {
-            "headline": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
-            "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4",
+            "headline": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
+            "url": "https://finnhub.io/api/news?id=ec17ca3145841e1a1a3c4f9f73c6f183e8c05a639e7e4883d290183722074ff9",
             "source": "Yahoo",
-            "published_at": "2026-12-17T22:00:02Z",
+            "published_at": "2026-12-21T15:30:00Z",
             "primary": false,
             "symbol": "COP"
           },
           {
-            "headline": "ConocoPhillips to hold fourth-quarter earnings conference call on Thursday, Feb. 4",
-            "url": "https://finnhub.io/api/news?id=4531dcb7385825394093956bd3f895a2c84933695cfb9a9b8f18eab2744888f6",
+            "headline": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
+            "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4",
             "source": "Yahoo",
-            "published_at": "2026-12-17T17:00:00Z",
+            "published_at": "2026-12-17T22:00:02Z",
             "primary": false,
             "symbol": "COP"
           }
@@ -11494,35 +11494,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T08:58:33Z",
+            "timestamp": "2026-12-23T02:17:41Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
-            "timestamp": "2026-12-17T21:24:54Z",
-            "url": "https://finnhub.io/api/news?id=1b620d18eaccd981a8c3f1bcd42ad29847aaa254f1deb85367ee07cfb703acbc"
+            "value": "PepsiCo (PEP) Gains As Market Dips: What You Should Know",
+            "timestamp": "2026-12-22T21:50:03Z",
+            "url": "https://finnhub.io/api/news?id=d21b7a490c65fc90c556ee4340a5b35809af135d919fc1e1a5bedfe14018105d"
           }
         ],
         "as_of": "2026-12-22T21:00:00Z",
-        "fundamentals_at": "2026-12-18T08:58:33Z",
+        "fundamentals_at": "2026-12-23T02:17:41Z",
         "price": 139.21,
         "currency": "USD",
         "change_pct": 1.739,
         "news": [
           {
-            "headline": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
-            "url": "https://finnhub.io/api/news?id=1b620d18eaccd981a8c3f1bcd42ad29847aaa254f1deb85367ee07cfb703acbc",
+            "headline": "PepsiCo (PEP) Gains As Market Dips: What You Should Know",
+            "url": "https://finnhub.io/api/news?id=d21b7a490c65fc90c556ee4340a5b35809af135d919fc1e1a5bedfe14018105d",
             "source": "Yahoo",
-            "published_at": "2026-12-17T21:24:54Z",
+            "published_at": "2026-12-22T21:50:03Z",
             "primary": false,
             "symbol": "PEP"
           },
           {
-            "headline": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
-            "url": "https://finnhub.io/api/news?id=5de3cd49ea931de478641a8398d3fac89b7b95d36bd9a4751383ce0ccf12d25f",
+            "headline": "Better Buy in 2027: Coca-Cola (KO) or PepsiCo (PEP)?",
+            "url": "https://finnhub.io/api/news?id=1ff689741756091980e0cf2b28eaeefdbf7337f230471b8136be841f2b1eb04d",
             "source": "Yahoo",
-            "published_at": "2026-12-17T16:35:01Z",
+            "published_at": "2026-12-22T21:45:02Z",
             "primary": false,
             "symbol": "PEP"
           }
@@ -11532,12 +11532,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 108.17,
-          "entry_floor": 97.35,
-          "exit_review_low": 138.68,
-          "exit_review_high": 162.81,
-          "bear_case": 77.93,
-          "scenario_upside_pct": -0.4,
+          "entry_ceiling": 107.88,
+          "entry_floor": 97.1,
+          "exit_review_low": 138.31,
+          "exit_review_high": 162.38,
+          "bear_case": 77.72,
+          "scenario_upside_pct": -0.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -11550,12 +11550,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.07,
+            "trailing_pe": 17.11,
             "earnings_growth_assumed_pct": 2.86,
             "scenario_exit_pe": 16.53,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-18T08:58:33Z"
+            "metrics_retrieved_at": "2026-12-23T02:17:41Z"
           }
         },
         "ranking_score": 78,
@@ -14561,7 +14561,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-22T21:27:38Z",
+      "generated_at": "2026-12-23T02:17:41Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2599,
