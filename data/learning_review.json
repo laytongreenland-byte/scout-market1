@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T16:39:11.758322Z",
+  "generated_at": "2026-12-25T16:42:47.055083Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 2600,
+      "recorded": 2603,
       "opened": 72,
       "closed": 2,
       "with_verified_return": 2,
       "losing": 0,
-      "no_entry": 104,
+      "no_entry": 105,
       "unverified": 0,
-      "pending": 11,
+      "pending": 10,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {
         "daily-close-paper-v1": {
@@ -50,6 +50,16 @@
       "evidence_count": 1,
       "verified_profitable_trades": 0,
       "change": "New NZX paper-entry gate requires a price of at least NZ$0.10. This is a risk guardrail, not a proven return advantage."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "CAT",
+      "title": "US: CAT was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-09T20:35:18Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
@@ -267,16 +277,6 @@
       "market": "US",
       "symbol": "NFLX",
       "title": "US: NFLX was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-29T12:02:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "CAT",
-      "title": "US: CAT was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
       "original_decision_at": "2026-11-29T12:02:12Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
