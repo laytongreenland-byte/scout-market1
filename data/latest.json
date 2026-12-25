@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:04:31Z",
+  "generated_at": "2026-12-25T10:28:32Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-25T03:04:31Z",
+      "checked_at": "2026-12-25T10:28:32Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-25T03:04:31Z",
+      "checked_at": "2026-12-25T10:28:32Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-25T03:04:31Z",
+      "checked_at": "2026-12-25T10:28:32Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-25T03:04:31Z",
+      "checked_at": "2026-12-25T10:28:32Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-25T03:04:31Z",
+      "checked_at": "2026-12-25T10:28:32Z",
       "error": ""
     }
   ],
@@ -6668,7 +6668,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-25T03:04:31Z",
+    "generated_at": "2026-12-25T10:28:32Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -8879,7 +8879,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Technology",
-        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 22.6×; TTM revenue growth 6.8% YoY",
+        "why": "Net profit margin 16.0% (TTM); Return on equity 32.9% (TTM); Trailing P/E 23.7×; TTM revenue growth 6.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8893,35 +8893,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T17:43:28Z",
+            "timestamp": "2026-12-25T10:28:32Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "“We Faltered”: IBM Is Down 6% in a Year. Is It Time to Sell, or Load Up?",
-            "timestamp": "2026-12-18T15:45:42Z",
-            "url": "https://finnhub.io/api/news?id=e1f21a2bfe74bd9f88d639c20e7608381d80259c4c371b36d13bd7cf8778f494"
+            "value": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know",
+            "timestamp": "2026-12-24T21:45:05Z",
+            "url": "https://finnhub.io/api/news?id=67fb59949a8b110d370161a279e24801c89161eef22eb0211204c1ffefc2ae99"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-18T17:43:28Z",
+        "fundamentals_at": "2026-12-25T10:28:32Z",
         "price": 284.53,
         "currency": "USD",
         "change_pct": 1.589,
         "news": [
           {
-            "headline": "“We Faltered”: IBM Is Down 6% in a Year. Is It Time to Sell, or Load Up?",
-            "url": "https://finnhub.io/api/news?id=e1f21a2bfe74bd9f88d639c20e7608381d80259c4c371b36d13bd7cf8778f494",
+            "headline": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know",
+            "url": "https://finnhub.io/api/news?id=67fb59949a8b110d370161a279e24801c89161eef22eb0211204c1ffefc2ae99",
             "source": "Yahoo",
-            "published_at": "2026-12-18T15:45:42Z",
+            "published_at": "2026-12-24T21:45:05Z",
             "primary": false,
             "symbol": "IBM"
           },
           {
-            "headline": "Business Continuity Planning Software Market Forecast to Grow from $1.52 Billion (2026) to $2.45 Billion by 2030, Profiling ServiceNow, IBM, Fusion Risk Management & 15 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=2c20e877906e776803010bf243adb0f1872ec3f6b1248a9130a438d20ee78ed9",
+            "headline": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+            "url": "https://finnhub.io/api/news?id=4dc5595eb18e6d99d6d39201f6152f1f9f06f7b11665cab1b64ed7b6da87a84b",
             "source": "Yahoo",
-            "published_at": "2026-12-18T14:28:00Z",
+            "published_at": "2026-12-24T14:45:00Z",
             "primary": false,
             "symbol": "IBM"
           }
@@ -8931,12 +8931,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 168.29,
-          "entry_floor": 151.46,
-          "exit_review_low": 215.75,
-          "exit_review_high": 253.66,
-          "bear_case": 120.99,
-          "scenario_upside_pct": -24.2,
+          "entry_ceiling": 160.59,
+          "entry_floor": 144.53,
+          "exit_review_low": 205.88,
+          "exit_review_high": 242.05,
+          "bear_case": 115.46,
+          "scenario_upside_pct": -27.6,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -8949,12 +8949,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.62,
+            "trailing_pe": 23.7,
             "earnings_growth_assumed_pct": 3.07,
             "scenario_exit_pe": 16.64,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-18T17:43:28Z"
+            "metrics_retrieved_at": "2026-12-25T10:28:32Z"
           }
         },
         "ranking_score": 82,
@@ -12266,7 +12266,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Trading Companies & Distributors",
-        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 22.7×; TTM revenue growth 9.4% YoY",
+        "why": "Net profit margin 16.3% (TTM); Return on equity 31.0% (TTM); Trailing P/E 23.8×; TTM revenue growth 9.4% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12280,35 +12280,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T17:43:28Z",
+            "timestamp": "2026-12-25T10:28:32Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Could You Have Held United Rentals Stock Through Its Falls?",
-            "timestamp": "2026-12-17T12:15:23Z",
-            "url": "https://finnhub.io/api/news?id=5a90fa6ec3a4206a72d623e9af209b1aed0de3de58b10405c9ef990c52812b54"
+            "value": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana",
+            "timestamp": "2026-12-24T05:07:00Z",
+            "url": "https://finnhub.io/api/news?id=2cc2f4bcc923cfcd223c44119bcfd43401bf286af9b15ee869f51bad06358cc8"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-18T17:43:28Z",
+        "fundamentals_at": "2026-12-25T10:28:32Z",
         "price": 1139.31,
         "currency": "USD",
         "change_pct": 0.697,
         "news": [
           {
-            "headline": "Could You Have Held United Rentals Stock Through Its Falls?",
-            "url": "https://finnhub.io/api/news?id=5a90fa6ec3a4206a72d623e9af209b1aed0de3de58b10405c9ef990c52812b54",
+            "headline": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana",
+            "url": "https://finnhub.io/api/news?id=2cc2f4bcc923cfcd223c44119bcfd43401bf286af9b15ee869f51bad06358cc8",
             "source": "Yahoo",
-            "published_at": "2026-12-17T12:15:23Z",
+            "published_at": "2026-12-24T05:07:00Z",
             "primary": false,
             "symbol": "URI"
           },
           {
-            "headline": "Crane Rental Market Forecast to Grow from $55.82 Billion (2026) to $71.50 Billion by 2031, Profiling United Rentals, Sarens, Mammoet & Other Key Players",
-            "url": "https://finnhub.io/api/news?id=f0f952d927c803a0ac4911424aa683c2536807cd6ea8232c5d824ab0f4b7ee43",
+            "headline": "Does Raised Outlook Change The Bull Case For United Rentals Stock (URI)?",
+            "url": "https://finnhub.io/api/news?id=2887c401ce20dde32dff8e5f53a3c158ec90576bd9bca9811aadd46d50b17045",
             "source": "Yahoo",
-            "published_at": "2026-12-16T16:07:00Z",
+            "published_at": "2026-12-24T02:10:55Z",
             "primary": false,
             "symbol": "URI"
           }
@@ -12318,12 +12318,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 705.09,
-          "entry_floor": 634.58,
-          "exit_review_low": 903.96,
-          "exit_review_high": 1071.33,
-          "bear_case": 501.19,
-          "scenario_upside_pct": -20.7,
+          "entry_ceiling": 672.74,
+          "entry_floor": 605.46,
+          "exit_review_low": 862.48,
+          "exit_review_high": 1022.18,
+          "bear_case": 478.19,
+          "scenario_upside_pct": -24.3,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12336,12 +12336,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 22.69,
+            "trailing_pe": 23.78,
             "earnings_growth_assumed_pct": 4.25,
             "scenario_exit_pe": 17.27,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-18T17:43:28Z"
+            "metrics_retrieved_at": "2026-12-25T10:28:32Z"
           }
         },
         "ranking_score": 78,
@@ -14764,10 +14764,10 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-25T03:04:31Z",
+      "generated_at": "2026-12-25T10:28:32Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2602,
+        "recorded": 2603,
         "purchase_scenarios": 233,
         "opened": 72,
         "closed": 2,
@@ -14777,10 +14777,30 @@
         "not_triggered": 105,
         "waiting": 126,
         "unverified": 0,
-        "skipped": 2369,
+        "skipped": 2370,
         "benchmark_beaten": 2
       },
       "records": [
+        {
+          "id": "2026-12-21|ACN|ABOVE BASE CASE",
+          "symbol": "ACN",
+          "name": "Accenture PLC",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-25T10:28:32Z",
+          "quote_at": "2026-12-24T21:00:00Z",
+          "reference_price": 225.76,
+          "buy_ceiling": 167.05,
+          "sell_review": 214.16,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 18.0×; TTM revenue growth 6.5% YoY",
+          "score": 75,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-21|ASML|NO RELIABLE PRICE RANGE",
           "symbol": "ASML",
@@ -17170,26 +17190,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 16.6% (TTM); Return on equity 24.7% (TTM); Trailing P/E 31.3×; TTM revenue growth 11.9% YoY",
           "score": 67,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-21|DVN|NO RELIABLE PRICE RANGE",
-          "symbol": "DVN",
-          "name": "Devon Energy Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-20T12:31:50Z",
-          "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 40.93,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 16.2% (TTM); Return on equity 12.6% (TTM); Trailing P/E 12.5×; TTM revenue growth 27.1% YoY",
-          "score": 74,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

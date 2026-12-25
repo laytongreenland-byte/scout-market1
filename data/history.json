@@ -273355,6 +273355,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-21|ACN|ABOVE BASE CASE",
+      "week": "2026-12-21",
+      "symbol": "ACN",
+      "name": "Accenture PLC",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2026-12-25T10:28:32Z",
+      "quote_at": "2026-12-24T21:00:00Z",
+      "reference_price": 225.76,
+      "score": 75,
+      "quality_status": "WATCH",
+      "buy_ceiling": 167.05,
+      "sell_review": 214.16,
+      "bear_case": 120.29,
+      "why": "Net profit margin 11.3% (TTM); Return on equity 26.7% (TTM); Trailing P/E 18.0×; TTM revenue growth 6.5% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-25T10:28:32Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
