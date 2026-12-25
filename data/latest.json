@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:51:29Z",
+  "generated_at": "2026-12-25T03:04:31Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-24T22:51:29Z",
+      "checked_at": "2026-12-25T03:04:31Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-24T22:51:29Z",
+      "checked_at": "2026-12-25T03:04:31Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-24T22:51:29Z",
+      "checked_at": "2026-12-25T03:04:31Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-24T22:51:29Z",
+      "checked_at": "2026-12-25T03:04:31Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-24T22:51:29Z",
+      "checked_at": "2026-12-25T03:04:31Z",
       "error": ""
     }
   ],
@@ -6668,7 +6668,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-24T22:51:29Z",
+    "generated_at": "2026-12-25T03:04:31Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -12013,7 +12013,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Textiles, Apparel & Luxury Goods",
-        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 18.9×; TTM revenue growth 16.7% YoY",
+        "why": "Net profit margin 13.1% (TTM); Return on equity 23.5% (TTM); Trailing P/E 18.3×; TTM revenue growth 16.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12027,35 +12027,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T17:43:28Z",
+            "timestamp": "2026-12-25T03:04:31Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Will Recycled Fiber Partnership Change On Holding (ONON) Stock Narrative",
-            "timestamp": "2026-12-17T11:11:23Z",
-            "url": "https://finnhub.io/api/news?id=057fd819f93f83248d2cf82d094486e45a943afc613236df792e93751bcb5065"
+            "value": "On Holding AG (ONON) Is a Trending Stock: Facts to Know Before Betting on It",
+            "timestamp": "2026-12-24T13:00:07Z",
+            "url": "https://finnhub.io/api/news?id=60c632a4851155ef2e9f8df6b077c435befaf3f426dde222d80008a2279696b9"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-18T17:43:28Z",
+        "fundamentals_at": "2026-12-25T03:04:31Z",
         "price": 28.65,
         "currency": "USD",
         "change_pct": 1.74,
         "news": [
           {
-            "headline": "Will Recycled Fiber Partnership Change On Holding (ONON) Stock Narrative",
-            "url": "https://finnhub.io/api/news?id=057fd819f93f83248d2cf82d094486e45a943afc613236df792e93751bcb5065",
+            "headline": "On Holding AG (ONON) Is a Trending Stock: Facts to Know Before Betting on It",
+            "url": "https://finnhub.io/api/news?id=60c632a4851155ef2e9f8df6b077c435befaf3f426dde222d80008a2279696b9",
             "source": "Yahoo",
-            "published_at": "2026-12-17T11:11:23Z",
+            "published_at": "2026-12-24T13:00:07Z",
             "primary": false,
             "symbol": "ONON"
           },
           {
-            "headline": "On Holding (ONON) Stock Could Be Cheap After Its 41% Slide",
-            "url": "https://finnhub.io/api/news?id=b45946b7c99ce157cc8f5cb63e621c0538df4d27557f535f7db0f696465cbc06",
+            "headline": "Monster Beverage vs. On Holding: Which Company Enjoys the Better Revenue Trend?",
+            "url": "https://finnhub.io/api/news?id=7f8d0cb1d680bcbe23ea24e056d5299b686219ec181c0d422317eba854a4b515",
             "source": "Yahoo",
-            "published_at": "2026-12-17T10:09:11Z",
+            "published_at": "2026-12-22T18:20:02Z",
             "primary": false,
             "symbol": "ONON"
           }
@@ -12065,12 +12065,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 24.15,
-          "entry_floor": 21.74,
-          "exit_review_low": 30.97,
-          "exit_review_high": 37.48,
-          "bear_case": 16.65,
-          "scenario_upside_pct": 8.1,
+          "entry_ceiling": 24.93,
+          "entry_floor": 22.44,
+          "exit_review_low": 31.96,
+          "exit_review_high": 38.68,
+          "bear_case": 17.18,
+          "scenario_upside_pct": 11.6,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12083,12 +12083,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 18.91,
+            "trailing_pe": 18.32,
             "earnings_growth_assumed_pct": 7.52,
             "scenario_exit_pe": 19.01,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-18T17:43:28Z"
+            "metrics_retrieved_at": "2026-12-25T03:04:31Z"
           }
         },
         "ranking_score": 78,
@@ -12100,7 +12100,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Insurance",
-        "why": "Net profit margin 18.1% (TTM); Return on equity 15.2% (TTM); Trailing P/E 12.0×; TTM revenue growth 5.7% YoY",
+        "why": "Net profit margin 18.1% (TTM); Return on equity 15.2% (TTM); Trailing P/E 12.3×; TTM revenue growth 5.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12114,35 +12114,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T17:43:28Z",
+            "timestamp": "2026-12-25T03:04:31Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Delta Air, JPMorgan, Chubb and a Tech Stock on CNBC’s ‘Final Trades’",
-            "timestamp": "2026-12-18T08:31:54Z",
-            "url": "https://finnhub.io/api/news?id=50bf5ff89bdfa2ea023db2d92a33608f70699d9d302a23e9b8f6adb507957d6e"
+            "value": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion",
+            "timestamp": "2026-12-22T14:00:00Z",
+            "url": "https://finnhub.io/api/news?id=2be7505f0ae68f9a52c0b875337d138ab09ce785dba359199c5563f114fd3807"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-18T17:43:28Z",
+        "fundamentals_at": "2026-12-25T03:04:31Z",
         "price": 362.98,
         "currency": "USD",
         "change_pct": 0.696,
         "news": [
           {
-            "headline": "Delta Air, JPMorgan, Chubb and a Tech Stock on CNBC’s ‘Final Trades’",
-            "url": "https://finnhub.io/api/news?id=50bf5ff89bdfa2ea023db2d92a33608f70699d9d302a23e9b8f6adb507957d6e",
-            "source": "Benzinga",
-            "published_at": "2026-12-18T08:31:54Z",
+            "headline": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion",
+            "url": "https://finnhub.io/api/news?id=2be7505f0ae68f9a52c0b875337d138ab09ce785dba359199c5563f114fd3807",
+            "source": "Yahoo",
+            "published_at": "2026-12-22T14:00:00Z",
             "primary": false,
             "symbol": "CB"
           },
           {
-            "headline": "Final Trades: JPMorgan, Coherent Corp, Chubb and Delta Air Lines",
-            "url": "https://finnhub.io/api/news?id=7f8c31fe68da5176d344c8a07d223beb5593a61193bbb4b4c54a5f7ab77b19fe",
-            "source": "CNBC",
-            "published_at": "2026-12-17T13:06:10Z",
+            "headline": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
+            "url": "https://finnhub.io/api/news?id=880210b22123a38e01f809fec5d8f0ce9f93797fd95d2f826ffcc0404aee7cdf",
+            "source": "Yahoo",
+            "published_at": "2026-12-22T13:13:17Z",
             "primary": false,
             "symbol": "CB"
           }
@@ -12179,7 +12179,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Health Care",
-        "why": "Net profit margin 17.6% (TTM); Return on equity 10.6% (TTM); Trailing P/E 17.4×; TTM revenue growth 9.2% YoY",
+        "why": "Net profit margin 17.6% (TTM); Return on equity 13.6% (TTM); Trailing P/E 17.2×; TTM revenue growth 9.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12193,35 +12193,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T17:43:28Z",
+            "timestamp": "2026-12-25T03:04:31Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "AI in Robot-Assisted Surgeries - Global Strategic Business Report 2026: Capitalize on 44.6% CAGR and $94.2B Revenue Opportunity by 2032 | Intuitive Surgical, Medtronic, CMR Surgical and Stryker Battle for Share",
-            "timestamp": "2026-12-18T14:52:00Z",
-            "url": "https://finnhub.io/api/news?id=9cb04595540a9ae157741d9c92205dc4f46d9bef337b480d26db87d7480ef775"
+            "value": "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?",
+            "timestamp": "2026-12-24T15:30:06Z",
+            "url": "https://finnhub.io/api/news?id=084d284826fd1ac6fe9f3896c2257cbabc4f23f33807376f8c742bce5d8ad8c7"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-18T17:43:28Z",
+        "fundamentals_at": "2026-12-25T03:04:31Z",
         "price": 94.26,
         "currency": "USD",
         "change_pct": 0.986,
         "news": [
           {
-            "headline": "AI in Robot-Assisted Surgeries - Global Strategic Business Report 2026: Capitalize on 44.6% CAGR and $94.2B Revenue Opportunity by 2032 | Intuitive Surgical, Medtronic, CMR Surgical and Stryker Battle for Share",
-            "url": "https://finnhub.io/api/news?id=9cb04595540a9ae157741d9c92205dc4f46d9bef337b480d26db87d7480ef775",
+            "headline": "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=084d284826fd1ac6fe9f3896c2257cbabc4f23f33807376f8c742bce5d8ad8c7",
             "source": "Yahoo",
-            "published_at": "2026-12-18T14:52:00Z",
+            "published_at": "2026-12-24T15:30:06Z",
             "primary": false,
             "symbol": "MDT"
           },
           {
-            "headline": "Do Medtronic's Dividends Make Up For Its Lagging Stock?",
-            "url": "https://finnhub.io/api/news?id=f3d33810c116c3919e916e4268831f77bd632e6272425b1690102c1de50ba18e",
+            "headline": "Medtronic (MDT) Stock Looks Cheap Based On Future Cash Flow",
+            "url": "https://finnhub.io/api/news?id=9b33750ab6535af19f4b2ba804ca35a952ccb1a226467a881276184f2a1eb28c",
             "source": "Yahoo",
-            "published_at": "2026-12-18T13:25:44Z",
+            "published_at": "2026-12-23T19:09:50Z",
             "primary": false,
             "symbol": "MDT"
           }
@@ -12231,12 +12231,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 75.71,
-          "entry_floor": 68.14,
-          "exit_review_low": 97.07,
-          "exit_review_high": 114.95,
-          "bear_case": 53.88,
-          "scenario_upside_pct": 3.0,
+          "entry_ceiling": 76.61,
+          "entry_floor": 68.95,
+          "exit_review_low": 98.22,
+          "exit_review_high": 116.32,
+          "bear_case": 54.52,
+          "scenario_upside_pct": 4.2,
           "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12249,12 +12249,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 17.39,
+            "trailing_pe": 17.19,
             "earnings_growth_assumed_pct": 4.13,
             "scenario_exit_pe": 17.2,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-18T17:43:28Z"
+            "metrics_retrieved_at": "2026-12-25T03:04:31Z"
           }
         },
         "ranking_score": 78,
@@ -14764,10 +14764,10 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-24T22:51:29Z",
+      "generated_at": "2026-12-25T03:04:31Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 2601,
+        "recorded": 2602,
         "purchase_scenarios": 233,
         "opened": 72,
         "closed": 2,
@@ -14777,10 +14777,30 @@
         "not_triggered": 105,
         "waiting": 126,
         "unverified": 0,
-        "skipped": 2368,
+        "skipped": 2369,
         "benchmark_beaten": 2
       },
       "records": [
+        {
+          "id": "2026-12-21|ASML|NO RELIABLE PRICE RANGE",
+          "symbol": "ASML",
+          "name": "ASML Holding NV",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-25T03:04:31Z",
+          "quote_at": "2026-12-24T21:00:00Z",
+          "reference_price": 1344.54,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "High trailing earnings valuation",
+          "why": "Net profit margin 29.5% (TTM); Return on equity 41.5% (TTM); Trailing P/E 46.3×; TTM revenue growth 9.8% YoY",
+          "score": 58,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-21|TPR|QUALITY GATE NOT MET",
           "symbol": "TPR",
@@ -17170,26 +17190,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 16.2% (TTM); Return on equity 12.6% (TTM); Trailing P/E 12.5×; TTM revenue growth 27.1% YoY",
           "score": 74,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-21|VMRK|NO RELIABLE PRICE RANGE",
-          "symbol": "VMRK",
-          "name": "Vivmark Residential",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-20T12:31:50Z",
-          "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 65.72,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Unprofitable on trailing net margin",
-          "why": "Net profit margin -4.2% (TTM); Return on equity -0.9% (TTM); TTM revenue growth 15.1% YoY; 8.1% below reported 52-week high",
-          "score": 34,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
