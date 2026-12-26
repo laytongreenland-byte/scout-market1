@@ -121,7 +121,7 @@ def result_of(decision,market,now):
     pairs=[]
     for session,(timestamp,price) in market.get(sym,{}).items():
         spy=market.get('SPY',{}).get(session)
-        if session<=first_session or not spy:
+        if session<=first_session or timestamp<=when or not spy or spy[0]<=when:
             continue
         spy_ts,spy_price=spy
         if abs((timestamp-spy_ts).total_seconds())>24*3600:
@@ -166,6 +166,9 @@ def result_of(decision,market,now):
     enter_day,enter_at,entry_price,spy_entry=entry[0]
     elapsed=enter_at+timedelta(days=HOLD_DAYS)
     post=[p for p in pairs if p[0]>enter_day]
+    if not post and now>=elapsed+timedelta(days=10):
+        return {'status':'UNVERIFIED','reason':'No paired prices after entry within the exit window',
+                'entry_at':stamp(enter_at),'entry_price':round(entry_price,4)}
     if not post:
         return {'status':'OPEN','reason':'Paper entry recorded; awaiting later closing prices',
                 'entry_at':stamp(enter_at),'entry_price':round(entry_price,4),'spy_entry':round(spy_entry,4)}
@@ -219,12 +222,16 @@ def public_results(history,now):
     summary={'recorded':len(rows),'purchase_scenarios':0,'opened':0,'closed':0,
              'positive':0,'negative':0,'targets_reached':0,'not_triggered':0,
              'waiting':0,'unverified':0,'skipped':0,'benchmark_beaten':0}
+    summary.update(open=0,open_symbols=0,scenario_symbols=0)
+    active_symbols=set()
+    open_symbols=set()
     for r in rows:
         is_trade=r.get('signal') in ACTIVE
         a=r.get('sealed_result') or result_of(r,market,now)
         status=a.get('status')
         if is_trade:
             summary['purchase_scenarios']+=1
+            active_symbols.add(r.get('symbol'))
             if status in ('OPEN','TARGET_REACHED','CLOSED_GAIN','CLOSED_LOSS'):
                 summary['opened']+=1
             if status in ('TARGET_REACHED','CLOSED_GAIN','CLOSED_LOSS'):
@@ -233,9 +240,12 @@ def public_results(history,now):
                 else:summary['negative']+=1
                 if a.get('target_hit'):summary['targets_reached']+=1
                 if (num(a.get('excess_after_cost_pct')) or 0)>0:summary['benchmark_beaten']+=1
+            elif status=='OPEN':
+                summary['open']+=1
+                open_symbols.add(r.get('symbol'))
             elif status=='NO_ENTRY':summary['not_triggered']+=1
-            elif status=='UNVERIFIED':summary['unverified']+=1
-            else:summary['waiting']+=1
+            elif status=='WAITING_TO_BUY':summary['waiting']+=1
+            else:summary['unverified']+=1
         else:summary['skipped']+=1
         displayed.append({
             'id':r.get('id'),'symbol':r.get('symbol'),'name':r.get('name'),
@@ -245,6 +255,7 @@ def public_results(history,now):
             'risk':r.get('risk'),'why':r.get('why'),'score':r.get('score'),
             'result':a,'method':r.get('method'),'currency':'USD'
         })
+    summary.update(open_symbols=len(open_symbols),scenario_symbols=len(active_symbols))
     # The full evidence remains in the git-tracked historical dataset;
     # only a mobile-friendly window is published.
     # Keep recent opinions AND older completed outcomes visible. Otherwise
@@ -257,7 +268,10 @@ def public_results(history,now):
                   key=lambda r:r.get('decision_at') or '',reverse=True)[:60]
     seen=set()
     shown=[]
-    for r in recent+closed+misses:
+    # Always expose every active test to the mobile filters.
+    live=[r for r in displayed if r['signal'] in ACTIVE and
+          r['result'].get('status') in ('OPEN','WAITING_TO_BUY')]
+    for r in live+recent+closed+misses:
         if r['id'] not in seen:
             shown.append(r)
             seen.add(r['id'])

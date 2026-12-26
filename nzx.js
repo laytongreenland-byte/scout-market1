@@ -85,8 +85,8 @@ const ScoutNZX=(()=>{
   function renderOverview(){
     const target=$('nzx-overview');if(!target)return;
     if(!active()){target.innerHTML='<p>Regional research is unavailable or still publishing. The US screen continues independently.</p>';return}
-    const c=nzx.coverage||{},paper=nzx.paper?.summary||{},us=feedback?.summary?.us||{};
-    const reviewed=feedback?.summary?.verified_closed_total||0;
+    const c=nzx.coverage||{},paper=nzx.paper?.summary||{},us=last?.research?.scoreboard?.summary||{};
+    const reviewed=(paper.closed||0)+(us.closed||0);
     const lesson=feedback?.lessons?.[0];
     target.innerHTML='<div class="nzx-home-metrics">'+
       '<div><strong>'+safe(c.companies||0)+'</strong><span>NZX companies</span></div>'+
@@ -94,7 +94,7 @@ const ScoutNZX=(()=>{
       '<div><strong>'+safe(paper.recorded||0)+'</strong><span>Frozen paper ideas</span></div>'+
       '</div>'+
       '<p><strong>'+(reviewed?'Reviewing completed outcomes':'Waiting for later paper outcomes')+'</strong> · NZX '+
-      safe(paper.closed||0)+' finished / '+safe(paper.waiting||0)+' waiting; US '+safe(us.closed||0)+
+      safe(paper.open??((paper.opened||0)-(paper.closed||0)))+' open / '+safe(paper.closed||0)+' finished / '+safe(paper.waiting||0)+' waiting; US '+safe(us.closed||0)+
       ' finished. A pending prediction is neither a win nor a loss.</p>'+
       (lesson?'<div class="nzx-lesson-mini"><strong>What Scout has identified</strong><p>'+
         safe(lesson.title)+': '+safe(lesson.change||lesson.detail||'')+'</p></div>':
@@ -144,12 +144,14 @@ const ScoutNZX=(()=>{
   }
   function renderPaper(){
     const target=$('nzx-paper');if(!target)return;
+    if($('asx-paper'))$('asx-paper').textContent='ASX · Research only. No paper trades. '+
+      (apac?.markets?.ASX?.status==='NO_API_KEY'?'Price API key missing.':(apac?.markets?.ASX?.status||'Feed unavailable'));
     if(!active()){target.innerHTML='<strong>NZX paper results unavailable</strong>';return}
     const paper=nzx.paper||{},stats=paper.summary||{},records=paper.records||[];
-    const us=feedback?.summary?.us||{},lessons=feedback?.lessons||[];
-    const lessonCards=lessons.slice(0,5).map(l=>'<div class="nzx-lesson-item"><strong>'+safe(l.title)+
-      '</strong><p>'+safe(l.detail||'')+'</p><p><em>Response:</em> '+safe(l.change||'Pending review')+
-      '</p></div>').join('');
+    const feed=apac?.markets?.NZX;
+    const lastDay=apac?.fetched_days?.NZX;
+    const lessons=(feedback?.lessons||[]).filter(l=>l.kind!=='MISSED_ENTRY').slice(0,5);
+    const lessonCards=lessons.map(l=>'<p><strong>'+safe(l.title)+'</strong> '+safe(l.detail)+'</p>').join('');
     const statuses={
       'WAITING_TO_BUY':'Waiting for a later close to reach entry',
       'OPEN':'Paper shares bought at a later observed close',
@@ -166,8 +168,8 @@ const ScoutNZX=(()=>{
       return '<article class="card results-card"><div class="flex-between"><strong>NZX:'+safe(x.symbol)+' · '+safe(x.name||'')+
         '</strong><span class="results-state">'+safe(st)+'</span></div>'+
         '<p>Scout originally proposed a paper entry up to <strong>'+money(x.entry_ceiling)+'</strong> on '+
-        safe(x.original_date)+'. Original reference '+money(x.original_price)+'.</p>'+
-        '<p>'+safe(statuses[st]||result.reason||'Pending')+'</p>'+
+        safe(x.decision_at||x.original_date)+'. Original reference '+money(x.original_price)+'.</p>'+
+        '<p>'+safe(result.reason||statuses[st]||'Pending')+'</p>'+
         (val(entry.price)?'<p>Later observed entry: '+money(entry.price)+' on '+safe(entry.date)+
           ' · '+safe(entry.shares)+' whole shares from a hypothetical NZ$100 budget.</p>':'')+
         (val(result.exit_price)?'<p>Later observed exit: '+money(result.exit_price)+' on '+safe(result.exit_date)+
@@ -177,20 +179,17 @@ const ScoutNZX=(()=>{
         (sourceUrl(x.filing_url)?'<a href="'+safe(sourceUrl(x.filing_url))+'" target="_blank" rel="noopener noreferrer">Issuer-linked announcement feed</a>':'')+
         '<p>Close-based paper strategy; illustrative 1% fee each direction. Excludes spreads, distributions, share consolidations and NZ tax.</p></details></article>';
     };
-    target.innerHTML='<strong>NZX · LEARNING FROM ITS DECISIONS</strong>'+
-      '<p>'+safe(stats.recorded||0)+' original NZX paper ideas · '+safe(stats.closed||0)+' finished · '+
-      safe(stats.negative||0)+' losing · '+safe(stats.no_entry||0)+' unfilled; '+
-      safe(us.recorded||0)+' US opinions separately tracked.</p>'+
-      '<p class="muted">The process is: make an evidence-based prediction, preserve it, check the later outcome, diagnose the error, then test a revised rule against new data. The original opinion is never rewritten.</p>'+
-      (lessonCards||'<p>No graded lessons yet. The system must gather later outcomes first.</p>')+
-      '<div class="divider"></div><strong>NZX · PAPER-TRADING SCOREBOARD (NZD)</strong>'+
-      '<p>'+safe(stats.recorded||0)+' frozen paper opinions · '+safe(stats.opened||0)+' opened positions · '+
-      safe(stats.closed||0)+' completed · '+safe(stats.positive||0)+' gains · '+
-      safe(stats.negative||0)+' losses · '+safe(stats.no_entry||0)+' missed entry prices.</p>'+
-      '<p class="muted">A paper purchase only happens on a subsequent observed NZX closing price, up to 14 days after the original decision. A +12% close triggers a paper profit review; otherwise it closes at a verified price on/after 30 days. No real money, no retrospectively invented wins, and no SPY benchmark comparisons. Fees are illustrative (1% each way).</p>'+
-      (records.length?records.slice(0,20).map(recordHtml).join(''):
+    target.innerHTML='<p>'+safe(stats.recorded)+' ideas · '+safe(stats.open??(stats.opened-stats.closed))+
+      ' open · '+safe(stats.waiting)+' waiting · '+safe(stats.closed)+' closed · '+safe(stats.no_entry)+
+      ' missed · '+safe(stats.unverified)+' unverified.</p>'+
+      '<p><strong>'+safe(feed?.status?.replaceAll('_',' ')||'Feed unavailable')+'</strong> · '+
+      safe(nzx.coverage?.verified_eod??'Unknown')+' recent prices'+
+      (lastDay?' · Last successful fetch '+safe(lastDay):'')+'.</p>'+
+      '<details><summary>NZX trades and review</summary>'+
+      '<p>'+safe(stats.positive)+' gains · '+safe(stats.negative)+' losses. Entry requires a later close within 14 days. Three distinct closes are required to classify a miss.</p>'+
+      (records.length?records.map(recordHtml).join(''):
         '<p>No qualifying NZX paper decision has been frozen yet. Scout is waiting for enough financial evidence and issuer-linked disclosures; it will not invent trades to fill the scoreboard.</p>')+
-      '<p class="muted">'+safe(paper.benchmark_status||'NZX benchmark validation pending')+'</p>';
+      '<p class="muted">'+safe(paper.benchmark_status||'NZX benchmark validation pending')+'</p>'+lessonCards+'</details>';
   }
   function renderSource(){
     if(!active())return;

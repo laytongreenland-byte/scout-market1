@@ -145,11 +145,20 @@ def settle(calls,observations,now):
         if call.get('market')!='NZX' or call.get('signal')!='PAPER ENTRY CANDIDATE':
             continue
         result=call.setdefault('result',{'status':'WAITING_TO_BUY'})
-        if result.get('status') in ('TARGET_REACHED','CLOSED_GAIN','CLOSED_LOSS','NO_ENTRY','UNVERIFIED'):
-            continue
-        signal_day=day(call.get('original_date'))
+        # A stale reference quote must never allow a pre-decision fill.
+        signal_day=day(call.get('decision_at')) or day(call.get('original_date'))
         if not signal_day:continue
         rows=bysym.get(call['symbol'],[])
+        # Audit legacy misses once. Preserve the previous verdict and never
+        # invent a historical entry when there were too few observations.
+        if result.get('status')=='NO_ENTRY' and 'session_count' not in result:
+            dates={o['date'] for o in rows if signal_day<day(o['date'])<=signal_day+timedelta(days=ENTRY_WINDOW_DAYS)}
+            call['prior_result']=dict(result)
+            result['session_count']=len(dates)
+            if len(dates)<3:
+                result.update(status='UNVERIFIED',reason=f'Only {len(dates)} distinct later closes in the entry window. At least 3 required to assess a miss.')
+        if result.get('status') in ('TARGET_REACHED','CLOSED_GAIN','CLOSED_LOSS','NO_ENTRY','UNVERIFIED'):
+            continue
         entry=result.get('entry')
         if not isinstance(entry,dict):
             eligible=[o for o in rows if signal_day<day(o['date'])<=signal_day+timedelta(days=ENTRY_WINDOW_DAYS)]
@@ -163,7 +172,10 @@ def settle(calls,observations,now):
                 result={'status':'OPEN','entry':entry,'reason':'Entered at later observed EOD close, not a live or intraday fill'}
                 call['result']=result
             elif now>signal_day+timedelta(days=ENTRY_WINDOW_DAYS):
-                result.update(status='NO_ENTRY',reason='Entry ceiling not seen in 14-day observation window')
+                n=len({o['date'] for o in eligible})
+                result.update(session_count=n,status='NO_ENTRY' if n>=3 else 'UNVERIFIED',
+                              reason='Entry ceiling not seen in 14-day observation window' if n>=3 else
+                              f'Only {n} distinct later closes in the entry window. At least 3 required to assess a miss.')
                 continue
             else:
                 result.update(status='WAITING_TO_BUY',reason='No subsequent observed close has met frozen entry ceiling')
@@ -202,7 +214,7 @@ def settle(calls,observations,now):
     return calls
 
 def summary(calls):
-    counts={k:0 for k in ('recorded','opened','closed','positive','negative','waiting',
+    counts={k:0 for k in ('recorded','opened','open','closed','positive','negative','waiting',
                           'no_entry','unverified','target_reached')}
     counts['recorded']=len(calls)
     for c in calls:
@@ -212,6 +224,7 @@ def summary(calls):
             counts['closed']+=1
             if c['result'].get('net_return_pct',0)>0:counts['positive']+=1
             else:counts['negative']+=1
+        if state=='OPEN':counts['open']+=1
         if state=='WAITING_TO_BUY':counts['waiting']+=1
         if state=='NO_ENTRY':counts['no_entry']+=1
         if state=='UNVERIFIED':counts['unverified']+=1

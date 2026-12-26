@@ -16,7 +16,7 @@ const ScoutResults=(()=>{
     'TARGET_REACHED':'Sell-review level reached at a later recorded close',
     'CLOSED_GAIN':'Finished with a gain after estimated trading costs',
     'CLOSED_LOSS':'Finished with a loss after estimated trading costs',
-    'NO_ENTRY':'Buy price never reached in the 14-day entry window',
+    'NO_ENTRY':'No qualifying close observed in the 14-day entry window',
     'WAITING_TO_BUY':'Waiting for the proposed buy price to be observed',
     'OPEN':'Hypothetical purchase recorded; the outcome is still developing',
     'OBSERVED_AFTER_SKIP':'Scout avoided this purchase; subsequent price move shown',
@@ -44,8 +44,9 @@ const ScoutResults=(()=>{
     const money=(label,n)=>'<div><span>'+esc(label)+'</span><strong>'+esc(usd(n))+'</strong></div>';
     let stats='';
     if(number(a.entry_price)!==null){
-      stats+='<div class="results-realized">'+money('Paper entry close',a.entry_price);
-      if(number(a.exit_price)!==null)stats+=money('Paper exit close',a.exit_price);
+      stats+='<div class="results-realized">'+money('Entry · '+when(a.entry_at),a.entry_price);
+      if(number(a.exit_price)!==null)stats+=money('Exit · '+when(a.exit_at),a.exit_price);
+      if(status==='OPEN'&&number(a.latest_close)!==null)stats+=money('Latest · '+when(a.latest_at),a.latest_close);
       stats+='</div>';
     }
     if(completed.has(status)){
@@ -73,6 +74,9 @@ const ScoutResults=(()=>{
   }
   function passes(row){
     const status=row.result?.status||'UNVERIFIED';
+    if(filter==='open')return status==='OPEN';
+    if(filter==='waiting')return status==='WAITING_TO_BUY';
+    if(filter==='missed')return status==='NO_ENTRY';
     if(filter==='trade')return !skips.has(row.signal);
     if(filter==='closed')return completed.has(status);
     if(filter==='loss')return status==='CLOSED_LOSS'||(status==='TARGET_REACHED'&&number(row.result?.net_return_pct)<0);
@@ -83,6 +87,10 @@ const ScoutResults=(()=>{
   function renderList(){
     if(!last)return;
     const list=(last.records||[]).filter(passes);
+    const s=last.summary||{};
+    const total=({all:s.recorded,open:s.open,waiting:s.open==null?undefined:s.waiting,missed:s.not_triggered,
+      trade:s.purchase_scenarios,closed:s.closed,loss:s.negative,skip:s.skipped})[filter];
+    $('results-coverage').textContent=list.length+(total!=null?' of '+total:'')+' available';
     const visible=expanded?list:list.slice(0,12);
     $('results-list').innerHTML=visible.length?visible.map(card).join(''):
       '<div class="card small-notice">No records match this category yet. Scout does not create pretend historical results.</div>';
@@ -98,15 +106,20 @@ const ScoutResults=(()=>{
     last=data.research?.scoreboard||{summary:{},records:[],legacy_research_flags:0};
     const s=last.summary||{};
     const count=n=>Number.isFinite(Number(n))?String(n):'0';
-    $('results-stats').innerHTML=[
-      [count(s.closed),'Completed paper trades'],
-      [count(s.positive),'Profitable'],
-      [count(s.negative),'Loss-making']
-    ].map(x=>'<div><strong>'+esc(x[0])+'</strong><span>'+esc(x[1])+'</span></div>').join('');
-    $('results-stat-note').textContent=(s.recorded||0)+' frozen opinions · '+(s.purchase_scenarios||0)+
-      ' with buy/sell scenarios · '+(s.opened||0)+' paper positions opened · '+
-      (s.not_triggered||0)+' never bought · '+(s.benchmark_beaten||0)+' closed paper trades beat SPY after estimated costs.';
-    $('results-coverage').textContent=(last.records||[]).length+' recent records available';
+    const open=s.open??Math.max(0,(s.opened||0)-(s.closed||0));
+    // Older feeds included open positions in the waiting count.
+    const waiting=s.open==null?Math.max(0,(s.waiting||0)-open):s.waiting;
+    const available=Number.isInteger(s.recorded);
+    $('results-stats').innerHTML=available?[
+      [open,'Open'],[waiting,'Awaiting entry'],[s.closed,'Closed'],
+      [s.not_triggered,'Missed entry'],[s.unverified,'Unverified'],[s.skipped,'No buy plan']
+    ].map(([n,label])=>'<div><strong>'+count(n)+'</strong><span>'+label+'</span></div>').join(''):'';
+    $('results-stat-note').textContent=available?
+      s.purchase_scenarios+' buy scenarios'+(s.scenario_symbols!=null?' across '+s.scenario_symbols+' tickers':'')+
+      ' from '+s.recorded+' opinions. '+(s.open_symbols!=null?open+' open tests cover '+s.open_symbols+' distinct tickers. ':'')+
+      'Repeated signals are separate tests. Closed trades include '+s.positive+' gains and '+s.negative+' losses.':
+      'US paper journal unavailable. Counts cannot be verified.';
+    $('results-coverage').textContent=(last.records||[]).length+' records shown in sample';
     const legacy=last.legacy_research_flags||0;
     $('results-legacy').innerHTML='<strong>Keeping the score fair</strong><p>'+
       'Scout previously recorded '+esc(legacy)+' earlier INVESTIGATE research flags without frozen buy/sell prices. '+

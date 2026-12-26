@@ -8,7 +8,7 @@
   <title>Scout — Market Intelligence</title>
   <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./style.css?v=20261123-nzx-learn-1">
+  <link rel="stylesheet" href="./style.css?v=20261226-journal-2">
 </head>
 <body>
   <div class="app-shell">
@@ -115,30 +115,35 @@
         <div class="page-heading">
           <div class="eyebrow">NO HIDING THE WRONG CALLS</div>
           <h1>Scout's results</h1>
-          <p>What Scout originally thought, what price it suggested, and what happened afterwards. Both wins and losses stay here.</p>
+          <p>Paper trading by market. Each test keeps its original entry and exit rules. ETFs are tracked separately.</p>
         </div>
-        <section class="card nzx-results-main" aria-label="NZX paper research and lessons">
-          <div class="flex-between"><strong>NZX · PAPER DECISIONS & LESSONS</strong><span class="mini-label">NZD · FORWARD TESTING</span></div>
-          <div id="nzx-paper" aria-live="polite">
-            <p>Loading New Zealand experiment history. Unresolved decisions are not counted as wins.</p>
-          </div>
-        </section>
+        <strong>US shares · USD paper tests</strong>
         <div class="results-grid" id="results-stats">
           <div><strong>—</strong><span>Completed paper trades</span></div>
           <div><strong>—</strong><span>Profitable</span></div>
           <div><strong>—</strong><span>Losses</span></div>
         </div>
         <p class="results-sub" id="results-stat-note">Every idea needs enough time and evidence to be checked.</p>
+        <section class="card nzx-results-main" aria-label="NZX paper research and lessons">
+          <div class="flex-between"><strong>NZX · NZD paper tests</strong></div>
+          <div id="nzx-paper" aria-live="polite">
+            <p>Loading New Zealand experiment history. Unresolved decisions are not counted as wins.</p>
+          </div>
+          <p id="asx-paper"></p>
+        </section>
         <div class="card results-explainer">
-          <strong>How Scout is judged</strong>
+          <strong>How US trades are measured</strong>
           <p>It records its original decision first. A pretend purchase happens only if a <em>later recorded daily closing price</em> reaches the buy ceiling within 14 days. The position is measured against the original sell-review level, or closed after roughly 30 days. Returns include an illustrative 1% round-trip cost and are compared with SPY over the same dates.</p>
           <p>These are paper calculations, not real fills or proof of a profitable strategy. A stock that never reached its buy level is <strong>not counted as a winning or losing trade</strong>.</p>
         </div>
-        <div class="section-title"><h2>What Scout said</h2><span id="results-coverage">Checking records</span></div>
+        <div class="section-title"><h2>US journal</h2><span id="results-coverage">Checking records</span></div>
         <div class="discovery-tools">
           <select id="results-filter" aria-label="Filter Scout paper results">
             <option value="all">All opinions</option>
             <option value="trade">Buy ideas &amp; waiting prices</option>
+            <option value="open">Open positions</option>
+            <option value="waiting">Waiting for entry</option>
+            <option value="missed">Missed entries</option>
             <option value="closed">Finished paper trades</option>
             <option value="loss">Losing paper trades</option>
             <option value="skip">Ideas Scout avoided</option>
@@ -217,10 +222,10 @@
       <button id="nav-settings" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.1 2.1-.06-.06A1.7 1.7 0 0 0 15.8 19.4a1.7 1.7 0 0 0-.8 1.6h-6a1.7 1.7 0 0 0-.8-1.6 1.7 1.7 0 0 0-1.88-.34l-.06.06-2.1-2.1.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3 14.2v-4A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.88l-.06-.06 2.1-2.1.06.06A1.7 1.7 0 0 0 8.2 4.6 1.7 1.7 0 0 0 9 3h6a1.7 1.7 0 0 0 .8 1.6 1.7 1.7 0 0 0 1.88.34l.06-.06 2.1 2.1-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.6 1.2v4a1.7 1.7 0 0 0-1.6.8Z"/></svg><span>Setup</span></button>
     </nav>
   </div>
-  <script src="./compass.js?v=20261123-nzx-learn-1" defer></script>
-  <script src="./results.js?v=20261123-nzx-learn-1" defer></script>
-  <script src="./market.js?v=20261123-nzx-learn-1" defer></script>
-  <script src="./nzx.js?v=20261123-nzx-learn-1" defer></script>
-  <script src="./app.js?v=20261123-nzx-learn-1" defer></script>
+  <script src="./compass.js?v=20261226-journal-2" defer></script>
+  <script src="./results.js?v=20261226-journal-2" defer></script>
+  <script src="./market.js?v=20261226-journal-2" defer></script>
+  <script src="./nzx.js?v=20261226-journal-2" defer></script>
+  <script src="./app.js?v=20261226-journal-2" defer></script>
 </body>
 </html>

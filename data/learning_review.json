@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T16:42:47.055083Z",
+  "generated_at": "2026-12-26T02:58:30Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 2603,
+      "recorded": 2604,
       "opened": 72,
       "closed": 2,
       "with_verified_return": 2,
       "losing": 0,
       "no_entry": 105,
       "unverified": 0,
-      "pending": 10,
+      "pending": 127,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {
         "daily-close-paper-v1": {
@@ -23,7 +23,7 @@
           "net_average_pct": null
         }
       },
-      "recent_records_audited": 182
+      "recent_records_audited": 298
     },
     "nzx": {
       "market": "NZX",
@@ -32,8 +32,8 @@
       "closed": 0,
       "with_verified_return": 0,
       "losing": 0,
-      "no_entry": 4,
-      "unverified": 0,
+      "no_entry": 0,
+      "unverified": 4,
       "pending": 1,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {}

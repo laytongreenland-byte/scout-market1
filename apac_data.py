@@ -158,6 +158,13 @@ def build(now=None,catalog=None,previous=None,fetchers=None):
             if retry_after: retry_dt=datetime.fromisoformat(retry_after.replace('Z','+00:00'))
         except (ValueError,TypeError): pass
         can_retry=retry_dt is None or now>=retry_dt
+        if not can_retry:
+            prior=previous.get('markets',{}).get(market,{})
+            stopped_reason=prior.get('last_failure') or prior.get('status')
+            if stopped_reason not in ('AUTH_FAILED','RATE_LIMITED','PROVIDER_ERROR'):
+                stopped_reason='RETRY_PENDING'
+            warning=previous.get('provider_warnings',{}).get(market)
+            if warning:errors[market]=warning
         if prior_day!=today and can_retry:
             # NZX roughly fits a 20/day rolling EOD scan without exceeding
             # its documented free 250/day limit; ASX remains quota-cautious.
@@ -169,6 +176,15 @@ def build(now=None,catalog=None,previous=None,fetchers=None):
             count=min(max(1,requested),upper_limit,len(symbols))
             cycle=(market_today.toordinal()*count)%len(symbols)
             selected=[symbols[(cycle+i)%len(symbols)] for i in range(count)]
+            if market=='NZX':
+                # Use the existing request budget for pending fills and exits first.
+                journal=load(ROOT/'data'/'nzx_history.json',{})
+                priority=list(dict.fromkeys(t['symbol'] for t in journal.get('paper_trades',[])
+                            if t.get('symbol') in symbols and
+                            t.get('result',{}).get('status') in ('OPEN','WAITING_TO_BUY')))
+                if priority:
+                    offset=market_today.toordinal()%len(priority)
+                    selected=list(dict.fromkeys(priority[offset:]+priority[:offset]+selected))[:count]
             for symbol in selected:
                 attempts+=1
                 try:
@@ -191,10 +207,10 @@ def build(now=None,catalog=None,previous=None,fetchers=None):
                     errors[market]='One or more provider requests failed'
         retained=sum(1 for (m,s),q in quotes.items() if m==market and
                      valid_price([{'date':q.get('date'),'close':q.get('close')}],m,s,now))
-        status=('PRICE_RESEARCH' if retained else
-                stopped_reason or ('PROVIDER_ERROR' if attempts and errors.get(market)
-                                   else 'NO_VALID_PRICES'))
+        status=stopped_reason or ('PRICE_RESEARCH' if retained else
+                'PROVIDER_ERROR' if attempts and errors.get(market) else 'NO_VALID_PRICES')
         markets[market]={'status':status,
+                         'last_failure':stopped_reason,
                          'attempted':attempts,'valid_this_run':valid,
                          'recent_prices':retained,
                          'directory_symbols':len(symbols),
@@ -210,7 +226,9 @@ def build(now=None,catalog=None,previous=None,fetchers=None):
         if not secrets[market]: continue
         local_day=now.astimezone(ZoneInfo(
             'Pacific/Auckland' if market=='NZX' else 'Australia/Sydney')).date().isoformat()
-        if markets[market].get('valid_this_run'):
+        if markets[market]['status'] in ('AUTH_FAILED','RATE_LIMITED') and markets[market].get('attempted'):
+            retries[market]=iso(now+timedelta(hours=24))
+        elif markets[market].get('valid_this_run'):
             days[market]=local_day
             retries.pop(market,None)
         elif markets[market].get('attempted'):
@@ -224,7 +242,7 @@ def build(now=None,catalog=None,previous=None,fetchers=None):
             'provider_warnings':errors,
             'limitations':['ASX needs SEABEE_API_KEY; NZX uses NZXPLORER_API_KEY.',
               'Data is EOD, provider-dependent, and may lack corporate-action adjustments.',
-              'Neither market contributes to buy/sell scoring or paper-trading outcomes.',
+              'NZX closes feed a separate paper study. ASX is research only.',
               'Do not interpret a missing symbol as an unlisted or uninvestable security.']}
 
 def main():
