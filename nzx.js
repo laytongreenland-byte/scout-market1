@@ -226,5 +226,5 @@ const ScoutNZX=(()=>{
     for(const id of ['discovery-search','discovery-filter'])if($(id))
       $(id).addEventListener(id==='discovery-search'?'input':'change',()=>{showAll=false;renderResearch()});
   }
-  return {load,render,setup};
+  return {load,render,setup,signalData:()=>({nzx,apac})};
 })();

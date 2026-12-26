@@ -57,10 +57,9 @@ function renderResearch(data){
   $('paper-performance').textContent=paper.matured_outcomes?
     `${paper.matured_outcomes} paired 30-day observations from ${paper.matured_weeks} weekly cohorts. ${paper.usable_rule_weeks||0} weeks with enough candidates to compare the highest-scoring 20%. ${paper.usable_rule_weeks?'Average top-quintile gross excess vs SPY: '+paper.mean_excess_pct+'%.':''} ${paper.sufficient_for_comparison?'Still preliminary.':'INSUFFICIENT independent history for performance claims.'} Excludes broker costs, FX movements, tax and dividends.`:
     'No completed 30-day SPY-matched observations yet. A high research score is not evidence of profit.';
-  const entries=r.entry_candidates||[];
-  const watch=r.entry_watch||[];
-  $('entry-status').textContent=entries.length?entries.length+' preliminary entry candidates (verify before trading)':'No evidence-backed entry candidate at current prices';
-  $('entry-list').innerHTML=entries.length?entries.slice(0,4).map(c=>candidateHtml(c,false)).join(''):
+  const {buy:entries,wait:watch,available}=ScoutCompass.signals(data);
+  $('entry-status').textContent=!available?'Refresh needed':entries.length?entries.length+' preliminary entry candidates (verify before trading)':'No evidence-backed entry candidate at current prices';
+  $('entry-list').innerHTML=!available?'<div class="card">Fresh US data unavailable. Buy signals paused.</div>':entries.length?entries.map(c=>candidateHtml(c,false)).join(''):
     '<div class="empty-state card"><strong>NO ENTRY SIGNAL RIGHT NOW</strong><p>Scout has not found a company meeting both its financial-quality and margin-of-safety checks. This is a valid result, not a system failure.</p></div>'+
     watch.slice(0,3).map(c=>candidateHtml(c,false)).join('');
   $('overview-entry').innerHTML=entries.length?candidateHtml(entries[0],true):

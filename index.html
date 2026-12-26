@@ -8,7 +8,7 @@
   <title>Scout — Market Intelligence</title>
   <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./style.css?v=20261226-journal-2">
+  <link rel="stylesheet" href="./style.css?v=20261226-signals-1">
 </head>
 <body>
   <div class="app-shell">
@@ -18,20 +18,8 @@
     </header>
     <main>
       <section class="tab-panel active" id="tab-overview" aria-labelledby="nav-overview">
-        <div class="intro"><div class="eyebrow">SCOUT · YOUR INVESTMENT ASSISTANT</div><h1>What would<br><em>Scout do?</em></h1><p>One clear opinion, with reasons and a price. Or a clear reason to wait.</p></div>
-        <div class="card compass-hero" aria-live="polite">
-          <div class="flex-between"><span class="mini-label">SCOUT'S VIEW</span><span class="mini-label" id="compass-check">Analysing</span></div>
-          <div class="compass-title" id="compass-title">Checking the market…</div>
-          <p id="compass-explain" class="compass-explain">Looking for a strong company at a reasonable price.</p>
-          <div id="scout-decision-prices" class="decision-prices" hidden>
-            <div><span>Latest price</span><strong id="scout-latest-price">—</strong></div>
-            <div><span>Price worth considering</span><strong id="scout-buy-price">—</strong></div>
-            <div><span>Review selling near</span><strong id="scout-sell-price">—</strong></div>
-          </div>
-          <p class="decision-risk" id="scout-risk"></p>
-          <div class="compass-meta" id="compass-meta">Illustrative research, not guaranteed price targets.</div>
-          <button class="compass-action" data-goto="research" type="button">Show me the supporting research →</button>
-        </div>
+        <div id="home-signals" aria-live="polite">Checking buy signals…</div>
+        <button class="compass-action" data-goto="research" type="button">View company research →</button>
         <section id="scout-nzx-home" class="card nzx-home" aria-label="New Zealand research and learning">
           <div class="flex-between"><strong>NZX · RESEARCH & LEARNING</strong><span class="mini-label" id="nzx-build-id">BUILD 23 NOV</span></div>
           <div id="nzx-overview" aria-live="polite">
@@ -191,7 +179,7 @@
         <div class="card note-card"><strong>Why not scan every listed company?</strong><p>The free feed supplies one quote per API call. A wider universe costs scan time and does not automatically provide reliable fundamentals or up-to-date issuer disclosures. We track a diversified curated sample, deep-screen a rotating batch and display gaps honestly. A sharp move on its own is not an investment thesis.</p></div>
       </section>
       <section class="tab-panel" id="tab-signals" aria-labelledby="nav-signals">
-        <div class="page-heading"><div class="eyebrow">PUBLIC-SOURCE EVIDENCE</div><h1>Disclosures & signals</h1><p>Primary announcements and filings, with source links and timestamps.</p></div>
+        <div id="all-signals"></div><div class="page-heading"><h2>Market announcements</h2><p>Primary announcements and filings, with source links and timestamps.</p></div>
         <div class="chip-list" role="group" aria-label="Filter filings">
           <button class="chip selected" data-filter="all">All</button><button class="chip" data-filter="NZX">NZX</button><button class="chip" data-filter="SEC">US filings</button><button class="chip" data-filter="MACRO">Macro</button>
         </div>
@@ -222,10 +210,10 @@
       <button id="nav-settings" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.1 2.1-.06-.06A1.7 1.7 0 0 0 15.8 19.4a1.7 1.7 0 0 0-.8 1.6h-6a1.7 1.7 0 0 0-.8-1.6 1.7 1.7 0 0 0-1.88-.34l-.06.06-2.1-2.1.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3 14.2v-4A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.88l-.06-.06 2.1-2.1.06.06A1.7 1.7 0 0 0 8.2 4.6 1.7 1.7 0 0 0 9 3h6a1.7 1.7 0 0 0 .8 1.6 1.7 1.7 0 0 0 1.88.34l.06-.06 2.1 2.1-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.6 1.2v4a1.7 1.7 0 0 0-1.6.8Z"/></svg><span>Setup</span></button>
     </nav>
   </div>
-  <script src="./compass.js?v=20261226-journal-2" defer></script>
-  <script src="./results.js?v=20261226-journal-2" defer></script>
-  <script src="./market.js?v=20261226-journal-2" defer></script>
-  <script src="./nzx.js?v=20261226-journal-2" defer></script>
-  <script src="./app.js?v=20261226-journal-2" defer></script>
+  <script src="./compass.js?v=20261226-signals-1" defer></script>
+  <script src="./results.js?v=20261226-signals-1" defer></script>
+  <script src="./market.js?v=20261226-signals-1" defer></script>
+  <script src="./nzx.js?v=20261226-signals-1" defer></script>
+  <script src="./app.js?v=20261226-signals-1" defer></script>
 </body>
 </html>

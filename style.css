@@ -124,3 +124,29 @@
 .nzx-lesson-item strong{display:block;font-size:12px;color:#e7e8d4}
 .nzx-lesson-item p{color:#bed0dc!important;line-height:1.5;margin:6px 0 0!important}
 @media(max-width:340px){.nzx-home-metrics strong{font-size:19px}.nzx-home-metrics span{font-size:9px}}
+
+/* Compact paper signal list */
+.signal-board{margin:12px 0 20px}
+.signal-board h1{font-size:30px;letter-spacing:-1px;margin:6px 0}
+.signal-board>p,.signal-body{font-size:13px;line-height:1.5;color:#bdcde2;margin:8px 0}
+.signal-markets{font-size:12px;color:#c6d5eb;margin:14px 0;line-height:1.7}
+.signal-row{--tone:#64e8cc;background:linear-gradient(115deg,#142f3d,#14233b);border:1px solid #315368;border-left:3px solid var(--tone);border-radius:14px;margin:10px 0;overflow:hidden}
+.signal-row.waiting{--tone:#ffd284;background:#1b293d}
+.signal-row summary{list-style:none;cursor:pointer;padding:13px}
+.signal-row summary::-webkit-details-marker{display:none}
+.signal-top,.signal-foot{display:flex;align-items:center;gap:9px}
+.signal-top b{color:#0c1c2b;background:var(--tone);border-radius:5px;font-size:12px;letter-spacing:.6px;padding:4px 8px}
+.signal-top strong{font-size:20px}
+.signal-top span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#becfe4;font-size:13px}
+.signal-prices{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:4px;margin:13px 0 10px;font-variant-numeric:tabular-nums}
+.signal-prices span,.signal-foot{font-size:11px;color:#b1c4dd}
+.signal-prices strong{display:block;font-size:clamp(12px,3.6vw,18px);margin-top:4px;overflow-wrap:anywhere}
+.signal-prices div:nth-child(2) strong,.signal-foot b{color:var(--tone)}
+.signal-line{font-size:12px;line-height:1.6;color:#dfebfc}
+.signal-foot{justify-content:space-between;margin-top:9px}
+.signal-foot b:after{content:' ＋'}
+.signal-row[open] .signal-foot b:after{content:' −'}
+.signal-body{padding:0 13px 7px;overflow-wrap:anywhere}
+.signal-body p{margin:8px 0}
+.signal-watch>summary{cursor:pointer;color:#ffd284;padding:14px 0;font-weight:700}
+#home-signals+.compass-action{margin:0 0 20px}

@@ -362,7 +362,9 @@ def generate_research(symbols, quotes, events, prev_cache, prev_history, prev_su
                   key=lambda c:c.get('ranking_score') if c.get('ranking_score') is not None else c['score'],reverse=True)
     serious=[c for c in ranked if c['status']=='INVESTIGATE']
     entry_candidates=[c for c in ranked if c.get('price_plan',{}).get('signal')=='ENTRY CANDIDATE']
-    priced=[c for c in ranked if c.get('price_plan',{}).get('entry_ceiling') is not None]
+    priced=[c for c in serious if c['score']>=80 and
+            c.get('price_plan',{}).get('signal')=='WAIT FOR ENTRY' and
+            c['price_plan'].get('entry_ceiling')]
     entry_watch=sorted(priced,key=lambda c:c['price']/max(.01,c['price_plan']['entry_ceiling']))[:8]
     # Avoid a shortlist dominated by several closely related businesses.
     # Sector classifications are broad and incomplete; never claim diversification.
@@ -430,7 +432,7 @@ def generate_research(symbols, quotes, events, prev_cache, prev_history, prev_su
             'etf_universe_size':len(etfs),
             'screened_with_financials':sum(c.get('score') is not None for c in candidates),
             'updated_company_metrics_this_scan':processed,'candidates':ranked[:80],
-            'entry_candidates':entry_candidates[:8],'entry_watch':entry_watch,
+            'entry_candidates':entry_candidates,'entry_watch':entry_watch,
             'pricing_method':'Illustrative 12-month earnings-multiple and 52-week-range scenarios; not analyst consensus, proven fair value or automated trade instructions.',
              'daily_movers':mov[:20],'weekly':weekly,'urgent_alerts':alerts,
             'learning':learning or {'status':'COLLECTING','reason':'Waiting for initial learning report','model_active':False},
