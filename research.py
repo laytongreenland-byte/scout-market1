@@ -365,7 +365,7 @@ def generate_research(symbols, quotes, events, prev_cache, prev_history, prev_su
     priced=[c for c in serious if c['score']>=80 and
             c.get('price_plan',{}).get('signal')=='WAIT FOR ENTRY' and
             c['price_plan'].get('entry_ceiling')]
-    entry_watch=sorted(priced,key=lambda c:c['price']/max(.01,c['price_plan']['entry_ceiling']))[:8]
+    entry_watch=sorted(priced,key=lambda c:c['price']/max(.01,c['price_plan']['entry_ceiling']))
     # Avoid a shortlist dominated by several closely related businesses.
     # Sector classifications are broad and incomplete; never claim diversification.
     shortlist=[]

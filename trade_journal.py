@@ -256,26 +256,17 @@ def public_results(history,now):
             'result':a,'method':r.get('method'),'currency':'USD'
         })
     summary.update(open_symbols=len(open_symbols),scenario_symbols=len(active_symbols))
-    # The full evidence remains in the git-tracked historical dataset;
-    # only a mobile-friendly window is published.
-    # Keep recent opinions AND older completed outcomes visible. Otherwise
-    # a broad rotating universe would bury every loss beneath new watch ideas.
-    recent=sorted(displayed,key=lambda r:r.get('decision_at') or '',reverse=True)[:MAX_PUBLIC]
-    closed=sorted((r for r in displayed if r['result'].get('status') in
-                   ('TARGET_REACHED','CLOSED_GAIN','CLOSED_LOSS')),
-                  key=lambda r:r['result'].get('exit_at') or '',reverse=True)[:MAX_PUBLIC]
-    misses=sorted((r for r in displayed if r['result'].get('status')=='NO_ENTRY'),
-                  key=lambda r:r.get('decision_at') or '',reverse=True)[:60]
+    # All paper scenarios must be available to the result filters, even
+    # after a newer scan adds hundreds of research-only opinions.
+    displayed.sort(key=lambda row:row.get('decision_at') or '',reverse=True)
     seen=set()
     shown=[]
-    # Always expose every active test to the mobile filters.
-    live=[r for r in displayed if r['signal'] in ACTIVE and
-          r['result'].get('status') in ('OPEN','WAITING_TO_BUY')]
-    for r in live+recent+closed+misses:
-        if r['id'] not in seen:
-            shown.append(r)
-            seen.add(r['id'])
-    shown.sort(key=lambda r:r.get('decision_at') or '',reverse=True)
+    for index,row in enumerate(displayed):
+        if index>=MAX_PUBLIC and row['signal'] not in ACTIVE:
+            continue
+        if row['id'] not in seen:
+            shown.append(row)
+            seen.add(row['id'])
     return {
         'generated_at':stamp(now),'method':METHOD,
         'summary':summary,'records':shown,'published_records':len(shown),

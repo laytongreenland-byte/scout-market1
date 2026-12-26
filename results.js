@@ -81,7 +81,7 @@ const ScoutResults=(()=>{
     if(filter==='closed')return completed.has(status);
     if(filter==='loss')return status==='CLOSED_LOSS'||(status==='TARGET_REACHED'&&number(row.result?.net_return_pct)<0);
     if(filter==='skip')return skips.has(row.signal);
-    if(filter==='unverified')return unverified.has(status);
+    if(filter==='unverified')return !skips.has(row.signal)&&unverified.has(status);
     return true;
   }
   function renderList(){
@@ -89,7 +89,7 @@ const ScoutResults=(()=>{
     const list=(last.records||[]).filter(passes);
     const s=last.summary||{};
     const total=({all:s.recorded,open:s.open,waiting:s.open==null?undefined:s.waiting,missed:s.not_triggered,
-      trade:s.purchase_scenarios,closed:s.closed,loss:s.negative,skip:s.skipped})[filter];
+      trade:s.purchase_scenarios,unverified:s.unverified,closed:s.closed,loss:s.negative,skip:s.skipped})[filter];
     $('results-coverage').textContent=list.length+(total!=null?' of '+total:'')+' available';
     const visible=expanded?list:list.slice(0,12);
     $('results-list').innerHTML=visible.length?visible.map(card).join(''):

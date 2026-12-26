@@ -22,3 +22,17 @@ run('ScoutCompass.render(data)');
 assert.equal((elements['home-signals'].innerHTML.match(/<b>BUY<\/b>/g)||[]).length,12);
 run('Date.now=()=>Date.parse(data.generated_at)+25*3600000;ScoutCompass.render(data)');
 assert.ok(!elements['home-signals'].innerHTML.includes('<b>BUY</b>'));
+
+// More than eight eligible WAIT tickers must survive deduplication and
+// show the journal information alongside the current price ceiling.
+const waits=Array.from({length:13},(_,i)=>({...waiting,symbol:'W'+i}));
+ctx.data.research.entry_watch=[...waits,...waits];
+ctx.data.research.scoreboard={records:[
+  {symbol:'W1',decision_at:'2026-11-01',buy_ceiling:10,result:{status:'WAITING_TO_BUY'}},
+  {symbol:'SYM0',result:{status:'OPEN',entry_price:8,entry_at:'2026-11-02'}}]};
+run('Date.now=()=>Date.parse(data.generated_at);ScoutCompass.render(data)');
+const fullBoard=elements['home-signals'].innerHTML;
+assert.equal(fullBoard,elements['all-signals'].innerHTML);
+assert.equal((fullBoard.match(/<b>WAIT<\/b>/g)||[]).length,13);
+assert.ok(fullBoard.includes('1 awaiting entry')&&fullBoard.includes('Paper buy US$8.00'));
+assert.ok(fullBoard.includes('Waiting at US$10.00'));
