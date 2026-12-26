@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:52:23Z",
+  "generated_at": "2026-12-26T02:58:30Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-25T22:52:23Z",
+      "checked_at": "2026-12-26T02:58:30Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-25T22:52:23Z",
+      "checked_at": "2026-12-26T02:58:30Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-25T22:52:23Z",
+      "checked_at": "2026-12-26T02:58:30Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-25T22:52:23Z",
+      "checked_at": "2026-12-26T02:58:30Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-25T22:52:23Z",
+      "checked_at": "2026-12-26T02:58:30Z",
       "error": ""
     }
   ],
@@ -6668,7 +6668,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-25T22:52:23Z",
+    "generated_at": "2026-12-26T02:58:30Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -8966,7 +8966,7 @@
         "status": "INVESTIGATE",
         "score": 82,
         "industry": "Utilities",
-        "why": "Net profit margin 12.8% (TTM); Return on equity 15.5% (TTM); Trailing P/E 20.3×; TTM revenue growth 37.9% YoY",
+        "why": "Net profit margin 12.8% (TTM); Return on equity 15.5% (TTM); Trailing P/E 22.6×; TTM revenue growth 37.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -8980,35 +8980,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-18T21:43:59Z",
+            "timestamp": "2026-12-26T02:58:30Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet",
-            "timestamp": "2026-12-18T18:09:36Z",
-            "url": "https://finnhub.io/api/news?id=4a2cccac559c09ceca12590d3d99581a2bb4d22c71d5a7f7f8b63f840f257363"
+            "value": "Should I Buy Constellation Energy Stock After Its Fall?",
+            "timestamp": "2026-12-24T16:00:38Z",
+            "url": "https://finnhub.io/api/news?id=8fefc7cabad0b70a0920c570b4b121a08834069e7ffd9697a724c8de04b6ab74"
           }
         ],
         "as_of": "2026-12-24T20:34:36Z",
-        "fundamentals_at": "2026-12-18T21:43:59Z",
+        "fundamentals_at": "2026-12-26T02:58:30Z",
         "price": 280.655,
         "currency": "USD",
         "change_pct": -0.357,
         "news": [
           {
-            "headline": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet",
-            "url": "https://finnhub.io/api/news?id=4a2cccac559c09ceca12590d3d99581a2bb4d22c71d5a7f7f8b63f840f257363",
+            "headline": "Should I Buy Constellation Energy Stock After Its Fall?",
+            "url": "https://finnhub.io/api/news?id=8fefc7cabad0b70a0920c570b4b121a08834069e7ffd9697a724c8de04b6ab74",
             "source": "Yahoo",
-            "published_at": "2026-12-18T18:09:36Z",
+            "published_at": "2026-12-24T16:00:38Z",
             "primary": false,
             "symbol": "CEG"
           },
           {
-            "headline": "What Moved Constellation Energy Stock?",
-            "url": "https://finnhub.io/api/news?id=51a1259c17aa9e74af36edd0a824fce48cc6168527186bc8996d7c6b72633c0b",
+            "headline": "Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?",
+            "url": "https://finnhub.io/api/news?id=c7ac2a405cfb4e35a85731e6468e4b0af0e085a4b4378f297808cefe4125bdcb",
             "source": "Yahoo",
-            "published_at": "2026-12-18T15:52:35Z",
+            "published_at": "2026-12-23T16:21:21Z",
             "primary": false,
             "symbol": "CEG"
           }
@@ -14764,7 +14764,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-25T22:52:23Z",
+      "generated_at": "2026-12-26T02:58:30Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2604,
