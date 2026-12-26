@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:52:43Z",
+  "generated_at": "2026-12-26T09:24:52Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-26T07:52:43Z",
+      "checked_at": "2026-12-26T09:24:52Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-26T07:52:43Z",
+      "checked_at": "2026-12-26T09:24:52Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-26T07:52:43Z",
+      "checked_at": "2026-12-26T09:24:52Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-26T07:52:43Z",
+      "checked_at": "2026-12-26T09:24:52Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-26T07:52:43Z",
+      "checked_at": "2026-12-26T09:24:52Z",
       "error": ""
     }
   ],
@@ -6668,7 +6668,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-26T07:52:43Z",
+    "generated_at": "2026-12-26T09:24:52Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -7899,7 +7899,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.7×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.3×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7913,35 +7913,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-19T01:04:44Z",
+            "timestamp": "2026-12-26T09:24:52Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-            "timestamp": "2026-12-18T20:24:03Z",
-            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed"
+            "value": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+            "timestamp": "2026-12-26T05:44:02Z",
+            "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-19T01:04:44Z",
+        "fundamentals_at": "2026-12-26T09:24:52Z",
         "price": 289.2,
         "currency": "USD",
         "change_pct": 1.296,
         "news": [
           {
-            "headline": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed",
+            "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+            "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045",
             "source": "Yahoo",
-            "published_at": "2026-12-18T20:24:03Z",
+            "published_at": "2026-12-26T05:44:02Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast",
-            "url": "https://finnhub.io/api/news?id=1c04550e837bbbefadf6d42a0fc6163dc30460edeb78394bb2330cc2ec9f4a5e",
+            "headline": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+            "url": "https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a",
             "source": "Yahoo",
-            "published_at": "2026-12-18T20:02:34Z",
+            "published_at": "2026-12-26T02:05:39Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -7951,12 +7951,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 333.81,
-          "entry_floor": 300.42,
-          "exit_review_low": 434.85,
-          "exit_review_high": 531.04,
-          "bear_case": 230.59,
-          "scenario_upside_pct": 50.4,
+          "entry_ceiling": 327.17,
+          "entry_floor": 294.46,
+          "exit_review_low": 419.45,
+          "exit_review_high": 512.24,
+          "bear_case": 222.43,
+          "scenario_upside_pct": 45.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -7969,12 +7969,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.74,
+            "trailing_pe": 15.28,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-19T01:04:44Z"
+            "metrics_retrieved_at": "2026-12-26T09:24:52Z"
           }
         },
         "ranking_score": 83,
@@ -13367,7 +13367,7 @@
         "status": "INVESTIGATE",
         "score": 83,
         "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 14.7×; TTM revenue growth 22.2% YoY",
+        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.3×; TTM revenue growth 22.2% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -13381,35 +13381,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-19T01:04:44Z",
+            "timestamp": "2026-12-26T09:24:52Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-            "timestamp": "2026-12-18T20:24:03Z",
-            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed"
+            "value": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+            "timestamp": "2026-12-26T05:44:02Z",
+            "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-19T01:04:44Z",
+        "fundamentals_at": "2026-12-26T09:24:52Z",
         "price": 289.2,
         "currency": "USD",
         "change_pct": 1.296,
         "news": [
           {
-            "headline": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-            "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed",
+            "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+            "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045",
             "source": "Yahoo",
-            "published_at": "2026-12-18T20:24:03Z",
+            "published_at": "2026-12-26T05:44:02Z",
             "primary": false,
             "symbol": "GOOG"
           },
           {
-            "headline": "Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast",
-            "url": "https://finnhub.io/api/news?id=1c04550e837bbbefadf6d42a0fc6163dc30460edeb78394bb2330cc2ec9f4a5e",
+            "headline": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+            "url": "https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a",
             "source": "Yahoo",
-            "published_at": "2026-12-18T20:02:34Z",
+            "published_at": "2026-12-26T02:05:39Z",
             "primary": false,
             "symbol": "GOOG"
           }
@@ -13419,12 +13419,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 333.81,
-          "entry_floor": 300.42,
-          "exit_review_low": 434.85,
-          "exit_review_high": 531.04,
-          "bear_case": 230.59,
-          "scenario_upside_pct": 50.4,
+          "entry_ceiling": 327.17,
+          "entry_floor": 294.46,
+          "exit_review_low": 419.45,
+          "exit_review_high": 512.24,
+          "bear_case": 222.43,
+          "scenario_upside_pct": 45.0,
           "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -13437,12 +13437,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 14.74,
+            "trailing_pe": 15.28,
             "earnings_growth_assumed_pct": 9.0,
             "scenario_exit_pe": 20.33,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-19T01:04:44Z"
+            "metrics_retrieved_at": "2026-12-26T09:24:52Z"
           }
         },
         "ranking_score": 83,
@@ -14370,7 +14370,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-26T07:52:43Z",
+      "generated_at": "2026-12-26T09:24:52Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2604,
@@ -14767,7 +14767,7 @@
           "quote_at": "2026-12-21T18:03:07Z",
           "reference_price": 19.36,
           "buy_ceiling": 19.38,
-          "sell_review": 30,
+          "sell_review": 30.0,
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 8.2% (TTM); Return on equity 32.1% (TTM); Trailing P/E 10.7×; TTM revenue growth 4.8% YoY",
           "score": 72,
@@ -15393,7 +15393,7 @@
           "signal": "NO RELIABLE PRICE RANGE",
           "decision_at": "2026-12-20T12:31:50Z",
           "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 1315,
+          "reference_price": 1315.0,
           "buy_ceiling": null,
           "sell_review": null,
           "risk": "High trailing earnings valuation",
@@ -17021,7 +17021,7 @@
           "signal": "WAIT FOR ENTRY",
           "decision_at": "2026-12-20T12:31:50Z",
           "quote_at": "2026-12-18T21:00:00Z",
-          "reference_price": 32,
+          "reference_price": 32.0,
           "buy_ceiling": 25.43,
           "sell_review": 41.33,
           "risk": "Company-specific, sector and market drawdowns remain possible",
@@ -17529,7 +17529,7 @@
           "signal": "WAIT FOR ENTRY",
           "decision_at": "2026-12-13T11:32:07Z",
           "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 530,
+          "reference_price": 530.0,
           "buy_ceiling": 436.56,
           "sell_review": 559.69,
           "risk": "Large drawdown: recovery is not assured",
@@ -17925,7 +17925,7 @@
           "signal": "WAIT FOR ENTRY",
           "decision_at": "2026-12-13T11:32:07Z",
           "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 561,
+          "reference_price": 561.0,
           "buy_ceiling": 461.66,
           "sell_review": 591.87,
           "risk": "Company-specific, sector and market drawdowns remain possible",
@@ -17985,7 +17985,7 @@
           "signal": "WAIT FOR ENTRY",
           "decision_at": "2026-12-13T11:32:07Z",
           "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 252,
+          "reference_price": 252.0,
           "buy_ceiling": 197.38,
           "sell_review": 253.05,
           "risk": "Company-specific, sector and market drawdowns remain possible",
@@ -18137,7 +18137,7 @@
           "signal": "WAIT FOR ENTRY",
           "decision_at": "2026-12-12T14:35:05Z",
           "quote_at": "2026-12-11T21:00:00Z",
-          "reference_price": 252,
+          "reference_price": 252.0,
           "buy_ceiling": 197.38,
           "sell_review": 253.05,
           "risk": "Company-specific, sector and market drawdowns remain possible",
@@ -21421,7 +21421,7 @@
           "signal": "ENTRY CANDIDATE",
           "decision_at": "2026-11-20T19:10:18Z",
           "quote_at": "2026-11-20T19:14:07Z",
-          "reference_price": 96,
+          "reference_price": 96.0,
           "buy_ceiling": 108.31,
           "sell_review": 189.56,
           "risk": "Company-specific, sector and market drawdowns remain possible",
@@ -21438,7 +21438,7 @@
             "net_return_pct": 6.02,
             "spy_return_pct": 1.68,
             "excess_after_cost_pct": 4.34,
-            "estimated_round_trip_friction_pct": 1,
+            "estimated_round_trip_friction_pct": 1.0,
             "target_hit": false
           },
           "method": "daily-close-paper-v1",
@@ -21622,7 +21622,7 @@
             "net_return_pct": 18.56,
             "spy_return_pct": 6.04,
             "excess_after_cost_pct": 12.52,
-            "estimated_round_trip_friction_pct": 1,
+            "estimated_round_trip_friction_pct": 1.0,
             "target_hit": false
           },
           "method": "daily-close-paper-v1",
