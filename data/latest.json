@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:33:21Z",
+  "generated_at": "2026-12-27T19:45:25Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-27T14:33:21Z",
+      "checked_at": "2026-12-27T19:45:25Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-27T14:33:21Z",
+      "checked_at": "2026-12-27T19:45:25Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-27T14:33:21Z",
+      "checked_at": "2026-12-27T19:45:25Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-27T14:33:21Z",
+      "checked_at": "2026-12-27T19:45:25Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-27T14:33:21Z",
+      "checked_at": "2026-12-27T19:45:25Z",
       "error": ""
     }
   ],
@@ -6631,32 +6631,10 @@
       "source": "Federal Reserve press releases",
       "primary": true,
       "sentiment": "neutral"
-    },
-    {
-      "id": "b83edd0e722ea8230670",
-      "type": "MACRO",
-      "ticker": null,
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "published_at": "2026-12-17T16:00:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "0d8f48f4a32ffe758d96",
-      "type": "MACRO",
-      "ticker": null,
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "published_at": "2026-12-17T16:00:00Z",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "source": "Federal Reserve press releases",
-      "primary": true,
-      "sentiment": "neutral"
     }
   ],
   "research": {
-    "generated_at": "2026-12-27T14:33:21Z",
+    "generated_at": "2026-12-27T19:45:25Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -12745,7 +12723,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Retail",
-        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 21.1×; TTM revenue growth 15.7% YoY",
+        "why": "Net profit margin 16.8% (TTM); Return on equity 46.1% (TTM); Trailing P/E 20.7×; TTM revenue growth 15.7% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12759,35 +12737,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-19T06:57:15Z",
+            "timestamp": "2026-12-27T19:45:25Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Jamie Iannone worked out how to save eBay—stop trying to fight Amazon",
-            "timestamp": "2026-12-18T10:02:56Z",
-            "url": "https://finnhub.io/api/news?id=d04ad860e90bff67e8b810571af5fb44e05fe0d50ae3eec6dc2d52d1965a7661"
+            "value": "GameStop’s $4.4 Billion eBay Bet Is Underwater as eBay Stock Hits an 8-Month Low",
+            "timestamp": "2026-12-24T13:52:49Z",
+            "url": "https://finnhub.io/api/news?id=d959971ab2c22cea086d1fc416df68011ae92296ed40058ef8b429ae25889c14"
           }
         ],
         "as_of": "2026-12-24T20:37:39Z",
-        "fundamentals_at": "2026-12-19T06:57:15Z",
+        "fundamentals_at": "2026-12-27T19:45:25Z",
         "price": 98.54,
         "currency": "USD",
         "change_pct": 0.244,
         "news": [
           {
-            "headline": "Jamie Iannone worked out how to save eBay—stop trying to fight Amazon",
-            "url": "https://finnhub.io/api/news?id=d04ad860e90bff67e8b810571af5fb44e05fe0d50ae3eec6dc2d52d1965a7661",
+            "headline": "GameStop’s $4.4 Billion eBay Bet Is Underwater as eBay Stock Hits an 8-Month Low",
+            "url": "https://finnhub.io/api/news?id=d959971ab2c22cea086d1fc416df68011ae92296ed40058ef8b429ae25889c14",
             "source": "Yahoo",
-            "published_at": "2026-12-18T10:02:56Z",
+            "published_at": "2026-12-24T13:52:49Z",
             "primary": false,
             "symbol": "EBAY"
           },
           {
-            "headline": "eBay (EBAY) Launches Mastercard Credit Card With Rewards Built Into Checkout",
-            "url": "https://finnhub.io/api/news?id=cb704e9095eae5e149601492bc5b853d1b219a82827a57946a2f7fd3ace08b3d",
+            "headline": "How Investors Are Reacting To eBay (EBAY) Live Selling Push",
+            "url": "https://finnhub.io/api/news?id=980c7b7889ced232d2f180cdbbb2e8eb6e237cfeb67a1df691c4f114f93bde80",
             "source": "Yahoo",
-            "published_at": "2026-12-17T18:11:01Z",
+            "published_at": "2026-12-24T08:10:28Z",
             "primary": false,
             "symbol": "EBAY"
           }
@@ -14335,7 +14313,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-27T14:33:21Z",
+      "generated_at": "2026-12-27T19:45:25Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 3010,
@@ -14345,8 +14323,8 @@
         "positive": 2,
         "negative": 0,
         "targets_reached": 0,
-        "not_triggered": 107,
-        "waiting": 83,
+        "not_triggered": 109,
+        "waiting": 81,
         "unverified": 0,
         "skipped": 2748,
         "benchmark_beaten": 2,
@@ -18729,8 +18707,10 @@
           "why": "Net profit margin 9.4% (TTM); Return on equity 19.1% (TTM); Trailing P/E 16.6×; TTM revenue growth 6.4% YoY",
           "score": 78,
           "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-26",
+            "session_count": 9
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
@@ -18749,8 +18729,10 @@
           "why": "Net profit margin 23.4% (TTM); Return on equity 29.0% (TTM); Trailing P/E 19.6×; TTM revenue growth 14.6% YoY",
           "score": 86,
           "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-26",
+            "session_count": 9
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"

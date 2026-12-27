@@ -272875,7 +272875,13 @@
       "financials_retrieved_at": "2026-12-12T14:35:05Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-26",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-12-07|PPG|WAIT FOR ENTRY",
@@ -272896,7 +272902,13 @@
       "financials_retrieved_at": "2026-12-12T16:19:55Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-26",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-12-07|CRM|QUALITY GATE NOT MET",
