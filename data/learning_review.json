@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T15:47:14.412369Z",
+  "generated_at": "2026-12-27T16:23:56.658861Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 2604,
+      "recorded": 3010,
       "opened": 72,
       "closed": 2,
       "with_verified_return": 2,
       "losing": 0,
-      "no_entry": 105,
+      "no_entry": 107,
       "unverified": 0,
-      "pending": 127,
+      "pending": 153,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {
         "daily-close-paper-v1": {
@@ -23,7 +23,7 @@
           "net_average_pct": null
         }
       },
-      "recent_records_audited": 343
+      "recent_records_audited": 375
     },
     "nzx": {
       "market": "NZX",
@@ -50,6 +50,26 @@
       "evidence_count": 1,
       "verified_profitable_trades": 0,
       "change": "New NZX paper-entry gate requires a price of at least NZ$0.10. This is a risk guardrail, not a proven return advantage."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "FIX",
+      "title": "US: FIX was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-11T17:44:30Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "CRH",
+      "title": "US: CRH was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-11T17:44:30Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
@@ -257,26 +277,6 @@
       "market": "US",
       "symbol": "AMZN",
       "title": "US: AMZN was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-29T12:02:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "META",
-      "title": "US: META was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-11-29T12:02:12Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NFLX",
-      "title": "US: NFLX was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
       "original_decision_at": "2026-11-29T12:02:12Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
