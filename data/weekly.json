@@ -1,6 +1,6 @@
 {
-  "week_start": "2026-12-21",
-  "generated_at": "2026-12-20T12:31:50Z",
+  "week_start": "2026-12-28",
+  "generated_at": "2026-12-27T14:33:21Z",
   "method_version": 4,
   "shortlist": [
     {
@@ -9,49 +9,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Banking",
-      "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.1×; TTM revenue growth 109.0% YoY",
+      "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.3×; TTM revenue growth 109.0% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$304.23",
-          "timestamp": "2026-12-18T21:00:00Z",
+          "value": "$311.50",
+          "timestamp": "2026-12-24T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-12-18T07:09:12Z",
+          "timestamp": "2026-12-22T15:51:50Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
-          "timestamp": "2026-12-18T04:24:21Z",
-          "url": "https://finnhub.io/api/news?id=5dee5a08ce7f04326bf9959c1d3ccbb7c259c20ddb994b936a5482e2a978f5c3"
+          "value": "JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run",
+          "timestamp": "2026-12-22T13:09:46Z",
+          "url": "https://finnhub.io/api/news?id=057e2975134dd811a08ce681a4fd377733660570589cd0429233d4619e6ccf24"
         }
       ],
-      "as_of": "2026-12-18T21:00:00Z",
-      "fundamentals_at": "2026-12-18T07:09:12Z",
-      "price": 304.23,
+      "as_of": "2026-12-24T21:00:00Z",
+      "fundamentals_at": "2026-12-22T15:51:50Z",
+      "price": 311.5,
       "currency": "USD",
-      "change_pct": 1.107,
+      "change_pct": 0.812,
       "news": [
         {
-          "headline": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
-          "url": "https://finnhub.io/api/news?id=5dee5a08ce7f04326bf9959c1d3ccbb7c259c20ddb994b936a5482e2a978f5c3",
+          "headline": "JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run",
+          "url": "https://finnhub.io/api/news?id=057e2975134dd811a08ce681a4fd377733660570589cd0429233d4619e6ccf24",
           "source": "Yahoo",
-          "published_at": "2026-12-18T04:24:21Z",
+          "published_at": "2026-12-22T13:09:46Z",
           "primary": false,
           "symbol": "JPM"
         },
         {
-          "headline": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
-          "url": "https://finnhub.io/api/news?id=0a3c6c35fcd9e01c6bdbee6ff1d3e212cf08a5ebb6257ec33d4bb546164e5da2",
+          "headline": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+          "url": "https://finnhub.io/api/news?id=e8c6a8d3bd6f7a361762709280d13220f506ed3db1a5ec60d6aee3998480c0fd",
           "source": "Yahoo",
-          "published_at": "2026-12-18T02:17:00Z",
+          "published_at": "2026-12-21T23:51:37Z",
           "primary": false,
           "symbol": "JPM"
         }
@@ -72,7 +72,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-12-18T21:00:00Z",
+        "as_of": "2026-12-24T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -88,49 +88,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Energy",
-      "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.6×; TTM revenue growth 13.3% YoY",
+      "why": "Net profit margin 17.1% (TTM); Return on equity 17.8% (TTM); Trailing P/E 13.5×; TTM revenue growth 13.3% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$129.81",
-          "timestamp": "2026-12-18T21:00:00Z",
+          "value": "$136.24",
+          "timestamp": "2026-12-24T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-12-18T09:55:04Z",
+          "timestamp": "2026-12-23T02:17:41Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
-          "timestamp": "2026-12-17T22:00:02Z",
-          "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4"
+          "value": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
+          "timestamp": "2026-12-21T15:30:00Z",
+          "url": "https://finnhub.io/api/news?id=ec17ca3145841e1a1a3c4f9f73c6f183e8c05a639e7e4883d290183722074ff9"
         }
       ],
-      "as_of": "2026-12-18T21:00:00Z",
-      "fundamentals_at": "2026-12-18T09:55:04Z",
-      "price": 129.81,
+      "as_of": "2026-12-24T21:00:00Z",
+      "fundamentals_at": "2026-12-23T02:17:41Z",
+      "price": 136.24,
       "currency": "USD",
-      "change_pct": 2.156,
+      "change_pct": 0.643,
       "news": [
+        {
+          "headline": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
+          "url": "https://finnhub.io/api/news?id=ec17ca3145841e1a1a3c4f9f73c6f183e8c05a639e7e4883d290183722074ff9",
+          "source": "Yahoo",
+          "published_at": "2026-12-21T15:30:00Z",
+          "primary": false,
+          "symbol": "COP"
+        },
         {
           "headline": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
           "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4",
           "source": "Yahoo",
           "published_at": "2026-12-17T22:00:02Z",
-          "primary": false,
-          "symbol": "COP"
-        },
-        {
-          "headline": "ConocoPhillips to hold fourth-quarter earnings conference call on Thursday, Feb. 4",
-          "url": "https://finnhub.io/api/news?id=4531dcb7385825394093956bd3f895a2c84933695cfb9a9b8f18eab2744888f6",
-          "source": "Yahoo",
-          "published_at": "2026-12-17T17:00:00Z",
           "primary": false,
           "symbol": "COP"
         }
@@ -151,7 +151,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-12-18T21:00:00Z",
+        "as_of": "2026-12-24T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -167,49 +167,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Energy",
-      "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 8.7×; TTM revenue growth 30.0% YoY",
+      "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.1×; TTM revenue growth 30.0% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$141.44",
-          "timestamp": "2026-12-18T21:00:00Z",
+          "value": "$147.72",
+          "timestamp": "2026-12-24T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-12-18T09:55:04Z",
+          "timestamp": "2026-12-23T09:56:17Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard",
-          "timestamp": "2026-12-16T22:59:42Z",
-          "url": "https://finnhub.io/api/news?id=03497a3d9554b01f2fc88b665cb337d05e2d3a5d84a459aad2d00e463db6bc53"
+          "value": "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years",
+          "timestamp": "2026-12-20T12:38:03Z",
+          "url": "https://finnhub.io/api/news?id=30ae172ab76f44ee7a41c282fab4bea52dcab14ab09ae0edddce9bcc4589fb36"
         }
       ],
-      "as_of": "2026-12-18T21:00:00Z",
-      "fundamentals_at": "2026-12-18T09:55:04Z",
-      "price": 141.44,
+      "as_of": "2026-12-24T21:00:00Z",
+      "fundamentals_at": "2026-12-23T09:56:17Z",
+      "price": 147.72,
       "currency": "USD",
-      "change_pct": 2.049,
+      "change_pct": 0.922,
       "news": [
         {
-          "headline": "EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard",
-          "url": "https://finnhub.io/api/news?id=03497a3d9554b01f2fc88b665cb337d05e2d3a5d84a459aad2d00e463db6bc53",
-          "source": "Fintel",
-          "published_at": "2026-12-16T22:59:42Z",
+          "headline": "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years",
+          "url": "https://finnhub.io/api/news?id=30ae172ab76f44ee7a41c282fab4bea52dcab14ab09ae0edddce9bcc4589fb36",
+          "source": "Yahoo",
+          "published_at": "2026-12-20T12:38:03Z",
           "primary": false,
           "symbol": "EOG"
         },
         {
-          "headline": "Truist Securities Maintains Hold on EOG Resources, Lowers Price Target to $149",
-          "url": "https://finnhub.io/api/news?id=95e7a1dbc15b791460a0fe5d5ddd2260297cbac88be54f1b4138c865f00826f1",
-          "source": "Benzinga",
-          "published_at": "2026-12-16T12:49:52Z",
+          "headline": "Better Dividend Stock: EOG Resources vs. Regions Financial",
+          "url": "https://finnhub.io/api/news?id=e3eb401e7072ee10c17a86f334b3acd3b08c4b1fe3bc28b13e3b12a0a261854e",
+          "source": "Yahoo",
+          "published_at": "2026-12-19T14:08:04Z",
           "primary": false,
           "symbol": "EOG"
         }
@@ -230,7 +230,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-12-18T21:00:00Z",
+        "as_of": "2026-12-24T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -246,49 +246,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Financial Services",
-      "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.7×; TTM revenue growth 12.0% YoY",
+      "why": "Net profit margin 15.6% (TTM); Return on equity 17.8% (TTM); Trailing P/E 12.8×; TTM revenue growth 12.0% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$168.21",
-          "timestamp": "2026-12-18T21:00:00Z",
+          "value": "$168.66",
+          "timestamp": "2026-12-24T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-12-18T13:00:27Z",
+          "timestamp": "2026-12-24T02:37:00Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
-          "timestamp": "2026-12-18T05:20:32Z",
-          "url": "https://finnhub.io/api/news?id=3037cfe5fcc698b710f9dd354c4b67b99936c5202844eb8e63a0f145dc67b064"
+          "value": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+          "timestamp": "2026-12-23T22:19:01Z",
+          "url": "https://finnhub.io/api/news?id=adae5d854545038a7c9af38a29e03bea5883fe97fd2d0e95417d437ea331f945"
         }
       ],
-      "as_of": "2026-12-18T21:00:00Z",
-      "fundamentals_at": "2026-12-18T13:00:27Z",
-      "price": 168.21,
+      "as_of": "2026-12-24T21:00:00Z",
+      "fundamentals_at": "2026-12-24T02:37:00Z",
+      "price": 168.66,
       "currency": "USD",
-      "change_pct": 0.244,
+      "change_pct": 0.56,
       "news": [
         {
-          "headline": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
-          "url": "https://finnhub.io/api/news?id=3037cfe5fcc698b710f9dd354c4b67b99936c5202844eb8e63a0f145dc67b064",
+          "headline": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+          "url": "https://finnhub.io/api/news?id=adae5d854545038a7c9af38a29e03bea5883fe97fd2d0e95417d437ea331f945",
           "source": "Yahoo",
-          "published_at": "2026-12-18T05:20:32Z",
+          "published_at": "2026-12-23T22:19:01Z",
           "primary": false,
           "symbol": "MS"
         },
         {
-          "headline": "Morgan Stanley spots rare entry point in AI cloud stock",
-          "url": "https://finnhub.io/api/news?id=49b19042d4e474f1b715400eb70e1a840145378d8e44feb99313a75b232c5c05",
+          "headline": "What Morgan Stanley Sees in Anthropic (ANT)",
+          "url": "https://finnhub.io/api/news?id=e6c90a4401c89dd597d511837ee8dfa057d1360fcaf818ea77951fa0d11d0e60",
           "source": "Yahoo",
-          "published_at": "2026-12-18T02:03:00Z",
+          "published_at": "2026-12-23T20:15:43Z",
           "primary": false,
           "symbol": "MS"
         }
@@ -309,7 +309,7 @@
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-12-18T21:00:00Z",
+        "as_of": "2026-12-24T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
@@ -325,49 +325,49 @@
       "status": "INVESTIGATE",
       "score": 86,
       "industry": "Metals & Mining",
-      "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 11.8×; TTM revenue growth 23.7% YoY",
+      "why": "Net profit margin 34.7% (TTM); Return on equity 26.5% (TTM); Trailing P/E 12.2×; TTM revenue growth 23.7% YoY",
       "risks": [
         "Company-specific, sector and market drawdowns remain possible"
       ],
       "evidence": [
         {
           "label": "Quote (USD)",
-          "value": "$106.12",
-          "timestamp": "2026-12-18T21:00:00Z",
+          "value": "$108.69",
+          "timestamp": "2026-12-24T21:00:00Z",
           "url": "https://finnhub.io/docs/api/quote"
         },
         {
           "label": "Finnhub financial metrics",
           "value": "5/5 fields; retrieval time, not accounting period",
-          "timestamp": "2026-12-18T23:39:41Z",
+          "timestamp": "2026-12-26T07:52:43Z",
           "url": "https://finnhub.io/docs/api/stock-metrics"
         },
         {
           "label": "Latest company-related article",
-          "value": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
-          "timestamp": "2026-12-18T15:31:32Z",
-          "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78"
+          "value": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+          "timestamp": "2026-12-25T07:09:08Z",
+          "url": "https://finnhub.io/api/news?id=ea22082a75fca43b7bbe7fd4e5430ba86e9d84d96a247c594baab9eadc013631"
         }
       ],
-      "as_of": "2026-12-18T21:00:00Z",
-      "fundamentals_at": "2026-12-18T23:39:41Z",
-      "price": 106.12,
+      "as_of": "2026-12-24T21:00:00Z",
+      "fundamentals_at": "2026-12-26T07:52:43Z",
+      "price": 108.69,
       "currency": "USD",
-      "change_pct": 1.347,
+      "change_pct": 0.826,
       "news": [
         {
-          "headline": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
-          "url": "https://finnhub.io/api/news?id=5949afb20e6464e3a208898ff64a1e12967011f188c43660028366dd16be3b78",
+          "headline": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+          "url": "https://finnhub.io/api/news?id=ea22082a75fca43b7bbe7fd4e5430ba86e9d84d96a247c594baab9eadc013631",
           "source": "Yahoo",
-          "published_at": "2026-12-18T15:31:32Z",
+          "published_at": "2026-12-25T07:09:08Z",
           "primary": false,
           "symbol": "NEM"
         },
         {
-          "headline": "Where Could Newmont Stock Be A Year From Now?",
-          "url": "https://finnhub.io/api/news?id=0459d3e84cffd73a70a3d9c4be389b960c226b873751b21b8334715cbf0ef26c",
+          "headline": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+          "url": "https://finnhub.io/api/news?id=cb4073cc09c765eb9bc43cb8b6d5fce89b38fce1536ef09cdb172a9aa995a712",
           "source": "Yahoo",
-          "published_at": "2026-12-17T11:04:29Z",
+          "published_at": "2026-12-25T05:11:40Z",
           "primary": false,
           "symbol": "NEM"
         }
@@ -378,29 +378,29 @@
         "method_version": 1,
         "signal": "ENTRY CANDIDATE",
         "entry_ceiling": 112.02,
-        "entry_floor": 107.82,
-        "exit_review_low": 203.32,
-        "exit_review_high": 248.3,
-        "bear_case": 107.82,
-        "scenario_upside_pct": 91.6,
+        "entry_floor": 106.38,
+        "exit_review_low": 200.62,
+        "exit_review_high": 245.0,
+        "bear_case": 106.38,
+        "scenario_upside_pct": 84.6,
         "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
         "confidence": "ILLUSTRATIVE / NOT VALIDATED",
         "horizon": "Illustrative 12-month scenario, not a return forecast",
         "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
         "currency": "USD",
-        "as_of": "2026-12-18T21:00:00Z",
+        "as_of": "2026-12-24T21:00:00Z",
         "basis": [
           "Finnhub US share quote",
           "Finnhub P/E, growth and 52-week range"
         ],
         "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
         "assumptions": {
-          "trailing_pe": 11.78,
+          "trailing_pe": 12.22,
           "earnings_growth_assumed_pct": 9.0,
           "scenario_exit_pe": 20.7,
           "valuation_haircut_pct": 22,
           "market_range_entry_cap": "52-week low + 50% of observed range",
-          "metrics_retrieved_at": "2026-12-18T23:39:41Z"
+          "metrics_retrieved_at": "2026-12-26T07:52:43Z"
         }
       },
       "ranking_score": 86,
