@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:52:22Z",
+  "generated_at": "2026-12-27T00:45:07Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-26T20:52:22Z",
+      "checked_at": "2026-12-27T00:45:07Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-26T20:52:22Z",
+      "checked_at": "2026-12-27T00:45:07Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-26T20:52:22Z",
+      "checked_at": "2026-12-27T00:45:07Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-26T20:52:22Z",
+      "checked_at": "2026-12-27T00:45:07Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-26T20:52:22Z",
+      "checked_at": "2026-12-27T00:45:07Z",
       "error": ""
     }
   ],
@@ -6653,22 +6653,10 @@
       "source": "Federal Reserve press releases",
       "primary": true,
       "sentiment": "neutral"
-    },
-    {
-      "id": "9f715b17ba0383d6347b",
-      "type": "SEC",
-      "ticker": "COST",
-      "title": "COST: 10-Q filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
-      "source": "SEC EDGAR",
-      "primary": true,
-      "published_at": "2026-12-16T21:38:13Z",
-      "sentiment": "neutral",
-      "form": "10-Q"
     }
   ],
   "research": {
-    "generated_at": "2026-12-26T20:52:22Z",
+    "generated_at": "2026-12-27T00:45:07Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -7163,7 +7151,7 @@
         "status": "INVESTIGATE",
         "score": 86,
         "industry": "Chemicals",
-        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.2×; TTM revenue growth 17.9% YoY",
+        "why": "Net profit margin 27.5% (TTM); Return on equity 40.3% (TTM); Trailing P/E 7.4×; TTM revenue growth 17.9% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -7177,35 +7165,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-19T04:48:54Z",
+            "timestamp": "2026-12-27T00:45:07Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings",
-            "timestamp": "2026-12-17T12:13:21Z",
-            "url": "https://finnhub.io/api/news?id=8a2d87470e8fdb143949902d9f87b9d26f8d1b944edbd5dc8854ec92acf262d6"
+            "value": "CF Industries Stock Rallies 42% YTD: What's Driving the Upside?",
+            "timestamp": "2026-12-24T11:32:00Z",
+            "url": "https://finnhub.io/api/news?id=62d680d383dfc7ec2bfa6db2a8375f22bb8a78ff1a51d796fa87b40a3aa05852"
           }
         ],
         "as_of": "2026-12-24T21:00:00Z",
-        "fundamentals_at": "2026-12-19T04:48:54Z",
+        "fundamentals_at": "2026-12-27T00:45:07Z",
         "price": 110.72,
         "currency": "USD",
         "change_pct": 1.031,
         "news": [
           {
-            "headline": "CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings",
-            "url": "https://finnhub.io/api/news?id=8a2d87470e8fdb143949902d9f87b9d26f8d1b944edbd5dc8854ec92acf262d6",
+            "headline": "CF Industries Stock Rallies 42% YTD: What's Driving the Upside?",
+            "url": "https://finnhub.io/api/news?id=62d680d383dfc7ec2bfa6db2a8375f22bb8a78ff1a51d796fa87b40a3aa05852",
             "source": "Yahoo",
-            "published_at": "2026-12-17T12:13:21Z",
+            "published_at": "2026-12-24T11:32:00Z",
             "primary": false,
             "symbol": "CF"
           },
           {
-            "headline": "CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock",
-            "url": "https://finnhub.io/api/news?id=df9bd33a2db7db9bb104ca302a61487370bd74270e77ad193886f4e52ca45808",
-            "source": "ChartMill",
-            "published_at": "2026-12-15T09:00:48Z",
+            "headline": "Is CF Industries Stock Outperforming the S&P 500?",
+            "url": "https://finnhub.io/api/news?id=ad3e17f4b8eecf876123189872c46d11a08b557dde917c05668d47d900c7dadd",
+            "source": "Yahoo",
+            "published_at": "2026-12-22T06:25:17Z",
             "primary": false,
             "symbol": "CF"
           }
@@ -14347,7 +14335,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-26T20:52:22Z",
+      "generated_at": "2026-12-27T00:45:07Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 2604,
