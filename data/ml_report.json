@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-21T07:18:54Z",
-  "last_review_week": "2026-12-21",
+  "checked_at": "2026-12-28T06:25:56Z",
+  "last_review_week": "2026-12-28",
   "status": "COLLECTING",
   "model_active": false,
-  "recorded_signals": 3120,
-  "matured_outcomes": 0,
-  "observed_weeks": 6,
-  "matured_weeks": 0,
+  "recorded_signals": 3638,
+  "matured_outcomes": 1004,
+  "observed_weeks": 7,
+  "matured_weeks": 2,
   "horizon_days": 30,
   "benchmark": "SPY",
   "method": "Frozen weekly fundamentals, 30d matched USD outcomes vs SPY, purged forward-only walk-forward, L2 logistic regression.",
   "validation": null,
-  "reason": "Need at least 52 matured weekly cohorts (currently 0) to obtain 6 separated forward tests.",
+  "reason": "Need at least 52 matured weekly cohorts (currently 2) to obtain 6 separated forward tests.",
   "warning": "Research-only. 1% illustrated round-trip friction, no dividends, FX movements or NZ tax; possible split/corporate-action gaps. No guaranteed predictive advantage."
 }
