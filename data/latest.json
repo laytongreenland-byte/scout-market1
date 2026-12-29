@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:52:23Z",
+  "generated_at": "2026-12-29T09:31:23Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-29T01:52:23Z",
+      "checked_at": "2026-12-29T09:31:23Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-29T01:52:23Z",
+      "checked_at": "2026-12-29T09:31:23Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-29T01:52:23Z",
+      "checked_at": "2026-12-29T09:31:23Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-29T01:52:23Z",
+      "checked_at": "2026-12-29T09:31:23Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-29T01:52:23Z",
+      "checked_at": "2026-12-29T09:31:23Z",
       "error": ""
     }
   ],
@@ -6623,7 +6623,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-29T01:52:23Z",
+    "generated_at": "2026-12-29T09:31:23Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -12704,7 +12704,7 @@
         "status": "INVESTIGATE",
         "score": 78,
         "industry": "Machinery",
-        "why": "Net profit margin 17.2% (TTM); Return on equity 13.5% (TTM); Trailing P/E 23.2×; TTM revenue growth 8.0% YoY",
+        "why": "Net profit margin 17.2% (TTM); Return on equity 13.5% (TTM); Trailing P/E 23.7×; TTM revenue growth 8.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
@@ -12718,27 +12718,35 @@
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-19T11:40:55Z",
+            "timestamp": "2026-12-29T09:31:23Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Is Ingersoll Rand Stock Outperforming the Nasdaq?",
-            "timestamp": "2026-12-14T12:56:46Z",
-            "url": "https://finnhub.io/api/news?id=0e01fc87c348c1c99565ecd87fc678dc38ba6b397defd214ef6e27efd3de0643"
+            "value": "Ingersoll Rand (NYSE:IR) Builds a Tight Breakout Setup With Strong Technical Momentum",
+            "timestamp": "2026-12-24T12:50:41Z",
+            "url": "https://finnhub.io/api/news?id=f34487bf8dcc8635e5dd40ac75f711651e73950da570c19865eb9595ea91a6cf"
           }
         ],
         "as_of": "2026-12-28T21:00:00Z",
-        "fundamentals_at": "2026-12-19T11:40:55Z",
+        "fundamentals_at": "2026-12-29T09:31:23Z",
         "price": 85.31,
         "currency": "USD",
         "change_pct": -0.117,
         "news": [
           {
-            "headline": "Is Ingersoll Rand Stock Outperforming the Nasdaq?",
-            "url": "https://finnhub.io/api/news?id=0e01fc87c348c1c99565ecd87fc678dc38ba6b397defd214ef6e27efd3de0643",
-            "source": "Yahoo",
-            "published_at": "2026-12-14T12:56:46Z",
+            "headline": "Ingersoll Rand (NYSE:IR) Builds a Tight Breakout Setup With Strong Technical Momentum",
+            "url": "https://finnhub.io/api/news?id=f34487bf8dcc8635e5dd40ac75f711651e73950da570c19865eb9595ea91a6cf",
+            "source": "ChartMill",
+            "published_at": "2026-12-24T12:50:41Z",
+            "primary": false,
+            "symbol": "IR"
+          },
+          {
+            "headline": "Ingersoll Rand (NYSE:IR): A Quality Investing Candidate With Valuation Caveats",
+            "url": "https://finnhub.io/api/news?id=843299f9981605bb2fbccda274756f4fed3067d68844e5413aed51a582e2e2b5",
+            "source": "ChartMill",
+            "published_at": "2026-12-22T11:41:05Z",
             "primary": false,
             "symbol": "IR"
           }
@@ -12748,12 +12756,12 @@
         "price_plan": {
           "method_version": 1,
           "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 50.3,
-          "entry_floor": 45.27,
-          "exit_review_low": 64.49,
-          "exit_review_high": 76.08,
-          "bear_case": 35.99,
-          "scenario_upside_pct": -24.4,
+          "entry_ceiling": 49.21,
+          "entry_floor": 44.29,
+          "exit_review_low": 63.09,
+          "exit_review_high": 74.44,
+          "bear_case": 35.21,
+          "scenario_upside_pct": -26.0,
           "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
@@ -12766,12 +12774,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 23.17,
+            "trailing_pe": 23.68,
             "earnings_growth_assumed_pct": 3.58,
             "scenario_exit_pe": 16.91,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-19T11:40:55Z"
+            "metrics_retrieved_at": "2026-12-29T09:31:23Z"
           }
         },
         "ranking_score": 78,
@@ -14314,10 +14322,10 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-29T01:52:23Z",
+      "generated_at": "2026-12-29T09:31:23Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 3014,
+        "recorded": 3015,
         "purchase_scenarios": 263,
         "opened": 78,
         "closed": 5,
@@ -14327,13 +14335,33 @@
         "not_triggered": 132,
         "waiting": 53,
         "unverified": 0,
-        "skipped": 2751,
+        "skipped": 2752,
         "benchmark_beaten": 2,
         "open": 73,
         "open_symbols": 19,
         "scenario_symbols": 55
       },
       "records": [
+        {
+          "id": "2026-12-28|PODD|ABOVE BASE CASE",
+          "symbol": "PODD",
+          "name": "Insulet Corporation",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2026-12-29T09:31:23Z",
+          "quote_at": "2026-12-28T21:00:00Z",
+          "reference_price": 143.86,
+          "buy_ceiling": 112.2,
+          "sell_review": 143.84,
+          "risk": "Large drawdown: recovery is not assured",
+          "why": "Net profit margin 13.4% (TTM); Return on equity 17.4% (TTM); Trailing P/E 23.3×; TTM revenue growth 26.5% YoY",
+          "score": 72,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-28|GOOG|QUALITY GATE NOT MET",
           "symbol": "GOOG",
@@ -16713,26 +16741,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 8.9% (TTM); Return on equity 18.5% (TTM); Trailing P/E 12.6×; TTM revenue growth 1.5% YoY",
           "score": 72,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-28|ICE|NO RELIABLE PRICE RANGE",
-          "symbol": "ICE",
-          "name": "Intercontinental Exchange, Inc.",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-27T14:33:21Z",
-          "quote_at": "2026-12-24T21:00:00Z",
-          "reference_price": 181.88,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 29.6% (TTM); Return on equity 14.1% (TTM); Trailing P/E 24.2×; TTM revenue growth 12.1% YoY",
-          "score": 69,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
