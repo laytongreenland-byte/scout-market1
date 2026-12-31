@@ -242851,6 +242851,39 @@
         0.0
       ],
       "quote_source": "Finnhub"
+    },
+    {
+      "week": "2026-12-28",
+      "symbol": "ROIV",
+      "observed_at": "2026-12-31T10:51:15Z",
+      "quote_at": "2026-12-30T21:00:00Z",
+      "reference_price": 42.63,
+      "benchmark_symbol": "SPY",
+      "benchmark_price": 729.61,
+      "benchmark_quote_at": "2026-12-30T21:00:00Z",
+      "score_at_signal": 34,
+      "feature_schema": 2,
+      "features": [
+        0.34,
+        0.0,
+        1.0,
+        -0.6,
+        -0.0808,
+        1.0,
+        0.0,
+        0.105164,
+        -0.006267,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "quote_source": "Finnhub"
     }
   ],
   "decisions": [
@@ -298062,7 +298095,13 @@
       "financials_retrieved_at": "2026-12-16T03:52:11Z",
       "price_model_version": 1,
       "currency": "USD",
-      "method": "daily-close-paper-v1"
+      "method": "daily-close-paper-v1",
+      "sealed_result": {
+        "status": "NO_ENTRY",
+        "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+        "entry_window_ended": "2026-12-29",
+        "session_count": 9
+      }
     },
     {
       "id": "2026-12-14|PEP|ABOVE BASE CASE",
@@ -316393,6 +316432,48 @@
       "why": "Net profit margin 8.8% (TTM); Return on equity 21.0% (TTM); Trailing P/E 15.5×; TTM revenue growth 26.0% YoY",
       "risk": "Company-specific, sector and market drawdowns remain possible",
       "financials_retrieved_at": "2026-12-20T21:35:18Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-28|ROIV|NO RELIABLE PRICE RANGE",
+      "week": "2026-12-28",
+      "symbol": "ROIV",
+      "name": "Roivant Sciences Ltd",
+      "signal": "NO RELIABLE PRICE RANGE",
+      "decision_at": "2026-12-31T10:51:15Z",
+      "quote_at": "2026-12-30T21:00:00Z",
+      "reference_price": 42.63,
+      "score": 34,
+      "quality_status": "WATCH",
+      "buy_ceiling": null,
+      "sell_review": null,
+      "bear_case": null,
+      "why": "Net profit margin -838.2% (TTM); Return on equity -8.1% (TTM); TTM revenue growth 102.1% YoY; 10.5% below reported 52-week high",
+      "risk": "Unprofitable on trailing net margin",
+      "financials_retrieved_at": "2026-12-31T10:51:15Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-28|RCL|WAIT FOR ENTRY",
+      "week": "2026-12-28",
+      "symbol": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "signal": "WAIT FOR ENTRY",
+      "decision_at": "2026-12-31T10:51:15Z",
+      "quote_at": "2026-12-30T21:00:00Z",
+      "reference_price": 306.89,
+      "score": 79,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 242.99,
+      "sell_review": 311.53,
+      "bear_case": 172.51,
+      "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 17.8×; TTM revenue growth 9.7% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2026-12-31T10:51:15Z",
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"

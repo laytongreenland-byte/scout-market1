@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:41:01Z",
+  "generated_at": "2026-12-31T10:51:15Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-31T02:41:01Z",
+      "checked_at": "2026-12-31T10:51:15Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2026-12-31T02:41:01Z",
+      "checked_at": "2026-12-31T10:51:15Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2026-12-31T02:41:01Z",
+      "checked_at": "2026-12-31T10:51:15Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2026-12-31T02:41:01Z",
+      "checked_at": "2026-12-31T10:51:15Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2026-12-31T02:41:01Z",
+      "checked_at": "2026-12-31T10:51:15Z",
       "error": ""
     }
   ],
@@ -6657,7 +6657,7 @@
     }
   ],
   "research": {
-    "generated_at": "2026-12-31T02:41:01Z",
+    "generated_at": "2026-12-31T10:51:15Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -7307,6 +7307,93 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-30T15:06:38Z"
+          }
+        },
+        "ranking_score": 86,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ROK",
+        "name": "Rockwell Automation Inc",
+        "status": "INVESTIGATE",
+        "score": 86,
+        "industry": "Electrical Equipment",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$398.02",
+            "timestamp": "2026-12-30T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-31T10:51:15Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+            "timestamp": "2026-12-30T15:59:00Z",
+            "url": "https://finnhub.io/api/news?id=48277343d6ac86f25d4f76f965acf9cac31ed63a42149832d841aaf5ada3147c"
+          }
+        ],
+        "as_of": "2026-12-30T21:00:00Z",
+        "fundamentals_at": "2026-12-31T10:51:15Z",
+        "price": 398.02,
+        "currency": "USD",
+        "change_pct": -1.519,
+        "news": [
+          {
+            "headline": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+            "url": "https://finnhub.io/api/news?id=48277343d6ac86f25d4f76f965acf9cac31ed63a42149832d841aaf5ada3147c",
+            "source": "Yahoo",
+            "published_at": "2026-12-30T15:59:00Z",
+            "primary": false,
+            "symbol": "ROK"
+          },
+          {
+            "headline": "Rockwell Automation: Quality Software Growth, But Lifecycle Services Still Lagging",
+            "url": "https://finnhub.io/api/news?id=de12f647c773422e2fc5667c35191f9a970a0151b46bef8fbb0b7fc255dab52a",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-29T05:09:53Z",
+            "primary": false,
+            "symbol": "ROK"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 418.66,
+          "entry_floor": 376.79,
+          "exit_review_low": 536.74,
+          "exit_review_high": 655.48,
+          "bear_case": 284.62,
+          "scenario_upside_pct": 34.9,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-30T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 17.94,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-31T10:51:15Z"
           }
         },
         "ranking_score": 86,
@@ -10610,6 +10697,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "RCL",
+        "name": "Royal Caribbean Cruises Ltd.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Hotels, Restaurants & Leisure",
+        "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 17.8×; TTM revenue growth 9.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$306.89",
+            "timestamp": "2026-12-30T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-31T10:51:15Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Cuba Airspace Closure Might Change The Case For Investing In Royal Caribbean Shares",
+            "timestamp": "2026-12-31T04:19:48Z",
+            "url": "https://finnhub.io/api/news?id=13a4537d974b03e2c539014c59579662cfa2c2f2c2c4ddca6f19a5f5ec5ed20b"
+          }
+        ],
+        "as_of": "2026-12-30T21:00:00Z",
+        "fundamentals_at": "2026-12-31T10:51:15Z",
+        "price": 306.89,
+        "currency": "USD",
+        "change_pct": 1.157,
+        "news": [
+          {
+            "headline": "Cuba Airspace Closure Might Change The Case For Investing In Royal Caribbean Shares",
+            "url": "https://finnhub.io/api/news?id=13a4537d974b03e2c539014c59579662cfa2c2f2c2c4ddca6f19a5f5ec5ed20b",
+            "source": "Yahoo",
+            "published_at": "2026-12-31T04:19:48Z",
+            "primary": false,
+            "symbol": "RCL"
+          },
+          {
+            "headline": "Royal Caribbean Cruises Ltd. (RCL) is Attracting Investor Attention: Here is What You Should Know",
+            "url": "https://finnhub.io/api/news?id=2584390968d98a0da513fc9d3b844c30eb4546fbe1f001862508fbb54200ed77",
+            "source": "Yahoo",
+            "published_at": "2026-12-30T13:00:05Z",
+            "primary": false,
+            "symbol": "RCL"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 242.99,
+          "entry_floor": 218.69,
+          "exit_review_low": 311.53,
+          "exit_review_high": 369.53,
+          "bear_case": 172.51,
+          "scenario_upside_pct": 1.5,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-30T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 17.83,
+            "earnings_growth_assumed_pct": 4.38,
+            "scenario_exit_pe": 17.34,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-31T10:51:15Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "GS",
         "name": "The Goldman Sachs Group, Inc.",
         "status": "INVESTIGATE",
@@ -13012,172 +13186,6 @@
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "KEYS",
-        "name": "Keysight Technologies, Inc.",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Electrical Equipment",
-        "why": "Net profit margin 21.1% (TTM); Return on equity 23.2% (TTM); Trailing P/E 34.6×; TTM revenue growth 33.1% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$299.63",
-            "timestamp": "2026-12-30T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-29T17:59:14Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-            "timestamp": "2026-12-25T13:55:02Z",
-            "url": "https://finnhub.io/api/news?id=9689449ba7c3eac012f8fb181d5f6edf762c223724c5e2cf7c2c02fa44b51f63"
-          }
-        ],
-        "as_of": "2026-12-30T21:00:00Z",
-        "fundamentals_at": "2026-12-29T17:59:14Z",
-        "price": 299.63,
-        "currency": "USD",
-        "change_pct": -0.903,
-        "news": [
-          {
-            "headline": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-            "url": "https://finnhub.io/api/news?id=9689449ba7c3eac012f8fb181d5f6edf762c223724c5e2cf7c2c02fa44b51f63",
-            "source": "Yahoo",
-            "published_at": "2026-12-25T13:55:02Z",
-            "primary": false,
-            "symbol": "KEYS"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 163.27,
-          "entry_floor": 146.94,
-          "exit_review_low": 209.32,
-          "exit_review_high": 255.62,
-          "bear_case": 111.0,
-          "scenario_upside_pct": -30.1,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-30T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 34.64,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-29T17:59:14Z"
-          }
-        },
-        "ranking_score": 77,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "status": "INVESTIGATE",
-        "score": 76,
-        "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 15.0×; TTM revenue growth 93.3% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$136.67",
-            "timestamp": "2026-12-30T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-            "timestamp": "2026-12-21T23:40:48Z",
-            "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97"
-          }
-        ],
-        "as_of": "2026-12-30T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 136.67,
-        "currency": "USD",
-        "change_pct": -2.455,
-        "news": [
-          {
-            "headline": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-            "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T23:40:48Z",
-            "primary": false,
-            "symbol": "NVDA"
-          },
-          {
-            "headline": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-            "url": "https://finnhub.io/api/news?id=2b608f92ef6c64b51f7c1d12393964499530103c3bdfbe3306accdc9af1484d7",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T23:26:49Z",
-            "primary": false,
-            "symbol": "NVDA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 172.2,
-          "entry_floor": 154.98,
-          "exit_review_low": 220.77,
-          "exit_review_high": 269.61,
-          "bear_case": 117.07,
-          "scenario_upside_pct": 61.5,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-30T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.98,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 76,
-        "rank_method": "FINANCIAL RULES"
       }
     ],
     "entry_candidates": [
@@ -13263,6 +13271,93 @@
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
             "metrics_retrieved_at": "2026-12-26T07:52:43Z"
+          }
+        },
+        "ranking_score": 86,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ROK",
+        "name": "Rockwell Automation Inc",
+        "status": "INVESTIGATE",
+        "score": 86,
+        "industry": "Electrical Equipment",
+        "why": "Net profit margin 15.8% (TTM); Return on equity 69.1% (TTM); Trailing P/E 17.9×; TTM revenue growth 87.6% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$398.02",
+            "timestamp": "2026-12-30T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-31T10:51:15Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+            "timestamp": "2026-12-30T15:59:00Z",
+            "url": "https://finnhub.io/api/news?id=48277343d6ac86f25d4f76f965acf9cac31ed63a42149832d841aaf5ada3147c"
+          }
+        ],
+        "as_of": "2026-12-30T21:00:00Z",
+        "fundamentals_at": "2026-12-31T10:51:15Z",
+        "price": 398.02,
+        "currency": "USD",
+        "change_pct": -1.519,
+        "news": [
+          {
+            "headline": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+            "url": "https://finnhub.io/api/news?id=48277343d6ac86f25d4f76f965acf9cac31ed63a42149832d841aaf5ada3147c",
+            "source": "Yahoo",
+            "published_at": "2026-12-30T15:59:00Z",
+            "primary": false,
+            "symbol": "ROK"
+          },
+          {
+            "headline": "Rockwell Automation: Quality Software Growth, But Lifecycle Services Still Lagging",
+            "url": "https://finnhub.io/api/news?id=de12f647c773422e2fc5667c35191f9a970a0151b46bef8fbb0b7fc255dab52a",
+            "source": "SeekingAlpha",
+            "published_at": "2026-12-29T05:09:53Z",
+            "primary": false,
+            "symbol": "ROK"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ENTRY CANDIDATE",
+          "entry_ceiling": 418.66,
+          "entry_floor": 376.79,
+          "exit_review_low": 536.74,
+          "exit_review_high": 655.48,
+          "bear_case": 284.62,
+          "scenario_upside_pct": 34.9,
+          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-30T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 17.94,
+            "earnings_growth_assumed_pct": 9.0,
+            "scenario_exit_pe": 22.2,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-31T10:51:15Z"
           }
         },
         "ranking_score": 86,
@@ -13824,7 +13919,7 @@
       "last_review_week": "2026-12-28",
       "status": "COLLECTING",
       "model_active": false,
-      "recorded_signals": 3638,
+      "recorded_signals": 3639,
       "matured_outcomes": 1004,
       "observed_weeks": 7,
       "matured_weeks": 2,
@@ -13848,26 +13943,66 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2026-12-31T02:41:01Z",
+      "generated_at": "2026-12-31T10:51:15Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 3021,
-        "purchase_scenarios": 265,
+        "recorded": 3023,
+        "purchase_scenarios": 266,
         "opened": 83,
         "closed": 9,
         "positive": 5,
         "negative": 4,
         "targets_reached": 0,
-        "not_triggered": 132,
+        "not_triggered": 133,
         "waiting": 50,
         "unverified": 0,
-        "skipped": 2756,
+        "skipped": 2757,
         "benchmark_beaten": 5,
         "open": 74,
         "open_symbols": 19,
         "scenario_symbols": 55
       },
       "records": [
+        {
+          "id": "2026-12-28|ROIV|NO RELIABLE PRICE RANGE",
+          "symbol": "ROIV",
+          "name": "Roivant Sciences Ltd",
+          "signal": "NO RELIABLE PRICE RANGE",
+          "decision_at": "2026-12-31T10:51:15Z",
+          "quote_at": "2026-12-30T21:00:00Z",
+          "reference_price": 42.63,
+          "buy_ceiling": null,
+          "sell_review": null,
+          "risk": "Unprofitable on trailing net margin",
+          "why": "Net profit margin -838.2% (TTM); Return on equity -8.1% (TTM); TTM revenue growth 102.1% YoY; 10.5% below reported 52-week high",
+          "score": 34,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
+        {
+          "id": "2026-12-28|RCL|WAIT FOR ENTRY",
+          "symbol": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "signal": "WAIT FOR ENTRY",
+          "decision_at": "2026-12-31T10:51:15Z",
+          "quote_at": "2026-12-30T21:00:00Z",
+          "reference_price": 306.89,
+          "buy_ceiling": 242.99,
+          "sell_review": 311.53,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 23.8% (TTM); Return on equity 43.5% (TTM); Trailing P/E 17.8×; TTM revenue growth 9.7% YoY",
+          "score": 79,
+          "result": {
+            "status": "WAITING_TO_BUY",
+            "reason": "No later observed daily close has met the original buy ceiling"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-28|CRM|QUALITY GATE NOT MET",
           "symbol": "CRM",
@@ -16247,46 +16382,6 @@
           "currency": "USD"
         },
         {
-          "id": "2026-12-28|DRI|ABOVE BASE CASE",
-          "symbol": "DRI",
-          "name": "Darden Restaurants Inc",
-          "signal": "ABOVE BASE CASE",
-          "decision_at": "2026-12-27T14:33:21Z",
-          "quote_at": "2026-12-24T21:00:00Z",
-          "reference_price": 244.86,
-          "buy_ceiling": 143.63,
-          "sell_review": 184.14,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 8.8% (TTM); Return on equity 55.9% (TTM); Trailing P/E 23.3×; TTM revenue growth 8.1% YoY",
-          "score": 71,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-28|MCO|NO RELIABLE PRICE RANGE",
-          "symbol": "MCO",
-          "name": "Moody's Corporation",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-27T14:33:21Z",
-          "quote_at": "2026-12-24T21:00:00Z",
-          "reference_price": 485.5,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Company-specific, sector and market drawdowns remain possible",
-          "why": "Net profit margin 35.3% (TTM); Return on equity 86.4% (TTM); Trailing P/E 28.8×; TTM revenue growth 9.0% YoY",
-          "score": 70,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
           "id": "2026-12-28|ONON|WAIT FOR ENTRY",
           "symbol": "ONON",
           "name": "On Holding AG",
@@ -17630,8 +17725,10 @@
           "why": "Net profit margin 30.7% (TTM); Return on equity 13.5% (TTM); Trailing P/E 17.3×; TTM revenue growth 9.2% YoY",
           "score": 72,
           "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2026-12-29",
+            "session_count": 9
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
