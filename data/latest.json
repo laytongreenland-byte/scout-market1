@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:33:06Z",
+  "generated_at": "2027-01-01T08:15:51Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -7,7 +7,7 @@
     "etf_symbols": 64,
     "quotes_fresh_this_scan": 586,
     "quotes_unavailable_or_unverified": 0,
-    "financially_screened": 489,
+    "financially_screened": 477,
     "sp500_constituents_source": "Community maintained public S&P 500 constituents CSV; may lag index changes",
     "sp500_discovery_checked": true,
     "sp500_additional_symbols": 297,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2027-01-01T00:33:06Z",
+      "checked_at": "2027-01-01T08:15:51Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2027-01-01T00:33:06Z",
+      "checked_at": "2027-01-01T08:15:51Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2027-01-01T00:33:06Z",
+      "checked_at": "2027-01-01T08:15:51Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2027-01-01T00:33:06Z",
+      "checked_at": "2027-01-01T08:15:51Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2027-01-01T00:33:06Z",
+      "checked_at": "2027-01-01T08:15:51Z",
       "error": ""
     }
   ],
@@ -6194,44 +6194,11 @@
       "sentiment": "neutral"
     },
     {
-      "id": "1d837e085d8806deb8aa",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Transaction in Own Shares",
-      "published_at": "2026-12-24T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "cb53b4148aa8dfb26e5a",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[AFI] Notification of buy-back",
-      "published_at": "2026-12-24T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
-      "id": "62fff1d52f7cda920096",
-      "type": "NZX",
-      "ticker": null,
-      "title": "[BIT] Net Asset Value(s)",
-      "published_at": "2026-12-24T00:00:00Z",
-      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
-      "source": "NZX announcements (NZXplorer RSS)",
-      "primary": false,
-      "sentiment": "neutral"
-    },
-    {
       "id": "8729d327350494f638c2",
       "type": "NZX",
       "ticker": null,
       "title": "[TEM] Net Asset Value(s)",
-      "published_at": "2026-12-23T00:00:00Z",
+      "published_at": "2026-12-24T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/templeton-emerging-markets-investment-trust-plc",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
@@ -6242,8 +6209,41 @@
       "type": "NZX",
       "ticker": null,
       "title": "[HFL] Net Asset Value(s)",
-      "published_at": "2026-12-23T00:00:00Z",
+      "published_at": "2026-12-24T00:00:00Z",
       "url": "https://nzxplorer.co.nz/companies/henderson-far-east-income",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1d837e085d8806deb8aa",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BIT] Transaction in Own Shares",
+      "published_at": "2026-12-23T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "cb53b4148aa8dfb26e5a",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[AFI] Notification of buy-back",
+      "published_at": "2026-12-23T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/australian-foundation-investment",
+      "source": "NZX announcements (NZXplorer RSS)",
+      "primary": false,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "62fff1d52f7cda920096",
+      "type": "NZX",
+      "ticker": null,
+      "title": "[BIT] Net Asset Value(s)",
+      "published_at": "2026-12-23T00:00:00Z",
+      "url": "https://nzxplorer.co.nz/companies/the-bankers-investment-trust-plc",
       "source": "NZX announcements (NZXplorer RSS)",
       "primary": false,
       "sentiment": "neutral"
@@ -6569,11 +6569,11 @@
     }
   ],
   "research": {
-    "generated_at": "2027-01-01T00:33:06Z",
+    "generated_at": "2027-01-01T08:15:51Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
-    "screened_with_financials": 489,
+    "screened_with_financials": 477,
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
@@ -7478,93 +7478,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "MSFT",
-        "name": "Microsoft Corporation",
-        "status": "INVESTIGATE",
-        "score": 83,
-        "industry": "Technology",
-        "why": "Net profit margin 41.2% (TTM); Return on equity 33.2% (TTM); Trailing P/E 23.5×; TTM revenue growth 17.9% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$457.31",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-            "timestamp": "2026-12-21T21:55:48Z",
-            "url": "https://finnhub.io/api/news?id=2d52fc0f17af681d76a22815218faabc586e5d712c9436e18f27e40297b35a9f"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 457.31,
-        "currency": "USD",
-        "change_pct": -1.052,
-        "news": [
-          {
-            "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-            "url": "https://finnhub.io/api/news?id=2d52fc0f17af681d76a22815218faabc586e5d712c9436e18f27e40297b35a9f",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:55:48Z",
-            "primary": false,
-            "symbol": "MSFT"
-          },
-          {
-            "headline": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-            "url": "https://finnhub.io/api/news?id=078a86fa33defc30c4f9e56587d7c1c40675dc44afc3e9823696e42ec33fec47",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:50:35Z",
-            "primary": false,
-            "symbol": "MSFT"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 316.0,
-          "entry_floor": 284.4,
-          "exit_review_low": 405.13,
-          "exit_review_high": 491.97,
-          "bear_case": 216.7,
-          "scenario_upside_pct": -11.4,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 23.54,
-            "earnings_growth_assumed_pct": 8.06,
-            "scenario_exit_pe": 19.3,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 83,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "SPG",
         "name": "Simon Property Group Inc",
         "status": "INVESTIGATE",
@@ -7807,180 +7720,6 @@
           }
         },
         "ranking_score": 83,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "AMZN",
-        "name": "Amazon.com Inc",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Retail",
-        "why": "Net profit margin 16.9% (TTM); Return on equity 26.7% (TTM); Trailing P/E 21.2×; TTM revenue growth 15.3% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$270.02",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-            "timestamp": "2026-12-21T21:36:14Z",
-            "url": "https://finnhub.io/api/news?id=1448e4336de7e04807bcade1daaae0769de638c3052d425ee3763537f09f3a9a"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 270.02,
-        "currency": "USD",
-        "change_pct": -0.67,
-        "news": [
-          {
-            "headline": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-            "url": "https://finnhub.io/api/news?id=1448e4336de7e04807bcade1daaae0769de638c3052d425ee3763537f09f3a9a",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:36:14Z",
-            "primary": false,
-            "symbol": "AMZN"
-          },
-          {
-            "headline": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-            "url": "https://finnhub.io/api/news?id=01353c49ca74eab0ac78ccd481c4eac961b8aa11444e98fc1c7f6cc8c50841a8",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:16:24Z",
-            "primary": false,
-            "symbol": "AMZN"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 198.3,
-          "entry_floor": 178.47,
-          "exit_review_low": 254.23,
-          "exit_review_high": 306.54,
-          "bear_case": 137.45,
-          "scenario_upside_pct": -5.8,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 21.21,
-            "earnings_growth_assumed_pct": 6.91,
-            "scenario_exit_pe": 18.68,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 82,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "CRM",
-        "name": "Salesforce, Inc.",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Technology",
-        "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.1×; TTM revenue growth 12.4% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$152.53",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T07:31:44Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-            "timestamp": "2026-12-21T18:55:01Z",
-            "url": "https://finnhub.io/api/news?id=2c4d10194cb8cfeba1d9a1f4bbf490247daa00d0b6abbea1b1a121a657578c15"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T07:31:44Z",
-        "price": 152.53,
-        "currency": "USD",
-        "change_pct": -0.275,
-        "news": [
-          {
-            "headline": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-            "url": "https://finnhub.io/api/news?id=2c4d10194cb8cfeba1d9a1f4bbf490247daa00d0b6abbea1b1a121a657578c15",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T18:55:01Z",
-            "primary": false,
-            "symbol": "CRM"
-          },
-          {
-            "headline": "Salesforce Downgraded at KeyBanc on AI Concerns",
-            "url": "https://finnhub.io/api/news?id=f48822fa7d84845c074555b39b827b5f27c5f86f10ba54a322a8501fa598e00a",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T15:53:13Z",
-            "primary": false,
-            "symbol": "CRM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 172.83,
-          "entry_floor": 155.55,
-          "exit_review_low": 221.58,
-          "exit_review_high": 264.9,
-          "bear_case": 121.32,
-          "scenario_upside_pct": 45.3,
-          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 13.06,
-            "earnings_growth_assumed_pct": 5.57,
-            "scenario_exit_pe": 17.97,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T07:31:44Z"
-          }
-        },
-        "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -9731,6 +9470,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "TWLO",
+        "name": "Twilio Inc.",
+        "status": "INVESTIGATE",
+        "score": 82,
+        "industry": "Technology",
+        "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 19.1% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$174.38",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2027-01-01T08:15:51Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Why Twilio (TWLO) Dipped More Than Broader Market Today",
+            "timestamp": "2026-12-31T22:00:06Z",
+            "url": "https://finnhub.io/api/news?id=5f8a19c92ddb49012c7d9e1a9ab063a3516d47077028ac62ef97c7e7a7646a6f"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2027-01-01T08:15:51Z",
+        "price": 174.38,
+        "currency": "USD",
+        "change_pct": -1.502,
+        "news": [
+          {
+            "headline": "Why Twilio (TWLO) Dipped More Than Broader Market Today",
+            "url": "https://finnhub.io/api/news?id=5f8a19c92ddb49012c7d9e1a9ab063a3516d47077028ac62ef97c7e7a7646a6f",
+            "source": "Yahoo",
+            "published_at": "2026-12-31T22:00:06Z",
+            "primary": false,
+            "symbol": "TWLO"
+          },
+          {
+            "headline": "Is It Worth Investing in Twilio (TWLO) Based on Wall Street's Bullish Views?",
+            "url": "https://finnhub.io/api/news?id=ec9a4843d77dfbc70cf881243055d571e3c541e05496f905a4983522fa8a339c",
+            "source": "Yahoo",
+            "published_at": "2026-12-30T13:30:03Z",
+            "primary": false,
+            "symbol": "TWLO"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 134.37,
+          "entry_floor": 120.93,
+          "exit_review_low": 172.26,
+          "exit_review_high": 209.87,
+          "bear_case": 91.68,
+          "scenario_upside_pct": -1.2,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 21.53,
+            "earnings_growth_assumed_pct": 8.6,
+            "scenario_exit_pe": 19.58,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2027-01-01T08:15:51Z"
+          }
+        },
+        "ranking_score": 82,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "NTAP",
         "name": "NetApp Inc",
         "status": "INVESTIGATE",
@@ -9902,354 +9728,6 @@
           }
         },
         "ranking_score": 80,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Semiconductors",
-        "why": "Net profit margin 62.5% (TTM); Return on equity 106.7% (TTM); Trailing P/E 15.0×; TTM revenue growth 93.3% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$134.85",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-            "timestamp": "2026-12-21T23:40:48Z",
-            "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 134.85,
-        "currency": "USD",
-        "change_pct": -1.332,
-        "news": [
-          {
-            "headline": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-            "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T23:40:48Z",
-            "primary": false,
-            "symbol": "NVDA"
-          },
-          {
-            "headline": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-            "url": "https://finnhub.io/api/news?id=2b608f92ef6c64b51f7c1d12393964499530103c3bdfbe3306accdc9af1484d7",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T23:26:49Z",
-            "primary": false,
-            "symbol": "NVDA"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 169.91,
-          "entry_floor": 152.92,
-          "exit_review_low": 217.83,
-          "exit_review_high": 266.02,
-          "bear_case": 115.51,
-          "scenario_upside_pct": 61.5,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 14.98,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 22.2,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 50.0% (TTM); Return on equity 42.6% (TTM); Trailing P/E 15.2×; TTM revenue growth 22.2% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$281.25",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-            "timestamp": "2026-12-21T22:20:15Z",
-            "url": "https://finnhub.io/api/news?id=f9152047b37c74f5c0d09e329863caf740a91d0b3fceee297263c7784a0cecd7"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 281.25,
-        "currency": "USD",
-        "change_pct": -0.284,
-        "news": [
-          {
-            "headline": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-            "url": "https://finnhub.io/api/news?id=f9152047b37c74f5c0d09e329863caf740a91d0b3fceee297263c7784a0cecd7",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T22:20:15Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          },
-          {
-            "headline": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
-            "url": "https://finnhub.io/api/news?id=b946f6f311529d6d388329abc8b467542fd9d141389924cbcbbac0d295f44b0a",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T20:35:02Z",
-            "primary": false,
-            "symbol": "GOOGL"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 320.44,
-          "entry_floor": 288.4,
-          "exit_review_low": 410.82,
-          "exit_review_high": 501.71,
-          "bear_case": 217.85,
-          "scenario_upside_pct": 46.1,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 15.17,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 20.33,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "ADBE",
-        "name": "Adobe Inc",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Technology",
-        "why": "Net profit margin 27.4% (TTM); Return on equity 62.2% (TTM); Trailing P/E 10.9×; TTM revenue growth 12.1% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$202.20",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T07:31:44Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Is Adobe (ADBE) Trading At A Discount As It Expands AI Commerce Tools?",
-            "timestamp": "2026-12-22T01:09:21Z",
-            "url": "https://finnhub.io/api/news?id=1c28f891fc953a19f8936ba19608d22d9df41575b0e20c75737dd28515330696"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T07:31:44Z",
-        "price": 202.2,
-        "currency": "USD",
-        "change_pct": 0.203,
-        "news": [
-          {
-            "headline": "Is Adobe (ADBE) Trading At A Discount As It Expands AI Commerce Tools?",
-            "url": "https://finnhub.io/api/news?id=1c28f891fc953a19f8936ba19608d22d9df41575b0e20c75737dd28515330696",
-            "source": "Yahoo",
-            "published_at": "2026-12-22T01:09:21Z",
-            "primary": false,
-            "symbol": "ADBE"
-          },
-          {
-            "headline": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?",
-            "url": "https://finnhub.io/api/news?id=332a22c46d786a7e2a0ccf607fd7c2afa024b189b616c7c988a78f1fc5c867fe",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T18:25:02Z",
-            "primary": false,
-            "symbol": "ADBE"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 266.55,
-          "entry_floor": 239.9,
-          "exit_review_low": 341.74,
-          "exit_review_high": 402.52,
-          "bear_case": 191.14,
-          "scenario_upside_pct": 69.0,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 10.94,
-            "earnings_growth_assumed_pct": 3.34,
-            "scenario_exit_pe": 17.9,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T07:31:44Z"
-          }
-        },
-        "ranking_score": 79,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "NFLX",
-        "name": "Netflix, Inc.",
-        "status": "INVESTIGATE",
-        "score": 79,
-        "industry": "Media",
-        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 17.5×; TTM revenue growth 14.7% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$62.34",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T07:31:44Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
-            "timestamp": "2026-12-22T02:50:02Z",
-            "url": "https://finnhub.io/api/news?id=c070e4fd7482f1e551c9d2f712c48945b67383e0c631795d2e1c48b36c312036"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T07:31:44Z",
-        "price": 62.34,
-        "currency": "USD",
-        "change_pct": 0.096,
-        "news": [
-          {
-            "headline": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
-            "url": "https://finnhub.io/api/news?id=c070e4fd7482f1e551c9d2f712c48945b67383e0c631795d2e1c48b36c312036",
-            "source": "Yahoo",
-            "published_at": "2026-12-22T02:50:02Z",
-            "primary": false,
-            "symbol": "NFLX"
-          },
-          {
-            "headline": "How World Cup Rights Will Impact Netflix (NFLX) Investors",
-            "url": "https://finnhub.io/api/news?id=e8181dbbe2b39292cba1789e319d2b540f007b083dca17b238f53da07da433c0",
-            "source": "Yahoo",
-            "published_at": "2026-12-22T01:09:33Z",
-            "primary": false,
-            "symbol": "NFLX"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "WAIT FOR ENTRY",
-          "entry_ceiling": 54.81,
-          "entry_floor": 49.33,
-          "exit_review_low": 70.27,
-          "exit_review_high": 84.55,
-          "bear_case": 38.1,
-          "scenario_upside_pct": 12.7,
-          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 17.51,
-            "earnings_growth_assumed_pct": 6.59,
-            "scenario_exit_pe": 18.52,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T07:31:44Z"
-          }
-        },
-        "ranking_score": 79,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -12957,93 +12435,6 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "META",
-        "name": "Meta Platforms, Inc.",
-        "status": "INVESTIGATE",
-        "score": 77,
-        "industry": "Media",
-        "why": "Net profit margin 31.1% (TTM); Return on equity 30.3% (TTM); Trailing P/E 24.2×; TTM revenue growth 27.5% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$703.13",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T00:33:26Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-            "timestamp": "2026-12-21T21:36:14Z",
-            "url": "https://finnhub.io/api/news?id=1448e4336de7e04807bcade1daaae0769de638c3052d425ee3763537f09f3a9a"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T00:33:26Z",
-        "price": 703.13,
-        "currency": "USD",
-        "change_pct": -0.292,
-        "news": [
-          {
-            "headline": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-            "url": "https://finnhub.io/api/news?id=1448e4336de7e04807bcade1daaae0769de638c3052d425ee3763537f09f3a9a",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:36:14Z",
-            "primary": false,
-            "symbol": "META"
-          },
-          {
-            "headline": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
-            "url": "https://finnhub.io/api/news?id=6ce8f3d9aa89a89eb0e60f715910e5a74ad54fbfe07411e3291bb8165aa2d177",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T21:30:08Z",
-            "primary": false,
-            "symbol": "META"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ABOVE BASE CASE",
-          "entry_ceiling": 533.76,
-          "entry_floor": 480.39,
-          "exit_review_low": 684.31,
-          "exit_review_high": 835.69,
-          "bear_case": 362.87,
-          "scenario_upside_pct": -2.7,
-          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 24.2,
-            "earnings_growth_assumed_pct": 9.0,
-            "scenario_exit_pe": 21.61,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T00:33:26Z"
-          }
-        },
-        "ranking_score": 77,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
         "symbol": "PSX",
         "name": "Phillips 66",
         "status": "INVESTIGATE",
@@ -13118,6 +12509,568 @@
             "Finnhub P/E, growth and 52-week range"
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "DXCM",
+        "name": "Dexcom Inc",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Health Care",
+        "why": "Net profit margin 19.4% (TTM); Return on equity 36.5% (TTM); Trailing P/E 30.3×; TTM revenue growth 13.0% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$81.90",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-25T22:52:23Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?",
+            "timestamp": "2026-12-21T23:18:19Z",
+            "url": "https://finnhub.io/api/news?id=de330b7057888830e82f0436735920f3f77ef67621677fa4129223d4d2f74ac8"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-25T22:52:23Z",
+        "price": 81.9,
+        "currency": "USD",
+        "change_pct": -0.134,
+        "news": [
+          {
+            "headline": "Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?",
+            "url": "https://finnhub.io/api/news?id=de330b7057888830e82f0436735920f3f77ef67621677fa4129223d4d2f74ac8",
+            "source": "Yahoo",
+            "published_at": "2026-12-21T23:18:19Z",
+            "primary": false,
+            "symbol": "DXCM"
+          },
+          {
+            "headline": "mHealth and Home Monitoring Report: Remote Patient Monitoring Revenues Forecast to Grow from EUR 50.4 Billion (2025) to EUR 91.6 Billion by 2030, Profiling ResMed, Medtronic, Dexcom & Other Key Players",
+            "url": "https://finnhub.io/api/news?id=014f6bd98c83b2d369c2df6d23edff24e05468a80ccf67f09ce843d8204add14",
+            "source": "Yahoo",
+            "published_at": "2026-12-21T14:27:00Z",
+            "primary": false,
+            "symbol": "DXCM"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 40.44,
+          "entry_floor": 36.4,
+          "exit_review_low": 51.85,
+          "exit_review_high": 62.1,
+          "bear_case": 28.31,
+          "scenario_upside_pct": -36.7,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 30.32,
+            "earnings_growth_assumed_pct": 5.86,
+            "scenario_exit_pe": 18.13,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-25T22:52:23Z"
+          }
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ADSK",
+        "name": "Autodesk, Inc.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Technology",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 55.4% (TTM); Trailing P/E 24.1×; TTM revenue growth 17.6% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$218.45",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-25T22:52:23Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
+            "timestamp": "2026-12-24T15:30:03Z",
+            "url": "https://finnhub.io/api/news?id=97c824c1ce5f73f7e80a6fa9594a521d3d413b2708bef1c2f2b6464d85b08674"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-25T22:52:23Z",
+        "price": 218.45,
+        "currency": "USD",
+        "change_pct": 1.045,
+        "news": [
+          {
+            "headline": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
+            "url": "https://finnhub.io/api/news?id=97c824c1ce5f73f7e80a6fa9594a521d3d413b2708bef1c2f2b6464d85b08674",
+            "source": "Yahoo",
+            "published_at": "2026-12-24T15:30:03Z",
+            "primary": false,
+            "symbol": "ADSK"
+          },
+          {
+            "headline": "What Could Lift Autodesk Stock From Here?",
+            "url": "https://finnhub.io/api/news?id=0b75e69418026687a385df40467dd0fbce05e14b1dffbedae1289f171421d205",
+            "source": "Yahoo",
+            "published_at": "2026-12-23T14:30:05Z",
+            "primary": false,
+            "symbol": "ADSK"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 146.51,
+          "entry_floor": 131.86,
+          "exit_review_low": 187.83,
+          "exit_review_high": 227.87,
+          "bear_case": 100.62,
+          "scenario_upside_pct": -14.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 24.11,
+            "earnings_growth_assumed_pct": 7.9,
+            "scenario_exit_pe": 19.21,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-25T22:52:23Z"
+          }
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "MET",
+        "name": "MetLife, Inc.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Insurance",
+        "why": "Net profit margin 6.2% (TTM); Return on equity 19.5% (TTM); Trailing P/E 11.2×; TTM revenue growth 14.5% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$91.92",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-25T22:52:23Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Pet Insurance - Global Strategic Business Report 2026: Capitalize on 15.1% CAGR and $30.8B by 2032, Shaped by MetLife, Anicom, Embrace, Figo, and Direct Line",
+            "timestamp": "2026-12-23T14:35:00Z",
+            "url": "https://finnhub.io/api/news?id=64a105063b45c28da32db0a1a7ec310c9329501e8957f5f79346e0a6c4737c52"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-25T22:52:23Z",
+        "price": 91.92,
+        "currency": "USD",
+        "change_pct": -0.25,
+        "news": [
+          {
+            "headline": "Pet Insurance - Global Strategic Business Report 2026: Capitalize on 15.1% CAGR and $30.8B by 2032, Shaped by MetLife, Anicom, Embrace, Figo, and Direct Line",
+            "url": "https://finnhub.io/api/news?id=64a105063b45c28da32db0a1a7ec310c9329501e8957f5f79346e0a6c4737c52",
+            "source": "Yahoo",
+            "published_at": "2026-12-23T14:35:00Z",
+            "primary": false,
+            "symbol": "MET"
+          },
+          {
+            "headline": "How Leadership Changes At MetLife (MET) Has Changed Its Investment Story",
+            "url": "https://finnhub.io/api/news?id=4e11b5002facc8ffbb377458209ba69f9fade264be84cad7f5ee23ab45e13c92",
+            "source": "Yahoo",
+            "published_at": "2026-12-23T03:11:58Z",
+            "primary": false,
+            "symbol": "MET"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Sector-specific valuation required for Insurance; earnings multiple scenario withheld.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "ABNB",
+        "name": "Airbnb, Inc.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Hotels, Restaurants & Leisure",
+        "why": "Net profit margin 23.0% (TTM); Return on equity 38.9% (TTM); Trailing P/E 34.4×; TTM revenue growth 16.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$178.10",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-26T09:24:52Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
+            "timestamp": "2026-12-25T02:14:55Z",
+            "url": "https://finnhub.io/api/news?id=ea70b4c5a79fa57c7434fb862f4085bb1689fab83e50634a44854591676a740b"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-26T09:24:52Z",
+        "price": 178.1,
+        "currency": "USD",
+        "change_pct": -1.987,
+        "news": [
+          {
+            "headline": "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
+            "url": "https://finnhub.io/api/news?id=ea70b4c5a79fa57c7434fb862f4085bb1689fab83e50634a44854591676a740b",
+            "source": "Yahoo",
+            "published_at": "2026-12-25T02:14:55Z",
+            "primary": false,
+            "symbol": "ABNB"
+          },
+          {
+            "headline": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
+            "url": "https://finnhub.io/api/news?id=efef54e5d7602dcc77b539e4338ac5187a937a0be1693386935c8a1d311ac3c1",
+            "source": "Yahoo",
+            "published_at": "2026-12-23T19:20:02Z",
+            "primary": false,
+            "symbol": "ABNB"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 82.6,
+          "entry_floor": 74.34,
+          "exit_review_low": 105.89,
+          "exit_review_high": 128.15,
+          "bear_case": 56.94,
+          "scenario_upside_pct": -40.5,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 34.35,
+            "earnings_growth_assumed_pct": 7.5,
+            "scenario_exit_pe": 19.0,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-26T09:24:52Z"
+          }
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "EME",
+        "name": "EMCOR Group, Inc.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Construction",
+        "why": "Net profit margin 7.8% (TTM); Return on equity 38.9% (TTM); Trailing P/E 19.6×; TTM revenue growth 22.1% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$672.33",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-27T19:45:25Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "EMCOR Group (EME) Stock May Be Undervalued On Current Earnings",
+            "timestamp": "2026-12-25T02:07:03Z",
+            "url": "https://finnhub.io/api/news?id=d05cd7694f5087281feeb2d71ecfdf6d76c5da7b0d16d390471148bb436b02fa"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-27T19:45:25Z",
+        "price": 672.33,
+        "currency": "USD",
+        "change_pct": -1.814,
+        "news": [
+          {
+            "headline": "EMCOR Group (EME) Stock May Be Undervalued On Current Earnings",
+            "url": "https://finnhub.io/api/news?id=d05cd7694f5087281feeb2d71ecfdf6d76c5da7b0d16d390471148bb436b02fa",
+            "source": "Yahoo",
+            "published_at": "2026-12-25T02:07:03Z",
+            "primary": false,
+            "symbol": "EME"
+          },
+          {
+            "headline": "EMCOR Group (EME), Is There More To Its Latest Update?",
+            "url": "https://finnhub.io/api/news?id=6d2af38921fdbcd1f620d91ed4c98e046a81554f6c6fce2d802e0c7aa0e201a7",
+            "source": "Yahoo",
+            "published_at": "2026-12-25T01:09:48Z",
+            "primary": false,
+            "symbol": "EME"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Unstable or unsuitable earnings, growth, valuation or liquidity inputs.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "FERG",
+        "name": "Ferguson Enterprises Inc.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Trading Companies & Distributors",
+        "why": "Net profit margin 6.5% (TTM); Return on equity 40.1% (TTM); Trailing P/E 19.0×; TTM revenue growth 22.2% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$235.18",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-27T23:50:50Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-27T23:50:50Z",
+        "price": 235.18,
+        "currency": "USD",
+        "change_pct": -1.557,
+        "news": [],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "NO RELIABLE PRICE RANGE",
+          "entry_ceiling": null,
+          "entry_floor": null,
+          "exit_review_low": null,
+          "exit_review_high": null,
+          "bear_case": null,
+          "scenario_upside_pct": null,
+          "reason": "Unstable or unsuitable earnings, growth, valuation or liquidity inputs.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
+        },
+        "ranking_score": 77,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
+        "symbol": "GRMN",
+        "name": "Garmin Ltd.",
+        "status": "INVESTIGATE",
+        "score": 77,
+        "industry": "Consumer products",
+        "why": "Net profit margin 25.6% (TTM); Return on equity 21.9% (TTM); Trailing P/E 27.3×; TTM revenue growth 13.6% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$285.51",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2026-12-28T06:25:56Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
+            "timestamp": "2026-12-25T15:40:02Z",
+            "url": "https://finnhub.io/api/news?id=165569270cac54bf764efb09de7599a19fc6abcb58f94089baa9a2d24dcb8f71"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2026-12-28T06:25:56Z",
+        "price": 285.51,
+        "currency": "USD",
+        "change_pct": -0.803,
+        "news": [
+          {
+            "headline": "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
+            "url": "https://finnhub.io/api/news?id=165569270cac54bf764efb09de7599a19fc6abcb58f94089baa9a2d24dcb8f71",
+            "source": "Yahoo",
+            "published_at": "2026-12-25T15:40:02Z",
+            "primary": false,
+            "symbol": "GRMN"
+          },
+          {
+            "headline": "Smartphones Were Supposed to Kill Garmin. $1,000 Invested a Decade Ago Is Worth More Than $6,500 Now",
+            "url": "https://finnhub.io/api/news?id=8c81b73c25e1ae4cd0457599c12a14081f644e585f0c8940f0796d5cb0868db6",
+            "source": "Yahoo",
+            "published_at": "2026-12-25T14:27:23Z",
+            "primary": false,
+            "symbol": "GRMN"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 158.12,
+          "entry_floor": 142.31,
+          "exit_review_low": 202.72,
+          "exit_review_high": 243.21,
+          "bear_case": 110.42,
+          "scenario_upside_pct": -29.0,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 27.29,
+            "earnings_growth_assumed_pct": 6.12,
+            "scenario_exit_pe": 18.26,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2026-12-28T06:25:56Z"
+          }
         },
         "ranking_score": 77,
         "rank_method": "FINANCIAL RULES"
@@ -13296,93 +13249,6 @@
           }
         },
         "ranking_score": 86,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "CRM",
-        "name": "Salesforce, Inc.",
-        "status": "INVESTIGATE",
-        "score": 82,
-        "industry": "Technology",
-        "why": "Net profit margin 21.2% (TTM); Return on equity 22.3% (TTM); Trailing P/E 13.1×; TTM revenue growth 12.4% YoY",
-        "risks": [
-          "Price near reported 52-week low"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$152.53",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-22T07:31:44Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-            "timestamp": "2026-12-21T18:55:01Z",
-            "url": "https://finnhub.io/api/news?id=2c4d10194cb8cfeba1d9a1f4bbf490247daa00d0b6abbea1b1a121a657578c15"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-22T07:31:44Z",
-        "price": 152.53,
-        "currency": "USD",
-        "change_pct": -0.275,
-        "news": [
-          {
-            "headline": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-            "url": "https://finnhub.io/api/news?id=2c4d10194cb8cfeba1d9a1f4bbf490247daa00d0b6abbea1b1a121a657578c15",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T18:55:01Z",
-            "primary": false,
-            "symbol": "CRM"
-          },
-          {
-            "headline": "Salesforce Downgraded at KeyBanc on AI Concerns",
-            "url": "https://finnhub.io/api/news?id=f48822fa7d84845c074555b39b827b5f27c5f86f10ba54a322a8501fa598e00a",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T15:53:13Z",
-            "primary": false,
-            "symbol": "CRM"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "ENTRY CANDIDATE",
-          "entry_ceiling": 172.83,
-          "entry_floor": 155.55,
-          "exit_review_low": 221.58,
-          "exit_review_high": 264.9,
-          "bear_case": 121.32,
-          "scenario_upside_pct": 45.3,
-          "reason": "Screened company meets the illustrative entry ceiling. Independently verify current earnings and disclosures before any trade.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
-          "assumptions": {
-            "trailing_pe": 13.06,
-            "earnings_growth_assumed_pct": 5.57,
-            "scenario_exit_pe": 17.97,
-            "valuation_haircut_pct": 22,
-            "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-22T07:31:44Z"
-          }
-        },
-        "ranking_score": 82,
         "rank_method": "FINANCIAL RULES"
       },
       {
@@ -14220,10 +14086,10 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2027-01-01T00:33:06Z",
+      "generated_at": "2027-01-01T08:15:51Z",
       "method": "daily-close-paper-v1",
       "summary": {
-        "recorded": 3025,
+        "recorded": 3026,
         "purchase_scenarios": 267,
         "opened": 83,
         "closed": 13,
@@ -14233,13 +14099,33 @@
         "not_triggered": 134,
         "waiting": 50,
         "unverified": 0,
-        "skipped": 2758,
+        "skipped": 2759,
         "benchmark_beaten": 9,
         "open": 70,
         "open_symbols": 19,
         "scenario_symbols": 55
       },
       "records": [
+        {
+          "id": "2026-12-28|TWLO|ABOVE BASE CASE",
+          "symbol": "TWLO",
+          "name": "Twilio Inc.",
+          "signal": "ABOVE BASE CASE",
+          "decision_at": "2027-01-01T08:15:51Z",
+          "quote_at": "2026-12-31T21:00:00Z",
+          "reference_price": 174.38,
+          "buy_ceiling": 134.37,
+          "sell_review": 172.26,
+          "risk": "Company-specific, sector and market drawdowns remain possible",
+          "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 19.1% YoY",
+          "score": 82,
+          "result": {
+            "status": "OBSERVING_SKIP",
+            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
+          },
+          "method": "daily-close-paper-v1",
+          "currency": "USD"
+        },
         {
           "id": "2026-12-28|HLT|NO RELIABLE PRICE RANGE",
           "symbol": "HLT",
@@ -16633,26 +16519,6 @@
           "risk": "Company-specific, sector and market drawdowns remain possible",
           "why": "Net profit margin 14.8% (TTM); Return on equity 35.6% (TTM); Trailing P/E 16.4×; TTM revenue growth 9.0% YoY",
           "score": 78,
-          "result": {
-            "status": "OBSERVING_SKIP",
-            "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"
-          },
-          "method": "daily-close-paper-v1",
-          "currency": "USD"
-        },
-        {
-          "id": "2026-12-28|BNTX|NO RELIABLE PRICE RANGE",
-          "symbol": "BNTX",
-          "name": "Biontech SE",
-          "signal": "NO RELIABLE PRICE RANGE",
-          "decision_at": "2026-12-27T14:33:21Z",
-          "quote_at": "2026-12-24T21:00:00Z",
-          "reference_price": 83.32,
-          "buy_ceiling": null,
-          "sell_review": null,
-          "risk": "Unprofitable on trailing net margin",
-          "why": "Net profit margin -60.9% (TTM); Return on equity -8.0% (TTM); TTM revenue growth -10.7% YoY; 32.8% below reported 52-week high",
-          "score": 18,
           "result": {
             "status": "OBSERVING_SKIP",
             "reason": "No trade proposed. Checking whether avoiding the purchase was sensible after 30 days"

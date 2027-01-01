@@ -320739,6 +320739,27 @@
       "price_model_version": 1,
       "currency": "USD",
       "method": "daily-close-paper-v1"
+    },
+    {
+      "id": "2026-12-28|TWLO|ABOVE BASE CASE",
+      "week": "2026-12-28",
+      "symbol": "TWLO",
+      "name": "Twilio Inc.",
+      "signal": "ABOVE BASE CASE",
+      "decision_at": "2027-01-01T08:15:51Z",
+      "quote_at": "2026-12-31T21:00:00Z",
+      "reference_price": 174.38,
+      "score": 82,
+      "quality_status": "INVESTIGATE",
+      "buy_ceiling": 134.37,
+      "sell_review": 172.26,
+      "bear_case": 91.68,
+      "why": "Net profit margin 21.8% (TTM); Return on equity 15.1% (TTM); Trailing P/E 21.5×; TTM revenue growth 19.1% YoY",
+      "risk": "Company-specific, sector and market drawdowns remain possible",
+      "financials_retrieved_at": "2027-01-01T08:15:51Z",
+      "price_model_version": 1,
+      "currency": "USD",
+      "method": "daily-close-paper-v1"
     }
   ]
 }
