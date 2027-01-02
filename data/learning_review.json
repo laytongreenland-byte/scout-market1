@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:37:14.838565Z",
+  "generated_at": "2027-01-02T16:29:03.308228Z",
   "status": "COLLECTING_OUTCOMES",
   "description": "Transparent post-mortem review of frozen decisions; no automatic NZX machine learning or real trades.",
   "summary": {
     "us": {
       "market": "US",
-      "recorded": 3026,
+      "recorded": 3027,
       "opened": 83,
       "closed": 13,
       "with_verified_return": 13,
       "losing": 5,
-      "no_entry": 134,
+      "no_entry": 137,
       "unverified": 0,
-      "pending": 120,
+      "pending": 117,
       "enough_history_to_adjust_rules": false,
       "method_reviews": {
         "daily-close-paper-v1": {
@@ -29,16 +29,23 @@
       "market": "NZX",
       "recorded": 5,
       "opened": 1,
-      "closed": 0,
-      "with_verified_return": 0,
-      "losing": 0,
+      "closed": 1,
+      "with_verified_return": 1,
+      "losing": 1,
       "no_entry": 0,
       "unverified": 4,
-      "pending": 1,
+      "pending": 0,
       "enough_history_to_adjust_rules": false,
-      "method_reviews": {}
+      "method_reviews": {
+        "v1": {
+          "closed": 1,
+          "distinct_weeks": 1,
+          "sufficient_for_a_rule_reassessment": false,
+          "net_average_pct": null
+        }
+      }
     },
-    "verified_closed_total": 13,
+    "verified_closed_total": 14,
     "ready_to_claim_improved_accuracy": false
   },
   "lessons": [
@@ -50,6 +57,36 @@
       "evidence_count": 1,
       "verified_profitable_trades": 0,
       "change": "New NZX paper-entry gate requires a price of at least NZ$0.10. This is a risk guardrail, not a proven return advantage."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "ORCL",
+      "title": "US: ORCL was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-18T05:51:33Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "RCL",
+      "title": "US: RCL was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-17T23:40:29Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
+    },
+    {
+      "kind": "MISSED_ENTRY",
+      "severity": "neutral",
+      "market": "US",
+      "symbol": "OTIS",
+      "title": "US: OTIS was never bought on paper",
+      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
+      "original_decision_at": "2026-12-17T21:47:23Z",
+      "change": "Track repeated missed entries by method before adjusting entry thresholds."
     },
     {
       "kind": "MISSED_ENTRY",
@@ -247,36 +284,6 @@
       "market": "US",
       "symbol": "MLM",
       "title": "US: MLM was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-12-13T11:32:07Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NTAP",
-      "title": "US: NTAP was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-12-13T11:32:07Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NUE",
-      "title": "US: NUE was never bought on paper",
-      "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
-      "original_decision_at": "2026-12-13T11:32:07Z",
-      "change": "Track repeated missed entries by method before adjusting entry thresholds."
-    },
-    {
-      "kind": "MISSED_ENTRY",
-      "severity": "neutral",
-      "market": "US",
-      "symbol": "NXPI",
-      "title": "US: NXPI was never bought on paper",
       "detail": "The original entry price was not observed in the permitted window. This is neither a successful trade nor a loss.",
       "original_decision_at": "2026-12-13T11:32:07Z",
       "change": "Track repeated missed entries by method before adjusting entry thresholds."
