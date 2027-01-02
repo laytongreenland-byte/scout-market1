@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:29:13Z",
+  "generated_at": "2027-01-02T11:28:13Z",
   "status": "ok",
   "coverage": {
     "configured_symbols": 586,
@@ -20,35 +20,35 @@
       "name": "NZX announcements (NZXplorer RSS)",
       "ok": true,
       "count": 50,
-      "checked_at": "2027-01-02T03:29:13Z",
+      "checked_at": "2027-01-02T11:28:13Z",
       "error": ""
     },
     {
       "name": "Federal Reserve press releases",
       "ok": true,
       "count": 20,
-      "checked_at": "2027-01-02T03:29:13Z",
+      "checked_at": "2027-01-02T11:28:13Z",
       "error": ""
     },
     {
       "name": "SEC EDGAR company submissions",
       "ok": true,
       "count": 9,
-      "checked_at": "2027-01-02T03:29:13Z",
+      "checked_at": "2027-01-02T11:28:13Z",
       "error": ""
     },
     {
       "name": "Finnhub US share quotes",
       "ok": true,
       "count": 586,
-      "checked_at": "2027-01-02T03:29:13Z",
+      "checked_at": "2027-01-02T11:28:13Z",
       "error": ""
     },
     {
       "name": "Finnhub fundamentals and issuer news",
       "ok": true,
       "count": 12,
-      "checked_at": "2027-01-02T03:29:13Z",
+      "checked_at": "2027-01-02T11:28:13Z",
       "error": ""
     }
   ],
@@ -6261,7 +6261,7 @@
     }
   ],
   "research": {
-    "generated_at": "2027-01-02T03:29:13Z",
+    "generated_at": "2027-01-02T11:28:13Z",
     "universe_size": 586,
     "equity_universe_size": 522,
     "etf_universe_size": 64,
@@ -6269,56 +6269,56 @@
     "updated_company_metrics_this_scan": 12,
     "candidates": [
       {
-        "symbol": "EOG",
-        "name": "EOG Resources, Inc.",
+        "symbol": "JPM",
+        "name": "JPMorgan Chase & Co.",
         "status": "INVESTIGATE",
         "score": 86,
-        "industry": "Energy",
-        "why": "Net profit margin 27.8% (TTM); Return on equity 26.1% (TTM); Trailing P/E 9.1×; TTM revenue growth 30.0% YoY",
+        "industry": "Banking",
+        "why": "Net profit margin 33.3% (TTM); Return on equity 17.9% (TTM); Trailing P/E 12.3×; TTM revenue growth 109.0% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
             "label": "Quote (USD)",
-            "value": "$149.20",
+            "value": "$305.29",
             "timestamp": "2026-12-31T21:00:00Z",
             "url": "https://finnhub.io/docs/api/quote"
           },
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-23T09:56:17Z",
+            "timestamp": "2027-01-02T11:28:13Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years",
-            "timestamp": "2026-12-20T12:38:03Z",
-            "url": "https://finnhub.io/api/news?id=30ae172ab76f44ee7a41c282fab4bea52dcab14ab09ae0edddce9bcc4589fb36"
+            "value": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+            "timestamp": "2027-01-01T12:35:49Z",
+            "url": "https://finnhub.io/api/news?id=6ecf7353ccebdbdcbbd94b13a1b50c3549dd5b67335299f4f8b838beccbbbcce"
           }
         ],
         "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-23T09:56:17Z",
-        "price": 149.2,
+        "fundamentals_at": "2027-01-02T11:28:13Z",
+        "price": 305.29,
         "currency": "USD",
-        "change_pct": -0.174,
+        "change_pct": -0.951,
         "news": [
           {
-            "headline": "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years",
-            "url": "https://finnhub.io/api/news?id=30ae172ab76f44ee7a41c282fab4bea52dcab14ab09ae0edddce9bcc4589fb36",
+            "headline": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+            "url": "https://finnhub.io/api/news?id=6ecf7353ccebdbdcbbd94b13a1b50c3549dd5b67335299f4f8b838beccbbbcce",
             "source": "Yahoo",
-            "published_at": "2026-12-20T12:38:03Z",
+            "published_at": "2027-01-01T12:35:49Z",
             "primary": false,
-            "symbol": "EOG"
+            "symbol": "JPM"
           },
           {
-            "headline": "Better Dividend Stock: EOG Resources vs. Regions Financial",
-            "url": "https://finnhub.io/api/news?id=e3eb401e7072ee10c17a86f334b3acd3b08c4b1fe3bc28b13e3b12a0a261854e",
+            "headline": "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
+            "url": "https://finnhub.io/api/news?id=6538913dada3111bcab406b0873e6529a99e6bf1289d384b06d47123b51d685e",
             "source": "Yahoo",
-            "published_at": "2026-12-19T14:08:04Z",
+            "published_at": "2026-12-31T20:18:00Z",
             "primary": false,
-            "symbol": "EOG"
+            "symbol": "JPM"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
@@ -6332,86 +6332,7 @@
           "exit_review_high": null,
           "bear_case": null,
           "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Energy; earnings multiple scenario withheld.",
-          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
-          "horizon": "Illustrative 12-month scenario, not a return forecast",
-          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
-          "currency": "USD",
-          "as_of": "2026-12-31T21:00:00Z",
-          "basis": [
-            "Finnhub US share quote",
-            "Finnhub P/E, growth and 52-week range"
-          ],
-          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax."
-        },
-        "ranking_score": 86,
-        "rank_method": "FINANCIAL RULES"
-      },
-      {
-        "symbol": "OXY",
-        "name": "Occidental Petroleum Corp",
-        "status": "INVESTIGATE",
-        "score": 86,
-        "industry": "Energy",
-        "why": "Net profit margin 38.1% (TTM); Return on equity 20.6% (TTM); Trailing P/E 6.2×; TTM revenue growth 16.6% YoY",
-        "risks": [
-          "Company-specific, sector and market drawdowns remain possible"
-        ],
-        "evidence": [
-          {
-            "label": "Quote (USD)",
-            "value": "$53.13",
-            "timestamp": "2026-12-31T21:00:00Z",
-            "url": "https://finnhub.io/docs/api/quote"
-          },
-          {
-            "label": "Finnhub financial metrics",
-            "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-23T09:56:17Z",
-            "url": "https://finnhub.io/docs/api/stock-metrics"
-          },
-          {
-            "label": "Latest company-related article",
-            "value": "Here is What to Know Beyond Why Occidental Petroleum Corporation (OXY) is a Trending Stock",
-            "timestamp": "2026-12-22T13:00:03Z",
-            "url": "https://finnhub.io/api/news?id=a296ec70c1c582ff08282df5e56729401af451c55d5320d18819f85fa6c0f345"
-          }
-        ],
-        "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-23T09:56:17Z",
-        "price": 53.13,
-        "currency": "USD",
-        "change_pct": 0.549,
-        "news": [
-          {
-            "headline": "Here is What to Know Beyond Why Occidental Petroleum Corporation (OXY) is a Trending Stock",
-            "url": "https://finnhub.io/api/news?id=a296ec70c1c582ff08282df5e56729401af451c55d5320d18819f85fa6c0f345",
-            "source": "Yahoo",
-            "published_at": "2026-12-22T13:00:03Z",
-            "primary": false,
-            "symbol": "OXY"
-          },
-          {
-            "headline": "Should You Buy Occidental Petroleum Stock At This Price?",
-            "url": "https://finnhub.io/api/news?id=62da9956d9a266ecb3eba205b4c44c7adfadc566d98868d16a3f29c19b69297e",
-            "source": "Yahoo",
-            "published_at": "2026-12-21T12:20:06Z",
-            "primary": false,
-            "symbol": "OXY"
-          }
-        ],
-        "data_quality": "Measured 5/5 core fields",
-        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
-        "price_plan": {
-          "method_version": 1,
-          "signal": "NO RELIABLE PRICE RANGE",
-          "entry_ceiling": null,
-          "entry_floor": null,
-          "exit_review_low": null,
-          "exit_review_high": null,
-          "bear_case": null,
-          "scenario_upside_pct": null,
-          "reason": "Sector-specific valuation required for Energy; earnings multiple scenario withheld.",
+          "reason": "Sector-specific valuation required for Banking; earnings multiple scenario withheld.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -9708,6 +9629,93 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
+        "symbol": "NFLX",
+        "name": "Netflix, Inc.",
+        "status": "INVESTIGATE",
+        "score": 79,
+        "industry": "Media",
+        "why": "Net profit margin 29.7% (TTM); Return on equity 50.4% (TTM); Trailing P/E 17.3×; TTM revenue growth 14.7% YoY",
+        "risks": [
+          "Company-specific, sector and market drawdowns remain possible"
+        ],
+        "evidence": [
+          {
+            "label": "Quote (USD)",
+            "value": "$62.34",
+            "timestamp": "2026-12-31T21:00:00Z",
+            "url": "https://finnhub.io/docs/api/quote"
+          },
+          {
+            "label": "Finnhub financial metrics",
+            "value": "5/5 fields; retrieval time, not accounting period",
+            "timestamp": "2027-01-02T11:28:13Z",
+            "url": "https://finnhub.io/docs/api/stock-metrics"
+          },
+          {
+            "label": "Latest company-related article",
+            "value": "Netflix (NFLX) Stock Trades At A Discount To Fair Value",
+            "timestamp": "2027-01-02T07:05:52Z",
+            "url": "https://finnhub.io/api/news?id=b04e8e08f448e4d19fcb8d250a8563f2823738d584063c835633815fda65afba"
+          }
+        ],
+        "as_of": "2026-12-31T21:00:00Z",
+        "fundamentals_at": "2027-01-02T11:28:13Z",
+        "price": 62.34,
+        "currency": "USD",
+        "change_pct": 0.096,
+        "news": [
+          {
+            "headline": "Netflix (NFLX) Stock Trades At A Discount To Fair Value",
+            "url": "https://finnhub.io/api/news?id=b04e8e08f448e4d19fcb8d250a8563f2823738d584063c835633815fda65afba",
+            "source": "Yahoo",
+            "published_at": "2027-01-02T07:05:52Z",
+            "primary": false,
+            "symbol": "NFLX"
+          },
+          {
+            "headline": "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+            "url": "https://finnhub.io/api/news?id=6962c5f8c1de53f10a22df859b308210ea233e50df48986e17da35ec9d12b524",
+            "source": "Yahoo",
+            "published_at": "2027-01-01T15:40:02Z",
+            "primary": false,
+            "symbol": "NFLX"
+          }
+        ],
+        "data_quality": "Measured 5/5 core fields",
+        "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
+        "price_plan": {
+          "method_version": 1,
+          "signal": "WAIT FOR ENTRY",
+          "entry_ceiling": 55.37,
+          "entry_floor": 49.83,
+          "exit_review_low": 70.99,
+          "exit_review_high": 85.42,
+          "bear_case": 38.49,
+          "scenario_upside_pct": 13.9,
+          "reason": "The current quote has not met the required margin-of-safety and company-quality gates.",
+          "confidence": "ILLUSTRATIVE / NOT VALIDATED",
+          "horizon": "Illustrative 12-month scenario, not a return forecast",
+          "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
+          "currency": "USD",
+          "as_of": "2026-12-31T21:00:00Z",
+          "basis": [
+            "Finnhub US share quote",
+            "Finnhub P/E, growth and 52-week range"
+          ],
+          "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
+          "assumptions": {
+            "trailing_pe": 17.34,
+            "earnings_growth_assumed_pct": 6.59,
+            "scenario_exit_pe": 18.52,
+            "valuation_haircut_pct": 22,
+            "market_range_entry_cap": "52-week low + 50% of observed range",
+            "metrics_retrieved_at": "2027-01-02T11:28:13Z"
+          }
+        },
+        "ranking_score": 79,
+        "rank_method": "FINANCIAL RULES"
+      },
+      {
         "symbol": "IBM",
         "name": "International Business Machines Corporation",
         "status": "INVESTIGATE",
@@ -12729,70 +12737,70 @@
         "rank_method": "FINANCIAL RULES"
       },
       {
-        "symbol": "BMY",
-        "name": "Bristol-Myers Squibb Company",
+        "symbol": "MCD",
+        "name": "McDonald's Corp",
         "status": "INVESTIGATE",
         "score": 76,
-        "industry": "Pharmaceuticals",
-        "why": "Net profit margin 18.5% (TTM); Return on equity 43.9% (TTM); Trailing P/E 12.3×; TTM revenue growth 4.2% YoY",
+        "industry": "Hotels, Restaurants & Leisure",
+        "why": "Net profit margin 32.4% (TTM); Return on equity 95.1% (TTM); Trailing P/E 22.6×; TTM revenue growth 5.8% YoY",
         "risks": [
           "Company-specific, sector and market drawdowns remain possible"
         ],
         "evidence": [
           {
             "label": "Quote (USD)",
-            "value": "$55.30",
+            "value": "$288.55",
             "timestamp": "2026-12-31T21:00:00Z",
             "url": "https://finnhub.io/docs/api/quote"
           },
           {
             "label": "Finnhub financial metrics",
             "value": "5/5 fields; retrieval time, not accounting period",
-            "timestamp": "2026-12-23T21:57:11Z",
+            "timestamp": "2027-01-02T11:28:13Z",
             "url": "https://finnhub.io/docs/api/stock-metrics"
           },
           {
             "label": "Latest company-related article",
-            "value": "Bristol Myers Squibb (BMY) Wins FDA Approval For First Augtyro Companion Diagnostic",
-            "timestamp": "2026-12-23T18:10:32Z",
-            "url": "https://finnhub.io/api/news?id=1f1c0d88bfe4af499741260b75233f671c72ce2961b2d66b0ac77d62e4c4ffbd"
+            "value": "McDonald's (NYSE:MCD) Dividend Quality Makes It a Durable Income Pick",
+            "timestamp": "2027-01-02T09:30:30Z",
+            "url": "https://finnhub.io/api/news?id=e9a2bad52f2583ccd7554b3fff699ea5f5fbbd3417f32172d201bfcc969e5c42"
           }
         ],
         "as_of": "2026-12-31T21:00:00Z",
-        "fundamentals_at": "2026-12-23T21:57:11Z",
-        "price": 55.3,
+        "fundamentals_at": "2027-01-02T11:28:13Z",
+        "price": 288.55,
         "currency": "USD",
-        "change_pct": -1.32,
+        "change_pct": -0.059,
         "news": [
           {
-            "headline": "Bristol Myers Squibb (BMY) Wins FDA Approval For First Augtyro Companion Diagnostic",
-            "url": "https://finnhub.io/api/news?id=1f1c0d88bfe4af499741260b75233f671c72ce2961b2d66b0ac77d62e4c4ffbd",
-            "source": "Yahoo",
-            "published_at": "2026-12-23T18:10:32Z",
+            "headline": "McDonald's (NYSE:MCD) Dividend Quality Makes It a Durable Income Pick",
+            "url": "https://finnhub.io/api/news?id=e9a2bad52f2583ccd7554b3fff699ea5f5fbbd3417f32172d201bfcc969e5c42",
+            "source": "ChartMill",
+            "published_at": "2027-01-02T09:30:30Z",
             "primary": false,
-            "symbol": "BMY"
+            "symbol": "MCD"
           },
           {
-            "headline": "Taxane-Based Oncology Drug Class Market Forecast to Grow from $6.76 Billion (2026) to $8.11 Billion by 2030, Profiling Pfizer, Sanofi, Bristol Myers Squibb & 21 Other Key Players",
-            "url": "https://finnhub.io/api/news?id=43cdf3cd3afff893e60c2d454d04f08a4ba6e7e9d4074f5f6e9898671ed5fe27",
+            "headline": "Here is What to Know Beyond Why McDonald's Corporation (MCD) is a Trending Stock",
+            "url": "https://finnhub.io/api/news?id=8cdafd2cdf8ccc9a5a6886cce2db90cd0c6739b37a230c7e0ae9e646cda3ac18",
             "source": "Yahoo",
-            "published_at": "2026-12-23T15:12:00Z",
+            "published_at": "2027-01-01T13:00:05Z",
             "primary": false,
-            "symbol": "BMY"
+            "symbol": "MCD"
           }
         ],
         "data_quality": "Measured 5/5 core fields",
         "limitations": "Rules-based ranking; financial metrics may refer to older accounting periods; retrieved time is not filing date. Cross-sector scores are imperfect; no intrinsic-value estimate.",
         "price_plan": {
           "method_version": 1,
-          "signal": "QUALITY GATE NOT MET",
-          "entry_ceiling": 57.03,
-          "entry_floor": 51.33,
-          "exit_review_low": 73.11,
-          "exit_review_high": 85.24,
-          "bear_case": 41.48,
-          "scenario_upside_pct": 32.2,
-          "reason": "Price is below the illustrative entry ceiling, but the company has not passed the stricter quality-score gate. No entry signal.",
+          "signal": "ABOVE BASE CASE",
+          "entry_ceiling": 167.15,
+          "entry_floor": 150.43,
+          "exit_review_low": 214.29,
+          "exit_review_high": 251.12,
+          "bear_case": 120.72,
+          "scenario_upside_pct": -25.7,
+          "reason": "Quote is at or above the illustrative base-case level; no attractive entry indicated.",
           "confidence": "ILLUSTRATIVE / NOT VALIDATED",
           "horizon": "Illustrative 12-month scenario, not a return forecast",
           "method": "Trailing earnings proxy + bounded illustrative earnings growth + fixed scenario P/E; 22% valuation haircut and lower-half 52-week entry cap.",
@@ -12804,12 +12812,12 @@
           ],
           "caution": "Not analyst consensus, intrinsic value or an order to buy/sell. Historical growth may not repeat. Excludes dividends, fees, FX and NZ tax.",
           "assumptions": {
-            "trailing_pe": 12.33,
-            "earnings_growth_assumed_pct": 1.87,
-            "scenario_exit_pe": 16.0,
+            "trailing_pe": 22.64,
+            "earnings_growth_assumed_pct": 2.6,
+            "scenario_exit_pe": 16.39,
             "valuation_haircut_pct": 22,
             "market_range_entry_cap": "52-week low + 50% of observed range",
-            "metrics_retrieved_at": "2026-12-23T21:57:11Z"
+            "metrics_retrieved_at": "2027-01-02T11:28:13Z"
           }
         },
         "ranking_score": 76,
@@ -13913,7 +13921,7 @@
       "positive_excess_fraction": 0.0
     },
     "scoreboard": {
-      "generated_at": "2027-01-02T03:29:13Z",
+      "generated_at": "2027-01-02T11:28:13Z",
       "method": "daily-close-paper-v1",
       "summary": {
         "recorded": 3027,
@@ -13923,8 +13931,8 @@
         "positive": 8,
         "negative": 5,
         "targets_reached": 0,
-        "not_triggered": 136,
-        "waiting": 48,
+        "not_triggered": 137,
+        "waiting": 47,
         "unverified": 0,
         "skipped": 2760,
         "benchmark_beaten": 9,
@@ -17595,8 +17603,10 @@
           "why": "Net profit margin 22.7% (TTM); Return on equity 30.8% (TTM); Trailing P/E 20.0×; TTM revenue growth 27.5% YoY",
           "score": 66,
           "result": {
-            "status": "WAITING_TO_BUY",
-            "reason": "No later observed daily close has met the original buy ceiling"
+            "status": "NO_ENTRY",
+            "reason": "No observed closing price reached the buy ceiling within 14 days; no paper trade was opened",
+            "entry_window_ended": "2027-01-01",
+            "session_count": 9
           },
           "method": "daily-close-paper-v1",
           "currency": "USD"
